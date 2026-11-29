@@ -22,6 +22,7 @@
 
 - 29/11 : 19 images manuelles posées (.jfif renommés en .jpg) : TGV 261106-D4, Ronaldo 261106-D11, 261124-D2/D3/D4/D6, moteur 261124-02/03/05, 261125-03/04/05, 261127-02 à 05, 261128-03 à 05.
 
+- 29/11 : mentions légales sans nom d éditeur (« un particulier, à titre non professionnel »). Reste visible : la « Vraie annonce » Clarté Web dans Petites annonces (config/annonces.json), en contradiction avec « ni publicité ni vente ».
 - 29/11 : bas de page sans Clarté Web (© Le Quotidien Presque Certain) ; nouvelle commande `npm run images` (renomme .jfif → .jpg, réduit les images lourdes).
 
 ## Prochaine action

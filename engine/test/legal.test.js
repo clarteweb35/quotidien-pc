@@ -8,7 +8,8 @@ const legal = JSON.parse(fs.readFileSync(path.join(ROOT, 'config/legal.json'), '
 
 test('mentions legales: contact, hebergeur et editeur renseignes', () => {
   assert.match(legal.contactEmail, /^[^@\s]+@[^@\s]+\.[a-z]{2,}$/i);
-  assert.equal(legal.publisherName, 'Clarté Web');
+  // Editeur non professionnel : il peut taire son nom (LCEN art. 6-III-2) ; professionnel : nom obligatoire
+  if (legal.publisherStatus === 'professional') assert.ok(legal.publisherName.trim().length > 0);
   assert.match(legal.host.name, /GitHub/);
   assert.ok(legal.host.address.length > 20);
 });
@@ -18,7 +19,7 @@ test('identifiant Google Analytics: vide ou au format GA4 (G-XXXXXXXX)', () => {
   if (legal.publisherUrl) assert.match(legal.publisherUrl, /^https:\/\//);
 });
 
-test('statut de l\'editeur explicite et lien Clarte Web en https', () => {
+test('statut de l\'editeur explicite ; lien de l\'editeur seulement avec un nom', () => {
   assert.ok(['professional', 'non_professional'].includes(legal.publisherStatus));
-  assert.equal(legal.publisherUrl, 'https://clarte-web.fr');
+  if (legal.publisherUrl) assert.ok(legal.publisherName, 'un lien sans nom de l\'editeur ne s\'affiche pas');
 });

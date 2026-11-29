@@ -1,7 +1,7 @@
 {
   "note": "Informations legales affichees sur le site. Un champ vide n'est pas affiche. publisherStatus: 'non_professional' (editeur non professionnel: identite non publiee, transmise a l'hebergeur) ou 'professional' (adresse, immatriculation et directeur de la publication a afficher). Passer en 'professional' des qu'il y a des revenus (publicite, affiliation, sponsoring).",
-  "publisherName": "Clarté Web",
-  "publisherUrl": "https://clarte-web.fr",
+  "publisherName": "",
+  "publisherUrl": "",
   "publisherAddress": "",
   "publisherRegistration": "",
   "publicationDirector": "",
@@ -17,6 +17,6 @@
     "measurementId": "G-XV5HSQ5YKX",
     "note": "Identifiant de mesure GA4 (format G-XXXXXXXXXX). Tant qu'il est vide, aucun script Google n'est charge et aucun bandeau n'est affiche."
   },
-  "updatedAt": "2026-10-26",
+  "updatedAt": "2026-11-29",
   "publisherStatus": "non_professional"
 }
