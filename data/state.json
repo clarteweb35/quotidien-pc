@@ -5790,6 +5790,14 @@
       "seenAt": "2026-11-29T10:12:35.044Z",
       "status": "used",
       "usedAt": "2026-11-29T10:12:35.044Z"
+    },
+    "341e0dbc3b1e": {
+      "title": "Israël : nouveaux pourparlers entre Eisenkot et Netanyahu en vue d'une coalition",
+      "url": "https://www.france24.com/fr/moyen-orient/20261129-isra%C3%ABl-nouveaux-pourparlers-entre-eisenkot-et-netanyahu-en-vue-d-une-coalition",
+      "category": "monde",
+      "seenAt": "2026-11-29T11:42:34.256Z",
+      "status": "used",
+      "usedAt": "2026-11-29T11:42:34.256Z"
     }
   },
   "slots": {
@@ -7231,9 +7239,9 @@
       "lastError": null
     },
     "2026-11-29": {
-      "status": "failed",
-      "attempts": 2,
-      "lastError": "image_indisponible"
+      "status": "published",
+      "attempts": 3,
+      "lastError": null
     }
   }
 }
