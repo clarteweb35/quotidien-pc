@@ -1,22 +1,45 @@
 {
   "date": "2026-11-29",
   "target": 5,
-  "publishedCount": 0,
-  "articles": [],
+  "publishedCount": 2,
+  "articles": [
+    {
+      "id": "1b20d2d53118",
+      "ref": "261129-01",
+      "title": "Hausse des prix alimentaires : et si payer sa salade plus cher était une chance ?",
+      "category": "editos",
+      "slug": "hausse-des-prix-alimentaires-et-si-payer-sa-salade-plus"
+    },
+    {
+      "id": "962629c66473",
+      "ref": "261129-02",
+      "title": "« No Future », mais avec un PEL : quand la droite entreprend de cadrer l’anarchie",
+      "category": "politique",
+      "slug": "no-future-mais-avec-un-pel-quand-la-droite-entreprend-de"
+    }
+  ],
   "slots": [
     {
       "idx": 0,
       "hhmm": "09:10",
-      "attempts": 1,
-      "status": "failed",
-      "startedAt": "2026-11-29T08:12:33.436Z",
-      "lastError": "gemini_unavailable: Gemini indisponible apres 2 tentatives (504): {\"error\":{\"code\":504,\"message\":\"Deadline expired before operation could complete.\",\"status\":\"DEADLINE_EXCEEDED\"}}"
+      "attempts": 2,
+      "status": "published",
+      "startedAt": "2026-11-29T08:42:29.654Z",
+      "lastError": null,
+      "articleId": "1b20d2d53118",
+      "publishedAt": "2026-11-29T08:42:29.654Z",
+      "topicId": "e0667fa89ba0"
     },
     {
       "idx": 1,
       "hhmm": "09:40",
-      "status": "pending",
-      "attempts": 0
+      "attempts": 1,
+      "status": "published",
+      "startedAt": "2026-11-29T08:46:07.452Z",
+      "articleId": "962629c66473",
+      "publishedAt": "2026-11-29T08:46:07.452Z",
+      "topicId": "64f1db3f5a9a",
+      "lastError": null
     },
     {
       "idx": 2,
@@ -40,19 +63,19 @@
   "rejections": 0,
   "quarantined": 5,
   "api": {
-    "calls": 0,
-    "inputTokens": 0,
-    "outputTokens": 0,
-    "costUsd": 0,
+    "calls": 7,
+    "inputTokens": 17156,
+    "outputTokens": 8897,
+    "costUsd": 0.087655,
     "dailyCapUsd": 1,
-    "monthCostUsd": 1.576915,
+    "monthCostUsd": 1.66457,
     "monthlyCapUsd": 15
   },
   "paused": false,
   "lastRun": {
-    "at": "2026-11-29T08:12:33.103Z",
-    "runId": "20261129081233-ceda",
-    "published": 0,
-    "stopped": "gemini_unavailable"
+    "at": "2026-11-29T08:42:29.209Z",
+    "runId": "20261129084229-1d58",
+    "published": 2,
+    "stopped": null
   }
 }

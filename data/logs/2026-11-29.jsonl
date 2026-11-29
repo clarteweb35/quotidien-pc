@@ -17,3 +17,33 @@
 {"ts":"2026-11-29T08:15:36.105Z","runId":"20261129081233-ceda","level":"warn","event":"gemini.fallback_model","from":"gemini-3.6-flash","to":"gemini-3.8-flash"}
 {"ts":"2026-11-29T08:17:04.235Z","runId":"20261129081233-ceda","level":"warn","event":"gemini.retry","purpose":"generate","status":504,"attempt":1,"delayMs":4075}
 {"ts":"2026-11-29T08:17:10.185Z","runId":"20261129081233-ceda","level":"error","event":"cycle.stopped","reason":"gemini_unavailable","error":"Gemini indisponible apres 2 tentatives (504): {\"error\":{\"code\":504,\"message\":\"Deadline expired before operation could complete.\",\"status\":\"DEADLINE_EXCEEDED\"}}"}
+{"ts":"2026-11-29T08:42:29.229Z","runId":"20261129084229-1d58","level":"info","event":"cycle.start","date":"2026-11-29","due":["2026-11-29#0","2026-11-29#1"],"remainingToday":5,"dryRun":false}
+{"ts":"2026-11-29T08:42:29.652Z","runId":"20261129084229-1d58","level":"info","event":"collect.feed_ok","feed":"franceinfo-une","parsed":29,"kept":25}
+{"ts":"2026-11-29T08:42:29.653Z","runId":"20261129084229-1d58","level":"info","event":"collect.feed_ok","feed":"lemonde-une","parsed":16,"kept":16}
+{"ts":"2026-11-29T08:42:29.653Z","runId":"20261129084229-1d58","level":"info","event":"collect.feed_ok","feed":"liberation","parsed":20,"kept":18}
+{"ts":"2026-11-29T08:42:29.653Z","runId":"20261129084229-1d58","level":"info","event":"collect.feed_ok","feed":"france24","parsed":24,"kept":23}
+{"ts":"2026-11-29T08:42:29.653Z","runId":"20261129084229-1d58","level":"info","event":"collect.feed_ok","feed":"lemonde-politique","parsed":20,"kept":18}
+{"ts":"2026-11-29T08:42:29.653Z","runId":"20261129084229-1d58","level":"info","event":"collect.feed_ok","feed":"franceinfo-politique","parsed":20,"kept":20}
+{"ts":"2026-11-29T08:42:29.653Z","runId":"20261129084229-1d58","level":"info","event":"collect.feed_ok","feed":"lemonde-international","parsed":20,"kept":10}
+{"ts":"2026-11-29T08:42:29.653Z","runId":"20261129084229-1d58","level":"info","event":"collect.feed_ok","feed":"lemonde-eco","parsed":20,"kept":13}
+{"ts":"2026-11-29T08:42:29.653Z","runId":"20261129084229-1d58","level":"info","event":"collect.feed_ok","feed":"lemonde-pixels","parsed":20,"kept":2}
+{"ts":"2026-11-29T08:42:29.653Z","runId":"20261129084229-1d58","level":"info","event":"collect.feed_ok","feed":"lemonde-culture","parsed":20,"kept":15}
+{"ts":"2026-11-29T08:42:29.653Z","runId":"20261129084229-1d58","level":"info","event":"collect.feed_ok","feed":"lemonde-sport","parsed":20,"kept":5}
+{"ts":"2026-11-29T08:42:29.653Z","runId":"20261129084229-1d58","level":"info","event":"collect.feed_ok","feed":"lemonde-planete","parsed":20,"kept":3}
+{"ts":"2026-11-29T08:42:29.653Z","runId":"20261129084229-1d58","level":"info","event":"collect.done","items":168}
+{"ts":"2026-11-29T08:42:29.831Z","runId":"20261129084229-1d58","level":"info","event":"topic.selection","slot":"2026-11-29#0","target":"editos","candidates":168,"rejected":1,"chosen":"Le ministre du commerce, Serge Papin, juge « inévitable » une hausse des prix des produits alimentaires","score":8}
+{"ts":"2026-11-29T08:43:17.883Z","runId":"20261129084229-1d58","level":"info","event":"gemini.call","purpose":"generate","model":"gemini-3.6-flash","inputTokens":4745,"outputTokens":2476,"costUsd":0.025688}
+{"ts":"2026-11-29T08:43:17.919Z","runId":"20261129084229-1d58","level":"warn","event":"validate.deterministic_failed","slot":"2026-11-29#0","attempt":1,"issues":["signature_dans_le_texte"]}
+{"ts":"2026-11-29T08:44:47.138Z","runId":"20261129084229-1d58","level":"warn","event":"gemini.retry","purpose":"generate","status":504,"attempt":1,"delayMs":4364}
+{"ts":"2026-11-29T08:46:02.378Z","runId":"20261129084229-1d58","level":"info","event":"gemini.call","purpose":"generate","model":"gemini-3.6-flash","inputTokens":4807,"outputTokens":3298,"costUsd":0.031946}
+{"ts":"2026-11-29T08:46:07.448Z","runId":"20261129084229-1d58","level":"info","event":"gemini.call","purpose":"judge","model":"gemini-3.5-flash-lite","inputTokens":836,"outputTokens":88,"costUsd":0.000471}
+{"ts":"2026-11-29T08:46:07.448Z","runId":"20261129084229-1d58","level":"info","event":"judge.result","slot":"2026-11-29#0","attempt":2,"humor":7,"coherence":8,"risk":1,"issues":[]}
+{"ts":"2026-11-29T08:46:07.452Z","runId":"20261129084229-1d58","level":"info","event":"publish.ok","slot":"2026-11-29#0","id":"1b20d2d53118","slug":"hausse-des-prix-alimentaires-et-si-payer-sa-salade-plus","url":"/articles/hausse-des-prix-alimentaires-et-si-payer-sa-salade-plus/","attempt":2,"dryRun":false}
+{"ts":"2026-11-29T08:46:07.556Z","runId":"20261129084229-1d58","level":"info","event":"topic.selection","slot":"2026-11-29#1","target":"politique","candidates":168,"rejected":1,"chosen":"« Pourquoi on ne pourrait pas être de droite et aimer le punk ? » : comment David Lisnard a fait de la culture un outil de promotion politique","score":7.5}
+{"ts":"2026-11-29T08:47:36.686Z","runId":"20261129084229-1d58","level":"warn","event":"gemini.retry","purpose":"generate","status":504,"attempt":1,"delayMs":4202}
+{"ts":"2026-11-29T08:48:16.602Z","runId":"20261129084229-1d58","level":"info","event":"gemini.call","purpose":"generate","model":"gemini-3.6-flash","inputTokens":4606,"outputTokens":2881,"costUsd":0.028517}
+{"ts":"2026-11-29T08:48:17.561Z","runId":"20261129084229-1d58","level":"info","event":"gemini.call","purpose":"judge","model":"gemini-3.5-flash-lite","inputTokens":918,"outputTokens":94,"costUsd":0.00051}
+{"ts":"2026-11-29T08:48:17.561Z","runId":"20261129084229-1d58","level":"info","event":"judge.result","slot":"2026-11-29#1","attempt":1,"humor":8,"coherence":9,"risk":1,"issues":[]}
+{"ts":"2026-11-29T08:48:20.974Z","runId":"20261129084229-1d58","level":"info","event":"gemini.call","purpose":"image_judge","model":"gemini-3.5-flash-lite","inputTokens":1244,"outputTokens":60,"costUsd":0.000523}
+{"ts":"2026-11-29T08:48:20.974Z","runId":"20261129084229-1d58","level":"info","event":"image.ok","slot":"2026-11-29#1","bytes":68960,"costUsd":0}
+{"ts":"2026-11-29T08:48:20.978Z","runId":"20261129084229-1d58","level":"info","event":"publish.ok","slot":"2026-11-29#1","id":"962629c66473","slug":"no-future-mais-avec-un-pel-quand-la-droite-entreprend-de","url":"/articles/no-future-mais-avec-un-pel-quand-la-droite-entreprend-de/","attempt":1,"dryRun":false}

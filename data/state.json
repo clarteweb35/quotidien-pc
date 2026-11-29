@@ -5715,8 +5715,33 @@
       "title": "Le ministre du commerce, Serge Papin, juge « inévitable » une hausse des prix des produits alimentaires",
       "url": "https://www.lemonde.fr/economie/article/2026/11/28/le-ministre-du-commerce-serge-papin-juge-inevitable-une-hausse-des-prix-des-produits-alimentaires_6816151_3234.html",
       "category": "editos",
-      "seenAt": "2026-11-29T08:12:33.436Z",
-      "status": "in_progress"
+      "seenAt": "2026-11-29T08:42:29.654Z",
+      "status": "used",
+      "usedAt": "2026-11-29T08:42:29.654Z"
+    },
+    "79f006d2cf99": {
+      "title": "La mort de Jean-Claude Vannier, un des plus imaginatifs arrangeurs et compositeurs des années 1960 et 1970",
+      "url": "https://www.lemonde.fr/disparitions/article/2026/11/28/la-mort-de-jean-claude-vannier-un-des-plus-imaginatifs-arrangeurs-et-compositeurs-des-annees-1960-et-1970_6816148_3382.html",
+      "category": "societe",
+      "seenAt": "2026-11-29T08:42:29.654Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "2b3a31797c75": {
+      "title": "Présidentielle 2027 : Marine Le Pen appelle les jeunes RN à ne \"jamais\" se poser en \"victimes\"",
+      "url": "https://www.franceinfo.fr/elections/direct-election-presidentielle-raphael-glucksmann-soutiendra-francois-hollande-s-il-se-presente-en-recours_8304636.html#xtor=RSS-3-%5Bpolitique%5D",
+      "category": "politique",
+      "seenAt": "2026-11-29T08:46:07.452Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "64f1db3f5a9a": {
+      "title": "« Pourquoi on ne pourrait pas être de droite et aimer le punk ? » : comment David Lisnard a fait de la culture un outil de promotion politique",
+      "url": "https://www.lemonde.fr/politique/article/2026/11/29/pourquoi-on-ne-pourrait-pas-etre-de-droite-et-aimer-le-punk-comment-david-lisnard-a-fait-de-la-culture-un-outil-de-promotion-politique_6816239_823448.html",
+      "category": "politique",
+      "seenAt": "2026-11-29T08:46:07.452Z",
+      "status": "used",
+      "usedAt": "2026-11-29T08:46:07.452Z"
     }
   },
   "slots": {
@@ -6944,18 +6969,30 @@
     },
     "2026-11-29": {
       "0": {
+        "attempts": 2,
+        "status": "published",
+        "startedAt": "2026-11-29T08:42:29.654Z",
+        "lastError": null,
+        "articleId": "1b20d2d53118",
+        "publishedAt": "2026-11-29T08:42:29.654Z",
+        "topicId": "e0667fa89ba0"
+      },
+      "1": {
         "attempts": 1,
-        "status": "failed",
-        "startedAt": "2026-11-29T08:12:33.436Z",
-        "lastError": "gemini_unavailable: Gemini indisponible apres 2 tentatives (504): {\"error\":{\"code\":504,\"message\":\"Deadline expired before operation could complete.\",\"status\":\"DEADLINE_EXCEEDED\"}}"
+        "status": "published",
+        "startedAt": "2026-11-29T08:46:07.452Z",
+        "articleId": "962629c66473",
+        "publishedAt": "2026-11-29T08:46:07.452Z",
+        "topicId": "64f1db3f5a9a",
+        "lastError": null
       }
     }
   },
   "lastRun": {
-    "at": "2026-11-29T08:12:33.103Z",
-    "runId": "20261129081233-ceda",
-    "published": 0,
-    "stopped": "gemini_unavailable"
+    "at": "2026-11-29T08:42:29.209Z",
+    "runId": "20261129084229-1d58",
+    "published": 2,
+    "stopped": null
   },
   "caricatures": {
     "2026-10-27": {
