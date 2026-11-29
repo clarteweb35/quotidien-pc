@@ -1,0 +1,19 @@
+{"ts":"2026-11-29T08:12:33.137Z","runId":"20261129081233-ceda","level":"info","event":"cycle.start","date":"2026-11-29","due":["2026-11-29#0"],"remainingToday":5,"dryRun":false}
+{"ts":"2026-11-29T08:12:33.434Z","runId":"20261129081233-ceda","level":"info","event":"collect.feed_ok","feed":"franceinfo-une","parsed":29,"kept":25}
+{"ts":"2026-11-29T08:12:33.434Z","runId":"20261129081233-ceda","level":"info","event":"collect.feed_ok","feed":"lemonde-une","parsed":16,"kept":16}
+{"ts":"2026-11-29T08:12:33.434Z","runId":"20261129081233-ceda","level":"info","event":"collect.feed_ok","feed":"liberation","parsed":20,"kept":18}
+{"ts":"2026-11-29T08:12:33.434Z","runId":"20261129081233-ceda","level":"info","event":"collect.feed_ok","feed":"france24","parsed":24,"kept":24}
+{"ts":"2026-11-29T08:12:33.434Z","runId":"20261129081233-ceda","level":"info","event":"collect.feed_ok","feed":"lemonde-politique","parsed":20,"kept":18}
+{"ts":"2026-11-29T08:12:33.435Z","runId":"20261129081233-ceda","level":"info","event":"collect.feed_ok","feed":"franceinfo-politique","parsed":20,"kept":20}
+{"ts":"2026-11-29T08:12:33.435Z","runId":"20261129081233-ceda","level":"info","event":"collect.feed_ok","feed":"lemonde-international","parsed":20,"kept":9}
+{"ts":"2026-11-29T08:12:33.435Z","runId":"20261129081233-ceda","level":"info","event":"collect.feed_ok","feed":"lemonde-eco","parsed":20,"kept":14}
+{"ts":"2026-11-29T08:12:33.435Z","runId":"20261129081233-ceda","level":"info","event":"collect.feed_ok","feed":"lemonde-pixels","parsed":20,"kept":1}
+{"ts":"2026-11-29T08:12:33.435Z","runId":"20261129081233-ceda","level":"info","event":"collect.feed_ok","feed":"lemonde-culture","parsed":20,"kept":15}
+{"ts":"2026-11-29T08:12:33.435Z","runId":"20261129081233-ceda","level":"info","event":"collect.feed_ok","feed":"lemonde-sport","parsed":20,"kept":5}
+{"ts":"2026-11-29T08:12:33.435Z","runId":"20261129081233-ceda","level":"info","event":"collect.feed_ok","feed":"lemonde-planete","parsed":20,"kept":3}
+{"ts":"2026-11-29T08:12:33.436Z","runId":"20261129081233-ceda","level":"info","event":"collect.done","items":168}
+{"ts":"2026-11-29T08:12:33.744Z","runId":"20261129081233-ceda","level":"info","event":"topic.selection","slot":"2026-11-29#0","target":"editos","candidates":168,"rejected":27,"chosen":"Le ministre du commerce, Serge Papin, juge « inévitable » une hausse des prix des produits alimentaires","score":8}
+{"ts":"2026-11-29T08:14:02.784Z","runId":"20261129081233-ceda","level":"warn","event":"gemini.retry","purpose":"generate","status":504,"attempt":1,"delayMs":4288}
+{"ts":"2026-11-29T08:15:36.105Z","runId":"20261129081233-ceda","level":"warn","event":"gemini.fallback_model","from":"gemini-3.6-flash","to":"gemini-3.8-flash"}
+{"ts":"2026-11-29T08:17:04.235Z","runId":"20261129081233-ceda","level":"warn","event":"gemini.retry","purpose":"generate","status":504,"attempt":1,"delayMs":4075}
+{"ts":"2026-11-29T08:17:10.185Z","runId":"20261129081233-ceda","level":"error","event":"cycle.stopped","reason":"gemini_unavailable","error":"Gemini indisponible apres 2 tentatives (504): {\"error\":{\"code\":504,\"message\":\"Deadline expired before operation could complete.\",\"status\":\"DEADLINE_EXCEEDED\"}}"}
