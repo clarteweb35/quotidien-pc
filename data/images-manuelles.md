@@ -3,7 +3,12 @@
 Nommez votre image **exactement comme la référence** (ex. `261024-X1.jpg`) et déposez-la dans `site/src/assets/manual/`.
 Formats : `.jpg`, `.png`, `.webp` · paysage 16:9 conseillé, 1280 px de large minimum.
 
-## Sans image (13)
+## Sans image (14)
+
+### `261129-05` — Euro de handball : Les Bleues célèbrent le match nul comme le sommet absolu de la neutralité sportive
+- Rubrique : sport
+- Description suggérée : Dessin de presse montrant deux joueuses de handball de dos, maillots tricolore et blanc, regardant fixement un panneau d'affichage géant indiquant exactement 34 à 34 avec des étincelles de perfection mathématique autour du score.
+- Style conseillé : Illustration éditoriale de presse française, dessin à l'encre et aquarelle sur papier ivoire, trait expressif, palette sobre (noir, ivoire, rouge sombre, touches de couleur douce), composition lisible en format paysage.
 
 ### `261129-04` — Négociations salariales : six heures de réunion pour s'accorder sur la couleur du compte-rendu
 - Rubrique : societe
@@ -70,7 +75,7 @@ Formats : `.jpg`, `.png`, `.webp` · paysage 16:9 conseillé, 1280 px de large m
 - Description suggérée : Dessin de presse satirique : un éditorialiste en costume, perplexe devant un tableau noir où il a tracé une flèche « Homme + option maternité = Femme ? », tandis que derrière lui des femmes de tous âges dirigent une réunion, opèrent, pilotent et enseignent sans lui prêter attention. Style encre et aquarelle.
 - Style conseillé : Illustration éditoriale de presse française, dessin à l'encre et aquarelle sur papier ivoire, trait expressif, palette sobre (noir, ivoire, rouge sombre, touches de couleur douce), composition lisible en format paysage.
 
-## Déjà illustrés (27)
+## Déjà illustrés (26)
 
 - `261128-05` — L’armée polonaise adopte une IA de défense mais lui interdit poliment d’avoir accès aux données (261128-05.jpg)
 - `261128-04` — Sondages en France : Un sommet diplomatique étudie une dynamique politique sans prononcer un seul mot précis (261128-04.jpg)
@@ -98,4 +103,3 @@ Formats : `.jpg`, `.png`, `.webp` · paysage 16:9 conseillé, 1280 px de large m
 - `261114-D11` — L’IA menace les écoles de management : les futurs cadres vont devoir apprendre à faire le travail des stagiaires (261114-D11.jpg)
 - `261114-D9` — Norvège : la Cour suprême invalide trois licences pétrolières, le baril prend l’air du pays (261114-D9-dessin.jpg)
 - `261114-D8` — Nvidia : Jensen Huang démissionne, le marché cherche quelqu’un qui sache faire pousser les puces (261114-D8-dessin.jpg)
-- `261114-D7` — Présidentielle 2027 : Teddy Riner se lance, la politique découvre qu’on peut perdre par immobilisation (261114-D7.jpg)

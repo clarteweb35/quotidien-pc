@@ -5782,6 +5782,14 @@
       "seenAt": "2026-11-29T09:42:34.394Z",
       "status": "used",
       "usedAt": "2026-11-29T09:42:34.394Z"
+    },
+    "aaa5d25c342b": {
+      "title": "L’équipe de France féminine de handball se rassure en accrochant le match nul face à l’Allemagne, à une semaine du début de l’Euro",
+      "url": "https://www.lemonde.fr/sport/article/2026/11/28/l-equipe-de-france-feminine-de-handball-se-rassure-en-accrochant-le-match-nul-face-a-l-allemagne-a-une-semaine-du-debut-de-l-euro_6816150_3242.html",
+      "category": "sport",
+      "seenAt": "2026-11-29T10:12:35.044Z",
+      "status": "used",
+      "usedAt": "2026-11-29T10:12:35.044Z"
     }
   },
   "slots": {
@@ -7043,12 +7051,21 @@
         "publishedAt": "2026-11-29T09:42:34.394Z",
         "topicId": "cf2437210548",
         "lastError": null
+      },
+      "4": {
+        "attempts": 1,
+        "status": "published",
+        "startedAt": "2026-11-29T10:12:35.044Z",
+        "articleId": "d7914ce9313b",
+        "publishedAt": "2026-11-29T10:12:35.044Z",
+        "topicId": "aaa5d25c342b",
+        "lastError": null
       }
     }
   },
   "lastRun": {
-    "at": "2026-11-29T09:42:33.394Z",
-    "runId": "20261129094233-83b8",
+    "at": "2026-11-29T10:12:34.435Z",
+    "runId": "20261129101234-1eb7",
     "published": 1,
     "stopped": null
   },

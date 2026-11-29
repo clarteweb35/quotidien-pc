@@ -1,8 +1,15 @@
 {
   "date": "2026-11-29",
   "target": 5,
-  "publishedCount": 4,
+  "publishedCount": 5,
   "articles": [
+    {
+      "id": "d7914ce9313b",
+      "ref": "261129-05",
+      "title": "Euro de handball : Les Bleues célèbrent le match nul comme le sommet absolu de la neutralité sportive",
+      "category": "sport",
+      "slug": "euro-de-handball-les-bleues-celebrent-le-match-nul-comme-le"
+    },
     {
       "id": "1b20d2d53118",
       "ref": "261129-01",
@@ -80,25 +87,30 @@
     {
       "idx": 4,
       "hhmm": "11:10",
-      "status": "pending",
-      "attempts": 0
+      "attempts": 1,
+      "status": "published",
+      "startedAt": "2026-11-29T10:12:35.044Z",
+      "articleId": "d7914ce9313b",
+      "publishedAt": "2026-11-29T10:12:35.044Z",
+      "topicId": "aaa5d25c342b",
+      "lastError": null
     }
   ],
   "rejections": 0,
   "quarantined": 5,
   "api": {
-    "calls": 13,
-    "inputTokens": 37328,
-    "outputTokens": 19806,
-    "costUsd": 0.196854,
+    "calls": 15,
+    "inputTokens": 42941,
+    "outputTokens": 22305,
+    "costUsd": 0.222502,
     "dailyCapUsd": 1,
-    "monthCostUsd": 1.773769,
+    "monthCostUsd": 1.799417,
     "monthlyCapUsd": 15
   },
   "paused": false,
   "lastRun": {
-    "at": "2026-11-29T09:42:33.394Z",
-    "runId": "20261129094233-83b8",
+    "at": "2026-11-29T10:12:34.435Z",
+    "runId": "20261129101234-1eb7",
     "published": 1,
     "stopped": null
   }
