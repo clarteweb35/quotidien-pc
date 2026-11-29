@@ -125,3 +125,19 @@
 {"ts":"2026-11-29T10:43:06.773Z","runId":"20261129104234-30ce","level":"info","event":"gemini.call","purpose":"caricature","model":"gemini-3.6-flash","inputTokens":268,"outputTokens":1189,"costUsd":0.00932}
 {"ts":"2026-11-29T10:43:15.510Z","runId":"20261129104234-30ce","level":"info","event":"gemini.call","purpose":"image_judge","model":"gemini-3.5-flash-lite","inputTokens":1274,"outputTokens":86,"costUsd":0.000597}
 {"ts":"2026-11-29T10:43:15.510Z","runId":"20261129104234-30ce","level":"warn","event":"image.rejected","slot":"caricature#2026-11-29","problems":["Présence d'une signature ou de texte lisible en bas à droite de l'image"],"flags":{"person":false,"text":true,"photo":false,"disturbing":false}}
+{"ts":"2026-11-29T11:12:38.030Z","runId":"20261129111237-fd7b","level":"info","event":"cycle.start","date":"2026-11-29","due":[],"remainingToday":0,"dryRun":false}
+{"ts":"2026-11-29T11:12:38.506Z","runId":"20261129111237-fd7b","level":"info","event":"collect.feed_ok","feed":"franceinfo-une","parsed":31,"kept":25}
+{"ts":"2026-11-29T11:12:38.506Z","runId":"20261129111237-fd7b","level":"info","event":"collect.feed_ok","feed":"lemonde-une","parsed":16,"kept":15}
+{"ts":"2026-11-29T11:12:38.506Z","runId":"20261129111237-fd7b","level":"info","event":"collect.feed_ok","feed":"liberation","parsed":20,"kept":19}
+{"ts":"2026-11-29T11:12:38.507Z","runId":"20261129111237-fd7b","level":"info","event":"collect.feed_ok","feed":"france24","parsed":24,"kept":23}
+{"ts":"2026-11-29T11:12:38.507Z","runId":"20261129111237-fd7b","level":"info","event":"collect.feed_ok","feed":"lemonde-politique","parsed":20,"kept":17}
+{"ts":"2026-11-29T11:12:38.507Z","runId":"20261129111237-fd7b","level":"info","event":"collect.feed_ok","feed":"franceinfo-politique","parsed":20,"kept":20}
+{"ts":"2026-11-29T11:12:38.507Z","runId":"20261129111237-fd7b","level":"info","event":"collect.feed_ok","feed":"lemonde-international","parsed":20,"kept":11}
+{"ts":"2026-11-29T11:12:38.507Z","runId":"20261129111237-fd7b","level":"info","event":"collect.feed_ok","feed":"lemonde-eco","parsed":20,"kept":13}
+{"ts":"2026-11-29T11:12:38.507Z","runId":"20261129111237-fd7b","level":"info","event":"collect.feed_ok","feed":"lemonde-pixels","parsed":20,"kept":1}
+{"ts":"2026-11-29T11:12:38.507Z","runId":"20261129111237-fd7b","level":"info","event":"collect.feed_ok","feed":"lemonde-culture","parsed":20,"kept":16}
+{"ts":"2026-11-29T11:12:38.507Z","runId":"20261129111237-fd7b","level":"info","event":"collect.feed_ok","feed":"lemonde-sport","parsed":20,"kept":6}
+{"ts":"2026-11-29T11:12:38.507Z","runId":"20261129111237-fd7b","level":"info","event":"collect.feed_ok","feed":"lemonde-planete","parsed":20,"kept":3}
+{"ts":"2026-11-29T11:12:57.387Z","runId":"20261129111237-fd7b","level":"info","event":"gemini.call","purpose":"caricature","model":"gemini-3.6-flash","inputTokens":268,"outputTokens":883,"costUsd":0.007025}
+{"ts":"2026-11-29T11:13:00.977Z","runId":"20261129111237-fd7b","level":"info","event":"gemini.call","purpose":"image_judge","model":"gemini-3.5-flash-lite","inputTokens":1272,"outputTokens":82,"costUsd":0.000587}
+{"ts":"2026-11-29T11:13:00.977Z","runId":"20261129111237-fd7b","level":"warn","event":"image.rejected","slot":"caricature#2026-11-29","problems":["Le visage de la personne illustrée ressemble fortement à une personnalité politique réelle identifiable."],"flags":{"person":true,"text":false,"photo":false,"disturbing":false}}

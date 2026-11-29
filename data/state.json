@@ -7232,7 +7232,7 @@
     },
     "2026-11-29": {
       "status": "failed",
-      "attempts": 1,
+      "attempts": 2,
       "lastError": "image_indisponible"
     }
   }
