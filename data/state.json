@@ -7229,6 +7229,11 @@
       "status": "published",
       "attempts": 2,
       "lastError": null
+    },
+    "2026-11-29": {
+      "status": "failed",
+      "attempts": 1,
+      "lastError": "image_indisponible"
     }
   }
 }
