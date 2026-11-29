@@ -5750,6 +5750,38 @@
       "seenAt": "2026-11-29T09:12:33.520Z",
       "status": "used",
       "usedAt": "2026-11-29T09:12:33.520Z"
+    },
+    "973e864ef85b": {
+      "title": "\"Fatherland\" : le retour de Thomas Mann et de sa fille en Allemagne dans un road-movie déchirant du réalisateur polonais Pawel Pawlikowski avec Sandra Hüller",
+      "url": "https://www.franceinfo.fr/culture/cinema/sorties-de-films/fatherland-le-retour-de-thomas-mann-et-de-sa-fille-en-allemagne-dans-un-road-movie-dechirant-du-realisateur-polonais-pawel-pawlikowski-avec-sandra-huller_8301675.html#xtor=RSS-3-[lestitres]",
+      "category": "societe",
+      "seenAt": "2026-11-29T09:42:34.394Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "88365366eb08": {
+      "title": "EN DIRECT, guerre en Ukraine : Volodymyr Zelensky propose à nouveau d’arrêter les combats sur la ligne de front actuelle pour ouvrir des négociations",
+      "url": "https://www.lemonde.fr/international/live/2026/11/29/en-direct-guerre-en-ukraine-volodymyr-zelensky-propose-a-nouveau-d-arreter-les-combats-sur-la-ligne-de-front-actuelle-pour-ouvrir-des-negociations_6816226_3210.html",
+      "category": "societe",
+      "seenAt": "2026-11-29T09:42:34.394Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "391b12d186d4": {
+      "title": "Mort de Mike Love, cofondateur des Beach Boys, à 85 ans",
+      "url": "https://www.liberation.fr/culture/musique/mort-de-mike-love-cofondateur-des-beach-boys-a-85-ans-20261129_HMXYXWILDBDG3M2R2IDY4ZH4ZI/",
+      "category": "societe",
+      "seenAt": "2026-11-29T09:42:34.394Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "cf2437210548": {
+      "title": "Fonctionnaires et salariés de nouveau appelés à la grève mardi pour réclamer de meilleurs salaires",
+      "url": "https://www.franceinfo.fr/societe/manifestations/fonctionnaires-et-salaries-de-nouveau-appeles-a-la-greve-mardi-pour-reclamer-de-meilleurs-salaires_8305452.html#xtor=RSS-3-[lestitres]",
+      "category": "societe",
+      "seenAt": "2026-11-29T09:42:34.394Z",
+      "status": "used",
+      "usedAt": "2026-11-29T09:42:34.394Z"
     }
   },
   "slots": {
@@ -7002,12 +7034,21 @@
         "publishedAt": "2026-11-29T09:12:33.520Z",
         "topicId": "5b67b3fb9646",
         "lastError": null
+      },
+      "3": {
+        "attempts": 1,
+        "status": "published",
+        "startedAt": "2026-11-29T09:42:34.394Z",
+        "articleId": "fc9aba2e9e0a",
+        "publishedAt": "2026-11-29T09:42:34.394Z",
+        "topicId": "cf2437210548",
+        "lastError": null
       }
     }
   },
   "lastRun": {
-    "at": "2026-11-29T09:12:32.692Z",
-    "runId": "20261129091232-16d7",
+    "at": "2026-11-29T09:42:33.394Z",
+    "runId": "20261129094233-83b8",
     "published": 1,
     "stopped": null
   },

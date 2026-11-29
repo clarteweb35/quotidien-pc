@@ -1,7 +1,7 @@
 {
   "date": "2026-11-29",
   "target": 5,
-  "publishedCount": 3,
+  "publishedCount": 4,
   "articles": [
     {
       "id": "1b20d2d53118",
@@ -9,6 +9,13 @@
       "title": "Hausse des prix alimentaires : et si payer sa salade plus cher était une chance ?",
       "category": "editos",
       "slug": "hausse-des-prix-alimentaires-et-si-payer-sa-salade-plus"
+    },
+    {
+      "id": "fc9aba2e9e0a",
+      "ref": "261129-04",
+      "title": "Négociations salariales : six heures de réunion pour s'accorder sur la couleur du compte-rendu",
+      "category": "societe",
+      "slug": "negociations-salariales-six-heures-de-reunion-pour-s"
     },
     {
       "id": "962629c66473",
@@ -62,8 +69,13 @@
     {
       "idx": 3,
       "hhmm": "10:40",
-      "status": "pending",
-      "attempts": 0
+      "attempts": 1,
+      "status": "published",
+      "startedAt": "2026-11-29T09:42:34.394Z",
+      "articleId": "fc9aba2e9e0a",
+      "publishedAt": "2026-11-29T09:42:34.394Z",
+      "topicId": "cf2437210548",
+      "lastError": null
     },
     {
       "idx": 4,
@@ -75,18 +87,18 @@
   "rejections": 0,
   "quarantined": 5,
   "api": {
-    "calls": 10,
-    "inputTokens": 27277,
-    "outputTokens": 14059,
-    "costUsd": 0.140048,
+    "calls": 13,
+    "inputTokens": 37328,
+    "outputTokens": 19806,
+    "costUsd": 0.196854,
     "dailyCapUsd": 1,
-    "monthCostUsd": 1.716963,
+    "monthCostUsd": 1.773769,
     "monthlyCapUsd": 15
   },
   "paused": false,
   "lastRun": {
-    "at": "2026-11-29T09:12:32.692Z",
-    "runId": "20261129091232-16d7",
+    "at": "2026-11-29T09:42:33.394Z",
+    "runId": "20261129094233-83b8",
     "published": 1,
     "stopped": null
   }

@@ -3,7 +3,12 @@
 Nommez votre image **exactement comme la référence** (ex. `261024-X1.jpg`) et déposez-la dans `site/src/assets/manual/`.
 Formats : `.jpg`, `.png`, `.webp` · paysage 16:9 conseillé, 1280 px de large minimum.
 
-## Sans image (12)
+## Sans image (13)
+
+### `261129-04` — Négociations salariales : six heures de réunion pour s'accorder sur la couleur du compte-rendu
+- Rubrique : societe
+- Description suggérée : Une grande table de réunion encombrée de tasses à café et de chemises cartonnées, entourée de personnes en costume vues de dos observant avec attention un tableau blanc sur lequel est tracée une simple virgule.
+- Style conseillé : Illustration éditoriale de presse française, dessin à l'encre et aquarelle sur papier ivoire, trait expressif, palette sobre (noir, ivoire, rouge sombre, touches de couleur douce), composition lisible en format paysage.
 
 ### `261129-03` — Pétrole aux îles Malouines : le droit maritime valide enfin le pompage en milieu polaire
 - Rubrique : environnement
@@ -65,7 +70,7 @@ Formats : `.jpg`, `.png`, `.webp` · paysage 16:9 conseillé, 1280 px de large m
 - Description suggérée : Dessin de presse satirique : un éditorialiste en costume, perplexe devant un tableau noir où il a tracé une flèche « Homme + option maternité = Femme ? », tandis que derrière lui des femmes de tous âges dirigent une réunion, opèrent, pilotent et enseignent sans lui prêter attention. Style encre et aquarelle.
 - Style conseillé : Illustration éditoriale de presse française, dessin à l'encre et aquarelle sur papier ivoire, trait expressif, palette sobre (noir, ivoire, rouge sombre, touches de couleur douce), composition lisible en format paysage.
 
-## Déjà illustrés (28)
+## Déjà illustrés (27)
 
 - `261128-05` — L’armée polonaise adopte une IA de défense mais lui interdit poliment d’avoir accès aux données (261128-05.jpg)
 - `261128-04` — Sondages en France : Un sommet diplomatique étudie une dynamique politique sans prononcer un seul mot précis (261128-04.jpg)
@@ -94,4 +99,3 @@ Formats : `.jpg`, `.png`, `.webp` · paysage 16:9 conseillé, 1280 px de large m
 - `261114-D9` — Norvège : la Cour suprême invalide trois licences pétrolières, le baril prend l’air du pays (261114-D9-dessin.jpg)
 - `261114-D8` — Nvidia : Jensen Huang démissionne, le marché cherche quelqu’un qui sache faire pousser les puces (261114-D8-dessin.jpg)
 - `261114-D7` — Présidentielle 2027 : Teddy Riner se lance, la politique découvre qu’on peut perdre par immobilisation (261114-D7.jpg)
-- `261114-D6` — Salaires des fonctionnaires : le gouvernement annonce des mesures d’urgence, les syndicats cherchent l’urgence (261114-D6.jpg)

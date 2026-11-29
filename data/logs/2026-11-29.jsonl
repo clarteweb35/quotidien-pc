@@ -69,3 +69,24 @@
 {"ts":"2026-11-29T09:15:20.209Z","runId":"20261129091232-16d7","level":"info","event":"gemini.call","purpose":"judge","model":"gemini-3.5-flash-lite","inputTokens":850,"outputTokens":97,"costUsd":0.000498}
 {"ts":"2026-11-29T09:15:20.209Z","runId":"20261129091232-16d7","level":"info","event":"judge.result","slot":"2026-11-29#2","attempt":2,"humor":7,"coherence":9,"risk":1,"issues":[]}
 {"ts":"2026-11-29T09:15:20.214Z","runId":"20261129091232-16d7","level":"info","event":"publish.ok","slot":"2026-11-29#2","id":"220ac947c68f","slug":"petrole-aux-iles-malouines-le-droit-maritime-valide-enfin","url":"/articles/petrole-aux-iles-malouines-le-droit-maritime-valide-enfin/","attempt":2,"dryRun":false}
+{"ts":"2026-11-29T09:42:33.441Z","runId":"20261129094233-83b8","level":"info","event":"cycle.start","date":"2026-11-29","due":["2026-11-29#3"],"remainingToday":2,"dryRun":false}
+{"ts":"2026-11-29T09:42:34.392Z","runId":"20261129094233-83b8","level":"info","event":"collect.feed_ok","feed":"franceinfo-une","parsed":31,"kept":25}
+{"ts":"2026-11-29T09:42:34.392Z","runId":"20261129094233-83b8","level":"info","event":"collect.feed_ok","feed":"lemonde-une","parsed":16,"kept":16}
+{"ts":"2026-11-29T09:42:34.392Z","runId":"20261129094233-83b8","level":"info","event":"collect.feed_ok","feed":"liberation","parsed":20,"kept":18}
+{"ts":"2026-11-29T09:42:34.392Z","runId":"20261129094233-83b8","level":"info","event":"collect.feed_ok","feed":"france24","parsed":24,"kept":23}
+{"ts":"2026-11-29T09:42:34.392Z","runId":"20261129094233-83b8","level":"info","event":"collect.feed_ok","feed":"lemonde-politique","parsed":20,"kept":18}
+{"ts":"2026-11-29T09:42:34.392Z","runId":"20261129094233-83b8","level":"info","event":"collect.feed_ok","feed":"franceinfo-politique","parsed":20,"kept":20}
+{"ts":"2026-11-29T09:42:34.393Z","runId":"20261129094233-83b8","level":"info","event":"collect.feed_ok","feed":"lemonde-international","parsed":20,"kept":11}
+{"ts":"2026-11-29T09:42:34.393Z","runId":"20261129094233-83b8","level":"info","event":"collect.feed_ok","feed":"lemonde-eco","parsed":20,"kept":13}
+{"ts":"2026-11-29T09:42:34.393Z","runId":"20261129094233-83b8","level":"info","event":"collect.feed_ok","feed":"lemonde-pixels","parsed":20,"kept":2}
+{"ts":"2026-11-29T09:42:34.393Z","runId":"20261129094233-83b8","level":"info","event":"collect.feed_ok","feed":"lemonde-culture","parsed":20,"kept":16}
+{"ts":"2026-11-29T09:42:34.393Z","runId":"20261129094233-83b8","level":"info","event":"collect.feed_ok","feed":"lemonde-sport","parsed":20,"kept":5}
+{"ts":"2026-11-29T09:42:34.393Z","runId":"20261129094233-83b8","level":"info","event":"collect.feed_ok","feed":"lemonde-planete","parsed":20,"kept":3}
+{"ts":"2026-11-29T09:42:34.393Z","runId":"20261129094233-83b8","level":"info","event":"collect.done","items":170}
+{"ts":"2026-11-29T09:42:34.636Z","runId":"20261129094233-83b8","level":"info","event":"topic.selection","slot":"2026-11-29#3","target":"societe","candidates":170,"rejected":4,"chosen":"Fonctionnaires et salariés de nouveau appelés à la grève mardi pour réclamer de meilleurs salaires","score":7.5}
+{"ts":"2026-11-29T09:42:53.914Z","runId":"20261129094233-83b8","level":"info","event":"gemini.call","purpose":"generate","model":"gemini-3.6-flash","inputTokens":4545,"outputTokens":2730,"costUsd":0.027293}
+{"ts":"2026-11-29T09:42:53.975Z","runId":"20261129094233-83b8","level":"warn","event":"validate.deterministic_failed","slot":"2026-11-29#3","attempt":1,"issues":["titre_trop_long"]}
+{"ts":"2026-11-29T09:43:13.225Z","runId":"20261129094233-83b8","level":"info","event":"gemini.call","purpose":"generate","model":"gemini-3.6-flash","inputTokens":4595,"outputTokens":2961,"costUsd":0.0291}
+{"ts":"2026-11-29T09:43:14.287Z","runId":"20261129094233-83b8","level":"info","event":"gemini.call","purpose":"judge","model":"gemini-3.5-flash-lite","inputTokens":911,"outputTokens":56,"costUsd":0.000413}
+{"ts":"2026-11-29T09:43:14.288Z","runId":"20261129094233-83b8","level":"info","event":"judge.result","slot":"2026-11-29#3","attempt":2,"humor":8,"coherence":9,"risk":0,"issues":[]}
+{"ts":"2026-11-29T09:43:14.293Z","runId":"20261129094233-83b8","level":"info","event":"publish.ok","slot":"2026-11-29#3","id":"fc9aba2e9e0a","slug":"negociations-salariales-six-heures-de-reunion-pour-s","url":"/articles/negociations-salariales-six-heures-de-reunion-pour-s/","attempt":2,"dryRun":false}
