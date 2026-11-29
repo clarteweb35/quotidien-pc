@@ -2,7 +2,7 @@
 import '../styles/global.css';
 import { categories, siteName, tagline, logoName, url } from '../lib/site';
 import editorial from '../../../config/editorial.json';
-import { publisher, analyticsId } from '../lib/legal';
+import { analyticsId } from '../lib/legal';
 import Consent from '../components/Consent.astro';
 import ManchetteEdito from '../components/ManchetteEdito.astro';
 import CaricatureUne from '../components/CaricatureUne.astro';
@@ -140,7 +140,7 @@ const today = new Intl.DateTimeFormat('fr-FR', { timeZone: 'Europe/Paris', dateS
         </ul>
       </div>
       <div class="wrap bottomline">
-        <p class="copyright">© {new Date().getFullYear()} {publisher.url ? <a href={publisher.url} rel="noopener">clarté-web.fr</a> : 'clarté-web.fr'} – Tous droits réservés.</p>
+        <p class="copyright">© {new Date().getFullYear()} {siteName} – Tous droits réservés.</p>
         <div class="quality">
           <p>Un site léger et accessible, mesuré {qualityDate}</p>
           <ul>

@@ -14,6 +14,15 @@ Chaque article a une **référence** du type `261024-08` (date AAMMJJ + numéro 
 
 **Un dessin de presse ?** Ajoutez `-dessin` au nom : `261029-03-dessin.jpg`. La légende devient « Dessin de Pierre Fusain · Le Quotidien Presque Certain » (notre dessinateur fictif) au lieu de « Illustration générée par IA ». Sans ce suffixe, l'image garde la légende habituelle.
 
+## 2 bis. Préparer les images en local (recommandé)
+Si vous déposez les images dans le dossier `site/src/assets/manual/` de votre poste (et non sur GitHub), lancez ensuite :
+
+```
+npm run images
+```
+
+La commande renomme les `.jfif` en `.jpg` et réduit les images trop lourdes (1408 px de large, environ 150 à 300 Ko au lieu de 1 Mo). Sans elle, un lot de photos dépasse vite 15 Mo et l'envoi vers GitHub échoue. Elle ne touche qu'aux fichiers nommés comme une référence d'article (`261128-05.jfif`, `261114-D3-dessin.jpg`…), ignore les autres et signale les doublons (`.jfif` et `.jpg` de même nom). Relancée, elle ne refait rien sur une image déjà prête.
+
 ## 3. La déposer sur GitHub (depuis le navigateur)
 1. Ouvrez https://github.com/clarteweb35/quotidien-pc/tree/main/site/src/assets/manual
 2. **Add file → Upload files**, glissez l'image.

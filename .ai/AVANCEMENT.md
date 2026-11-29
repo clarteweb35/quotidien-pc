@@ -22,6 +22,8 @@
 
 - 29/11 : 19 images manuelles posées (.jfif renommés en .jpg) : TGV 261106-D4, Ronaldo 261106-D11, 261124-D2/D3/D4/D6, moteur 261124-02/03/05, 261125-03/04/05, 261127-02 à 05, 261128-03 à 05.
 
+- 29/11 : bas de page sans Clarté Web (© Le Quotidien Presque Certain) ; nouvelle commande `npm run images` (renomme .jfif → .jpg, réduit les images lourdes).
+
 ## Prochaine action
 - Déclencheur cron-job.org EN PLACE le 24/11 (tâche « Moteur Quotidien », 12,42 9-12 * * * Europe/Paris, test OK). Jeton GitHub fin-grain à RENOUVELER avant le 23/11/2027 (sinon retour au seul cron GitHub). Vérifier le 24/11 les publications de 9h12 à 11h12. Rattrapage élargi le 24/11 (catchupMinutes 540, caricature 420) car le cron GitHub ne passait plus avant 13h40 depuis le 15/11.
 - Publier les articles de /test/ un par un à la demande de l'éditeur (déplacer de en-attente/ vers articles/, régler publishedAt).
