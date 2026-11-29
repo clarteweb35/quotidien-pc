@@ -159,3 +159,4 @@
 {"ts":"2026-11-29T11:43:51.263Z","runId":"20261129114234-d040","level":"info","event":"image.ok","slot":"caricature#2026-11-29","bytes":73722,"costUsd":0}
 {"ts":"2026-11-29T11:43:51.268Z","runId":"20261129114234-d040","level":"info","event":"caricature.ok","date":"2026-11-29","titre":"Collage d'urgence"}
 {"ts":"2026-11-29T14:05:58.381Z","runId":"20261129140558-abb7","level":"info","event":"cycle.start","date":"2026-11-29","due":[],"remainingToday":0,"dryRun":false}
+{"ts":"2026-11-29T21:41:41.831Z","runId":"20261129214141-4b7d","level":"info","event":"cycle.start","date":"2026-11-29","due":[],"remainingToday":0,"dryRun":false}
