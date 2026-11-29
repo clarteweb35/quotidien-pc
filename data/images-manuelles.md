@@ -3,7 +3,12 @@
 Nommez votre image **exactement comme la référence** (ex. `261024-X1.jpg`) et déposez-la dans `site/src/assets/manual/`.
 Formats : `.jpg`, `.png`, `.webp` · paysage 16:9 conseillé, 1280 px de large minimum.
 
-## Sans image (11)
+## Sans image (12)
+
+### `261129-03` — Pétrole aux îles Malouines : le droit maritime valide enfin le pompage en milieu polaire
+- Rubrique : environnement
+- Description suggérée : Dessin de presse humoristique montrant une plateforme pétrolière imposante dans un océan glacial austral, entourée de manchots de dos vêtus de petits costumes d'avocats tenant des dossiers administratifs.
+- Style conseillé : Illustration éditoriale de presse française, dessin à l'encre et aquarelle sur papier ivoire, trait expressif, palette sobre (noir, ivoire, rouge sombre, touches de couleur douce), composition lisible en format paysage.
 
 ### `261129-02` — « No Future », mais avec un PEL : quand la droite entreprend de cadrer l’anarchie
 - Rubrique : politique
@@ -60,7 +65,7 @@ Formats : `.jpg`, `.png`, `.webp` · paysage 16:9 conseillé, 1280 px de large m
 - Description suggérée : Dessin de presse satirique : un éditorialiste en costume, perplexe devant un tableau noir où il a tracé une flèche « Homme + option maternité = Femme ? », tandis que derrière lui des femmes de tous âges dirigent une réunion, opèrent, pilotent et enseignent sans lui prêter attention. Style encre et aquarelle.
 - Style conseillé : Illustration éditoriale de presse française, dessin à l'encre et aquarelle sur papier ivoire, trait expressif, palette sobre (noir, ivoire, rouge sombre, touches de couleur douce), composition lisible en format paysage.
 
-## Déjà illustrés (29)
+## Déjà illustrés (28)
 
 - `261128-05` — L’armée polonaise adopte une IA de défense mais lui interdit poliment d’avoir accès aux données (261128-05.jpg)
 - `261128-04` — Sondages en France : Un sommet diplomatique étudie une dynamique politique sans prononcer un seul mot précis (261128-04.jpg)
@@ -90,4 +95,3 @@ Formats : `.jpg`, `.png`, `.webp` · paysage 16:9 conseillé, 1280 px de large m
 - `261114-D8` — Nvidia : Jensen Huang démissionne, le marché cherche quelqu’un qui sache faire pousser les puces (261114-D8-dessin.jpg)
 - `261114-D7` — Présidentielle 2027 : Teddy Riner se lance, la politique découvre qu’on peut perdre par immobilisation (261114-D7.jpg)
 - `261114-D6` — Salaires des fonctionnaires : le gouvernement annonce des mesures d’urgence, les syndicats cherchent l’urgence (261114-D6.jpg)
-- `261114-D4` — Smic à 1 502 euros net : un nouveau record de pouvoir d’achat, avant d’aller faire les courses (261114-D4.jpg)

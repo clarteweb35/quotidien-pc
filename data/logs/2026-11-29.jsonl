@@ -47,3 +47,25 @@
 {"ts":"2026-11-29T08:48:20.974Z","runId":"20261129084229-1d58","level":"info","event":"gemini.call","purpose":"image_judge","model":"gemini-3.5-flash-lite","inputTokens":1244,"outputTokens":60,"costUsd":0.000523}
 {"ts":"2026-11-29T08:48:20.974Z","runId":"20261129084229-1d58","level":"info","event":"image.ok","slot":"2026-11-29#1","bytes":68960,"costUsd":0}
 {"ts":"2026-11-29T08:48:20.978Z","runId":"20261129084229-1d58","level":"info","event":"publish.ok","slot":"2026-11-29#1","id":"962629c66473","slug":"no-future-mais-avec-un-pel-quand-la-droite-entreprend-de","url":"/articles/no-future-mais-avec-un-pel-quand-la-droite-entreprend-de/","attempt":1,"dryRun":false}
+{"ts":"2026-11-29T09:12:32.915Z","runId":"20261129091232-16d7","level":"info","event":"cycle.start","date":"2026-11-29","due":["2026-11-29#2"],"remainingToday":3,"dryRun":false}
+{"ts":"2026-11-29T09:12:33.519Z","runId":"20261129091232-16d7","level":"info","event":"collect.feed_ok","feed":"franceinfo-une","parsed":30,"kept":25}
+{"ts":"2026-11-29T09:12:33.519Z","runId":"20261129091232-16d7","level":"info","event":"collect.feed_ok","feed":"lemonde-une","parsed":16,"kept":16}
+{"ts":"2026-11-29T09:12:33.519Z","runId":"20261129091232-16d7","level":"info","event":"collect.feed_ok","feed":"liberation","parsed":20,"kept":18}
+{"ts":"2026-11-29T09:12:33.519Z","runId":"20261129091232-16d7","level":"info","event":"collect.feed_ok","feed":"france24","parsed":24,"kept":23}
+{"ts":"2026-11-29T09:12:33.519Z","runId":"20261129091232-16d7","level":"info","event":"collect.feed_ok","feed":"lemonde-politique","parsed":20,"kept":18}
+{"ts":"2026-11-29T09:12:33.519Z","runId":"20261129091232-16d7","level":"info","event":"collect.feed_ok","feed":"franceinfo-politique","parsed":20,"kept":20}
+{"ts":"2026-11-29T09:12:33.519Z","runId":"20261129091232-16d7","level":"info","event":"collect.feed_ok","feed":"lemonde-international","parsed":20,"kept":10}
+{"ts":"2026-11-29T09:12:33.519Z","runId":"20261129091232-16d7","level":"info","event":"collect.feed_ok","feed":"lemonde-eco","parsed":20,"kept":13}
+{"ts":"2026-11-29T09:12:33.520Z","runId":"20261129091232-16d7","level":"info","event":"collect.feed_ok","feed":"lemonde-pixels","parsed":20,"kept":2}
+{"ts":"2026-11-29T09:12:33.520Z","runId":"20261129091232-16d7","level":"info","event":"collect.feed_ok","feed":"lemonde-culture","parsed":20,"kept":15}
+{"ts":"2026-11-29T09:12:33.520Z","runId":"20261129091232-16d7","level":"info","event":"collect.feed_ok","feed":"lemonde-sport","parsed":20,"kept":6}
+{"ts":"2026-11-29T09:12:33.520Z","runId":"20261129091232-16d7","level":"info","event":"collect.feed_ok","feed":"lemonde-planete","parsed":20,"kept":3}
+{"ts":"2026-11-29T09:12:33.520Z","runId":"20261129091232-16d7","level":"info","event":"collect.done","items":169}
+{"ts":"2026-11-29T09:12:33.553Z","runId":"20261129091232-16d7","level":"info","event":"topic.selection","slot":"2026-11-29#2","target":"environnement","candidates":169,"rejected":1,"chosen":"Projet pétrolier au large des îles Malouines : le Tribunal international du droit de la mer rejette la demande de blocage de l’Argentine","score":3.5}
+{"ts":"2026-11-29T09:13:16.612Z","runId":"20261129091232-16d7","level":"info","event":"gemini.call","purpose":"generate","model":"gemini-3.6-flash","inputTokens":4602,"outputTokens":2305,"costUsd":0.024191}
+{"ts":"2026-11-29T09:13:16.665Z","runId":"20261129091232-16d7","level":"warn","event":"validate.deterministic_failed","slot":"2026-11-29#2","attempt":1,"issues":["titre_trop_long","chapo_trop_long"]}
+{"ts":"2026-11-29T09:14:45.845Z","runId":"20261129091232-16d7","level":"warn","event":"gemini.retry","purpose":"generate","status":504,"attempt":1,"delayMs":4032}
+{"ts":"2026-11-29T09:15:19.491Z","runId":"20261129091232-16d7","level":"info","event":"gemini.call","purpose":"generate","model":"gemini-3.6-flash","inputTokens":4669,"outputTokens":2760,"costUsd":0.027704}
+{"ts":"2026-11-29T09:15:20.209Z","runId":"20261129091232-16d7","level":"info","event":"gemini.call","purpose":"judge","model":"gemini-3.5-flash-lite","inputTokens":850,"outputTokens":97,"costUsd":0.000498}
+{"ts":"2026-11-29T09:15:20.209Z","runId":"20261129091232-16d7","level":"info","event":"judge.result","slot":"2026-11-29#2","attempt":2,"humor":7,"coherence":9,"risk":1,"issues":[]}
+{"ts":"2026-11-29T09:15:20.214Z","runId":"20261129091232-16d7","level":"info","event":"publish.ok","slot":"2026-11-29#2","id":"220ac947c68f","slug":"petrole-aux-iles-malouines-le-droit-maritime-valide-enfin","url":"/articles/petrole-aux-iles-malouines-le-droit-maritime-valide-enfin/","attempt":2,"dryRun":false}

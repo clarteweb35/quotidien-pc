@@ -5742,6 +5742,14 @@
       "seenAt": "2026-11-29T08:46:07.452Z",
       "status": "used",
       "usedAt": "2026-11-29T08:46:07.452Z"
+    },
+    "5b67b3fb9646": {
+      "title": "Projet pétrolier au large des îles Malouines : le Tribunal international du droit de la mer rejette la demande de blocage de l’Argentine",
+      "url": "https://www.lemonde.fr/international/article/2026/11/28/projet-petrolier-au-large-des-iles-malouines-le-tribunal-international-du-droit-de-la-mer-rejette-la-demande-de-blocage-de-l-argentine_6816110_3210.html",
+      "category": "environnement",
+      "seenAt": "2026-11-29T09:12:33.520Z",
+      "status": "used",
+      "usedAt": "2026-11-29T09:12:33.520Z"
     }
   },
   "slots": {
@@ -6985,13 +6993,22 @@
         "publishedAt": "2026-11-29T08:46:07.452Z",
         "topicId": "64f1db3f5a9a",
         "lastError": null
+      },
+      "2": {
+        "attempts": 1,
+        "status": "published",
+        "startedAt": "2026-11-29T09:12:33.520Z",
+        "articleId": "220ac947c68f",
+        "publishedAt": "2026-11-29T09:12:33.520Z",
+        "topicId": "5b67b3fb9646",
+        "lastError": null
       }
     }
   },
   "lastRun": {
-    "at": "2026-11-29T08:42:29.209Z",
-    "runId": "20261129084229-1d58",
-    "published": 2,
+    "at": "2026-11-29T09:12:32.692Z",
+    "runId": "20261129091232-16d7",
+    "published": 1,
     "stopped": null
   },
   "caricatures": {
