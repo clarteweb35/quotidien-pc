@@ -65,3 +65,26 @@
 {"ts":"2026-11-30T09:14:11.086Z","runId":"20261130091233-1d04","level":"info","event":"gemini.call","purpose":"judge","model":"gemini-3.5-flash-lite","inputTokens":1038,"outputTokens":42,"costUsd":0.000416}
 {"ts":"2026-11-30T09:14:11.086Z","runId":"20261130091233-1d04","level":"info","event":"judge.result","slot":"2026-11-30#2","attempt":1,"humor":8,"coherence":9,"risk":0,"issues":[]}
 {"ts":"2026-11-30T09:14:11.090Z","runId":"20261130091233-1d04","level":"info","event":"publish.ok","slot":"2026-11-30#2","id":"e2499b4c86a9","slug":"secteur-minier-pour-eviter-tout-risque-les-geants-du","url":"/articles/secteur-minier-pour-eviter-tout-risque-les-geants-du/","attempt":1,"dryRun":false}
+{"ts":"2026-11-30T09:42:34.367Z","runId":"20261130094234-c79f","level":"info","event":"cycle.start","date":"2026-11-30","due":["2026-11-30#3"],"remainingToday":2,"dryRun":false}
+{"ts":"2026-11-30T09:42:34.845Z","runId":"20261130094234-c79f","level":"info","event":"collect.feed_ok","feed":"franceinfo-une","parsed":31,"kept":25}
+{"ts":"2026-11-30T09:42:34.845Z","runId":"20261130094234-c79f","level":"info","event":"collect.feed_ok","feed":"lemonde-une","parsed":16,"kept":15}
+{"ts":"2026-11-30T09:42:34.846Z","runId":"20261130094234-c79f","level":"info","event":"collect.feed_ok","feed":"liberation","parsed":20,"kept":19}
+{"ts":"2026-11-30T09:42:34.846Z","runId":"20261130094234-c79f","level":"info","event":"collect.feed_ok","feed":"france24","parsed":24,"kept":24}
+{"ts":"2026-11-30T09:42:34.846Z","runId":"20261130094234-c79f","level":"info","event":"collect.feed_ok","feed":"lemonde-politique","parsed":20,"kept":16}
+{"ts":"2026-11-30T09:42:34.846Z","runId":"20261130094234-c79f","level":"info","event":"collect.feed_ok","feed":"franceinfo-politique","parsed":20,"kept":20}
+{"ts":"2026-11-30T09:42:34.846Z","runId":"20261130094234-c79f","level":"info","event":"collect.feed_ok","feed":"lemonde-international","parsed":20,"kept":15}
+{"ts":"2026-11-30T09:42:34.846Z","runId":"20261130094234-c79f","level":"info","event":"collect.feed_ok","feed":"lemonde-eco","parsed":20,"kept":10}
+{"ts":"2026-11-30T09:42:34.846Z","runId":"20261130094234-c79f","level":"info","event":"collect.feed_ok","feed":"lemonde-pixels","parsed":20,"kept":0}
+{"ts":"2026-11-30T09:42:34.846Z","runId":"20261130094234-c79f","level":"info","event":"collect.feed_ok","feed":"lemonde-culture","parsed":20,"kept":10}
+{"ts":"2026-11-30T09:42:34.846Z","runId":"20261130094234-c79f","level":"info","event":"collect.feed_ok","feed":"lemonde-sport","parsed":20,"kept":9}
+{"ts":"2026-11-30T09:42:34.846Z","runId":"20261130094234-c79f","level":"info","event":"collect.feed_ok","feed":"lemonde-planete","parsed":20,"kept":2}
+{"ts":"2026-11-30T09:42:34.846Z","runId":"20261130094234-c79f","level":"info","event":"collect.done","items":165}
+{"ts":"2026-11-30T09:42:34.957Z","runId":"20261130094234-c79f","level":"info","event":"topic.selection","slot":"2026-11-30#3","target":"monde","candidates":165,"rejected":1,"chosen":"La Papouasie-Nouvelle-Guinée ferme le bureau de représentation de Taïwan pour obtenir le soutien de la Chine sur un dossier sensible à l’ONU","score":6}
+{"ts":"2026-11-30T09:44:04.134Z","runId":"20261130094234-c79f","level":"warn","event":"gemini.retry","purpose":"generate","status":504,"attempt":1,"delayMs":4760}
+{"ts":"2026-11-30T09:45:38.241Z","runId":"20261130094234-c79f","level":"warn","event":"gemini.fallback_model","from":"gemini-3.6-flash","to":"gemini-3.8-flash"}
+{"ts":"2026-11-30T09:45:54.853Z","runId":"20261130094234-c79f","level":"info","event":"gemini.call","purpose":"generate","model":"gemini-3.8-flash","inputTokens":4630,"outputTokens":1497,"costUsd":0.018173}
+{"ts":"2026-11-30T09:45:54.894Z","runId":"20261130094234-c79f","level":"warn","event":"validate.deterministic_failed","slot":"2026-11-30#3","attempt":1,"issues":["chapo_trop_long"]}
+{"ts":"2026-11-30T09:46:24.572Z","runId":"20261130094234-c79f","level":"info","event":"gemini.call","purpose":"generate","model":"gemini-3.6-flash","inputTokens":4680,"outputTokens":2844,"costUsd":0.02835}
+{"ts":"2026-11-30T09:46:24.612Z","runId":"20261130094234-c79f","level":"warn","event":"validate.deterministic_failed","slot":"2026-11-30#3","attempt":2,"issues":["copie_source"]}
+{"ts":"2026-11-30T09:46:24.612Z","runId":"20261130094234-c79f","level":"warn","event":"slot.quarantined","slot":"2026-11-30#3","reasons":["copie_source"]}
+{"ts":"2026-11-30T09:46:24.616Z","runId":"20261130094234-c79f","level":"warn","event":"slot.failed","slot":"2026-11-30#3","reason":"copie_source"}

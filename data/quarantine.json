@@ -558,6 +558,106 @@
       "judge": null,
       "status": "quarantined",
       "retries": 0
+    },
+    {
+      "id": "4cfabf82b815",
+      "createdAt": "2026-11-30T09:42:34.847Z",
+      "slotKey": "2026-11-30#3",
+      "topic": {
+        "id": "a312ebf7dab5",
+        "title": "La Papouasie-Nouvelle-Guinée ferme le bureau de représentation de Taïwan pour obtenir le soutien de la Chine sur un dossier sensible à l’ONU",
+        "summary": "En 2019, les habitants de l’île de Bougainville ont voté pour l’indépendance, que Port Moresby refuse toujours de leur accorder. Pour s’assurer l’appui de Pékin au Conseil de sécurité de l’ONU, le gouvernement papouasien est prêt à sacrifier ses liens avec Taïpei.",
+        "url": "https://www.lemonde.fr/international/article/2026/11/30/la-papouasie-nouvelle-guinee-ferme-le-bureau-de-representation-de-taiwan-pour-obtenir-le-soutien-de-la-chine-sur-un-dossier-sensible-a-l-onu_6816601_3210.html",
+        "publishedAt": "2026-11-30T05:53:11.000Z",
+        "feedId": "lemonde-international",
+        "sourceName": "Le Monde - International",
+        "category": "monde",
+        "score": 6,
+        "kind": "news",
+        "forcedCategory": "monde"
+      },
+      "article": {
+        "status": "ready_for_review",
+        "rejection_reason": "",
+        "title": "Diplomatie : Quand les relations internationales s'inspirent des trocs de vide-greniers",
+        "chapo": "Pour s'assurer les faveurs de Pékin sur un dossier insulaire sensible, Port Moresby applique la méthode du vide-grenier aux affaires étrangères. Une stratégie d'échange de tampons consulaires désormais analysée par les experts.",
+        "category": "monde",
+        "tags": [
+          "diplomatie",
+          "papouasie-nouvelle-guinée",
+          "onu",
+          "chine",
+          "géopolitique"
+        ],
+        "seo_description": "Quand la diplomatie adopte les règles du troc : analyse d'un échange de tampons consulaires contre un soutien au Conseil de sécurité des Nations unies.",
+        "angle": "Une analyse diplomatique poussée à l'absurde montre que le troc d'ambassades contre des soutiens à l'ONU transforme les affaires étrangères en une braderie géante.",
+        "fictional_elements": [
+          "La théorie du troc consulaire appliqué aux affaires étrangères",
+          "Le barème théorique des échanges d'influence diplomatique"
+        ],
+        "author": "Pierre Ailleurs",
+        "image_prompt": "Un grand bureau de négociations internationales où des silhouettes de diplomates échangent un tampon encreur et une plaque dorée contre un petit carton de vote dans une ambiance feutrée.",
+        "image_alt": "Dessin satirique montrant des silhouettes de diplomates échangeant du matériel de bureau autour d'une table.",
+        "quality_checks": {
+          "facts_verified": true,
+          "fiction_clearly_satirical": true,
+          "no_invented_quotes": true,
+          "no_personal_attack": true,
+          "original_angle": true,
+          "no_known_duplicate": true
+        },
+        "body": [
+          {
+            "kind": "p",
+            "text": "Pendant des siècles, la diplomatie mondiale a reposé sur des traités complexes écris en latin, des dîners d'État interminables et des sous-entendus formulés dans un langage tellement châtié que personne ne comprenait qui déclarait la guerre à qui. Ces méthodes coûteuses et chronophages semblent désormais appartenir au passé. En décidant de fermer une représentation diplomatique sur son sol pour obtenir les bonnes grâces d'une grande puissance au Conseil de sécurité de l'ONU, le monde redécouvre une pratique ancestrale : le troc pur et simple."
+          },
+          {
+            "kind": "h2",
+            "text": "Le concept novateur de la diplomatie du débarras"
+          },
+          {
+            "kind": "p",
+            "text": "L'idée est d'une simplicité désarmante. Plutôt que de s'engager dans des tractations géopolitiques sans fin concernant l'avenir d'une région insulaire ayant exprimé des volontés d'indépendance, il suffit de repérer la plaque en laiton d'un bureau de représentation qui déplaît à un voisin influent, de la dévisser soigneusement et de la poser sur la table des négociations."
+          },
+          {
+            "kind": "p",
+            "text": "Ce troc direct offre une lisibilité inédite aux relations internationales. À la manière d'un marché aux puces du dimanche matin, les diplomates n'ont plus besoin d'élaborer de longues doctrines stratégiques. La question se résume désormais à une évaluation très concrète des objets disponibles sur l'étagère des affaires étrangères."
+          },
+          {
+            "kind": "h2",
+            "text": "Un barème de conversion d'une précision remarquable"
+          },
+          {
+            "kind": "p",
+            "text": "Si la méthode venait à se généraliser, les chancelleries devraient rapidement établir une grille tarifaire officielle pour harmoniser les échanges. Fermer un bureau d'information à l'étranger pourrait ainsi valoir une abstention lors d'un vote en commission sous-annexe. Rendre les clés d'un consulat de province donnerait droit à un hochement de tête bienveillant lors d'une session extraordinaire."
+          },
+          {
+            "kind": "p",
+            "text": "Les analystes observent déjà que les petits États pourraient ainsi accumuler du matériel administratif secondaire tout au long de l'année uniquement pour le revendre au moment d'un arbitrage délicat aux Nations unies. La politique étrangère ne consisterait plus à bâtir des alliances de long terme, mais à gérer au mieux un stock de petits gestes protocolaires prêts à être bradés aux enchères."
+          },
+          {
+            "kind": "h2",
+            "text": "Vers la fin des sommets multilatéraux coûteux"
+          },
+          {
+            "kind": "p",
+            "text": "Les retombées pour les finances publiques mondiales s'annoncent immenses. Si toutes les décisions de politique étrangère peuvent se régler par des échanges de bons procédés matériels, la tenue de grands sommets internationaux n'a plus aucun sens. Nul besoin de privatiser un centre de congrès et d'aligner des dizaines de limousines lorsqu'une simple petite annonce entre ambassades suffit à régler un différend territorial."
+          },
+          {
+            "kind": "p",
+            "text": "Reste désormais à savoir quel sera le prochain objet diplomatique mis en vente. Certains murmurent déjà que plusieurs pays hésitent à proposer leurs consulats généraux aux enchères en échange d'une baisse des frais de port ou d'une promesse de neutralité lors du prochain concours de la chanson."
+          }
+        ]
+      },
+      "issues": [
+        {
+          "code": "copie_source",
+          "msg": "Passage recopie de la source"
+        }
+      ],
+      "judge": null,
+      "status": "quarantined",
+      "retries": 0
     }
   ],
   "history": [
@@ -640,6 +740,18 @@
       ],
       "messages": [
         "Corps: 267 mots (minimum 280)"
+      ]
+    },
+    {
+      "ts": "2026-11-30T09:42:34.847Z",
+      "slot": "2026-11-30#3",
+      "topic": "La Papouasie-Nouvelle-Guinée ferme le bureau de représentation de Taïwan pour obtenir le soutien de la Chine sur un dossier sensible à l’ONU",
+      "stage": "validation",
+      "reasons": [
+        "copie_source"
+      ],
+      "messages": [
+        "Passage recopie de la source"
       ]
     }
   ]
