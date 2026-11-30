@@ -5798,6 +5798,206 @@
       "seenAt": "2026-11-29T11:42:34.256Z",
       "status": "used",
       "usedAt": "2026-11-29T11:42:34.256Z"
+    },
+    "3a7bc2e08dc4": {
+      "title": "La facture de gaz s'alourdit encore en décembre, nouvelle conséquence de la guerre au Moyen-Orient et d'une bataille pour s'approvisionner avant l'hiver",
+      "url": "https://www.franceinfo.fr/environnement/energie/la-facture-de-gaz-s-alourdit-encore-en-decembre-nouvelle-consequence-de-la-guerre-au-moyen-orient-et-d-une-bataille-pour-s-approvisionner-avant-l-hiver_8301480.html#xtor=RSS-3-[lestitres]",
+      "category": "societe",
+      "seenAt": "2026-11-30T08:12:41.171Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "9fbd38c2e297": {
+      "title": "Affaire Delignac : \"J’ai beaucoup de haine contre lui\", le procès de l’ex-instituteur de Saint-Genès jugé pour viols et agressions sexuelles s’ouvre ce lundi",
+      "url": "https://france3-regions.franceinfo.fr/nouvelle-aquitaine/gironde/bordeaux/affaire-delignac-j-ai-beaucoup-de-haine-contre-lui-le-proces-de-l-ex-instituteur-de-saint-genes-juge-pour-viols-et-agressions-sexuelles-s-ouvre-ce-lundi-3457982.html#xtor=RSS-3-[lestitres]",
+      "category": "societe",
+      "seenAt": "2026-11-30T08:12:41.171Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "f177e6c59bed": {
+      "title": "Israël approuve un \"déploiement pilote\" de la Force internationale de stabilisation chargée de préparer l'après-guerre dans la bande de Gaza",
+      "url": "https://www.franceinfo.fr/monde/proche-orient/israel-palestine/israel-approuve-un-deploiement-pilote-de-la-force-internationale-de-stabilisation-chargee-de-preparer-l-apres-guerre-dans-la-bande-de-gaza_8306481.html#xtor=RSS-3-[lestitres]",
+      "category": "societe",
+      "seenAt": "2026-11-30T08:12:41.171Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "01b2d41b22ab": {
+      "title": "La famille d'un homme tué par la police à Ajaccio l'an dernier demande une reconstitution des faits",
+      "url": "https://www.franceinfo.fr/faits-divers/info-radio-france-la-famille-d-un-homme-tue-par-la-police-a-ajaccio-l-an-dernier-demande-une-reconstitution-des-faits_8306514.html#xtor=RSS-3-[lestitres]",
+      "category": "societe",
+      "seenAt": "2026-11-30T08:12:41.171Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "99726c29a06a": {
+      "title": "\"On est sur la piste des tueurs\", estime Didier Seban, l'avocat de la famille de Robert Boulin, alors qu'une nouvelle autopsie a été réalisée",
+      "url": "https://www.franceinfo.fr/faits-divers/on-est-sur-la-piste-des-tueurs-estime-didier-seban-l-avocat-de-la-famille-de-robert-boulin-alors-qu-une-nouvelle-autopsie-a-ete-realisee_8305878.html#xtor=RSS-3-[lestitres]",
+      "category": "societe",
+      "seenAt": "2026-11-30T08:12:41.171Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "3d28adbba081": {
+      "title": "Après plus d'un an d'enquête sur des accusations d'agressions sexuelles au sein d'un établissement scolaire catholique privé de Moselle, l'enquête classée sans suite",
+      "url": "https://www.franceinfo.fr/societe/harcelement-sexuel/apres-plus-d-un-an-d-enquete-sur-des-accusations-d-agressions-sexuelles-au-sein-d-un-etablissement-scolaire-catholique-prive-de-moselle-l-enquete-classee-sans-suite_8306538.html#xtor=RSS-3-[lestitres]",
+      "category": "societe",
+      "seenAt": "2026-11-30T08:12:41.171Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "d5a48b9a10a3": {
+      "title": "Guerre de la patate : pourquoi les producteurs japonais résistent à Donald Trump",
+      "url": "https://www.franceinfo.fr/replay-radio/le-monde-et-vous/guerre-de-la-patate-pourquoi-les-producteurs-japonais-resistent-a-donald-trump_8284043.html#xtor=RSS-3-[lestitres]",
+      "category": "societe",
+      "seenAt": "2026-11-30T08:12:41.171Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "d24f042abf25": {
+      "title": "Christiane Taubira : « Les médias qui laissent éructer des vomissures racistes sont l’avant-garde de l’extrême droite, le chaudron du fascisme à la française »",
+      "url": "https://www.lemonde.fr/idees/article/2026/11/30/christiane-taubira-les-medias-qui-laissent-eructer-des-vomissures-racistes-sont-l-avant-garde-de-l-extreme-droite-le-chaudron-du-fascisme-a-la-francaise_6816584_3232.html",
+      "category": "societe",
+      "seenAt": "2026-11-30T08:12:41.171Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "89388a26617d": {
+      "title": "EN DIRECT, guerre en Ukraine : l’Estonie ferme officiellement sa frontière avec la Russie",
+      "url": "https://www.lemonde.fr/international/live/2026/11/30/en-direct-guerre-en-ukraine-l-estonie-ferme-officiellement-sa-frontiere-avec-la-russie_6816226_3210.html",
+      "category": "societe",
+      "seenAt": "2026-11-30T08:12:41.171Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "7f1ea4512a74": {
+      "title": "Bande de Gaza : Israël approuve un « déploiement pilote » de la Force internationale chargée de sécuriser le territoire palestinien",
+      "url": "https://www.lemonde.fr/international/article/2026/11/29/bande-de-gaza-israel-approuve-un-deploiement-pilote-de-la-force-internationale-chargee-de-securiser-sur-le-territoire-palestinien_6816389_3210.html",
+      "category": "societe",
+      "seenAt": "2026-11-30T08:12:41.171Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "7f2c8d1d7dd4": {
+      "title": "Immobilier : comment vendre un bien démembré",
+      "url": "https://www.lemonde.fr/argent/article/2026/11/30/comment-vendre-un-bien-immobilier-demembre_6816597_1657007.html",
+      "category": "societe",
+      "seenAt": "2026-11-30T08:12:41.171Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "377bcdd40f42": {
+      "title": "Procès d’un enseignant accusé de viols à Bordeaux : «Il nous a dit de ne rien dire, que c’était un secret»",
+      "url": "https://www.liberation.fr/societe/education/proces-dun-enseignant-accuse-de-viols-a-bordeaux-il-nous-a-dit-de-ne-rien-dire-que-cetait-un-secret-20261129_G76PH644SBESZDNBM2OBNXRIUQ/",
+      "category": "societe",
+      "seenAt": "2026-11-30T08:12:41.171Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "c3796b4bdd4c": {
+      "title": "Philippines : Rodrigo Duterte, le «shérif» de la guerre antidrogue, dans le box des accusés à la CPI",
+      "url": "https://www.liberation.fr/international/asie-pacifique/philippines-rodrigo-duterte-le-sherif-de-la-guerre-antidrogue-dans-le-box-des-accuses-a-la-cpi-20261129_NSLXBDENO5FMDLRQKMSHUMT2UU/",
+      "category": "societe",
+      "seenAt": "2026-11-30T08:12:41.171Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "9a8c8b364bd1": {
+      "title": "Ligue Europa : violences au Vélodrome",
+      "url": "https://www.france24.com/fr/%C3%A9missions/caf%C3%A9-des-sports/20261130-ligue-europa-violences-au-v%C3%A9lodrome",
+      "category": "monde",
+      "seenAt": "2026-11-30T08:12:41.171Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "7daf9cea374f": {
+      "title": "Élections en Espagne : la droite obtient la majorité absolue avec l'extrême droite de Vox",
+      "url": "https://www.france24.com/fr/europe/20261130-elections-legislatives-espagne-pp-alberto-nunez-feijoo-obtient-majorite-absolue-vox-sanchez-pedro-psoe-abascal",
+      "category": "monde",
+      "seenAt": "2026-11-30T08:12:41.171Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "c25f312f9bad": {
+      "title": "Mauritanie : Kodda Sall libéré après sa convocation par la cybercriminalité",
+      "url": "https://www.france24.com/fr/vid%C3%A9o/20261130-mauritanie-kodda-sall-lib%C3%A9r%C3%A9-apr%C3%A8s-sa-convocation-par-la-cybercriminalit%C3%A9",
+      "category": "monde",
+      "seenAt": "2026-11-30T08:12:41.171Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "0ed0ab145082": {
+      "title": "CPI : le procès pour crimes contre l'humanité de l'ex-président philippin Rodrigo Duterte s'ouvre",
+      "url": "https://www.france24.com/fr/asie-pacifique/20261130-cpi-le-proc%C3%A8s-pour-crimes-contre-l-humanit%C3%A9-de-l-ex-pr%C3%A9sident-philippin-rodrigo-duterte-s-ouvre",
+      "category": "monde",
+      "seenAt": "2026-11-30T08:12:41.171Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "47faa52e63d7": {
+      "title": "Épidémie d'Ebola : la barre des 6 000 morts franchie en RD Congo",
+      "url": "https://www.france24.com/fr/afrique/20261129-ebola-epidemie-virus-rd-congo-barre-6000-morts-franchie",
+      "category": "monde",
+      "seenAt": "2026-11-30T08:12:41.171Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "db42c475f5c1": {
+      "title": "Procès de Rima Hassan pour apologie du terrorisme : le tribunal rend son jugement ce lundi",
+      "url": "https://www.france24.com/fr/france/20261129-proc%C3%A8s-de-rima-hassan-pour-apologie-du-terrorisme-d%C3%A9cision-attendue-ce-lundi",
+      "category": "monde",
+      "seenAt": "2026-11-30T08:12:41.171Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "b1f3adb6b2c5": {
+      "title": "Beata Umubyeyi Mairesse, romancière : « Act Up a été pour moi un foyer de la marginalité heureuse »",
+      "url": "https://www.lemonde.fr/idees/article/2026/11/30/beata-umubyeyi-mairesse-romanciere-act-up-a-ete-pour-moi-un-foyer-de-la-marginalite-heureuse_6816600_3232.html",
+      "category": "monde",
+      "seenAt": "2026-11-30T08:12:41.171Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "12e70d8f852f": {
+      "title": "Ebola en République démocratique du Congo : l’épidémie fait plus de 6 000 morts",
+      "url": "https://www.lemonde.fr/afrique/article/2026/11/30/ebola-en-rdc-l-epidemie-fait-plus-de-6-000-morts_6816517_3212.html",
+      "category": "monde",
+      "seenAt": "2026-11-30T08:12:41.171Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "01a4722ded61": {
+      "title": "Le Hamas condamne les propos du chef d’un parti arabe israélien l’ayant implicitement qualifié de « terroriste »",
+      "url": "https://www.lemonde.fr/international/article/2026/11/29/le-hamas-condamne-les-propos-du-chef-d-un-parti-arabe-israelien-l-ayant-implicitement-qualifie-de-terroriste_6816387_3210.html",
+      "category": "monde",
+      "seenAt": "2026-11-30T08:12:41.171Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "82b99d7c186e": {
+      "title": "Au large de la Mauritanie, plus de 3 000 migrants secourus au cours des dix derniers jours",
+      "url": "https://www.lemonde.fr/afrique/article/2026/11/29/au-large-de-la-mauritanie-plus-de-3-000-migrants-secourus-au-cours-des-dix-derniers-jours_6816385_3212.html",
+      "category": "monde",
+      "seenAt": "2026-11-30T08:12:41.171Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "2ddc2381288b": {
+      "title": "SpaceX dément le contenu d’un article du « Washington Post » selon lequel l’Iran aurait utilisé Starlink dans la guerre au Moyen-Orient",
+      "url": "https://www.lemonde.fr/international/article/2026/11/29/spacex-dement-le-contenu-d-un-article-du-washington-post-selon-lequel-l-iran-aurait-utilise-starlink-dans-la-guerre_6816381_3210.html",
+      "category": "monde",
+      "seenAt": "2026-11-30T08:12:41.171Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "967964dddec9": {
+      "title": "Revalorisation du smic, hausse du prix du gaz, versement de la prime de Noël... Ce qui change à partir du 1er décembre",
+      "url": "https://www.franceinfo.fr/economie/revalorisation-du-smic-hausse-du-prix-du-gaz-versement-de-la-prime-de-noel-ce-qui-change-a-partir-du-1er-decembre_8305683.html#xtor=RSS-3-[lestitres]",
+      "category": "editos",
+      "seenAt": "2026-11-30T08:12:41.171Z",
+      "status": "used",
+      "usedAt": "2026-11-30T08:12:41.171Z"
     }
   },
   "slots": {
@@ -7069,11 +7269,22 @@
         "topicId": "aaa5d25c342b",
         "lastError": null
       }
+    },
+    "2026-11-30": {
+      "0": {
+        "attempts": 1,
+        "status": "published",
+        "startedAt": "2026-11-30T08:12:41.171Z",
+        "articleId": "e71ea5a3e9af",
+        "publishedAt": "2026-11-30T08:12:41.171Z",
+        "topicId": "967964dddec9",
+        "lastError": null
+      }
     }
   },
   "lastRun": {
-    "at": "2026-11-29T10:12:34.435Z",
-    "runId": "20261129101234-1eb7",
+    "at": "2026-11-30T08:12:40.712Z",
+    "runId": "20261130081240-79c5",
     "published": 1,
     "stopped": null
   },

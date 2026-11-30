@@ -3,7 +3,12 @@
 Nommez votre image **exactement comme la référence** (ex. `261024-X1.jpg`) et déposez-la dans `site/src/assets/manual/`.
 Formats : `.jpg`, `.png`, `.webp` · paysage 16:9 conseillé, 1280 px de large minimum.
 
-## Sans image (14)
+## Sans image (15)
+
+### `261130-01` — Édito : Pourquoi le 1er décembre est le chef-d’œuvre de la neutralité financière absolue
+- Rubrique : editos
+- Description suggérée : Dessin de presse montrant une balance de marchand au centre d'un bureau administratif. D'un côté du plateau se trouve un petit sac d'euros et de l'autre une facture de gaz, maintenant l'ensemble dans un équilibre parfait.
+- Style conseillé : Illustration éditoriale de presse française, dessin à l'encre et aquarelle sur papier ivoire, trait expressif, palette sobre (noir, ivoire, rouge sombre, touches de couleur douce), composition lisible en format paysage.
 
 ### `261129-05` — Euro de handball : Les Bleues célèbrent le match nul comme le sommet absolu de la neutralité sportive
 - Rubrique : sport
@@ -75,7 +80,7 @@ Formats : `.jpg`, `.png`, `.webp` · paysage 16:9 conseillé, 1280 px de large m
 - Description suggérée : Dessin de presse satirique : un éditorialiste en costume, perplexe devant un tableau noir où il a tracé une flèche « Homme + option maternité = Femme ? », tandis que derrière lui des femmes de tous âges dirigent une réunion, opèrent, pilotent et enseignent sans lui prêter attention. Style encre et aquarelle.
 - Style conseillé : Illustration éditoriale de presse française, dessin à l'encre et aquarelle sur papier ivoire, trait expressif, palette sobre (noir, ivoire, rouge sombre, touches de couleur douce), composition lisible en format paysage.
 
-## Déjà illustrés (26)
+## Déjà illustrés (25)
 
 - `261128-05` — L’armée polonaise adopte une IA de défense mais lui interdit poliment d’avoir accès aux données (261128-05.jpg)
 - `261128-04` — Sondages en France : Un sommet diplomatique étudie une dynamique politique sans prononcer un seul mot précis (261128-04.jpg)
@@ -102,4 +107,3 @@ Formats : `.jpg`, `.png`, `.webp` · paysage 16:9 conseillé, 1280 px de large m
 - `261114-04` — Victoire du XV de France (21-19) : la Fédération confirme après audit que 21 est supérieur à 19 (261114-04.jpg)
 - `261114-D11` — L’IA menace les écoles de management : les futurs cadres vont devoir apprendre à faire le travail des stagiaires (261114-D11.jpg)
 - `261114-D9` — Norvège : la Cour suprême invalide trois licences pétrolières, le baril prend l’air du pays (261114-D9-dessin.jpg)
-- `261114-D8` — Nvidia : Jensen Huang démissionne, le marché cherche quelqu’un qui sache faire pousser les puces (261114-D8-dessin.jpg)
