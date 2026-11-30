@@ -6043,8 +6043,8 @@
       "title": "La Papouasie-Nouvelle-Guinée ferme le bureau de représentation de Taïwan pour obtenir le soutien de la Chine sur un dossier sensible à l’ONU",
       "url": "https://www.lemonde.fr/international/article/2026/11/30/la-papouasie-nouvelle-guinee-ferme-le-bureau-de-representation-de-taiwan-pour-obtenir-le-soutien-de-la-chine-sur-un-dossier-sensible-a-l-onu_6816601_3210.html",
       "category": "monde",
-      "seenAt": "2026-11-30T09:42:34.847Z",
-      "status": "rejected"
+      "seenAt": "2026-11-30T10:12:44.715Z",
+      "status": "in_progress"
     }
   },
   "slots": {
@@ -7346,18 +7346,18 @@
         "lastError": null
       },
       "3": {
-        "attempts": 1,
+        "attempts": 2,
         "status": "failed",
-        "startedAt": "2026-11-30T09:42:34.847Z",
-        "lastError": "copie_source"
+        "startedAt": "2026-11-30T10:12:44.715Z",
+        "lastError": "gemini_unavailable: Gemini indisponible apres 2 tentatives (503): {\"error\":{\"code\":503,\"message\":\"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\"status\":\"UNAVAILABLE\"}}"
       }
     }
   },
   "lastRun": {
-    "at": "2026-11-30T09:42:34.337Z",
-    "runId": "20261130094234-c79f",
+    "at": "2026-11-30T10:12:44.074Z",
+    "runId": "20261130101244-f4bc",
     "published": 0,
-    "stopped": null
+    "stopped": "gemini_unavailable"
   },
   "caricatures": {
     "2026-10-27": {

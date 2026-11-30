@@ -88,3 +88,22 @@
 {"ts":"2026-11-30T09:46:24.612Z","runId":"20261130094234-c79f","level":"warn","event":"validate.deterministic_failed","slot":"2026-11-30#3","attempt":2,"issues":["copie_source"]}
 {"ts":"2026-11-30T09:46:24.612Z","runId":"20261130094234-c79f","level":"warn","event":"slot.quarantined","slot":"2026-11-30#3","reasons":["copie_source"]}
 {"ts":"2026-11-30T09:46:24.616Z","runId":"20261130094234-c79f","level":"warn","event":"slot.failed","slot":"2026-11-30#3","reason":"copie_source"}
+{"ts":"2026-11-30T10:12:44.421Z","runId":"20261130101244-f4bc","level":"info","event":"cycle.start","date":"2026-11-30","due":["2026-11-30#3","2026-11-30#4"],"remainingToday":2,"dryRun":false}
+{"ts":"2026-11-30T10:12:44.713Z","runId":"20261130101244-f4bc","level":"info","event":"collect.feed_ok","feed":"franceinfo-une","parsed":30,"kept":25}
+{"ts":"2026-11-30T10:12:44.714Z","runId":"20261130101244-f4bc","level":"info","event":"collect.feed_ok","feed":"lemonde-une","parsed":16,"kept":15}
+{"ts":"2026-11-30T10:12:44.714Z","runId":"20261130101244-f4bc","level":"info","event":"collect.feed_ok","feed":"liberation","parsed":20,"kept":20}
+{"ts":"2026-11-30T10:12:44.714Z","runId":"20261130101244-f4bc","level":"info","event":"collect.feed_ok","feed":"france24","parsed":24,"kept":24}
+{"ts":"2026-11-30T10:12:44.714Z","runId":"20261130101244-f4bc","level":"info","event":"collect.feed_ok","feed":"lemonde-politique","parsed":20,"kept":15}
+{"ts":"2026-11-30T10:12:44.714Z","runId":"20261130101244-f4bc","level":"info","event":"collect.feed_ok","feed":"franceinfo-politique","parsed":20,"kept":20}
+{"ts":"2026-11-30T10:12:44.714Z","runId":"20261130101244-f4bc","level":"info","event":"collect.feed_ok","feed":"lemonde-international","parsed":20,"kept":15}
+{"ts":"2026-11-30T10:12:44.714Z","runId":"20261130101244-f4bc","level":"info","event":"collect.feed_ok","feed":"lemonde-eco","parsed":20,"kept":10}
+{"ts":"2026-11-30T10:12:44.714Z","runId":"20261130101244-f4bc","level":"info","event":"collect.feed_ok","feed":"lemonde-pixels","parsed":20,"kept":0}
+{"ts":"2026-11-30T10:12:44.714Z","runId":"20261130101244-f4bc","level":"info","event":"collect.feed_ok","feed":"lemonde-culture","parsed":20,"kept":10}
+{"ts":"2026-11-30T10:12:44.714Z","runId":"20261130101244-f4bc","level":"info","event":"collect.feed_ok","feed":"lemonde-sport","parsed":20,"kept":9}
+{"ts":"2026-11-30T10:12:44.714Z","runId":"20261130101244-f4bc","level":"info","event":"collect.feed_ok","feed":"lemonde-planete","parsed":20,"kept":1}
+{"ts":"2026-11-30T10:12:44.714Z","runId":"20261130101244-f4bc","level":"info","event":"collect.done","items":164}
+{"ts":"2026-11-30T10:12:44.835Z","runId":"20261130101244-f4bc","level":"info","event":"topic.selection","slot":"2026-11-30#3","target":"monde","candidates":164,"rejected":0,"chosen":"La Papouasie-Nouvelle-Guinée ferme le bureau de représentation de Taïwan pour obtenir le soutien de la Chine sur un dossier sensible à l’ONU","score":6}
+{"ts":"2026-11-30T10:12:46.974Z","runId":"20261130101244-f4bc","level":"warn","event":"gemini.retry","purpose":"generate","status":503,"attempt":1,"delayMs":4659}
+{"ts":"2026-11-30T10:12:55.798Z","runId":"20261130101244-f4bc","level":"warn","event":"gemini.fallback_model","from":"gemini-3.6-flash","to":"gemini-3.8-flash"}
+{"ts":"2026-11-30T10:12:56.778Z","runId":"20261130101244-f4bc","level":"warn","event":"gemini.retry","purpose":"generate","status":503,"attempt":1,"delayMs":4226}
+{"ts":"2026-11-30T10:13:01.452Z","runId":"20261130101244-f4bc","level":"error","event":"cycle.stopped","reason":"gemini_unavailable","error":"Gemini indisponible apres 2 tentatives (503): {\"error\":{\"code\":503,\"message\":\"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\"status\":\"UNAVAILABLE\"}}"}
