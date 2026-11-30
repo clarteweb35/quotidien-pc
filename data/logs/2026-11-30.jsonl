@@ -210,3 +210,22 @@
 {"ts":"2026-11-30T11:43:05.606Z","runId":"20261130114236-db98","level":"info","event":"collect.feed_ok","feed":"lemonde-planete","parsed":20,"kept":1}
 {"ts":"2026-11-30T11:43:05.711Z","runId":"20261130114236-db98","level":"warn","event":"gemini.retry","purpose":"caricature","status":429,"attempt":1,"delayMs":4095}
 {"ts":"2026-11-30T11:43:09.908Z","runId":"20261130114236-db98","level":"warn","event":"caricature.error","date":"2026-11-30","error":"Quota Gemini epuise ou limite de debit (HTTP 429): {\"error\":{\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information on this error, head"}
+{"ts":"2026-11-30T16:47:01.601Z","runId":"20261130164701-fe67","level":"info","event":"cycle.start","date":"2026-11-30","due":["2026-11-30#4"],"remainingToday":2,"dryRun":false}
+{"ts":"2026-11-30T16:47:02.062Z","runId":"20261130164701-fe67","level":"info","event":"collect.feed_ok","feed":"franceinfo-une","parsed":29,"kept":25}
+{"ts":"2026-11-30T16:47:02.062Z","runId":"20261130164701-fe67","level":"info","event":"collect.feed_ok","feed":"lemonde-une","parsed":16,"kept":15}
+{"ts":"2026-11-30T16:47:02.062Z","runId":"20261130164701-fe67","level":"info","event":"collect.feed_ok","feed":"liberation","parsed":20,"kept":20}
+{"ts":"2026-11-30T16:47:02.062Z","runId":"20261130164701-fe67","level":"info","event":"collect.feed_ok","feed":"france24","parsed":24,"kept":21}
+{"ts":"2026-11-30T16:47:02.063Z","runId":"20261130164701-fe67","level":"info","event":"collect.feed_ok","feed":"lemonde-politique","parsed":20,"kept":16}
+{"ts":"2026-11-30T16:47:02.063Z","runId":"20261130164701-fe67","level":"info","event":"collect.feed_ok","feed":"franceinfo-politique","parsed":20,"kept":20}
+{"ts":"2026-11-30T16:47:02.063Z","runId":"20261130164701-fe67","level":"info","event":"collect.feed_ok","feed":"lemonde-international","parsed":20,"kept":14}
+{"ts":"2026-11-30T16:47:02.063Z","runId":"20261130164701-fe67","level":"info","event":"collect.feed_ok","feed":"lemonde-eco","parsed":20,"kept":16}
+{"ts":"2026-11-30T16:47:02.063Z","runId":"20261130164701-fe67","level":"info","event":"collect.feed_ok","feed":"lemonde-pixels","parsed":20,"kept":0}
+{"ts":"2026-11-30T16:47:02.063Z","runId":"20261130164701-fe67","level":"info","event":"collect.feed_ok","feed":"lemonde-culture","parsed":20,"kept":12}
+{"ts":"2026-11-30T16:47:02.063Z","runId":"20261130164701-fe67","level":"info","event":"collect.feed_ok","feed":"lemonde-sport","parsed":20,"kept":10}
+{"ts":"2026-11-30T16:47:02.064Z","runId":"20261130164701-fe67","level":"info","event":"collect.feed_ok","feed":"lemonde-planete","parsed":20,"kept":1}
+{"ts":"2026-11-30T16:47:02.064Z","runId":"20261130164701-fe67","level":"info","event":"collect.done","items":170}
+{"ts":"2026-11-30T16:47:02.238Z","runId":"20261130164701-fe67","level":"info","event":"topic.selection","slot":"2026-11-30#4","target":"monde","candidates":170,"rejected":6,"chosen":"\"Ninho : le prix à payer\" : les révélations du rappeur dans un documentaire","score":6}
+{"ts":"2026-11-30T16:48:29.014Z","runId":"20261130164701-fe67","level":"warn","event":"gemini.retry","purpose":"generate","status":503,"attempt":1,"delayMs":4360}
+{"ts":"2026-11-30T16:48:33.978Z","runId":"20261130164701-fe67","level":"warn","event":"gemini.fallback_model","from":"gemini-3.6-flash","to":"gemini-3.8-flash"}
+{"ts":"2026-11-30T16:48:38.135Z","runId":"20261130164701-fe67","level":"warn","event":"gemini.retry","purpose":"generate","status":503,"attempt":1,"delayMs":4956}
+{"ts":"2026-11-30T16:48:50.483Z","runId":"20261130164701-fe67","level":"error","event":"cycle.stopped","reason":"gemini_unavailable","error":"Gemini indisponible apres 2 tentatives (503): {\"error\":{\"code\":503,\"message\":\"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\"status\":\"UNAVAILABLE\"}}"}

@@ -6061,6 +6061,61 @@
       "seenAt": "2026-11-30T11:12:39.015Z",
       "status": "excluded",
       "reason": "sensitive"
+    },
+    "c101cdb1c82d": {
+      "title": "Sahel : comment un Saoudien a été pris en otage au Niger ?",
+      "url": "https://www.france24.com/fr/vid%C3%A9o/20261130-sahel-comment-un-saoudien-a-%C3%A9t%C3%A9-pris-en-otage-au-niger",
+      "category": "monde",
+      "seenAt": "2026-11-30T16:47:02.064Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "fb09458ef718": {
+      "title": "Sahel : les dessous du business d’otages",
+      "url": "https://www.france24.com/fr/%C3%A9missions/le-rendez-vous-afrique/20261130-sahel-les-dessous-du-business-d-otages",
+      "category": "monde",
+      "seenAt": "2026-11-30T16:47:02.064Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "7e691a62d235": {
+      "title": "Brésil : Florianopolis, la \"petite Moscou\"",
+      "url": "https://www.france24.com/fr/%C3%A9missions/focus/20261130-br%C3%A9sil-florianopolis-la-petite-moscou",
+      "category": "monde",
+      "seenAt": "2026-11-30T16:47:02.064Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "38e2d2d1e662": {
+      "title": "Gaza : Israël autorise un premier déploiement de la Force internationale de stabilisation",
+      "url": "https://www.france24.com/fr/vid%C3%A9o/20261130-gaza-isra%C3%ABl-autorise-un-premier-d%C3%A9ploiement-de-la-force-internationale-de-stabilisation",
+      "category": "monde",
+      "seenAt": "2026-11-30T16:47:02.064Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "5d6ec584fe64": {
+      "title": "Elections en Espagne : « Dire que la dictature n’était pas si mauvaise est devenu une mode parmi les jeunes »",
+      "url": "https://www.lemonde.fr/idees/article/2026/11/30/elections-en-espagne-dire-que-la-dictature-n-etait-pas-si-mauvaise-est-devenu-une-mode-parmi-les-jeunes_6816639_3232.html",
+      "category": "monde",
+      "seenAt": "2026-11-30T16:47:02.064Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "7a5d76a4d9f9": {
+      "title": "Le Syrien Riad Seif, entrepreneur et opposant atypique, est mort",
+      "url": "https://www.lemonde.fr/disparitions/article/2026/11/30/le-syrien-riad-seif-entrepreneur-et-opposant-atypique-est-mort_6816638_3382.html",
+      "category": "monde",
+      "seenAt": "2026-11-30T16:47:02.064Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "a051d483edd5": {
+      "title": "\"Ninho : le prix à payer\" : les révélations du rappeur dans un documentaire",
+      "url": "https://www.france24.com/fr/%C3%A9missions/%C3%A0-l-affiche/20261130-angie-et-thibaut-de-longeville-deux-rencontres-deux-parcours",
+      "category": "monde",
+      "seenAt": "2026-11-30T16:47:02.064Z",
+      "status": "in_progress"
     }
   },
   "slots": {
@@ -7368,18 +7423,18 @@
         "lastError": "gemini_unavailable: Gemini indisponible apres 2 tentatives (503): {\"error\":{\"code\":503,\"message\":\"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\"status\":\"UNAVAILABLE\"}}"
       },
       "4": {
-        "attempts": 2,
+        "attempts": 3,
         "status": "failed",
-        "startedAt": "2026-11-30T11:42:37.270Z",
-        "lastError": "corps_trop_court"
+        "startedAt": "2026-11-30T16:47:02.064Z",
+        "lastError": "gemini_unavailable: Gemini indisponible apres 2 tentatives (503): {\"error\":{\"code\":503,\"message\":\"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\"status\":\"UNAVAILABLE\"}}"
       }
     }
   },
   "lastRun": {
-    "at": "2026-11-30T11:42:36.801Z",
-    "runId": "20261130114236-db98",
+    "at": "2026-11-30T16:47:01.585Z",
+    "runId": "20261130164701-fe67",
     "published": 0,
-    "stopped": null
+    "stopped": "gemini_unavailable"
   },
   "caricatures": {
     "2026-10-27": {
