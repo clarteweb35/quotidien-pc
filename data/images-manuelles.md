@@ -3,7 +3,17 @@
 Nommez votre image **exactement comme la référence** (ex. `261024-X1.jpg`) et déposez-la dans `site/src/assets/manual/`.
 Formats : `.jpg`, `.png`, `.webp` · paysage 16:9 conseillé, 1280 px de large minimum.
 
-## Sans image (15)
+## Sans image (17)
+
+### `261130-03` — Secteur minier : Pour éviter tout risque, les géants du secteur décident de ne plus creuser
+- Rubrique : economie
+- Description suggérée : Une illustration dans le style dessin de presse montrant des cadres en costume assis autour d'une grande table de conseil d'administration, observant solennellement un unique petit caillou posé au centre sous une loupe. Des casques de chantier neufs sont posés à côté de leurs serviettes en cuir.
+- Style conseillé : Illustration éditoriale de presse française, dessin à l'encre et aquarelle sur papier ivoire, trait expressif, palette sobre (noir, ivoire, rouge sombre, touches de couleur douce), composition lisible en format paysage.
+
+### `261130-02` — Musée Carnavalet : la Culture dresse le bilan chiffré des 842 mètres carrés d’affiches légalement arrachées
+- Rubrique : culture
+- Description suggérée : Un mur d'exposition dans un musée élégant où sont accrochées de grandes affiches colorées en partie déchirées et superposées. Au centre, deux personnes vues de dos en costume tenant un presse-papiers et une règle graduée en train de mesurer une déchirure de papier.
+- Style conseillé : Illustration éditoriale de presse française, dessin à l'encre et aquarelle sur papier ivoire, trait expressif, palette sobre (noir, ivoire, rouge sombre, touches de couleur douce), composition lisible en format paysage.
 
 ### `261130-01` — Édito : Pourquoi le 1er décembre est le chef-d’œuvre de la neutralité financière absolue
 - Rubrique : editos
@@ -80,7 +90,7 @@ Formats : `.jpg`, `.png`, `.webp` · paysage 16:9 conseillé, 1280 px de large m
 - Description suggérée : Dessin de presse satirique : un éditorialiste en costume, perplexe devant un tableau noir où il a tracé une flèche « Homme + option maternité = Femme ? », tandis que derrière lui des femmes de tous âges dirigent une réunion, opèrent, pilotent et enseignent sans lui prêter attention. Style encre et aquarelle.
 - Style conseillé : Illustration éditoriale de presse française, dessin à l'encre et aquarelle sur papier ivoire, trait expressif, palette sobre (noir, ivoire, rouge sombre, touches de couleur douce), composition lisible en format paysage.
 
-## Déjà illustrés (25)
+## Déjà illustrés (23)
 
 - `261128-05` — L’armée polonaise adopte une IA de défense mais lui interdit poliment d’avoir accès aux données (261128-05.jpg)
 - `261128-04` — Sondages en France : Un sommet diplomatique étudie une dynamique politique sans prononcer un seul mot précis (261128-04.jpg)
@@ -105,5 +115,3 @@ Formats : `.jpg`, `.png`, `.webp` · paysage 16:9 conseillé, 1280 px de large m
 - `261114-D5` — Rugby : le XV de France bat l’Afrique du Sud 21-19, le cardiologue du Stade de France fait des heures sup (261114-D5.jpg)
 - `LECTURE-01` — J’ai lu King Kong théorie de Virginie Despentes : mon confort a demandé un droit de réponse (LECTURE-01-dessin.jpg)
 - `261114-04` — Victoire du XV de France (21-19) : la Fédération confirme après audit que 21 est supérieur à 19 (261114-04.jpg)
-- `261114-D11` — L’IA menace les écoles de management : les futurs cadres vont devoir apprendre à faire le travail des stagiaires (261114-D11.jpg)
-- `261114-D9` — Norvège : la Cour suprême invalide trois licences pétrolières, le baril prend l’air du pays (261114-D9-dessin.jpg)
