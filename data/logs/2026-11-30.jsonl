@@ -18,3 +18,24 @@
 {"ts":"2026-11-30T08:14:27.782Z","runId":"20261130081240-79c5","level":"info","event":"gemini.call","purpose":"judge","model":"gemini-3.5-flash-lite","inputTokens":1060,"outputTokens":56,"costUsd":0.000458}
 {"ts":"2026-11-30T08:14:27.782Z","runId":"20261130081240-79c5","level":"info","event":"judge.result","slot":"2026-11-30#0","attempt":1,"humor":8,"coherence":9,"risk":0,"issues":[]}
 {"ts":"2026-11-30T08:14:27.787Z","runId":"20261130081240-79c5","level":"info","event":"publish.ok","slot":"2026-11-30#0","id":"e71ea5a3e9af","slug":"edito-pourquoi-le-1er-decembre-est-le-chef-d-uvre-de-la","url":"/articles/edito-pourquoi-le-1er-decembre-est-le-chef-d-uvre-de-la/","attempt":1,"dryRun":false}
+{"ts":"2026-11-30T08:42:51.406Z","runId":"20261130084250-e54c","level":"info","event":"cycle.start","date":"2026-11-30","due":["2026-11-30#1"],"remainingToday":4,"dryRun":false}
+{"ts":"2026-11-30T08:42:51.705Z","runId":"20261130084250-e54c","level":"info","event":"collect.feed_ok","feed":"franceinfo-une","parsed":31,"kept":25}
+{"ts":"2026-11-30T08:42:51.706Z","runId":"20261130084250-e54c","level":"info","event":"collect.feed_ok","feed":"lemonde-une","parsed":16,"kept":15}
+{"ts":"2026-11-30T08:42:51.706Z","runId":"20261130084250-e54c","level":"info","event":"collect.feed_ok","feed":"liberation","parsed":20,"kept":19}
+{"ts":"2026-11-30T08:42:51.706Z","runId":"20261130084250-e54c","level":"info","event":"collect.feed_ok","feed":"france24","parsed":24,"kept":24}
+{"ts":"2026-11-30T08:42:51.706Z","runId":"20261130084250-e54c","level":"info","event":"collect.feed_ok","feed":"lemonde-politique","parsed":20,"kept":17}
+{"ts":"2026-11-30T08:42:51.706Z","runId":"20261130084250-e54c","level":"info","event":"collect.feed_ok","feed":"franceinfo-politique","parsed":20,"kept":20}
+{"ts":"2026-11-30T08:42:51.706Z","runId":"20261130084250-e54c","level":"info","event":"collect.feed_ok","feed":"lemonde-international","parsed":20,"kept":14}
+{"ts":"2026-11-30T08:42:51.706Z","runId":"20261130084250-e54c","level":"info","event":"collect.feed_ok","feed":"lemonde-eco","parsed":20,"kept":9}
+{"ts":"2026-11-30T08:42:51.706Z","runId":"20261130084250-e54c","level":"info","event":"collect.feed_ok","feed":"lemonde-pixels","parsed":20,"kept":0}
+{"ts":"2026-11-30T08:42:51.706Z","runId":"20261130084250-e54c","level":"info","event":"collect.feed_ok","feed":"lemonde-culture","parsed":20,"kept":10}
+{"ts":"2026-11-30T08:42:51.706Z","runId":"20261130084250-e54c","level":"info","event":"collect.feed_ok","feed":"lemonde-sport","parsed":20,"kept":9}
+{"ts":"2026-11-30T08:42:51.706Z","runId":"20261130084250-e54c","level":"info","event":"collect.feed_ok","feed":"lemonde-planete","parsed":20,"kept":2}
+{"ts":"2026-11-30T08:42:51.706Z","runId":"20261130084250-e54c","level":"info","event":"collect.done","items":164}
+{"ts":"2026-11-30T08:42:51.753Z","runId":"20261130084250-e54c","level":"info","event":"topic.selection","slot":"2026-11-30#1","target":"culture","candidates":164,"rejected":4,"chosen":"Au Musée Carnavalet, l’esprit ironique de Jacques Villeglé s’affiche","score":5}
+{"ts":"2026-11-30T08:43:12.929Z","runId":"20261130084250-e54c","level":"info","event":"gemini.call","purpose":"generate","model":"gemini-3.6-flash","inputTokens":4557,"outputTokens":3412,"costUsd":0.032426}
+{"ts":"2026-11-30T08:43:12.983Z","runId":"20261130084250-e54c","level":"warn","event":"validate.deterministic_failed","slot":"2026-11-30#1","attempt":1,"issues":["citation_personne_reelle","copie_source"]}
+{"ts":"2026-11-30T08:43:28.411Z","runId":"20261130084250-e54c","level":"info","event":"gemini.call","purpose":"generate","model":"gemini-3.6-flash","inputTokens":4625,"outputTokens":2533,"costUsd":0.025935}
+{"ts":"2026-11-30T08:43:28.452Z","runId":"20261130084250-e54c","level":"warn","event":"validate.deterministic_failed","slot":"2026-11-30#1","attempt":2,"issues":["corps_trop_court"]}
+{"ts":"2026-11-30T08:43:28.452Z","runId":"20261130084250-e54c","level":"warn","event":"slot.quarantined","slot":"2026-11-30#1","reasons":["corps_trop_court"]}
+{"ts":"2026-11-30T08:43:28.455Z","runId":"20261130084250-e54c","level":"warn","event":"slot.failed","slot":"2026-11-30#1","reason":"corps_trop_court"}

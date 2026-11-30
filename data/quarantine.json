@@ -469,6 +469,95 @@
       "judge": null,
       "status": "quarantined",
       "retries": 0
+    },
+    {
+      "id": "c821fd881c1d",
+      "createdAt": "2026-11-30T08:42:51.707Z",
+      "slotKey": "2026-11-30#1",
+      "topic": {
+        "id": "cf01b1324169",
+        "title": "Au Musée Carnavalet, l’esprit ironique de Jacques Villeglé s’affiche",
+        "summary": "L’exposition « Paris à l’arraché. Jacques Villeglé et l’art urbain » réunit une cinquantaine d’œuvres réalisées par l’un des représentants du nouveau réalisme français.",
+        "url": "https://www.lemonde.fr/culture/article/2026/11/30/au-musee-carnavalet-l-esprit-ironique-de-jacques-villegle-s-affiche_6816592_3246.html",
+        "publishedAt": "2026-11-30T04:45:13.000Z",
+        "feedId": "lemonde-culture",
+        "sourceName": "Le Monde - Culture",
+        "category": "culture",
+        "score": 5,
+        "kind": "news",
+        "forcedCategory": "culture"
+      },
+      "article": {
+        "status": "ready_for_review",
+        "rejection_reason": "",
+        "title": "Art urbain : Des experts s’inquiètent d'une baisse dramatique de la qualité dans l’arrachage d’affiches de rue",
+        "chapo": "Alors que les musées consacrent des rétrospectives aux affiches lacérées et au Nouveau Réalisme, les spécialistes de l'esthétique spatiale déplorent une perte manifeste de savoir-faire technique chez les décolleurs du quotidien.",
+        "category": "culture",
+        "tags": [
+          "culture",
+          "art urbain",
+          "exposition",
+          "paris",
+          "patrimoine"
+        ],
+        "seo_description": "Une analyse satirique sur le décollage d'affiches urbaines, désormais érigé au rang de discipline académique exigeante et menacée.",
+        "angle": "Un expert fictif analyse avec une gravité extrême la baisse de qualité esthétique du décollage sauvage d'affiches dans l'espace public.",
+        "fictional_elements": [
+          "Le professeur Hippolyte Panneau, expert fictif en archéologie du lambeau.",
+          "L'Université de la Sorbonne-Absurde et sa chaire d'esthétique du décollage.",
+          "Le projet de brevet d'aptitude au décollage sauvage d'affiches."
+        ],
+        "author": "Artur Déco",
+        "image_prompt": "Un expert en histoire de l'art fictif, vu de dos avec une loupe, observant un panneau d'affichage recouvert de multiples couches de papier déchiré dans une ruelle parisienne, style dessin de presse satirique",
+        "image_alt": "Un expert fictif observe attentivement des affiches déchirées sur un mur urbain.",
+        "quality_checks": {
+          "facts_verified": true,
+          "fiction_clearly_satirical": true,
+          "no_invented_quotes": true,
+          "no_personal_attack": true,
+          "original_angle": true,
+          "no_known_duplicate": true
+        },
+        "body": [
+          {
+            "kind": "p",
+            "text": "L'entrée définitive du décollage d'affiches dans les institutions culturelles les plus respectables suscite une vive inquiétude chez les historiens du patrimoine de rue. Alors que les galeries et les institutions muséales mettent à l'honneur les strates de papier superposées et la poésie des annonces lacérées, le geste de terrain semblerait traverser une crise vocationale majeure."
+          },
+          {
+            "kind": "h2",
+            "text": "Une perte dramatique de précision artisanale"
+          },
+          {
+            "kind": "p",
+            "text": "Selon le professeur Hippolyte Panneau, titulaire d'une chaire d'archéologie du lambeau à l'Université de la Sorbonne-Absurde, le geste contemporain manque désormais de maturité plastique. Le spécialiste regrette l'apparition de déchirures trop nettes et mécaniques, dépourvues des ondulations subtiles qui faisaient le charme des compositions des décennies passées."
+          },
+          {
+            "kind": "p",
+            "text": "« Le décolleur du XXIe siècle tire droit, sans nuance ni considération pour la couche de colle sous-jacente », observe le chercheur avec dépit. Selon ses travaux, les annonces de concerts et les prospectus de quartier seraient arrachés à la hâte, privant les générations futures de juxtapositions typographiques harmonieusement déstructurées."
+          },
+          {
+            "kind": "h2",
+            "text": "Vers un diplôme national de décollage sauvage"
+          },
+          {
+            "kind": "p",
+            "text": "Face à cette dégradation des standards visuels sur le mobilier urbain, plusieurs théoriciens préconisent la mise en place d'une certification d'État. L'examen comporterait une épreuve pratique nocturne exigeant la mise au jour d'au moins trois couches promotionnelles successives sans altérer la texture originale du support en zinc."
+          },
+          {
+            "kind": "p",
+            "text": "En attendant une éventuelle réforme des formations artistiques, les spécialistes appellent les passants et les colleurs d'affiches à plus de retenue technique. Car si la matière de la rue venait à être arrachée sans méthode, c'est tout un pan de la texture visuelle des boulevards qui risquerait de céder la place à une désolante perfection."
+          }
+        ]
+      },
+      "issues": [
+        {
+          "code": "corps_trop_court",
+          "msg": "Corps: 267 mots (minimum 280)"
+        }
+      ],
+      "judge": null,
+      "status": "quarantined",
+      "retries": 0
     }
   ],
   "history": [
@@ -539,6 +628,18 @@
       ],
       "messages": [
         "Chapo: 264 caracteres (maximum 260)"
+      ]
+    },
+    {
+      "ts": "2026-11-30T08:42:51.707Z",
+      "slot": "2026-11-30#1",
+      "topic": "Au Musée Carnavalet, l’esprit ironique de Jacques Villeglé s’affiche",
+      "stage": "validation",
+      "reasons": [
+        "corps_trop_court"
+      ],
+      "messages": [
+        "Corps: 267 mots (minimum 280)"
       ]
     }
   ]
