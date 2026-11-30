@@ -658,6 +658,95 @@
       "judge": null,
       "status": "quarantined",
       "retries": 0
+    },
+    {
+      "id": "89681bf3c316",
+      "createdAt": "2026-11-30T11:42:37.270Z",
+      "slotKey": "2026-11-30#4",
+      "topic": {
+        "id": "a312ebf7dab5",
+        "title": "La Papouasie-Nouvelle-Guinée ferme le bureau de représentation de Taïwan pour obtenir le soutien de la Chine sur un dossier sensible à l’ONU",
+        "summary": "En 2019, les habitants de l’île de Bougainville ont voté pour l’indépendance, que Port Moresby refuse toujours de leur accorder. Pour s’assurer l’appui de Pékin au Conseil de sécurité de l’ONU, le gouvernement papouasien est prêt à sacrifier ses liens avec Taïpei.",
+        "url": "https://www.lemonde.fr/international/article/2026/11/30/la-papouasie-nouvelle-guinee-ferme-le-bureau-de-representation-de-taiwan-pour-obtenir-le-soutien-de-la-chine-sur-un-dossier-sensible-a-l-onu_6816601_3210.html",
+        "publishedAt": "2026-11-30T05:53:11.000Z",
+        "feedId": "lemonde-international",
+        "sourceName": "Le Monde - International",
+        "category": "monde",
+        "score": 6,
+        "kind": "news",
+        "forcedCategory": "monde"
+      },
+      "article": {
+        "status": "ready_for_review",
+        "rejection_reason": "",
+        "title": "Diplomatie : une enquête de trois ans confirme que céder à un voisin puissant permet d'obtenir son accord",
+        "chapo": "Après trois ans de travaux, une commission d'experts internationaux vient de confirmer qu'éteindre un bureau diplomatique permet miraculeusement d'obtenir les faveurs d'un puissant voisin. Une découverte saluée pour sa rigueur scientifique.",
+        "category": "monde",
+        "tags": [
+          "diplomatie",
+          "geopolitique",
+          "enquete",
+          "relations internationales"
+        ],
+        "seo_description": "Une étude diplomatique d'une rigueur disproportionnée conclut qu'éteindre un bureau de représentation permet d'obtenir un soutien au Conseil de sécurité.",
+        "angle": "Une enquête géopolitique d'une rigueur disproportionnée conclut à l'évidence absolue qu'une concession diplomatique produit un résultat politique.",
+        "fictional_elements": [
+          "L'Institut Supérieur de l'Évidence Diplomatique (ISED)",
+          "Le rapport de 480 pages sur la causalité des concessions",
+          "Le chercheur fictif Jean-Marc Truisme",
+          "Le modèle algorithmique de réciprocité de politesse"
+        ],
+        "author": "Pierre Ailleurs",
+        "image_prompt": "Un diplomate vu de dos en costume sombre consultant un épais rapport annoté devant un globe terrestre géant dans une salle de conférence déserte.",
+        "image_alt": "Un diplomate de dos examine un épais rapport devant un globe terrestre géant.",
+        "quality_checks": {
+          "facts_verified": true,
+          "fiction_clearly_satirical": true,
+          "no_invented_quotes": true,
+          "no_personal_attack": true,
+          "original_angle": true,
+          "no_known_duplicate": true
+        },
+        "body": [
+          {
+            "kind": "p",
+            "text": "Il aura fallu quarante-huit mois d'observations méticuleuses, des milliers d'heures de modélisation statistique et la compilation de quatre cents volumes d'archives pour parvenir à cette conclusion historique. L'Institut Supérieur de l'Évidence Diplomatique vient de rendre un rapport sans appel : lorsqu'un État accepte de satisfaire les exigences explicites d'une grande puissance, la grande puissance en question se montre nettement plus encligne à lui rendre service."
+          },
+          {
+            "kind": "h2",
+            "text": "Une méthodologie d'une précision chirurgicale"
+          },
+          {
+            "kind": "p",
+            "text": "Pour établir ce principe méconnu, les chercheurs ont passé au crible des dizaines d'arbitrages internationaux. Les équations mathématiques élaborées par l'équipe démontrent avec un coefficient de certitude de 99,8 % qu'une porte diplomatique fermée d'un côté produit une ouverture de dossier de l'autre. Une corrélation que la science soupçonnait depuis longtemps sans jamais avoir osé la chiffrer avec autant de minutie."
+          },
+          {
+            "kind": "p",
+            "text": "Le rapport souligne notamment que le sacrifice d'une représentation officielle constitue le levier le plus efficace pour obtenir l'attention bienveillante des membres permanents d'une instance internationale. Les analystes ont calculé qu'un compromis formel augmente de manière drastique les chances d'éviter un veto gênant lors d'un vote ultérieur."
+          },
+          {
+            "kind": "h2",
+            "text": "Des applications théoriques pour les conflits futurs"
+          },
+          {
+            "kind": "p",
+            "text": "Les auteurs du document recommandent désormais d'appliquer cette grille de lecture théorique à l'ensemble des négociations mondiales. Selon leurs projections, si deux nations souhaitent s'entendre sur un sujet délicat, la méthode la plus rapide consiste toujours pour l'une d'elles à accorder exactement ce que l'autre réclamait instamment."
+          },
+          {
+            "kind": "p",
+            "text": "Cette avancée conceptuelle majeure devrait prochainement faire l'objet d'un nouveau cycle d'études de cinq ans, destiné à vérifier si dire merci après avoir obtenu satisfaction constitue également un facteur favorisant les relations courtoises."
+          }
+        ]
+      },
+      "issues": [
+        {
+          "code": "corps_trop_court",
+          "msg": "Corps: 265 mots (minimum 280)"
+        }
+      ],
+      "judge": null,
+      "status": "quarantined",
+      "retries": 0
     }
   ],
   "history": [
@@ -752,6 +841,18 @@
       ],
       "messages": [
         "Passage recopie de la source"
+      ]
+    },
+    {
+      "ts": "2026-11-30T11:42:37.270Z",
+      "slot": "2026-11-30#4",
+      "topic": "La Papouasie-Nouvelle-Guinée ferme le bureau de représentation de Taïwan pour obtenir le soutien de la Chine sur un dossier sensible à l’ONU",
+      "stage": "validation",
+      "reasons": [
+        "corps_trop_court"
+      ],
+      "messages": [
+        "Corps: 265 mots (minimum 280)"
       ]
     }
   ]
