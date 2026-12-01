@@ -6289,7 +6289,7 @@
       "title": "« Si les jeunes votaient dès 16 ans, cela obligerait les partis à revoir leurs priorités »",
       "url": "https://www.lemonde.fr/idees/article/2026/12/01/si-les-jeunes-votaient-des-16-ans-cela-obligerait-les-partis-a-revoir-leurs-priorites_6817166_3232.html",
       "category": "politique",
-      "seenAt": "2026-12-01T10:42:52.494Z",
+      "seenAt": "2026-12-01T11:12:34.009Z",
       "status": "in_progress"
     },
     "6196582f63a5": {
@@ -7649,16 +7649,16 @@
         "topicId": "3809269ff181"
       },
       "3": {
-        "attempts": 2,
+        "attempts": 3,
         "status": "failed",
-        "startedAt": "2026-12-01T10:42:52.494Z",
-        "lastError": "gemini_unavailable: Gemini indisponible apres 2 tentatives (503): {\"error\":{\"code\":503,\"message\":\"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\"status\":\"UNAVAILABLE\"}}"
+        "startedAt": "2026-12-01T11:12:34.009Z",
+        "lastError": "gemini_unavailable: Gemini indisponible apres 2 tentatives (504): {\"error\":{\"code\":504,\"message\":\"Deadline expired before operation could complete.\",\"status\":\"DEADLINE_EXCEEDED\"}}"
       }
     }
   },
   "lastRun": {
-    "at": "2026-12-01T10:42:50.302Z",
-    "runId": "20261201104250-5458",
+    "at": "2026-12-01T11:12:33.169Z",
+    "runId": "20261201111233-c329",
     "published": 0,
     "stopped": "gemini_unavailable"
   },
@@ -7835,7 +7835,7 @@
     },
     "2026-12-01": {
       "status": "failed",
-      "attempts": 1,
+      "attempts": 2,
       "lastError": "UnavailableError: Gemini indisponible apres 2 tentatives (503): {\"error\":{\"code\":503,\"message\":\"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\"status"
     }
   }

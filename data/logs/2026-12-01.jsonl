@@ -140,3 +140,38 @@
 {"ts":"2026-12-01T10:44:00.839Z","runId":"20261201104250-5458","level":"warn","event":"caricature.fallback_model","from":"gemini-3.6-flash","to":"gemini-3.8-flash"}
 {"ts":"2026-12-01T10:44:03.061Z","runId":"20261201104250-5458","level":"warn","event":"gemini.retry","purpose":"caricature","status":503,"attempt":1,"delayMs":4702}
 {"ts":"2026-12-01T10:44:11.722Z","runId":"20261201104250-5458","level":"warn","event":"caricature.error","date":"2026-12-01","error":"Gemini indisponible apres 2 tentatives (503): {\"error\":{\"code\":503,\"message\":\"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\"status"}
+{"ts":"2026-12-01T11:12:33.179Z","runId":"20261201111233-c329","level":"info","event":"cycle.start","date":"2026-12-01","due":["2026-12-01#3","2026-12-01#4"],"remainingToday":2,"dryRun":false}
+{"ts":"2026-12-01T11:12:34.008Z","runId":"20261201111233-c329","level":"info","event":"collect.feed_ok","feed":"franceinfo-une","parsed":26,"kept":25}
+{"ts":"2026-12-01T11:12:34.008Z","runId":"20261201111233-c329","level":"info","event":"collect.feed_ok","feed":"lemonde-une","parsed":16,"kept":16}
+{"ts":"2026-12-01T11:12:34.008Z","runId":"20261201111233-c329","level":"info","event":"collect.feed_ok","feed":"liberation","parsed":20,"kept":20}
+{"ts":"2026-12-01T11:12:34.008Z","runId":"20261201111233-c329","level":"info","event":"collect.feed_ok","feed":"france24","parsed":24,"kept":23}
+{"ts":"2026-12-01T11:12:34.008Z","runId":"20261201111233-c329","level":"info","event":"collect.feed_ok","feed":"lemonde-politique","parsed":20,"kept":15}
+{"ts":"2026-12-01T11:12:34.008Z","runId":"20261201111233-c329","level":"info","event":"collect.feed_ok","feed":"franceinfo-politique","parsed":19,"kept":19}
+{"ts":"2026-12-01T11:12:34.008Z","runId":"20261201111233-c329","level":"info","event":"collect.feed_ok","feed":"lemonde-international","parsed":20,"kept":14}
+{"ts":"2026-12-01T11:12:34.008Z","runId":"20261201111233-c329","level":"info","event":"collect.feed_ok","feed":"lemonde-eco","parsed":20,"kept":12}
+{"ts":"2026-12-01T11:12:34.008Z","runId":"20261201111233-c329","level":"info","event":"collect.feed_ok","feed":"lemonde-pixels","parsed":20,"kept":4}
+{"ts":"2026-12-01T11:12:34.008Z","runId":"20261201111233-c329","level":"info","event":"collect.feed_ok","feed":"lemonde-culture","parsed":20,"kept":6}
+{"ts":"2026-12-01T11:12:34.009Z","runId":"20261201111233-c329","level":"info","event":"collect.feed_ok","feed":"lemonde-sport","parsed":20,"kept":6}
+{"ts":"2026-12-01T11:12:34.009Z","runId":"20261201111233-c329","level":"info","event":"collect.feed_ok","feed":"lemonde-planete","parsed":20,"kept":11}
+{"ts":"2026-12-01T11:12:34.009Z","runId":"20261201111233-c329","level":"info","event":"collect.done","items":171}
+{"ts":"2026-12-01T11:12:34.138Z","runId":"20261201111233-c329","level":"info","event":"topic.selection","slot":"2026-12-01#3","target":"politique","candidates":171,"rejected":0,"chosen":"« Si les jeunes votaient dès 16 ans, cela obligerait les partis à revoir leurs priorités »","score":7.5}
+{"ts":"2026-12-01T11:12:35.126Z","runId":"20261201111233-c329","level":"warn","event":"gemini.retry","purpose":"generate","status":503,"attempt":1,"delayMs":4830}
+{"ts":"2026-12-01T11:14:09.078Z","runId":"20261201111233-c329","level":"warn","event":"gemini.fallback_model","from":"gemini-3.6-flash","to":"gemini-3.8-flash"}
+{"ts":"2026-12-01T11:14:09.900Z","runId":"20261201111233-c329","level":"warn","event":"gemini.retry","purpose":"generate","status":503,"attempt":1,"delayMs":4784}
+{"ts":"2026-12-01T11:14:20.650Z","runId":"20261201111233-c329","level":"error","event":"cycle.stopped","reason":"gemini_unavailable","error":"Gemini indisponible apres 2 tentatives (504): {\"error\":{\"code\":504,\"message\":\"Deadline expired before operation could complete.\",\"status\":\"DEADLINE_EXCEEDED\"}}"}
+{"ts":"2026-12-01T11:14:21.506Z","runId":"20261201111233-c329","level":"info","event":"collect.feed_ok","feed":"franceinfo-une","parsed":26,"kept":25}
+{"ts":"2026-12-01T11:14:21.507Z","runId":"20261201111233-c329","level":"info","event":"collect.feed_ok","feed":"lemonde-une","parsed":16,"kept":16}
+{"ts":"2026-12-01T11:14:21.507Z","runId":"20261201111233-c329","level":"info","event":"collect.feed_ok","feed":"liberation","parsed":20,"kept":20}
+{"ts":"2026-12-01T11:14:21.507Z","runId":"20261201111233-c329","level":"info","event":"collect.feed_ok","feed":"france24","parsed":24,"kept":23}
+{"ts":"2026-12-01T11:14:21.507Z","runId":"20261201111233-c329","level":"info","event":"collect.feed_ok","feed":"lemonde-politique","parsed":20,"kept":15}
+{"ts":"2026-12-01T11:14:21.507Z","runId":"20261201111233-c329","level":"info","event":"collect.feed_ok","feed":"franceinfo-politique","parsed":19,"kept":19}
+{"ts":"2026-12-01T11:14:21.507Z","runId":"20261201111233-c329","level":"info","event":"collect.feed_ok","feed":"lemonde-international","parsed":20,"kept":14}
+{"ts":"2026-12-01T11:14:21.507Z","runId":"20261201111233-c329","level":"info","event":"collect.feed_ok","feed":"lemonde-eco","parsed":20,"kept":12}
+{"ts":"2026-12-01T11:14:21.507Z","runId":"20261201111233-c329","level":"info","event":"collect.feed_ok","feed":"lemonde-pixels","parsed":20,"kept":4}
+{"ts":"2026-12-01T11:14:21.507Z","runId":"20261201111233-c329","level":"info","event":"collect.feed_ok","feed":"lemonde-culture","parsed":20,"kept":6}
+{"ts":"2026-12-01T11:14:21.507Z","runId":"20261201111233-c329","level":"info","event":"collect.feed_ok","feed":"lemonde-sport","parsed":20,"kept":6}
+{"ts":"2026-12-01T11:14:21.507Z","runId":"20261201111233-c329","level":"info","event":"collect.feed_ok","feed":"lemonde-planete","parsed":20,"kept":11}
+{"ts":"2026-12-01T11:14:24.651Z","runId":"20261201111233-c329","level":"warn","event":"gemini.retry","purpose":"caricature","status":503,"attempt":1,"delayMs":4060}
+{"ts":"2026-12-01T11:14:29.434Z","runId":"20261201111233-c329","level":"warn","event":"caricature.fallback_model","from":"gemini-3.6-flash","to":"gemini-3.8-flash"}
+{"ts":"2026-12-01T11:14:31.172Z","runId":"20261201111233-c329","level":"warn","event":"gemini.retry","purpose":"caricature","status":503,"attempt":1,"delayMs":4307}
+{"ts":"2026-12-01T11:14:36.459Z","runId":"20261201111233-c329","level":"warn","event":"caricature.error","date":"2026-12-01","error":"Gemini indisponible apres 2 tentatives (503): {\"error\":{\"code\":503,\"message\":\"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\"status"}
