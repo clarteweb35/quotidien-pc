@@ -24,6 +24,7 @@
 
 - 29/11 : mentions légales sans nom d éditeur (« un particulier, à titre non professionnel »). Reste visible : la « Vraie annonce » Clarté Web dans Petites annonces (config/annonces.json), en contradiction avec « ni publicité ni vente ».
 - 29/11 : bas de page sans Clarté Web (© Le Quotidien Presque Certain) ; nouvelle commande `npm run images` (renomme .jfif → .jpg, réduit les images lourdes).
+- 01/12 : image manuelle posée pour le punk et le PEL (261129-02), remplace l image IA.
 
 ## Prochaine action
 - Déclencheur cron-job.org EN PLACE le 24/11 (tâche « Moteur Quotidien », 12,42 9-12 * * * Europe/Paris, test OK). Jeton GitHub fin-grain à RENOUVELER avant le 23/11/2027 (sinon retour au seul cron GitHub). Vérifier le 24/11 les publications de 9h12 à 11h12. Rattrapage élargi le 24/11 (catchupMinutes 540, caricature 420) car le cron GitHub ne passait plus avant 13h40 depuis le 15/11.
