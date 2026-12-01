@@ -747,6 +747,95 @@
       "judge": null,
       "status": "quarantined",
       "retries": 0
+    },
+    {
+      "id": "ce76d9efb92b",
+      "createdAt": "2026-12-01T10:13:00.832Z",
+      "slotKey": "2026-12-01#3",
+      "topic": {
+        "id": "a21a19ea0976",
+        "title": "« Si les jeunes votaient dès 16 ans, cela obligerait les partis à revoir leurs priorités »",
+        "summary": "Parce que cela forcerait les candidats à s’adresser davantage aux plus jeunes, avancer l’âge du droit de vote permettrait de replacer l’éducation, l’environnement et l’Europe au centre du débat, analyse le philosophe Patrick Savidan, dans une tribune au « Monde ».",
+        "url": "https://www.lemonde.fr/idees/article/2026/12/01/si-les-jeunes-votaient-des-16-ans-cela-obligerait-les-partis-a-revoir-leurs-priorites_6817166_3232.html",
+        "publishedAt": "2026-12-01T09:02:45.000Z",
+        "feedId": "lemonde-politique",
+        "sourceName": "Le Monde - Politique",
+        "category": "politique",
+        "score": 7.5,
+        "kind": "news",
+        "forcedCategory": "politique"
+      },
+      "article": {
+        "status": "ready_for_review",
+        "rejection_reason": "",
+        "title": "Droit de vote à 16 ans : les partis politiques déploient d'urgence des experts en langage lycéen",
+        "chapo": "L'éventualité d'abaisser le droit de vote à 16 ans suscite une ébullition sans précédent dans les états-majors. Pour séduire ce nouvel électorat, les états-majors transforment d'urgence leurs promesses électorales en courtes capsules vidéo à lire entre deux cours.",
+        "category": "politique",
+        "tags": [
+          "politique",
+          "vote",
+          "jeunesse",
+          "elections",
+          "reforme"
+        ],
+        "seo_description": "Droit de vote à 16 ans : les partis politiques adaptent d'urgence leurs programmes et leurs réunions pour séduire les nouveaux électeurs lycéens.",
+        "angle": "Les partis politiques réécrivent en catastrophe leurs programmes pour séduire les électeurs de 16 ans à coup de promesses adaptées au rythme scolaire.",
+        "fictional_elements": [
+          "Les cellules de conversion du discours politique en format court",
+          "Les propositions de loi sur la gratuité des boissons énergisantes",
+          "L'adaptation du calendrier électoral à la zone C"
+        ],
+        "author": "Claire Delatour",
+        "image_prompt": "Une salle de réunion électorale austère où un homme politique en costume sombre tente d'expliquer une affiche électorale couverte d'emojis géants devant des sièges d'amphithéâtre occupés par des sacs à dos scolaires posés sur des chaises.",
+        "image_alt": "Un homme en costume présente une affiche électorale couverte d'emojis dans un amphithéâtre rempli de sacs à dos.",
+        "quality_checks": {
+          "facts_verified": true,
+          "fiction_clearly_satirical": true,
+          "no_invented_quotes": true,
+          "no_personal_attack": true,
+          "original_angle": true,
+          "no_known_duplicate": true
+        },
+        "body": [
+          {
+            "kind": "p",
+            "text": "La perspective de voir les lycéens franchir la porte des isoloirs dès 16 ans a plongé les états-majors politiques dans une frénésie d'adaptation logistique et de refonte doctrinale. Dans les couloirs du Parlement comme dans les sièges de partis, des cellules d'urgence ont été instituées pour traduire les projets de lois de finances en formats digestes, compatibles avec la durée d'attention supposée d'un élève de première générale."
+          },
+          {
+            "kind": "h2",
+            "text": "Des tracts résumés en deux emojis"
+          },
+          {
+            "kind": "p",
+            "text": "Pour capter l'attention de cette nouvelle frange électorale, la méthodologie traditionnelle des meetings a été entièrement revue. Les discours de deux heures sous la halle aux grains s'effacent désormais au profit de séquences éclair retransmises sur des serveurs de discussion en ligne. Les amendements complexes sur la fiscalité du capital sont remplacés par des sondages interactifs demandant si la réhabilitation de la cantine scolaire constitue une urgence démocratique prioritaire."
+          },
+          {
+            "kind": "p",
+            "text": "Dans les rangs de la majorité comme de l'opposition, les experts en communication s'affairent à intégrer des revendications inédites au sein des programmes électoraux. Le remboursement intégral des boissons énergisantes, la création d'un statut de stagiaire rémunéré en tickets de concert et la suppression définitive des interrogations surprises le lundi matin figurent en bonne place dans les cahiers de propositions distribués à la sortie des lycées."
+          },
+          {
+            "kind": "h2",
+            "text": "Le débat démocratique délocalisé à la récréation"
+          },
+          {
+            "kind": "p",
+            "text": "Cette effervescence modifie également le rythme du travail parlementaire. Plusieurs responsables politiques envisagent déjà d'adapter le calendrier des scrutins aux périodes de vacances scolaires de la zone C, afin d'éviter un taux d'abstention massif durant les épreuves de contrôle continu. Les cours d'éducation civique s'orientent vers un apprentissage pratique où les élèves apprennent à signer des pétitions numériques tout en négociant des dispenses d'assiduité pour cause d'engagement militant."
+          },
+          {
+            "kind": "p",
+            "text": "Face à cette mutation, les observateurs saluent une avancée qui contraint le personnel politique à renouveler ses arguments. Reste désormais à convaincre les principaux intéressés de délaisser leurs écrans pendant les dix minutes nécessaires à l'exercice du devoir citoyen, sous peine de voir les urnes désertées au profit du parc municipal d'à côté."
+          }
+        ]
+      },
+      "issues": [
+        {
+          "code": "chapo_trop_long",
+          "msg": "Chapo: 264 caracteres (maximum 260)"
+        }
+      ],
+      "judge": null,
+      "status": "quarantined",
+      "retries": 0
     }
   ],
   "history": [
@@ -853,6 +942,18 @@
       ],
       "messages": [
         "Corps: 265 mots (minimum 280)"
+      ]
+    },
+    {
+      "ts": "2026-12-01T10:13:00.832Z",
+      "slot": "2026-12-01#3",
+      "topic": "« Si les jeunes votaient dès 16 ans, cela obligerait les partis à revoir leurs priorités »",
+      "stage": "validation",
+      "reasons": [
+        "chapo_trop_long"
+      ],
+      "messages": [
+        "Chapo: 264 caracteres (maximum 260)"
       ]
     }
   ]

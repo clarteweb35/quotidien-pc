@@ -1,7 +1,7 @@
 {
   "date": "2026-12-01",
   "target": 5,
-  "publishedCount": 2,
+  "publishedCount": 3,
   "articles": [
     {
       "id": "4e796b495e85",
@@ -16,6 +16,13 @@
       "title": "Édito : Cessez de râler, des courses plus chères sont une marque de respect pour nos étiquettes",
       "category": "editos",
       "slug": "edito-cessez-de-raler-des-courses-plus-cheres-sont-une"
+    },
+    {
+      "id": "4a84a60ec4d6",
+      "ref": "261201-03",
+      "title": "Sécurité technologique : Anthropic entre en phase historique d’inactivité contrôlée jusqu’en 2027",
+      "category": "tech",
+      "slug": "securite-technologique-anthropic-entre-en-phase-historique"
     }
   ],
   "slots": [
@@ -44,16 +51,21 @@
     {
       "idx": 2,
       "hhmm": "10:10",
-      "attempts": 2,
-      "status": "failed",
-      "startedAt": "2026-12-01T09:42:35.840Z",
-      "lastError": "gemini_unavailable: Gemini indisponible apres 2 tentatives (503): {\"error\":{\"code\":503,\"message\":\"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\"status\":\"UNAVAILABLE\"}}"
+      "attempts": 3,
+      "status": "published",
+      "startedAt": "2026-12-01T10:12:45.853Z",
+      "lastError": null,
+      "articleId": "4a84a60ec4d6",
+      "publishedAt": "2026-12-01T10:12:45.853Z",
+      "topicId": "3809269ff181"
     },
     {
       "idx": 3,
       "hhmm": "10:40",
-      "status": "pending",
-      "attempts": 0
+      "attempts": 1,
+      "status": "failed",
+      "startedAt": "2026-12-01T10:13:00.832Z",
+      "lastError": "chapo_trop_long"
     },
     {
       "idx": 4,
@@ -62,22 +74,22 @@
       "attempts": 0
     }
   ],
-  "rejections": 0,
-  "quarantined": 8,
+  "rejections": 1,
+  "quarantined": 9,
   "api": {
-    "calls": 7,
-    "inputTokens": 17257,
-    "outputTokens": 9751,
-    "costUsd": 0.094318,
+    "calls": 11,
+    "inputTokens": 32014,
+    "outputTokens": 18428,
+    "costUsd": 0.180294,
     "dailyCapUsd": 1,
-    "monthCostUsd": 0.094318,
+    "monthCostUsd": 0.180294,
     "monthlyCapUsd": 15
   },
   "paused": false,
   "lastRun": {
-    "at": "2026-12-01T09:42:35.250Z",
-    "runId": "20261201094235-9bcf",
-    "published": 0,
-    "stopped": "gemini_unavailable"
+    "at": "2026-12-01T10:12:45.279Z",
+    "runId": "20261201101245-c0a3",
+    "published": 1,
+    "stopped": null
   }
 }

@@ -5,6 +5,11 @@ Formats : `.jpg`, `.png`, `.webp` · paysage 16:9 conseillé, 1280 px de large m
 
 ## Sans image (18)
 
+### `261201-03` — Sécurité technologique : Anthropic entre en phase historique d’inactivité contrôlée jusqu’en 2027
+- Rubrique : tech
+- Description suggérée : Un ingénieur vu de dos assis devant un écran d'ordinateur totalement noir dans un bureau épuré, style dessin de presse satirique.
+- Style conseillé : Illustration éditoriale de presse française, dessin à l'encre et aquarelle sur papier ivoire, trait expressif, palette sobre (noir, ivoire, rouge sombre, touches de couleur douce), composition lisible en format paysage.
+
 ### `261201-02` — Bruxelles : Un rapport préconise d'accélérer la fin des usines pour laisser l'IA fabriquer du vide
 - Rubrique : monde
 - Description suggérée : Un immense hangar d'usine automobile désert et d'une propreté clinique, au centre duquel se trouve uniquement une petite prise de courant murale, dessin de presse satirique.
@@ -88,11 +93,6 @@ Formats : `.jpg`, `.png`, `.webp` · paysage 16:9 conseillé, 1280 px de large m
 ### `261115-D1` — IA : la fin du monopole des branleurs prétentieux des grandes écoles ?
 - Rubrique : editos
 - Description suggérée : Dessin de presse satirique : un cadre en costume sur une estrade, devant un écran de 80 diapositives incompréhensibles, tandis qu'un petit robot à côté, avec une seule feuille, répond à la question posée par un client ; le diplôme encadré du cadre glisse du mur. Style encre et aquarelle.
-- Style conseillé : Illustration éditoriale de presse française, dessin à l'encre et aquarelle sur papier ivoire, trait expressif, palette sobre (noir, ivoire, rouge sombre, touches de couleur douce), composition lisible en format paysage.
-
-### `261114-D1` — Les femmes : des hommes qui auraient en plus la possibilité de faire des enfants ?
-- Rubrique : editos
-- Description suggérée : Dessin de presse satirique : un éditorialiste en costume, perplexe devant un tableau noir où il a tracé une flèche « Homme + option maternité = Femme ? », tandis que derrière lui des femmes de tous âges dirigent une réunion, opèrent, pilotent et enseignent sans lui prêter attention. Style encre et aquarelle.
 - Style conseillé : Illustration éditoriale de presse française, dessin à l'encre et aquarelle sur papier ivoire, trait expressif, palette sobre (noir, ivoire, rouge sombre, touches de couleur douce), composition lisible en format paysage.
 
 ## Déjà illustrés (22)

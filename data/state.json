@@ -6273,8 +6273,24 @@
       "title": "IA : Anthropic assure avoir ralenti le rythme de développement de son nouveau modèle pour davantage vérifier sa sécurité",
       "url": "https://www.lemonde.fr/pixels/article/2026/12/01/ia-anthropic-annonce-ralentir-de-six-semaines-le-rythme-de-developpement-de-son-nouveau-modele_6816814_4408996.html",
       "category": "tech",
-      "seenAt": "2026-12-01T09:42:35.840Z",
-      "status": "in_progress"
+      "seenAt": "2026-12-01T10:12:45.853Z",
+      "status": "used",
+      "usedAt": "2026-12-01T10:12:45.853Z"
+    },
+    "ec55e1e01d78": {
+      "title": "Jean-Luc Mélenchon \"a tout faux\" en matière de politique internationale, tacle Jean-Noël Barrot",
+      "url": "https://www.franceinfo.fr/politique/jean-luc-melenchon-a-tout-faux-en-matiere-de-politique-internationale-tacle-jean-noel-barrot_8308269.html#xtor=RSS-3-%5Bpolitique%5D",
+      "category": "politique",
+      "seenAt": "2026-12-01T10:13:00.832Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "a21a19ea0976": {
+      "title": "« Si les jeunes votaient dès 16 ans, cela obligerait les partis à revoir leurs priorités »",
+      "url": "https://www.lemonde.fr/idees/article/2026/12/01/si-les-jeunes-votaient-des-16-ans-cela-obligerait-les-partis-a-revoir-leurs-priorites_6817166_3232.html",
+      "category": "politique",
+      "seenAt": "2026-12-01T10:13:00.832Z",
+      "status": "rejected"
     }
   },
   "slots": {
@@ -7608,18 +7624,27 @@
         "lastError": null
       },
       "2": {
-        "attempts": 2,
+        "attempts": 3,
+        "status": "published",
+        "startedAt": "2026-12-01T10:12:45.853Z",
+        "lastError": null,
+        "articleId": "4a84a60ec4d6",
+        "publishedAt": "2026-12-01T10:12:45.853Z",
+        "topicId": "3809269ff181"
+      },
+      "3": {
+        "attempts": 1,
         "status": "failed",
-        "startedAt": "2026-12-01T09:42:35.840Z",
-        "lastError": "gemini_unavailable: Gemini indisponible apres 2 tentatives (503): {\"error\":{\"code\":503,\"message\":\"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\"status\":\"UNAVAILABLE\"}}"
+        "startedAt": "2026-12-01T10:13:00.832Z",
+        "lastError": "chapo_trop_long"
       }
     }
   },
   "lastRun": {
-    "at": "2026-12-01T09:42:35.250Z",
-    "runId": "20261201094235-9bcf",
-    "published": 0,
-    "stopped": "gemini_unavailable"
+    "at": "2026-12-01T10:12:45.279Z",
+    "runId": "20261201101245-c0a3",
+    "published": 1,
+    "stopped": null
   },
   "caricatures": {
     "2026-10-27": {
