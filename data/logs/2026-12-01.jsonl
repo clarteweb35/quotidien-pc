@@ -41,3 +41,22 @@
 {"ts":"2026-12-01T08:42:59.281Z","runId":"20261201084234-0973","level":"info","event":"gemini.call","purpose":"image_judge","model":"gemini-3.5-flash-lite","inputTokens":1242,"outputTokens":60,"costUsd":0.000523}
 {"ts":"2026-12-01T08:42:59.282Z","runId":"20261201084234-0973","level":"info","event":"image.ok","slot":"2026-12-01#1","bytes":123496,"costUsd":0}
 {"ts":"2026-12-01T08:42:59.288Z","runId":"20261201084234-0973","level":"info","event":"publish.ok","slot":"2026-12-01#1","id":"4e796b495e85","slug":"bruxelles-un-rapport-preconise-d-accelerer-la-fin-des","url":"/articles/bruxelles-un-rapport-preconise-d-accelerer-la-fin-des/","attempt":1,"dryRun":false}
+{"ts":"2026-12-01T09:12:34.947Z","runId":"20261201091234-0003","level":"info","event":"cycle.start","date":"2026-12-01","due":["2026-12-01#2"],"remainingToday":3,"dryRun":false}
+{"ts":"2026-12-01T09:12:35.336Z","runId":"20261201091234-0003","level":"info","event":"collect.feed_ok","feed":"franceinfo-une","parsed":30,"kept":25}
+{"ts":"2026-12-01T09:12:35.336Z","runId":"20261201091234-0003","level":"info","event":"collect.feed_ok","feed":"lemonde-une","parsed":16,"kept":16}
+{"ts":"2026-12-01T09:12:35.336Z","runId":"20261201091234-0003","level":"info","event":"collect.feed_ok","feed":"liberation","parsed":20,"kept":20}
+{"ts":"2026-12-01T09:12:35.336Z","runId":"20261201091234-0003","level":"info","event":"collect.feed_ok","feed":"france24","parsed":24,"kept":24}
+{"ts":"2026-12-01T09:12:35.336Z","runId":"20261201091234-0003","level":"info","event":"collect.feed_ok","feed":"lemonde-politique","parsed":20,"kept":16}
+{"ts":"2026-12-01T09:12:35.336Z","runId":"20261201091234-0003","level":"info","event":"collect.feed_ok","feed":"franceinfo-politique","parsed":19,"kept":19}
+{"ts":"2026-12-01T09:12:35.337Z","runId":"20261201091234-0003","level":"info","event":"collect.feed_ok","feed":"lemonde-international","parsed":20,"kept":13}
+{"ts":"2026-12-01T09:12:35.337Z","runId":"20261201091234-0003","level":"info","event":"collect.feed_ok","feed":"lemonde-eco","parsed":20,"kept":15}
+{"ts":"2026-12-01T09:12:35.337Z","runId":"20261201091234-0003","level":"info","event":"collect.feed_ok","feed":"lemonde-pixels","parsed":20,"kept":4}
+{"ts":"2026-12-01T09:12:35.337Z","runId":"20261201091234-0003","level":"info","event":"collect.feed_ok","feed":"lemonde-culture","parsed":20,"kept":6}
+{"ts":"2026-12-01T09:12:35.337Z","runId":"20261201091234-0003","level":"info","event":"collect.feed_ok","feed":"lemonde-sport","parsed":20,"kept":7}
+{"ts":"2026-12-01T09:12:35.337Z","runId":"20261201091234-0003","level":"info","event":"collect.feed_ok","feed":"lemonde-planete","parsed":20,"kept":9}
+{"ts":"2026-12-01T09:12:35.337Z","runId":"20261201091234-0003","level":"info","event":"collect.done","items":174}
+{"ts":"2026-12-01T09:12:35.378Z","runId":"20261201091234-0003","level":"info","event":"topic.selection","slot":"2026-12-01#2","target":"tech","candidates":174,"rejected":0,"chosen":"IA : Anthropic assure avoir ralenti le rythme de développement de son nouveau modèle pour davantage vérifier sa sécurité","score":7}
+{"ts":"2026-12-01T09:12:35.849Z","runId":"20261201091234-0003","level":"warn","event":"gemini.retry","purpose":"generate","status":503,"attempt":1,"delayMs":4576}
+{"ts":"2026-12-01T09:12:41.155Z","runId":"20261201091234-0003","level":"warn","event":"gemini.fallback_model","from":"gemini-3.6-flash","to":"gemini-3.8-flash"}
+{"ts":"2026-12-01T09:13:05.077Z","runId":"20261201091234-0003","level":"warn","event":"gemini.retry","purpose":"generate","status":503,"attempt":1,"delayMs":4447}
+{"ts":"2026-12-01T09:13:20.906Z","runId":"20261201091234-0003","level":"error","event":"cycle.stopped","reason":"gemini_unavailable","error":"Gemini indisponible apres 2 tentatives (503): {\"error\":{\"code\":503,\"message\":\"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\"status\":\"UNAVAILABLE\"}}"}

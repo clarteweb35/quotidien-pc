@@ -6268,6 +6268,13 @@
       "seenAt": "2026-12-01T08:42:35.398Z",
       "status": "used",
       "usedAt": "2026-12-01T08:42:35.398Z"
+    },
+    "3809269ff181": {
+      "title": "IA : Anthropic assure avoir ralenti le rythme de développement de son nouveau modèle pour davantage vérifier sa sécurité",
+      "url": "https://www.lemonde.fr/pixels/article/2026/12/01/ia-anthropic-annonce-ralentir-de-six-semaines-le-rythme-de-developpement-de-son-nouveau-modele_6816814_4408996.html",
+      "category": "tech",
+      "seenAt": "2026-12-01T09:12:35.338Z",
+      "status": "in_progress"
     }
   },
   "slots": {
@@ -7599,14 +7606,20 @@
         "publishedAt": "2026-12-01T08:42:35.398Z",
         "topicId": "574a0c432e1b",
         "lastError": null
+      },
+      "2": {
+        "attempts": 1,
+        "status": "failed",
+        "startedAt": "2026-12-01T09:12:35.338Z",
+        "lastError": "gemini_unavailable: Gemini indisponible apres 2 tentatives (503): {\"error\":{\"code\":503,\"message\":\"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\"status\":\"UNAVAILABLE\"}}"
       }
     }
   },
   "lastRun": {
-    "at": "2026-12-01T08:42:34.536Z",
-    "runId": "20261201084234-0973",
-    "published": 1,
-    "stopped": null
+    "at": "2026-12-01T09:12:34.925Z",
+    "runId": "20261201091234-0003",
+    "published": 0,
+    "stopped": "gemini_unavailable"
   },
   "caricatures": {
     "2026-10-27": {
