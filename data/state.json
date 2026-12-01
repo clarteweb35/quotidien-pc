@@ -6289,8 +6289,9 @@
       "title": "« Si les jeunes votaient dès 16 ans, cela obligerait les partis à revoir leurs priorités »",
       "url": "https://www.lemonde.fr/idees/article/2026/12/01/si-les-jeunes-votaient-des-16-ans-cela-obligerait-les-partis-a-revoir-leurs-priorites_6817166_3232.html",
       "category": "politique",
-      "seenAt": "2026-12-01T11:12:34.009Z",
-      "status": "in_progress"
+      "seenAt": "2026-12-01T11:42:32.029Z",
+      "status": "used",
+      "usedAt": "2026-12-01T11:42:32.029Z"
     },
     "6196582f63a5": {
       "title": "Liste Otto : ces livres victimes de la censure nazie sous l'Occupation",
@@ -6305,6 +6306,14 @@
       "url": "https://www.france24.com/fr/vid%C3%A9o/20261201-20-ans-de-france-24-nos-journalistes-racontent-la-nuit-des-attentats-du-13-novembre",
       "category": "monde",
       "seenAt": "2026-12-01T10:43:47.214Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "111bb3841dc0": {
+      "title": "L’ONU dénonce de probables « crimes contre l’humanité » commis par Israël au Liban",
+      "url": "https://www.lemonde.fr/international/article/2026/12/01/l-onu-denonce-de-probables-crimes-contre-l-humanite-commis-par-israel-au-liban_6817189_3210.html",
+      "category": "monde",
+      "seenAt": "2026-12-01T11:43:02.800Z",
       "status": "excluded",
       "reason": "sensitive"
     }
@@ -7653,14 +7662,23 @@
         "status": "failed",
         "startedAt": "2026-12-01T11:12:34.009Z",
         "lastError": "gemini_unavailable: Gemini indisponible apres 2 tentatives (504): {\"error\":{\"code\":504,\"message\":\"Deadline expired before operation could complete.\",\"status\":\"DEADLINE_EXCEEDED\"}}"
+      },
+      "4": {
+        "attempts": 1,
+        "status": "published",
+        "startedAt": "2026-12-01T11:42:32.029Z",
+        "articleId": "2e3fe229ed35",
+        "publishedAt": "2026-12-01T11:42:32.029Z",
+        "topicId": "a21a19ea0976",
+        "lastError": null
       }
     }
   },
   "lastRun": {
-    "at": "2026-12-01T11:12:33.169Z",
-    "runId": "20261201111233-c329",
-    "published": 0,
-    "stopped": "gemini_unavailable"
+    "at": "2026-12-01T11:42:31.526Z",
+    "runId": "20261201114231-d227",
+    "published": 1,
+    "stopped": null
   },
   "caricatures": {
     "2026-10-27": {
@@ -7835,8 +7853,8 @@
     },
     "2026-12-01": {
       "status": "failed",
-      "attempts": 2,
-      "lastError": "UnavailableError: Gemini indisponible apres 2 tentatives (503): {\"error\":{\"code\":503,\"message\":\"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\"status"
+      "attempts": 3,
+      "lastError": "QuotaError: Quota Gemini epuise ou limite de debit (HTTP 429): {\"error\":{\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information on this error, head"
     }
   }
 }

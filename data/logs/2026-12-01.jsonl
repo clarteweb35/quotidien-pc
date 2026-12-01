@@ -175,3 +175,38 @@
 {"ts":"2026-12-01T11:14:29.434Z","runId":"20261201111233-c329","level":"warn","event":"caricature.fallback_model","from":"gemini-3.6-flash","to":"gemini-3.8-flash"}
 {"ts":"2026-12-01T11:14:31.172Z","runId":"20261201111233-c329","level":"warn","event":"gemini.retry","purpose":"caricature","status":503,"attempt":1,"delayMs":4307}
 {"ts":"2026-12-01T11:14:36.459Z","runId":"20261201111233-c329","level":"warn","event":"caricature.error","date":"2026-12-01","error":"Gemini indisponible apres 2 tentatives (503): {\"error\":{\"code\":503,\"message\":\"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\"status"}
+{"ts":"2026-12-01T11:42:31.554Z","runId":"20261201114231-d227","level":"info","event":"cycle.start","date":"2026-12-01","due":["2026-12-01#4"],"remainingToday":2,"dryRun":false}
+{"ts":"2026-12-01T11:42:32.027Z","runId":"20261201114231-d227","level":"info","event":"collect.feed_ok","feed":"franceinfo-une","parsed":28,"kept":25}
+{"ts":"2026-12-01T11:42:32.028Z","runId":"20261201114231-d227","level":"info","event":"collect.feed_ok","feed":"lemonde-une","parsed":16,"kept":16}
+{"ts":"2026-12-01T11:42:32.028Z","runId":"20261201114231-d227","level":"info","event":"collect.feed_ok","feed":"liberation","parsed":20,"kept":20}
+{"ts":"2026-12-01T11:42:32.028Z","runId":"20261201114231-d227","level":"info","event":"collect.feed_ok","feed":"france24","parsed":24,"kept":23}
+{"ts":"2026-12-01T11:42:32.028Z","runId":"20261201114231-d227","level":"info","event":"collect.feed_ok","feed":"lemonde-politique","parsed":20,"kept":15}
+{"ts":"2026-12-01T11:42:32.028Z","runId":"20261201114231-d227","level":"info","event":"collect.feed_ok","feed":"franceinfo-politique","parsed":19,"kept":19}
+{"ts":"2026-12-01T11:42:32.028Z","runId":"20261201114231-d227","level":"info","event":"collect.feed_ok","feed":"lemonde-international","parsed":20,"kept":13}
+{"ts":"2026-12-01T11:42:32.028Z","runId":"20261201114231-d227","level":"info","event":"collect.feed_ok","feed":"lemonde-eco","parsed":20,"kept":13}
+{"ts":"2026-12-01T11:42:32.028Z","runId":"20261201114231-d227","level":"info","event":"collect.feed_ok","feed":"lemonde-pixels","parsed":20,"kept":4}
+{"ts":"2026-12-01T11:42:32.028Z","runId":"20261201114231-d227","level":"info","event":"collect.feed_ok","feed":"lemonde-culture","parsed":20,"kept":6}
+{"ts":"2026-12-01T11:42:32.028Z","runId":"20261201114231-d227","level":"info","event":"collect.feed_ok","feed":"lemonde-sport","parsed":20,"kept":6}
+{"ts":"2026-12-01T11:42:32.028Z","runId":"20261201114231-d227","level":"info","event":"collect.feed_ok","feed":"lemonde-planete","parsed":20,"kept":11}
+{"ts":"2026-12-01T11:42:32.028Z","runId":"20261201114231-d227","level":"info","event":"collect.done","items":171}
+{"ts":"2026-12-01T11:42:32.155Z","runId":"20261201114231-d227","level":"info","event":"topic.selection","slot":"2026-12-01#4","target":"politique","candidates":171,"rejected":0,"chosen":"« Si les jeunes votaient dès 16 ans, cela obligerait les partis à revoir leurs priorités »","score":7.5}
+{"ts":"2026-12-01T11:42:37.316Z","runId":"20261201114231-d227","level":"warn","event":"gemini.retry","purpose":"generate","status":503,"attempt":1,"delayMs":4554}
+{"ts":"2026-12-01T11:42:48.001Z","runId":"20261201114231-d227","level":"warn","event":"gemini.fallback_model","from":"gemini-3.6-flash","to":"gemini-3.8-flash"}
+{"ts":"2026-12-01T11:43:01.745Z","runId":"20261201114231-d227","level":"info","event":"gemini.call","purpose":"generate","model":"gemini-3.8-flash","inputTokens":4636,"outputTokens":1835,"costUsd":0.020717}
+{"ts":"2026-12-01T11:43:02.794Z","runId":"20261201114231-d227","level":"info","event":"gemini.call","purpose":"judge","model":"gemini-3.5-flash-lite","inputTokens":1052,"outputTokens":81,"costUsd":0.000518}
+{"ts":"2026-12-01T11:43:02.794Z","runId":"20261201114231-d227","level":"info","event":"judge.result","slot":"2026-12-01#4","attempt":1,"humor":8,"coherence":9,"risk":1,"issues":[]}
+{"ts":"2026-12-01T11:43:02.798Z","runId":"20261201114231-d227","level":"info","event":"publish.ok","slot":"2026-12-01#4","id":"2e3fe229ed35","slug":"droit-de-vote-a-16-ans-les-partis-politiques-deploient-des","url":"/articles/droit-de-vote-a-16-ans-les-partis-politiques-deploient-des/","attempt":1,"dryRun":false}
+{"ts":"2026-12-01T11:43:03.042Z","runId":"20261201114231-d227","level":"info","event":"collect.feed_ok","feed":"franceinfo-une","parsed":28,"kept":25}
+{"ts":"2026-12-01T11:43:03.042Z","runId":"20261201114231-d227","level":"info","event":"collect.feed_ok","feed":"lemonde-une","parsed":16,"kept":16}
+{"ts":"2026-12-01T11:43:03.042Z","runId":"20261201114231-d227","level":"info","event":"collect.feed_ok","feed":"liberation","parsed":20,"kept":20}
+{"ts":"2026-12-01T11:43:03.042Z","runId":"20261201114231-d227","level":"info","event":"collect.feed_ok","feed":"france24","parsed":24,"kept":23}
+{"ts":"2026-12-01T11:43:03.042Z","runId":"20261201114231-d227","level":"info","event":"collect.feed_ok","feed":"lemonde-politique","parsed":20,"kept":15}
+{"ts":"2026-12-01T11:43:03.042Z","runId":"20261201114231-d227","level":"info","event":"collect.feed_ok","feed":"franceinfo-politique","parsed":19,"kept":19}
+{"ts":"2026-12-01T11:43:03.042Z","runId":"20261201114231-d227","level":"info","event":"collect.feed_ok","feed":"lemonde-international","parsed":20,"kept":13}
+{"ts":"2026-12-01T11:43:03.042Z","runId":"20261201114231-d227","level":"info","event":"collect.feed_ok","feed":"lemonde-eco","parsed":20,"kept":13}
+{"ts":"2026-12-01T11:43:03.042Z","runId":"20261201114231-d227","level":"info","event":"collect.feed_ok","feed":"lemonde-pixels","parsed":20,"kept":4}
+{"ts":"2026-12-01T11:43:03.042Z","runId":"20261201114231-d227","level":"info","event":"collect.feed_ok","feed":"lemonde-culture","parsed":20,"kept":6}
+{"ts":"2026-12-01T11:43:03.042Z","runId":"20261201114231-d227","level":"info","event":"collect.feed_ok","feed":"lemonde-sport","parsed":20,"kept":6}
+{"ts":"2026-12-01T11:43:03.042Z","runId":"20261201114231-d227","level":"info","event":"collect.feed_ok","feed":"lemonde-planete","parsed":20,"kept":11}
+{"ts":"2026-12-01T11:43:03.376Z","runId":"20261201114231-d227","level":"warn","event":"gemini.retry","purpose":"caricature","status":429,"attempt":1,"delayMs":4799}
+{"ts":"2026-12-01T11:43:08.297Z","runId":"20261201114231-d227","level":"warn","event":"caricature.error","date":"2026-12-01","error":"Quota Gemini epuise ou limite de debit (HTTP 429): {\"error\":{\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information on this error, head"}

@@ -3,7 +3,12 @@
 Nommez votre image **exactement comme la référence** (ex. `261024-X1.jpg`) et déposez-la dans `site/src/assets/manual/`.
 Formats : `.jpg`, `.png`, `.webp` · paysage 16:9 conseillé, 1280 px de large minimum.
 
-## Sans image (18)
+## Sans image (19)
+
+### `261201-05` — Droit de vote à 16 ans : les partis politiques déploient des observateurs assermentés devant les grilles des lycées
+- Rubrique : politique
+- Description suggérée : Un homme en costume cravate strict, vu de dos, tenant un bloc-notes sous le bras et observant avec un sérieux extrême un banc public vide devant une grille d'école, style dessin de presse épuré.
+- Style conseillé : Illustration éditoriale de presse française, dessin à l'encre et aquarelle sur papier ivoire, trait expressif, palette sobre (noir, ivoire, rouge sombre, touches de couleur douce), composition lisible en format paysage.
 
 ### `261201-03` — Sécurité technologique : Anthropic entre en phase historique d’inactivité contrôlée jusqu’en 2027
 - Rubrique : tech
@@ -95,7 +100,7 @@ Formats : `.jpg`, `.png`, `.webp` · paysage 16:9 conseillé, 1280 px de large m
 - Description suggérée : Dessin de presse satirique : un cadre en costume sur une estrade, devant un écran de 80 diapositives incompréhensibles, tandis qu'un petit robot à côté, avec une seule feuille, répond à la question posée par un client ; le diplôme encadré du cadre glisse du mur. Style encre et aquarelle.
 - Style conseillé : Illustration éditoriale de presse française, dessin à l'encre et aquarelle sur papier ivoire, trait expressif, palette sobre (noir, ivoire, rouge sombre, touches de couleur douce), composition lisible en format paysage.
 
-## Déjà illustrés (22)
+## Déjà illustrés (21)
 
 - `261129-02` — « No Future », mais avec un PEL : quand la droite entreprend de cadrer l’anarchie (261129-02.jpg)
 - `261128-05` — L’armée polonaise adopte une IA de défense mais lui interdit poliment d’avoir accès aux données (261128-05.jpg)
@@ -118,4 +123,3 @@ Formats : `.jpg`, `.png`, `.webp` · paysage 16:9 conseillé, 1280 px de large m
 - `261114-D10` — La Madrague ouvrira au public l’été prochain, les modalités d’accueil restent à définir… et le parasol aussi (261114-D10.jpg)
 - `261106-D11` — Cristiano Ronaldo prend sa retraite internationale : 234 sélections, 146 buts et enfin le droit de souffler (261106-D11.jpg)
 - `261106-D4` — Le nouveau TGV a fait son premier trajet : avec deux ans de retard, il a quand même fini par arriver (261106-D4.jpg)
-- `261114-D5` — Rugby : le XV de France bat l’Afrique du Sud 21-19, le cardiologue du Stade de France fait des heures sup (261114-D5.jpg)

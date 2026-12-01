@@ -1,7 +1,7 @@
 {
   "date": "2026-12-01",
   "target": 5,
-  "publishedCount": 3,
+  "publishedCount": 4,
   "articles": [
     {
       "id": "4e796b495e85",
@@ -9,6 +9,13 @@
       "title": "Bruxelles : Un rapport préconise d'accélérer la fin des usines pour laisser l'IA fabriquer du vide",
       "category": "monde",
       "slug": "bruxelles-un-rapport-preconise-d-accelerer-la-fin-des"
+    },
+    {
+      "id": "2e3fe229ed35",
+      "ref": "261201-05",
+      "title": "Droit de vote à 16 ans : les partis politiques déploient des observateurs assermentés devant les grilles des lycées",
+      "category": "politique",
+      "slug": "droit-de-vote-a-16-ans-les-partis-politiques-deploient-des"
     },
     {
       "id": "2ed9edf4b9ad",
@@ -70,26 +77,31 @@
     {
       "idx": 4,
       "hhmm": "11:10",
-      "status": "pending",
-      "attempts": 0
+      "attempts": 1,
+      "status": "published",
+      "startedAt": "2026-12-01T11:42:32.029Z",
+      "articleId": "2e3fe229ed35",
+      "publishedAt": "2026-12-01T11:42:32.029Z",
+      "topicId": "a21a19ea0976",
+      "lastError": null
     }
   ],
   "rejections": 1,
   "quarantined": 9,
   "api": {
-    "calls": 11,
-    "inputTokens": 32014,
-    "outputTokens": 18428,
-    "costUsd": 0.180294,
+    "calls": 13,
+    "inputTokens": 37702,
+    "outputTokens": 20344,
+    "costUsd": 0.201529,
     "dailyCapUsd": 1,
-    "monthCostUsd": 0.180294,
+    "monthCostUsd": 0.201529,
     "monthlyCapUsd": 15
   },
   "paused": false,
   "lastRun": {
-    "at": "2026-12-01T11:12:33.169Z",
-    "runId": "20261201111233-c329",
-    "published": 0,
-    "stopped": "gemini_unavailable"
+    "at": "2026-12-01T11:42:31.526Z",
+    "runId": "20261201114231-d227",
+    "published": 1,
+    "stopped": null
   }
 }
