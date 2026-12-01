@@ -1,8 +1,15 @@
 {
   "date": "2026-12-01",
   "target": 5,
-  "publishedCount": 1,
+  "publishedCount": 2,
   "articles": [
+    {
+      "id": "4e796b495e85",
+      "ref": "261201-02",
+      "title": "Bruxelles : Un rapport préconise d'accélérer la fin des usines pour laisser l'IA fabriquer du vide",
+      "category": "monde",
+      "slug": "bruxelles-un-rapport-preconise-d-accelerer-la-fin-des"
+    },
     {
       "id": "2ed9edf4b9ad",
       "ref": "261201-01",
@@ -26,8 +33,13 @@
     {
       "idx": 1,
       "hhmm": "09:40",
-      "status": "pending",
-      "attempts": 0
+      "attempts": 1,
+      "status": "published",
+      "startedAt": "2026-12-01T08:42:35.398Z",
+      "articleId": "4e796b495e85",
+      "publishedAt": "2026-12-01T08:42:35.398Z",
+      "topicId": "574a0c432e1b",
+      "lastError": null
     },
     {
       "idx": 2,
@@ -51,18 +63,18 @@
   "rejections": 0,
   "quarantined": 8,
   "api": {
-    "calls": 3,
-    "inputTokens": 10414,
-    "outputTokens": 6673,
-    "costUsd": 0.064319,
+    "calls": 7,
+    "inputTokens": 17257,
+    "outputTokens": 9751,
+    "costUsd": 0.094318,
     "dailyCapUsd": 1,
-    "monthCostUsd": 0.064319,
+    "monthCostUsd": 0.094318,
     "monthlyCapUsd": 15
   },
   "paused": false,
   "lastRun": {
-    "at": "2026-12-01T08:12:41.933Z",
-    "runId": "20261201081241-a8ee",
+    "at": "2026-12-01T08:42:34.536Z",
+    "runId": "20261201084234-0973",
     "published": 1,
     "stopped": null
   }

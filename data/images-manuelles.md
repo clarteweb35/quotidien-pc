@@ -3,7 +3,12 @@
 Nommez votre image **exactement comme la référence** (ex. `261024-X1.jpg`) et déposez-la dans `site/src/assets/manual/`.
 Formats : `.jpg`, `.png`, `.webp` · paysage 16:9 conseillé, 1280 px de large minimum.
 
-## Sans image (17)
+## Sans image (18)
+
+### `261201-02` — Bruxelles : Un rapport préconise d'accélérer la fin des usines pour laisser l'IA fabriquer du vide
+- Rubrique : monde
+- Description suggérée : Un immense hangar d'usine automobile désert et d'une propreté clinique, au centre duquel se trouve uniquement une petite prise de courant murale, dessin de presse satirique.
+- Style conseillé : Illustration éditoriale de presse française, dessin à l'encre et aquarelle sur papier ivoire, trait expressif, palette sobre (noir, ivoire, rouge sombre, touches de couleur douce), composition lisible en format paysage.
 
 ### `261201-01` — Édito : Cessez de râler, des courses plus chères sont une marque de respect pour nos étiquettes
 - Rubrique : editos
@@ -90,7 +95,7 @@ Formats : `.jpg`, `.png`, `.webp` · paysage 16:9 conseillé, 1280 px de large m
 - Description suggérée : Dessin de presse satirique : un éditorialiste en costume, perplexe devant un tableau noir où il a tracé une flèche « Homme + option maternité = Femme ? », tandis que derrière lui des femmes de tous âges dirigent une réunion, opèrent, pilotent et enseignent sans lui prêter attention. Style encre et aquarelle.
 - Style conseillé : Illustration éditoriale de presse française, dessin à l'encre et aquarelle sur papier ivoire, trait expressif, palette sobre (noir, ivoire, rouge sombre, touches de couleur douce), composition lisible en format paysage.
 
-## Déjà illustrés (23)
+## Déjà illustrés (22)
 
 - `261129-02` — « No Future », mais avec un PEL : quand la droite entreprend de cadrer l’anarchie (261129-02.jpg)
 - `261128-05` — L’armée polonaise adopte une IA de défense mais lui interdit poliment d’avoir accès aux données (261128-05.jpg)
@@ -114,4 +119,3 @@ Formats : `.jpg`, `.png`, `.webp` · paysage 16:9 conseillé, 1280 px de large m
 - `261106-D11` — Cristiano Ronaldo prend sa retraite internationale : 234 sélections, 146 buts et enfin le droit de souffler (261106-D11.jpg)
 - `261106-D4` — Le nouveau TGV a fait son premier trajet : avec deux ans de retard, il a quand même fini par arriver (261106-D4.jpg)
 - `261114-D5` — Rugby : le XV de France bat l’Afrique du Sud 21-19, le cardiologue du Stade de France fait des heures sup (261114-D5.jpg)
-- `LECTURE-01` — J’ai lu King Kong théorie de Virginie Despentes : mon confort a demandé un droit de réponse (LECTURE-01-dessin.jpg)

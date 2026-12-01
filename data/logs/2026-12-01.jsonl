@@ -20,3 +20,24 @@
 {"ts":"2026-12-01T08:13:29.679Z","runId":"20261201081241-a8ee","level":"info","event":"gemini.call","purpose":"judge","model":"gemini-3.5-flash-lite","inputTokens":891,"outputTokens":56,"costUsd":0.000407}
 {"ts":"2026-12-01T08:13:29.680Z","runId":"20261201081241-a8ee","level":"info","event":"judge.result","slot":"2026-12-01#0","attempt":2,"humor":8,"coherence":9,"risk":1,"issues":[]}
 {"ts":"2026-12-01T08:13:29.684Z","runId":"20261201081241-a8ee","level":"info","event":"publish.ok","slot":"2026-12-01#0","id":"2ed9edf4b9ad","slug":"edito-cessez-de-raler-des-courses-plus-cheres-sont-une","url":"/articles/edito-cessez-de-raler-des-courses-plus-cheres-sont-une/","attempt":2,"dryRun":false}
+{"ts":"2026-12-01T08:42:34.552Z","runId":"20261201084234-0973","level":"info","event":"cycle.start","date":"2026-12-01","due":["2026-12-01#1"],"remainingToday":4,"dryRun":false}
+{"ts":"2026-12-01T08:42:35.396Z","runId":"20261201084234-0973","level":"info","event":"collect.feed_ok","feed":"franceinfo-une","parsed":30,"kept":25}
+{"ts":"2026-12-01T08:42:35.396Z","runId":"20261201084234-0973","level":"info","event":"collect.feed_ok","feed":"lemonde-une","parsed":16,"kept":16}
+{"ts":"2026-12-01T08:42:35.396Z","runId":"20261201084234-0973","level":"info","event":"collect.feed_ok","feed":"liberation","parsed":20,"kept":20}
+{"ts":"2026-12-01T08:42:35.396Z","runId":"20261201084234-0973","level":"info","event":"collect.feed_ok","feed":"france24","parsed":24,"kept":24}
+{"ts":"2026-12-01T08:42:35.397Z","runId":"20261201084234-0973","level":"info","event":"collect.feed_ok","feed":"lemonde-politique","parsed":20,"kept":16}
+{"ts":"2026-12-01T08:42:35.397Z","runId":"20261201084234-0973","level":"info","event":"collect.feed_ok","feed":"franceinfo-politique","parsed":19,"kept":19}
+{"ts":"2026-12-01T08:42:35.397Z","runId":"20261201084234-0973","level":"info","event":"collect.feed_ok","feed":"lemonde-international","parsed":20,"kept":14}
+{"ts":"2026-12-01T08:42:35.397Z","runId":"20261201084234-0973","level":"info","event":"collect.feed_ok","feed":"lemonde-eco","parsed":20,"kept":15}
+{"ts":"2026-12-01T08:42:35.397Z","runId":"20261201084234-0973","level":"info","event":"collect.feed_ok","feed":"lemonde-pixels","parsed":20,"kept":3}
+{"ts":"2026-12-01T08:42:35.397Z","runId":"20261201084234-0973","level":"info","event":"collect.feed_ok","feed":"lemonde-culture","parsed":20,"kept":5}
+{"ts":"2026-12-01T08:42:35.397Z","runId":"20261201084234-0973","level":"info","event":"collect.feed_ok","feed":"lemonde-sport","parsed":20,"kept":7}
+{"ts":"2026-12-01T08:42:35.397Z","runId":"20261201084234-0973","level":"info","event":"collect.feed_ok","feed":"lemonde-planete","parsed":20,"kept":9}
+{"ts":"2026-12-01T08:42:35.397Z","runId":"20261201084234-0973","level":"info","event":"collect.done","items":173}
+{"ts":"2026-12-01T08:42:35.584Z","runId":"20261201084234-0973","level":"info","event":"topic.selection","slot":"2026-12-01#1","target":"monde","candidates":173,"rejected":0,"chosen":"Un rapport remis à la Commission européenne prône une accélération de l’usage de l’IA dans l’industrie ou l’agriculture","score":6.5}
+{"ts":"2026-12-01T08:42:54.286Z","runId":"20261201084234-0973","level":"info","event":"gemini.call","purpose":"generate","model":"gemini-3.6-flash","inputTokens":4621,"outputTokens":2941,"costUsd":0.028989}
+{"ts":"2026-12-01T08:42:55.115Z","runId":"20261201084234-0973","level":"info","event":"gemini.call","purpose":"judge","model":"gemini-3.5-flash-lite","inputTokens":980,"outputTokens":77,"costUsd":0.000487}
+{"ts":"2026-12-01T08:42:55.116Z","runId":"20261201084234-0973","level":"info","event":"judge.result","slot":"2026-12-01#1","attempt":1,"humor":7,"coherence":8,"risk":1,"issues":[]}
+{"ts":"2026-12-01T08:42:59.281Z","runId":"20261201084234-0973","level":"info","event":"gemini.call","purpose":"image_judge","model":"gemini-3.5-flash-lite","inputTokens":1242,"outputTokens":60,"costUsd":0.000523}
+{"ts":"2026-12-01T08:42:59.282Z","runId":"20261201084234-0973","level":"info","event":"image.ok","slot":"2026-12-01#1","bytes":123496,"costUsd":0}
+{"ts":"2026-12-01T08:42:59.288Z","runId":"20261201084234-0973","level":"info","event":"publish.ok","slot":"2026-12-01#1","id":"4e796b495e85","slug":"bruxelles-un-rapport-preconise-d-accelerer-la-fin-des","url":"/articles/bruxelles-un-rapport-preconise-d-accelerer-la-fin-des/","attempt":1,"dryRun":false}
