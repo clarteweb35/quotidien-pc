@@ -1,1 +1,22 @@
 {"ts":"2026-12-01T07:38:27.679Z","runId":"20261201073827-935d","level":"info","event":"cycle.start","date":"2026-12-01","due":[],"remainingToday":5,"dryRun":false}
+{"ts":"2026-12-01T08:12:41.944Z","runId":"20261201081241-a8ee","level":"info","event":"cycle.start","date":"2026-12-01","due":["2026-12-01#0"],"remainingToday":5,"dryRun":false}
+{"ts":"2026-12-01T08:12:42.376Z","runId":"20261201081241-a8ee","level":"info","event":"collect.feed_ok","feed":"franceinfo-une","parsed":31,"kept":25}
+{"ts":"2026-12-01T08:12:42.376Z","runId":"20261201081241-a8ee","level":"info","event":"collect.feed_ok","feed":"lemonde-une","parsed":16,"kept":16}
+{"ts":"2026-12-01T08:12:42.376Z","runId":"20261201081241-a8ee","level":"info","event":"collect.feed_ok","feed":"liberation","parsed":20,"kept":20}
+{"ts":"2026-12-01T08:12:42.376Z","runId":"20261201081241-a8ee","level":"info","event":"collect.feed_ok","feed":"france24","parsed":24,"kept":24}
+{"ts":"2026-12-01T08:12:42.377Z","runId":"20261201081241-a8ee","level":"info","event":"collect.feed_ok","feed":"lemonde-politique","parsed":20,"kept":16}
+{"ts":"2026-12-01T08:12:42.377Z","runId":"20261201081241-a8ee","level":"info","event":"collect.feed_ok","feed":"franceinfo-politique","parsed":19,"kept":19}
+{"ts":"2026-12-01T08:12:42.377Z","runId":"20261201081241-a8ee","level":"info","event":"collect.feed_ok","feed":"lemonde-international","parsed":20,"kept":14}
+{"ts":"2026-12-01T08:12:42.377Z","runId":"20261201081241-a8ee","level":"info","event":"collect.feed_ok","feed":"lemonde-eco","parsed":20,"kept":15}
+{"ts":"2026-12-01T08:12:42.377Z","runId":"20261201081241-a8ee","level":"info","event":"collect.feed_ok","feed":"lemonde-pixels","parsed":20,"kept":3}
+{"ts":"2026-12-01T08:12:42.377Z","runId":"20261201081241-a8ee","level":"info","event":"collect.feed_ok","feed":"lemonde-culture","parsed":20,"kept":5}
+{"ts":"2026-12-01T08:12:42.377Z","runId":"20261201081241-a8ee","level":"info","event":"collect.feed_ok","feed":"lemonde-sport","parsed":20,"kept":7}
+{"ts":"2026-12-01T08:12:42.377Z","runId":"20261201081241-a8ee","level":"info","event":"collect.feed_ok","feed":"lemonde-planete","parsed":20,"kept":9}
+{"ts":"2026-12-01T08:12:42.377Z","runId":"20261201081241-a8ee","level":"info","event":"collect.done","items":173}
+{"ts":"2026-12-01T08:12:42.682Z","runId":"20261201081241-a8ee","level":"info","event":"topic.selection","slot":"2026-12-01#0","target":"editos","candidates":173,"rejected":17,"chosen":"\"Il y aura une inflation alimentaire\" : les négociations commerciales s'ouvrent sur fond de tensions autour du pouvoir d'achat","score":8.5}
+{"ts":"2026-12-01T08:13:07.145Z","runId":"20261201081241-a8ee","level":"info","event":"gemini.call","purpose":"generate","model":"gemini-3.6-flash","inputTokens":4741,"outputTokens":3703,"costUsd":0.034884}
+{"ts":"2026-12-01T08:13:07.193Z","runId":"20261201081241-a8ee","level":"warn","event":"validate.deterministic_failed","slot":"2026-12-01#0","attempt":1,"issues":["copie_source"]}
+{"ts":"2026-12-01T08:13:29.094Z","runId":"20261201081241-a8ee","level":"info","event":"gemini.call","purpose":"generate","model":"gemini-3.6-flash","inputTokens":4782,"outputTokens":2914,"costUsd":0.029028}
+{"ts":"2026-12-01T08:13:29.679Z","runId":"20261201081241-a8ee","level":"info","event":"gemini.call","purpose":"judge","model":"gemini-3.5-flash-lite","inputTokens":891,"outputTokens":56,"costUsd":0.000407}
+{"ts":"2026-12-01T08:13:29.680Z","runId":"20261201081241-a8ee","level":"info","event":"judge.result","slot":"2026-12-01#0","attempt":2,"humor":8,"coherence":9,"risk":1,"issues":[]}
+{"ts":"2026-12-01T08:13:29.684Z","runId":"20261201081241-a8ee","level":"info","event":"publish.ok","slot":"2026-12-01#0","id":"2ed9edf4b9ad","slug":"edito-cessez-de-raler-des-courses-plus-cheres-sont-une","url":"/articles/edito-cessez-de-raler-des-courses-plus-cheres-sont-une/","attempt":2,"dryRun":false}

@@ -6116,6 +6116,150 @@
       "category": "monde",
       "seenAt": "2026-11-30T16:47:02.064Z",
       "status": "in_progress"
+    },
+    "3e3a4ad8ca5e": {
+      "title": "\"Veuillez rester en sécurité\" : Volodymyr Zelensky prévient d'une possible attaque russe de missiles sur Kiev et d'autres villes d'Ukraine",
+      "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/veuillez-rester-en-securite-volodymyr-zelensky-previent-d-une-possible-attaque-russe-de-missiles-sur-kiev-et-d-autres-villes-d-ukraine_8308200.html#xtor=RSS-3-[lestitres]",
+      "category": "societe",
+      "seenAt": "2026-12-01T08:12:42.378Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "dd4c8ad79e7e": {
+      "title": "\"Les enfants avant tout\" : comment faire des cadeaux de Noël quand le budget est de plus en plus serré",
+      "url": "https://www.franceinfo.fr/replay-radio/le-choix-franceinfo/reportage-les-enfants-avant-tout-comment-faire-des-cadeaux-de-noel-quand-le-budget-est-de-plus-en-plus-serre_8285654.html#xtor=RSS-3-[lestitres]",
+      "category": "societe",
+      "seenAt": "2026-12-01T08:12:42.378Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "7cb72f752906": {
+      "title": "L'ancienne jihadiste Emilie König est condamnée à seize ans de réclusion pour \"association de malfaiteurs terroriste\"",
+      "url": "https://www.franceinfo.fr/faits-divers/terrorisme/l-ancienne-jihadiste-emilie-konig-est-condamnee-a-seize-ans-de-reclusion-pour-association-de-malfaiteurs-terroriste_8307165.html#xtor=RSS-3-[lestitres]",
+      "category": "societe",
+      "seenAt": "2026-12-01T08:12:42.378Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "411ab40e2620": {
+      "title": "\"C'est trop bon, il me faut du stock\" : star des réseaux sociaux, la sardine est victime de son succès",
+      "url": "https://www.franceinfo.fr/sante/alimentation/c-est-trop-bon-il-me-faut-du-stock-star-des-reseaux-sociaux-la-sardine-est-victime-de-son-succes_8305758.html#xtor=RSS-3-[lestitres]",
+      "category": "societe",
+      "seenAt": "2026-12-01T08:12:42.378Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "73d2cb06bfef": {
+      "title": "Au Canada, le gouvernement dit avoir été victime d’une cyberattaque menée avec « des outils assistés par l’IA »",
+      "url": "https://www.lemonde.fr/international/article/2026/12/01/au-canada-le-gouvernement-dit-avoir-ete-victime-d-une-cyberattaque-menee-avec-l-aide-de-l-ia_6816979_3210.html",
+      "category": "societe",
+      "seenAt": "2026-12-01T08:12:42.378Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "41a802943f0c": {
+      "title": "Mutilations, blessures lourdes : «Libé» recense les cas les plus graves du mouvement social",
+      "url": "https://www.liberation.fr/societe/police-justice/mutilations-blessures-lourdes-libe-recense-les-cas-les-plus-graves-du-mouvement-social-20261201_TWXQE36MYZHKFHKBBQEUCJWCNQ/",
+      "category": "societe",
+      "seenAt": "2026-12-01T08:12:42.378Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "603681cc7dd4": {
+      "title": "Le corps de Robert Boulin exhumé 47 ans après sa mort : «Les analyses permettront de fermer un certain nombre de portes»",
+      "url": "https://www.liberation.fr/societe/police-justice/le-corps-de-robert-boulin-exhume-47-ans-apres-sa-mort-les-analyses-permettront-de-fermer-un-certain-nombre-de-portes-20261130_REB4CL6EDZALHFYWSH56JC3VX4/",
+      "category": "societe",
+      "seenAt": "2026-12-01T08:12:42.378Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "f3e05ee51007": {
+      "title": "Procès d’un instituteur accusé de viols à Bordeaux : «J’ai longtemps lutté contre mes penchants envers les enfants»",
+      "url": "https://www.liberation.fr/societe/police-justice/proces-dun-instituteur-accuse-de-viols-a-bordeaux-jai-longtemps-lutte-contre-mes-penchants-envers-les-enfants-20261201_OBXLP4LCSZCD3CDBIA3KKTTK3A/",
+      "category": "societe",
+      "seenAt": "2026-12-01T08:12:42.378Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "5a7644cebb3c": {
+      "title": "Procès d'Emilie König : l'ancienne jihadiste condamnée à 16 ans de réclusion",
+      "url": "https://www.france24.com/fr/france/20261201-proc%C3%A8s-d-emilie-k%C3%B6nig-l-ancienne-jihadiste-condamn%C3%A9e-%C3%A0-16-ans-de-r%C3%A9clusion",
+      "category": "monde",
+      "seenAt": "2026-12-01T08:12:42.378Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "d4a91a8210d0": {
+      "title": "Ukraine en direct : Volodymyr Zelensky a rencontré le commandant suprême de l'Otan en Europe",
+      "url": "https://www.france24.com/fr/europe/20261201-ukraine-russie-en-direct-volodymyr-zelensky-rencontre-commandant-supreme-otan-europe",
+      "category": "monde",
+      "seenAt": "2026-12-01T08:12:42.378Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "0e0f2d81004a": {
+      "title": "Fusillade de Fort Hood en 2009 : la justice américaine suspend l'exécution du tireur",
+      "url": "https://www.france24.com/fr/am%C3%A9riques/20261130-fusillade-fort-hood-2009-justice-americaine-suspend-execution-tireur-nidal-hasan",
+      "category": "monde",
+      "seenAt": "2026-12-01T08:12:42.378Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "0debeb5f4246": {
+      "title": "En Iran, une blogueuse condamnée à mort pour le partage d'une photo d'impact de missile",
+      "url": "https://www.france24.com/fr/moyen-orient/20261130-iran-blogueuse-iranienne-condamnee-a-mort-partage-photo-missile",
+      "category": "monde",
+      "seenAt": "2026-12-01T08:12:42.378Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "51def7a46760": {
+      "title": "EN DIRECT, guerre en Ukraine : les dernières informations",
+      "url": "https://www.lemonde.fr/international/live/2026/12/01/en-direct-guerre-en-ukraine-l-italie-et-l-allemagne-appellent-kiev-a-eviter-une-extension-du-conflit_6816226_3210.html",
+      "category": "monde",
+      "seenAt": "2026-12-01T08:12:42.378Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "3067d7b31ce5": {
+      "title": "Aux Etats-Unis, un juge fédéral suspend l’exécution de l’homme qui avait tué 13 personnes dans la base militaire de Fort Hood en 2009",
+      "url": "https://www.lemonde.fr/international/article/2026/12/01/etats-unis-l-execution-par-peloton-militaire-de-nidal-hasan-suspendue-par-un-juge-federal_6816781_3210.html",
+      "category": "monde",
+      "seenAt": "2026-12-01T08:12:42.378Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "0cf093d40ce0": {
+      "title": "A Gaza, trois civils ont été tués lors de tirs israéliens, selon les secours",
+      "url": "https://www.lemonde.fr/international/article/2026/11/30/a-gaza-trois-civils-ont-ete-tues-lors-de-tirs-israeliens-selon-les-secours_6816686_3210.html",
+      "category": "monde",
+      "seenAt": "2026-12-01T08:12:42.378Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "06cfc0c03fd4": {
+      "title": "En Iran, une blogueuse condamnée à mort pour avoir partagé une photo de missile, selon des ONG",
+      "url": "https://www.lemonde.fr/international/article/2026/11/30/en-iran-une-blogueuse-condamnee-a-mort-pour-avoir-partage-une-photo-de-missile-selon-des-ong_6816679_3210.html",
+      "category": "monde",
+      "seenAt": "2026-12-01T08:12:42.378Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "97597c99e8b1": {
+      "title": "A Djibouti, l’accueil des réfugiés yéménites mis à mal par la baisse drastique de l’aide internationale",
+      "url": "https://www.lemonde.fr/afrique/article/2026/11/30/a-djibouti-l-accueil-des-refugies-yemenites-mis-a-mal-par-la-baisse-drastique-de-l-aide-internationale_6816662_3212.html",
+      "category": "monde",
+      "seenAt": "2026-12-01T08:12:42.378Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "2256b9ab321c": {
+      "title": "\"Il y aura une inflation alimentaire\" : les négociations commerciales s'ouvrent sur fond de tensions autour du pouvoir d'achat",
+      "url": "https://www.franceinfo.fr/economie/pouvoir-achat/il-y-aura-une-inflation-alimentaire-les-negociations-commerciales-s-ouvrent-sur-fond-de-tensions-autour-du-pouvoir-d-achat_8307495.html#xtor=RSS-3-[lestitres]",
+      "category": "editos",
+      "seenAt": "2026-12-01T08:12:42.378Z",
+      "status": "used",
+      "usedAt": "2026-12-01T08:12:42.378Z"
     }
   },
   "slots": {
@@ -7428,13 +7572,24 @@
         "startedAt": "2026-11-30T16:47:02.064Z",
         "lastError": "gemini_unavailable: Gemini indisponible apres 2 tentatives (503): {\"error\":{\"code\":503,\"message\":\"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\"status\":\"UNAVAILABLE\"}}"
       }
+    },
+    "2026-12-01": {
+      "0": {
+        "attempts": 1,
+        "status": "published",
+        "startedAt": "2026-12-01T08:12:42.378Z",
+        "articleId": "2ed9edf4b9ad",
+        "publishedAt": "2026-12-01T08:12:42.378Z",
+        "topicId": "2256b9ab321c",
+        "lastError": null
+      }
     }
   },
   "lastRun": {
-    "at": "2026-11-30T16:47:01.585Z",
-    "runId": "20261130164701-fe67",
-    "published": 0,
-    "stopped": "gemini_unavailable"
+    "at": "2026-12-01T08:12:41.933Z",
+    "runId": "20261201081241-a8ee",
+    "published": 1,
+    "stopped": null
   },
   "caricatures": {
     "2026-10-27": {
