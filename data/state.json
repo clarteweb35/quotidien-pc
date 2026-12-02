@@ -6625,7 +6625,7 @@
       "title": "Léon Marchand pulvérise son record du monde sur 200 m quatre nages et s’offre un premier titre mondial en petit bassin",
       "url": "https://www.lemonde.fr/sport/article/2026/12/01/leon-marchand-pulverise-son-record-du-monde-sur-200-m-4-nages-et-s-offre-un-premier-titre-mondial-en-petit-bassin_6817196_3242.html",
       "category": "sport",
-      "seenAt": "2026-12-02T10:42:38.906Z",
+      "seenAt": "2026-12-02T11:12:36.224Z",
       "status": "in_progress"
     },
     "2414e077642a": {
@@ -6673,6 +6673,14 @@
       "url": "https://www.lemonde.fr/idees/article/2026/12/02/la-scandaleuse-deshumanisation-des-palestiniens_6817519_3232.html",
       "category": "monde",
       "seenAt": "2026-12-02T10:42:57.486Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "72db3a3355bf": {
+      "title": "L’ONG israélienne B’Tselem accuse l’Etat hébreu d’avoir délibérément détruit le secteur éducatif de la bande de Gaza afin d’entraver le retour à la vie",
+      "url": "https://www.lemonde.fr/international/article/2026/12/02/l-ong-israelienne-b-tselem-accuse-l-etat-hebreu-d-avoir-deliberement-detruit-le-secteur-educatif-de-la-bande-de-gaza-afin-d-entraver-le-retour-a-la-vie_6817533_3210.html",
+      "category": "monde",
+      "seenAt": "2026-12-02T11:15:45.121Z",
       "status": "excluded",
       "reason": "sensitive"
     }
@@ -8065,12 +8073,18 @@
         "status": "failed",
         "startedAt": "2026-12-02T10:42:38.906Z",
         "lastError": "gemini_unavailable: Gemini indisponible apres 2 tentatives (503): {\"error\":{\"code\":503,\"message\":\"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\"status\":\"UNAVAILABLE\"}}"
+      },
+      "4": {
+        "attempts": 1,
+        "status": "failed",
+        "startedAt": "2026-12-02T11:12:36.224Z",
+        "lastError": "gemini_unavailable: Gemini indisponible apres 2 tentatives (504): {\"error\":{\"code\":504,\"message\":\"Deadline expired before operation could complete.\",\"status\":\"DEADLINE_EXCEEDED\"}}"
       }
     }
   },
   "lastRun": {
-    "at": "2026-12-02T10:42:38.281Z",
-    "runId": "20261202104238-c6c6",
+    "at": "2026-12-02T11:12:35.730Z",
+    "runId": "20261202111235-94b0",
     "published": 0,
     "stopped": "gemini_unavailable"
   },
@@ -8252,8 +8266,8 @@
     },
     "2026-12-02": {
       "status": "failed",
-      "attempts": 1,
-      "lastError": "UnavailableError: Gemini indisponible apres 2 tentatives (503): {\"error\":{\"code\":503,\"message\":\"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\"status"
+      "attempts": 2,
+      "lastError": "image_indisponible"
     }
   }
 }
