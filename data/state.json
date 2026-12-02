@@ -6580,6 +6580,38 @@
       "seenAt": "2026-12-02T08:42:36.710Z",
       "status": "used",
       "usedAt": "2026-12-02T08:42:36.710Z"
+    },
+    "d282fea496e8": {
+      "title": "La Russie annonce avoir abattu 852 drones ukrainiens dans une vague d'attaques qui a fait trois morts",
+      "url": "https://www.franceinfo.fr/monde/russie/la-russie-annonce-avoir-abattu-852-drones-ukrainiens-dans-une-vague-d-attaques-qui-a-fait-trois-morts_8310687.html#xtor=RSS-3-[lestitres]",
+      "category": "societe",
+      "seenAt": "2026-12-02T09:12:35.325Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "15d1be94084d": {
+      "title": "En Guadeloupe, dix personnes placées en détention provisoire, soupçonnées de vols à main armée et de tirs sur des militaires du GIGN",
+      "url": "https://la1ere.franceinfo.fr/guadeloupe/vols-a-main-armee-et-tirs-sur-le-gign-en-guadeloupe-dix-suspects-places-en-detention-provisoire-1763456.html#xtor=RSS-3-[lestitres]",
+      "category": "societe",
+      "seenAt": "2026-12-02T09:12:35.325Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "f9c35fe71cec": {
+      "title": "«Du fioul dans les artères», «Fatherland», «Behemoth !»... Nos critiques des sorties cinéma de la semaine",
+      "url": "https://www.liberation.fr/culture/cinema/du-fioul-dans-les-arteres-fatherland-behemoth-nos-critiques-des-sorties-cinema-de-la-semaine-20261202_VVRZV6PJO5CDXLROIUYJXXYKAE/",
+      "category": "societe",
+      "seenAt": "2026-12-02T09:12:35.325Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "7d8528e1b181": {
+      "title": "\"On peut tout imaginer\" : les progrès de l'intelligence artificielle menacent-ils le chiffrement, essentiel à la confidentialité de nos échanges sur internet ?",
+      "url": "https://www.franceinfo.fr/internet/intelligence-artificielle/on-peut-tout-imaginer-les-progres-de-l-intelligence-artificielle-menacent-ils-le-chiffrement-essentiel-a-la-confidentialite-de-nos-echanges-sur-internet_8299857.html#xtor=RSS-3-[lestitres]",
+      "category": "societe",
+      "seenAt": "2026-12-02T09:12:35.325Z",
+      "status": "used",
+      "usedAt": "2026-12-02T09:12:35.325Z"
     }
   },
   "slots": {
@@ -7955,12 +7987,21 @@
         "publishedAt": "2026-12-02T08:42:36.710Z",
         "topicId": "55c4a95e9fd4",
         "lastError": null
+      },
+      "2": {
+        "attempts": 1,
+        "status": "published",
+        "startedAt": "2026-12-02T09:12:35.325Z",
+        "articleId": "2f3e532d87ba",
+        "publishedAt": "2026-12-02T09:12:35.325Z",
+        "topicId": "7d8528e1b181",
+        "lastError": null
       }
     }
   },
   "lastRun": {
-    "at": "2026-12-02T08:42:35.187Z",
-    "runId": "20261202084235-5d7e",
+    "at": "2026-12-02T09:12:34.847Z",
+    "runId": "20261202091234-c427",
     "published": 1,
     "stopped": null
   },

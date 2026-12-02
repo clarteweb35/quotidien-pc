@@ -1,7 +1,7 @@
 {
   "date": "2026-12-02",
   "target": 5,
-  "publishedCount": 2,
+  "publishedCount": 3,
   "articles": [
     {
       "id": "04aa6db1f202",
@@ -9,6 +9,13 @@
       "title": "Édito : Abaisser le droit de vote à 16 ans est une demi-mesure, votons dès la maternité",
       "category": "editos",
       "slug": "edito-abaisser-le-droit-de-vote-a-16-ans-est-une-demi"
+    },
+    {
+      "id": "2f3e532d87ba",
+      "ref": "261202-03",
+      "title": "Sécurité web : pour devancer l’IA, des experts préconisent de chiffrer les codes en écriture cursive",
+      "category": "societe",
+      "slug": "securite-web-pour-devancer-l-ia-des-experts-preconisent-de"
     },
     {
       "id": "11b85b9f1df1",
@@ -44,8 +51,13 @@
     {
       "idx": 2,
       "hhmm": "10:10",
-      "status": "pending",
-      "attempts": 0
+      "attempts": 1,
+      "status": "published",
+      "startedAt": "2026-12-02T09:12:35.325Z",
+      "articleId": "2f3e532d87ba",
+      "publishedAt": "2026-12-02T09:12:35.325Z",
+      "topicId": "7d8528e1b181",
+      "lastError": null
     },
     {
       "idx": 3,
@@ -63,18 +75,18 @@
   "rejections": 0,
   "quarantined": 9,
   "api": {
-    "calls": 7,
-    "inputTokens": 17371,
-    "outputTokens": 9888,
-    "costUsd": 0.095339,
+    "calls": 10,
+    "inputTokens": 27488,
+    "outputTokens": 16162,
+    "costUsd": 0.156354,
     "dailyCapUsd": 1,
-    "monthCostUsd": 0.296868,
+    "monthCostUsd": 0.357883,
     "monthlyCapUsd": 15
   },
   "paused": false,
   "lastRun": {
-    "at": "2026-12-02T08:42:35.187Z",
-    "runId": "20261202084235-5d7e",
+    "at": "2026-12-02T09:12:34.847Z",
+    "runId": "20261202091234-c427",
     "published": 1,
     "stopped": null
   }
