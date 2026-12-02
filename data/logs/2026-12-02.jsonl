@@ -100,3 +100,38 @@
 {"ts":"2026-12-02T10:15:38.548Z","runId":"20261202101234-7cd2","level":"warn","event":"gemini.fallback_model","from":"gemini-3.6-flash","to":"gemini-3.8-flash"}
 {"ts":"2026-12-02T10:15:56.604Z","runId":"20261202101234-7cd2","level":"warn","event":"gemini.retry","purpose":"generate","status":503,"attempt":1,"delayMs":4619}
 {"ts":"2026-12-02T10:16:45.319Z","runId":"20261202101234-7cd2","level":"error","event":"cycle.stopped","reason":"gemini_unavailable","error":"Gemini indisponible apres 2 tentatives (504): {\"error\":{\"code\":504,\"message\":\"Deadline expired before operation could complete.\",\"status\":\"DEADLINE_EXCEEDED\"}}"}
+{"ts":"2026-12-02T10:42:38.297Z","runId":"20261202104238-c6c6","level":"info","event":"cycle.start","date":"2026-12-02","due":["2026-12-02#3","2026-12-02#4"],"remainingToday":2,"dryRun":false}
+{"ts":"2026-12-02T10:42:38.903Z","runId":"20261202104238-c6c6","level":"info","event":"collect.feed_ok","feed":"franceinfo-une","parsed":30,"kept":25}
+{"ts":"2026-12-02T10:42:38.904Z","runId":"20261202104238-c6c6","level":"info","event":"collect.feed_ok","feed":"lemonde-une","parsed":16,"kept":16}
+{"ts":"2026-12-02T10:42:38.904Z","runId":"20261202104238-c6c6","level":"info","event":"collect.feed_ok","feed":"liberation","parsed":20,"kept":20}
+{"ts":"2026-12-02T10:42:38.904Z","runId":"20261202104238-c6c6","level":"info","event":"collect.feed_ok","feed":"france24","parsed":24,"kept":24}
+{"ts":"2026-12-02T10:42:38.904Z","runId":"20261202104238-c6c6","level":"info","event":"collect.feed_ok","feed":"lemonde-politique","parsed":20,"kept":15}
+{"ts":"2026-12-02T10:42:38.904Z","runId":"20261202104238-c6c6","level":"info","event":"collect.feed_ok","feed":"franceinfo-politique","parsed":20,"kept":20}
+{"ts":"2026-12-02T10:42:38.904Z","runId":"20261202104238-c6c6","level":"info","event":"collect.feed_ok","feed":"lemonde-international","parsed":20,"kept":13}
+{"ts":"2026-12-02T10:42:38.904Z","runId":"20261202104238-c6c6","level":"info","event":"collect.feed_ok","feed":"lemonde-eco","parsed":20,"kept":6}
+{"ts":"2026-12-02T10:42:38.905Z","runId":"20261202104238-c6c6","level":"info","event":"collect.feed_ok","feed":"lemonde-pixels","parsed":20,"kept":10}
+{"ts":"2026-12-02T10:42:38.905Z","runId":"20261202104238-c6c6","level":"info","event":"collect.feed_ok","feed":"lemonde-culture","parsed":20,"kept":17}
+{"ts":"2026-12-02T10:42:38.905Z","runId":"20261202104238-c6c6","level":"info","event":"collect.feed_ok","feed":"lemonde-sport","parsed":20,"kept":3}
+{"ts":"2026-12-02T10:42:38.905Z","runId":"20261202104238-c6c6","level":"info","event":"collect.feed_ok","feed":"lemonde-planete","parsed":20,"kept":11}
+{"ts":"2026-12-02T10:42:38.905Z","runId":"20261202104238-c6c6","level":"info","event":"collect.done","items":180}
+{"ts":"2026-12-02T10:42:38.951Z","runId":"20261202104238-c6c6","level":"info","event":"topic.selection","slot":"2026-12-02#3","target":"sport","candidates":180,"rejected":1,"chosen":"Léon Marchand pulvérise son record du monde sur 200 m quatre nages et s’offre un premier titre mondial en petit bassin","score":3.5}
+{"ts":"2026-12-02T10:42:39.206Z","runId":"20261202104238-c6c6","level":"warn","event":"gemini.retry","purpose":"generate","status":503,"attempt":1,"delayMs":4588}
+{"ts":"2026-12-02T10:42:50.375Z","runId":"20261202104238-c6c6","level":"warn","event":"gemini.fallback_model","from":"gemini-3.6-flash","to":"gemini-3.8-flash"}
+{"ts":"2026-12-02T10:42:51.189Z","runId":"20261202104238-c6c6","level":"warn","event":"gemini.retry","purpose":"generate","status":503,"attempt":1,"delayMs":4545}
+{"ts":"2026-12-02T10:42:57.480Z","runId":"20261202104238-c6c6","level":"error","event":"cycle.stopped","reason":"gemini_unavailable","error":"Gemini indisponible apres 2 tentatives (503): {\"error\":{\"code\":503,\"message\":\"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\"status\":\"UNAVAILABLE\"}}"}
+{"ts":"2026-12-02T10:42:57.680Z","runId":"20261202104238-c6c6","level":"info","event":"collect.feed_ok","feed":"franceinfo-une","parsed":30,"kept":25}
+{"ts":"2026-12-02T10:42:57.680Z","runId":"20261202104238-c6c6","level":"info","event":"collect.feed_ok","feed":"lemonde-une","parsed":16,"kept":16}
+{"ts":"2026-12-02T10:42:57.680Z","runId":"20261202104238-c6c6","level":"info","event":"collect.feed_ok","feed":"liberation","parsed":20,"kept":20}
+{"ts":"2026-12-02T10:42:57.680Z","runId":"20261202104238-c6c6","level":"info","event":"collect.feed_ok","feed":"france24","parsed":24,"kept":24}
+{"ts":"2026-12-02T10:42:57.680Z","runId":"20261202104238-c6c6","level":"info","event":"collect.feed_ok","feed":"lemonde-politique","parsed":20,"kept":15}
+{"ts":"2026-12-02T10:42:57.680Z","runId":"20261202104238-c6c6","level":"info","event":"collect.feed_ok","feed":"franceinfo-politique","parsed":20,"kept":20}
+{"ts":"2026-12-02T10:42:57.681Z","runId":"20261202104238-c6c6","level":"info","event":"collect.feed_ok","feed":"lemonde-international","parsed":20,"kept":13}
+{"ts":"2026-12-02T10:42:57.681Z","runId":"20261202104238-c6c6","level":"info","event":"collect.feed_ok","feed":"lemonde-eco","parsed":20,"kept":6}
+{"ts":"2026-12-02T10:42:57.681Z","runId":"20261202104238-c6c6","level":"info","event":"collect.feed_ok","feed":"lemonde-pixels","parsed":20,"kept":10}
+{"ts":"2026-12-02T10:42:57.681Z","runId":"20261202104238-c6c6","level":"info","event":"collect.feed_ok","feed":"lemonde-culture","parsed":20,"kept":17}
+{"ts":"2026-12-02T10:42:57.681Z","runId":"20261202104238-c6c6","level":"info","event":"collect.feed_ok","feed":"lemonde-sport","parsed":20,"kept":3}
+{"ts":"2026-12-02T10:42:57.681Z","runId":"20261202104238-c6c6","level":"info","event":"collect.feed_ok","feed":"lemonde-planete","parsed":20,"kept":11}
+{"ts":"2026-12-02T10:42:58.800Z","runId":"20261202104238-c6c6","level":"warn","event":"gemini.retry","purpose":"caricature","status":503,"attempt":1,"delayMs":4904}
+{"ts":"2026-12-02T10:43:06.657Z","runId":"20261202104238-c6c6","level":"warn","event":"caricature.fallback_model","from":"gemini-3.6-flash","to":"gemini-3.8-flash"}
+{"ts":"2026-12-02T10:43:08.638Z","runId":"20261202104238-c6c6","level":"warn","event":"gemini.retry","purpose":"caricature","status":503,"attempt":1,"delayMs":4083}
+{"ts":"2026-12-02T10:43:17.971Z","runId":"20261202104238-c6c6","level":"warn","event":"caricature.error","date":"2026-12-02","error":"Gemini indisponible apres 2 tentatives (503): {\"error\":{\"code\":503,\"message\":\"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\"status"}

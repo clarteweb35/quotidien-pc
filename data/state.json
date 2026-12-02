@@ -6625,8 +6625,56 @@
       "title": "Léon Marchand pulvérise son record du monde sur 200 m quatre nages et s’offre un premier titre mondial en petit bassin",
       "url": "https://www.lemonde.fr/sport/article/2026/12/01/leon-marchand-pulverise-son-record-du-monde-sur-200-m-4-nages-et-s-offre-un-premier-titre-mondial-en-petit-bassin_6817196_3242.html",
       "category": "sport",
-      "seenAt": "2026-12-02T10:12:35.561Z",
+      "seenAt": "2026-12-02T10:42:38.906Z",
       "status": "in_progress"
+    },
+    "2414e077642a": {
+      "title": "Warren Buffett, la disparition d'un milliardaire à contre-courant",
+      "url": "https://www.france24.com/fr/%C3%A9missions/info-%C3%A9co/20261202-warren-buffett-la-disparition-d-un-milliardaire-%C3%A0-contre-courant",
+      "category": "monde",
+      "seenAt": "2026-12-02T10:42:57.486Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "f05799e0a990": {
+      "title": "L'acteur britannique Michael Caine, \"géant\" du cinéma, est mort à 93 ans",
+      "url": "https://www.france24.com/fr/vid%C3%A9o/20261202-l-acteur-britannique-michael-caine-g%C3%A9ant-du-cin%C3%A9ma-est-mort-%C3%A0-93-ans",
+      "category": "monde",
+      "seenAt": "2026-12-02T10:42:57.486Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "c59f8da6f8f3": {
+      "title": "États-Unis : la Californie touchée par des pluies diluviennes",
+      "url": "https://www.france24.com/fr/vid%C3%A9o/20261202-%C3%A9tats-unis-la-californie-touch%C3%A9e-par-des-pluies-diluviennes",
+      "category": "monde",
+      "seenAt": "2026-12-02T10:42:57.486Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "a875160029a9": {
+      "title": "États-Unis : le célèbre investisseur Warren Buffet décède à 96 ans",
+      "url": "https://www.france24.com/fr/vid%C3%A9o/20261202-%C3%A9tats-unis-le-c%C3%A9l%C3%A8bre-investisseur-warren-buffet-d%C3%A9c%C3%A8de-%C3%A0-96-ans",
+      "category": "monde",
+      "seenAt": "2026-12-02T10:42:57.486Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "0e681cf65c88": {
+      "title": "La Russie dit avoir abattu 852 drones ukrainiens et continue ses frappes, faisant au moins six morts",
+      "url": "https://www.france24.com/fr/europe/20261202-la-russie-continue-ses-frappes-et-dit-avoir-abattu-852-drones-ukrainiens",
+      "category": "monde",
+      "seenAt": "2026-12-02T10:42:57.486Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "5eb94daa8fc7": {
+      "title": "La scandaleuse déshumanisation des Palestiniens",
+      "url": "https://www.lemonde.fr/idees/article/2026/12/02/la-scandaleuse-deshumanisation-des-palestiniens_6817519_3232.html",
+      "category": "monde",
+      "seenAt": "2026-12-02T10:42:57.486Z",
+      "status": "excluded",
+      "reason": "sensitive"
     }
   },
   "slots": {
@@ -8013,16 +8061,16 @@
         "lastError": null
       },
       "3": {
-        "attempts": 2,
+        "attempts": 3,
         "status": "failed",
-        "startedAt": "2026-12-02T10:12:35.561Z",
-        "lastError": "gemini_unavailable: Gemini indisponible apres 2 tentatives (504): {\"error\":{\"code\":504,\"message\":\"Deadline expired before operation could complete.\",\"status\":\"DEADLINE_EXCEEDED\"}}"
+        "startedAt": "2026-12-02T10:42:38.906Z",
+        "lastError": "gemini_unavailable: Gemini indisponible apres 2 tentatives (503): {\"error\":{\"code\":503,\"message\":\"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\"status\":\"UNAVAILABLE\"}}"
       }
     }
   },
   "lastRun": {
-    "at": "2026-12-02T10:12:34.880Z",
-    "runId": "20261202101234-7cd2",
+    "at": "2026-12-02T10:42:38.281Z",
+    "runId": "20261202104238-c6c6",
     "published": 0,
     "stopped": "gemini_unavailable"
   },
@@ -8201,6 +8249,11 @@
       "status": "failed",
       "attempts": 3,
       "lastError": "QuotaError: Quota Gemini epuise ou limite de debit (HTTP 429): {\"error\":{\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information on this error, head"
+    },
+    "2026-12-02": {
+      "status": "failed",
+      "attempts": 1,
+      "lastError": "UnavailableError: Gemini indisponible apres 2 tentatives (503): {\"error\":{\"code\":503,\"message\":\"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\"status"
     }
   }
 }
