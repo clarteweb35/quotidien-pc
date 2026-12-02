@@ -6612,6 +6612,21 @@
       "seenAt": "2026-12-02T09:12:35.325Z",
       "status": "used",
       "usedAt": "2026-12-02T09:12:35.325Z"
+    },
+    "29579cad6da5": {
+      "title": "Adrian Mannarino et Corentin Moutet, qui ont participé à un tournoi de tennis en Russie, accusés de faire le « jeu » du Kremlin",
+      "url": "https://www.lemonde.fr/sport/article/2026/12/01/la-presence-des-tennismen-francais-adrian-mannarino-et-corentin-moutet-a-un-tournoi-en-russie-fait-le-jeu-du-kremlin_6817178_3242.html",
+      "category": "sport",
+      "seenAt": "2026-12-02T09:42:32.913Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "d117e13d51c0": {
+      "title": "Léon Marchand pulvérise son record du monde sur 200 m quatre nages et s’offre un premier titre mondial en petit bassin",
+      "url": "https://www.lemonde.fr/sport/article/2026/12/01/leon-marchand-pulverise-son-record-du-monde-sur-200-m-4-nages-et-s-offre-un-premier-titre-mondial-en-petit-bassin_6817196_3242.html",
+      "category": "sport",
+      "seenAt": "2026-12-02T09:42:32.913Z",
+      "status": "in_progress"
     }
   },
   "slots": {
@@ -7996,14 +8011,20 @@
         "publishedAt": "2026-12-02T09:12:35.325Z",
         "topicId": "7d8528e1b181",
         "lastError": null
+      },
+      "3": {
+        "attempts": 1,
+        "status": "failed",
+        "startedAt": "2026-12-02T09:42:32.913Z",
+        "lastError": "gemini_unavailable: Gemini indisponible apres 2 tentatives (503): {\"error\":{\"code\":503,\"message\":\"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\"status\":\"UNAVAILABLE\"}}"
       }
     }
   },
   "lastRun": {
-    "at": "2026-12-02T09:12:34.847Z",
-    "runId": "20261202091234-c427",
-    "published": 1,
-    "stopped": null
+    "at": "2026-12-02T09:42:32.088Z",
+    "runId": "20261202094232-edc4",
+    "published": 0,
+    "stopped": "gemini_unavailable"
   },
   "caricatures": {
     "2026-10-27": {
