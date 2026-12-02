@@ -6625,8 +6625,9 @@
       "title": "Léon Marchand pulvérise son record du monde sur 200 m quatre nages et s’offre un premier titre mondial en petit bassin",
       "url": "https://www.lemonde.fr/sport/article/2026/12/01/leon-marchand-pulverise-son-record-du-monde-sur-200-m-4-nages-et-s-offre-un-premier-titre-mondial-en-petit-bassin_6817196_3242.html",
       "category": "sport",
-      "seenAt": "2026-12-02T11:12:36.224Z",
-      "status": "in_progress"
+      "seenAt": "2026-12-02T11:42:35.283Z",
+      "status": "used",
+      "usedAt": "2026-12-02T11:42:35.283Z"
     },
     "2414e077642a": {
       "title": "Warren Buffett, la disparition d'un milliardaire à contre-courant",
@@ -8075,18 +8076,21 @@
         "lastError": "gemini_unavailable: Gemini indisponible apres 2 tentatives (503): {\"error\":{\"code\":503,\"message\":\"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\"status\":\"UNAVAILABLE\"}}"
       },
       "4": {
-        "attempts": 1,
-        "status": "failed",
-        "startedAt": "2026-12-02T11:12:36.224Z",
-        "lastError": "gemini_unavailable: Gemini indisponible apres 2 tentatives (504): {\"error\":{\"code\":504,\"message\":\"Deadline expired before operation could complete.\",\"status\":\"DEADLINE_EXCEEDED\"}}"
+        "attempts": 2,
+        "status": "published",
+        "startedAt": "2026-12-02T11:42:35.283Z",
+        "lastError": null,
+        "articleId": "935d39536591",
+        "publishedAt": "2026-12-02T11:42:35.283Z",
+        "topicId": "d117e13d51c0"
       }
     }
   },
   "lastRun": {
-    "at": "2026-12-02T11:12:35.730Z",
-    "runId": "20261202111235-94b0",
-    "published": 0,
-    "stopped": "gemini_unavailable"
+    "at": "2026-12-02T11:42:34.646Z",
+    "runId": "20261202114234-d801",
+    "published": 1,
+    "stopped": null
   },
   "caricatures": {
     "2026-10-27": {
@@ -8266,8 +8270,8 @@
     },
     "2026-12-02": {
       "status": "failed",
-      "attempts": 2,
-      "lastError": "image_indisponible"
+      "attempts": 3,
+      "lastError": "UnavailableError: Gemini indisponible apres 2 tentatives (504): {\"error\":{\"code\":504,\"message\":\"Deadline expired before operation could complete.\",\"status\":\"DEADLINE_EXCEEDED\"}}"
     }
   }
 }

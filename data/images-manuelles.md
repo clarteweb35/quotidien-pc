@@ -3,7 +3,12 @@
 Nommez votre image **exactement comme la référence** (ex. `261024-X1.jpg`) et déposez-la dans `site/src/assets/manual/`.
 Formats : `.jpg`, `.png`, `.webp` · paysage 16:9 conseillé, 1280 px de large minimum.
 
-## Sans image (21)
+## Sans image (22)
+
+### `261202-05` — Natation : après son record, Léon Marchand sommé de ralentir pour ne pas vider le petit bassin
+- Rubrique : sport
+- Description suggérée : Un nageur vu de dos créant une vague géante dans une petite piscine municipale, sous le regard médusé de juges officiels en costume tenant un radar.
+- Style conseillé : Illustration éditoriale de presse française, dessin à l'encre et aquarelle sur papier ivoire, trait expressif, palette sobre (noir, ivoire, rouge sombre, touches de couleur douce), composition lisible en format paysage.
 
 ### `261202-03` — Sécurité web : pour devancer l’IA, des experts préconisent de chiffrer les codes en écriture cursive
 - Rubrique : societe
@@ -110,7 +115,7 @@ Formats : `.jpg`, `.png`, `.webp` · paysage 16:9 conseillé, 1280 px de large m
 - Description suggérée : Un homme en costume chic assis parfaitement immobile au milieu d'une rue commerçante totalement vide, style dessin de presse humoristique.
 - Style conseillé : Illustration éditoriale de presse française, dessin à l'encre et aquarelle sur papier ivoire, trait expressif, palette sobre (noir, ivoire, rouge sombre, touches de couleur douce), composition lisible en format paysage.
 
-## Déjà illustrés (19)
+## Déjà illustrés (18)
 
 - `261129-02` — « No Future », mais avec un PEL : quand la droite entreprend de cadrer l’anarchie (261129-02.jpg)
 - `261128-05` — L’armée polonaise adopte une IA de défense mais lui interdit poliment d’avoir accès aux données (261128-05.jpg)
@@ -130,4 +135,3 @@ Formats : `.jpg`, `.png`, `.webp` · paysage 16:9 conseillé, 1280 px de large m
 - `261124-D4` — L’intelligence artificielle : l’humain remplacé, sous supervision humaine (261124-D4.jpg)
 - `261124-D3` — Le sommet des grandes puissances : pétrole, paix et poignées de main (261124-D3.jpg)
 - `261124-D2` — Budget 2027 : le compromis, cette chasse au trésor (261124-D2.jpg)
-- `261114-D10` — La Madrague ouvrira au public l’été prochain, les modalités d’accueil restent à définir… et le parasol aussi (261114-D10.jpg)
