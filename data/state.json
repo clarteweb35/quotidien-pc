@@ -6564,6 +6564,22 @@
       "seenAt": "2026-12-02T08:12:37.898Z",
       "status": "used",
       "usedAt": "2026-12-02T08:12:37.898Z"
+    },
+    "dd3da5e84d64": {
+      "title": "Aux Etats-Unis, Los Angeles en alerte maximale face aux risques d’inondations « potentiellement mortelles »",
+      "url": "https://www.lemonde.fr/international/article/2026/12/01/aux-etats-unis-los-angeles-en-alerte-maximale-face-aux-risques-d-inondations-potentiellement-mortelles_6817254_3210.html",
+      "category": "environnement",
+      "seenAt": "2026-12-02T08:42:36.710Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "55c4a95e9fd4": {
+      "title": "Atteindre la neutralité carbone sans nouveaux réacteurs nucléaires, un objectif tenable selon l’association négaWatt",
+      "url": "https://www.lemonde.fr/planete/article/2026/12/01/atteindre-la-neutralite-carbone-sans-nouveaux-reacteurs-nucleaires-un-objectif-tenable-selon-l-association-negawatt_6817253_3244.html",
+      "category": "environnement",
+      "seenAt": "2026-12-02T08:42:36.710Z",
+      "status": "used",
+      "usedAt": "2026-12-02T08:42:36.710Z"
     }
   },
   "slots": {
@@ -7930,12 +7946,21 @@
         "publishedAt": "2026-12-02T08:12:37.898Z",
         "topicId": "cf553c94d40a",
         "lastError": null
+      },
+      "1": {
+        "attempts": 1,
+        "status": "published",
+        "startedAt": "2026-12-02T08:42:36.710Z",
+        "articleId": "11b85b9f1df1",
+        "publishedAt": "2026-12-02T08:42:36.710Z",
+        "topicId": "55c4a95e9fd4",
+        "lastError": null
       }
     }
   },
   "lastRun": {
-    "at": "2026-12-02T08:12:36.844Z",
-    "runId": "20261202081236-de6c",
+    "at": "2026-12-02T08:42:35.187Z",
+    "runId": "20261202084235-5d7e",
     "published": 1,
     "stopped": null
   },

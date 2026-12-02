@@ -3,7 +3,12 @@
 Nommez votre image **exactement comme la référence** (ex. `261024-X1.jpg`) et déposez-la dans `site/src/assets/manual/`.
 Formats : `.jpg`, `.png`, `.webp` · paysage 16:9 conseillé, 1280 px de large minimum.
 
-## Sans image (19)
+## Sans image (20)
+
+### `261202-02` — Transition énergétique : un bilan chiffré prouve qu'on peut se passer du nucléaire en coupant tout à 18h02
+- Rubrique : environnement
+- Description suggérée : Un tableau de bord en bois garni de cadrans en papier et d'une seule bougie allumée dans une pièce sombre où une silhouette de dos tricote un pull géant.
+- Style conseillé : Illustration éditoriale de presse française, dessin à l'encre et aquarelle sur papier ivoire, trait expressif, palette sobre (noir, ivoire, rouge sombre, touches de couleur douce), composition lisible en format paysage.
 
 ### `261202-01` — Édito : Abaisser le droit de vote à 16 ans est une demi-mesure, votons dès la maternité
 - Rubrique : editos
@@ -100,7 +105,7 @@ Formats : `.jpg`, `.png`, `.webp` · paysage 16:9 conseillé, 1280 px de large m
 - Description suggérée : Un homme en costume chic assis parfaitement immobile au milieu d'une rue commerçante totalement vide, style dessin de presse humoristique.
 - Style conseillé : Illustration éditoriale de presse française, dessin à l'encre et aquarelle sur papier ivoire, trait expressif, palette sobre (noir, ivoire, rouge sombre, touches de couleur douce), composition lisible en format paysage.
 
-## Déjà illustrés (21)
+## Déjà illustrés (20)
 
 - `261129-02` — « No Future », mais avec un PEL : quand la droite entreprend de cadrer l’anarchie (261129-02.jpg)
 - `261128-05` — L’armée polonaise adopte une IA de défense mais lui interdit poliment d’avoir accès aux données (261128-05.jpg)
@@ -122,4 +127,3 @@ Formats : `.jpg`, `.png`, `.webp` · paysage 16:9 conseillé, 1280 px de large m
 - `261124-D2` — Budget 2027 : le compromis, cette chasse au trésor (261124-D2.jpg)
 - `261114-D10` — La Madrague ouvrira au public l’été prochain, les modalités d’accueil restent à définir… et le parasol aussi (261114-D10.jpg)
 - `261106-D11` — Cristiano Ronaldo prend sa retraite internationale : 234 sélections, 146 buts et enfin le droit de souffler (261106-D11.jpg)
-- `261106-D4` — Le nouveau TGV a fait son premier trajet : avec deux ans de retard, il a quand même fini par arriver (261106-D4.jpg)
