@@ -81,3 +81,22 @@
 {"ts":"2026-12-02T09:42:38.887Z","runId":"20261202094232-edc4","level":"warn","event":"gemini.fallback_model","from":"gemini-3.6-flash","to":"gemini-3.8-flash"}
 {"ts":"2026-12-02T09:42:46.097Z","runId":"20261202094232-edc4","level":"warn","event":"gemini.retry","purpose":"generate","status":503,"attempt":1,"delayMs":4530}
 {"ts":"2026-12-02T09:42:52.988Z","runId":"20261202094232-edc4","level":"error","event":"cycle.stopped","reason":"gemini_unavailable","error":"Gemini indisponible apres 2 tentatives (503): {\"error\":{\"code\":503,\"message\":\"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\"status\":\"UNAVAILABLE\"}}"}
+{"ts":"2026-12-02T10:12:34.906Z","runId":"20261202101234-7cd2","level":"info","event":"cycle.start","date":"2026-12-02","due":["2026-12-02#3","2026-12-02#4"],"remainingToday":2,"dryRun":false}
+{"ts":"2026-12-02T10:12:35.559Z","runId":"20261202101234-7cd2","level":"info","event":"collect.feed_ok","feed":"franceinfo-une","parsed":31,"kept":25}
+{"ts":"2026-12-02T10:12:35.559Z","runId":"20261202101234-7cd2","level":"info","event":"collect.feed_ok","feed":"lemonde-une","parsed":16,"kept":16}
+{"ts":"2026-12-02T10:12:35.559Z","runId":"20261202101234-7cd2","level":"info","event":"collect.feed_ok","feed":"liberation","parsed":20,"kept":20}
+{"ts":"2026-12-02T10:12:35.559Z","runId":"20261202101234-7cd2","level":"info","event":"collect.feed_ok","feed":"france24","parsed":24,"kept":24}
+{"ts":"2026-12-02T10:12:35.560Z","runId":"20261202101234-7cd2","level":"info","event":"collect.feed_ok","feed":"lemonde-politique","parsed":20,"kept":17}
+{"ts":"2026-12-02T10:12:35.560Z","runId":"20261202101234-7cd2","level":"info","event":"collect.feed_ok","feed":"franceinfo-politique","parsed":20,"kept":20}
+{"ts":"2026-12-02T10:12:35.560Z","runId":"20261202101234-7cd2","level":"info","event":"collect.feed_ok","feed":"lemonde-international","parsed":20,"kept":13}
+{"ts":"2026-12-02T10:12:35.560Z","runId":"20261202101234-7cd2","level":"info","event":"collect.feed_ok","feed":"lemonde-eco","parsed":20,"kept":7}
+{"ts":"2026-12-02T10:12:35.560Z","runId":"20261202101234-7cd2","level":"info","event":"collect.feed_ok","feed":"lemonde-pixels","parsed":20,"kept":10}
+{"ts":"2026-12-02T10:12:35.560Z","runId":"20261202101234-7cd2","level":"info","event":"collect.feed_ok","feed":"lemonde-culture","parsed":20,"kept":17}
+{"ts":"2026-12-02T10:12:35.560Z","runId":"20261202101234-7cd2","level":"info","event":"collect.feed_ok","feed":"lemonde-sport","parsed":20,"kept":3}
+{"ts":"2026-12-02T10:12:35.561Z","runId":"20261202101234-7cd2","level":"info","event":"collect.feed_ok","feed":"lemonde-planete","parsed":20,"kept":11}
+{"ts":"2026-12-02T10:12:35.561Z","runId":"20261202101234-7cd2","level":"info","event":"collect.done","items":183}
+{"ts":"2026-12-02T10:12:35.611Z","runId":"20261202101234-7cd2","level":"info","event":"topic.selection","slot":"2026-12-02#3","target":"sport","candidates":183,"rejected":1,"chosen":"Léon Marchand pulvérise son record du monde sur 200 m quatre nages et s’offre un premier titre mondial en petit bassin","score":3.5}
+{"ts":"2026-12-02T10:14:04.818Z","runId":"20261202101234-7cd2","level":"warn","event":"gemini.retry","purpose":"generate","status":504,"attempt":1,"delayMs":4662}
+{"ts":"2026-12-02T10:15:38.548Z","runId":"20261202101234-7cd2","level":"warn","event":"gemini.fallback_model","from":"gemini-3.6-flash","to":"gemini-3.8-flash"}
+{"ts":"2026-12-02T10:15:56.604Z","runId":"20261202101234-7cd2","level":"warn","event":"gemini.retry","purpose":"generate","status":503,"attempt":1,"delayMs":4619}
+{"ts":"2026-12-02T10:16:45.319Z","runId":"20261202101234-7cd2","level":"error","event":"cycle.stopped","reason":"gemini_unavailable","error":"Gemini indisponible apres 2 tentatives (504): {\"error\":{\"code\":504,\"message\":\"Deadline expired before operation could complete.\",\"status\":\"DEADLINE_EXCEEDED\"}}"}
