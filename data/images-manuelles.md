@@ -5,6 +5,11 @@ Formats : `.jpg`, `.png`, `.webp` · paysage 16:9 conseillé, 1280 px de large m
 
 ## Sans image (19)
 
+### `261202-01` — Édito : Abaisser le droit de vote à 16 ans est une demi-mesure, votons dès la maternité
+- Rubrique : editos
+- Description suggérée : Un berceau en bois ancien posé dans un bureau de vote traditionnel à côté d'une urne transparente, dans l'ambiance solennelle d'une salle de mairie.
+- Style conseillé : Illustration éditoriale de presse française, dessin à l'encre et aquarelle sur papier ivoire, trait expressif, palette sobre (noir, ivoire, rouge sombre, touches de couleur douce), composition lisible en format paysage.
+
 ### `261201-05` — Droit de vote à 16 ans : les partis politiques déploient des observateurs assermentés devant les grilles des lycées
 - Rubrique : politique
 - Description suggérée : Un homme en costume cravate strict, vu de dos, tenant un bloc-notes sous le bras et observant avec un sérieux extrême un banc public vide devant une grille d'école, style dessin de presse épuré.
@@ -93,11 +98,6 @@ Formats : `.jpg`, `.png`, `.webp` · paysage 16:9 conseillé, 1280 px de large m
 ### `261124-01` — Pourquoi la léthargie économique est notre meilleure arme contre la hausse des prix
 - Rubrique : editos
 - Description suggérée : Un homme en costume chic assis parfaitement immobile au milieu d'une rue commerçante totalement vide, style dessin de presse humoristique.
-- Style conseillé : Illustration éditoriale de presse française, dessin à l'encre et aquarelle sur papier ivoire, trait expressif, palette sobre (noir, ivoire, rouge sombre, touches de couleur douce), composition lisible en format paysage.
-
-### `261115-D1` — IA : la fin du monopole des branleurs prétentieux des grandes écoles ?
-- Rubrique : editos
-- Description suggérée : Dessin de presse satirique : un cadre en costume sur une estrade, devant un écran de 80 diapositives incompréhensibles, tandis qu'un petit robot à côté, avec une seule feuille, répond à la question posée par un client ; le diplôme encadré du cadre glisse du mur. Style encre et aquarelle.
 - Style conseillé : Illustration éditoriale de presse française, dessin à l'encre et aquarelle sur papier ivoire, trait expressif, palette sobre (noir, ivoire, rouge sombre, touches de couleur douce), composition lisible en format paysage.
 
 ## Déjà illustrés (21)

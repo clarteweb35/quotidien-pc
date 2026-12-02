@@ -1,14 +1,27 @@
 {
   "date": "2026-12-02",
   "target": 5,
-  "publishedCount": 0,
-  "articles": [],
+  "publishedCount": 1,
+  "articles": [
+    {
+      "id": "04aa6db1f202",
+      "ref": "261202-01",
+      "title": "Édito : Abaisser le droit de vote à 16 ans est une demi-mesure, votons dès la maternité",
+      "category": "editos",
+      "slug": "edito-abaisser-le-droit-de-vote-a-16-ans-est-une-demi"
+    }
+  ],
   "slots": [
     {
       "idx": 0,
       "hhmm": "09:10",
-      "status": "pending",
-      "attempts": 0
+      "attempts": 1,
+      "status": "published",
+      "startedAt": "2026-12-02T08:12:37.898Z",
+      "articleId": "04aa6db1f202",
+      "publishedAt": "2026-12-02T08:12:37.898Z",
+      "topicId": "cf553c94d40a",
+      "lastError": null
     },
     {
       "idx": 1,
@@ -38,18 +51,18 @@
   "rejections": 0,
   "quarantined": 9,
   "api": {
-    "calls": 0,
-    "inputTokens": 0,
-    "outputTokens": 0,
-    "costUsd": 0,
+    "calls": 2,
+    "inputTokens": 5753,
+    "outputTokens": 2933,
+    "costUsd": 0.029233,
     "dailyCapUsd": 1,
-    "monthCostUsd": 0.201529,
+    "monthCostUsd": 0.230762,
     "monthlyCapUsd": 15
   },
   "paused": false,
   "lastRun": {
-    "at": "2026-12-01T11:42:31.526Z",
-    "runId": "20261201114231-d227",
+    "at": "2026-12-02T08:12:36.844Z",
+    "runId": "20261202081236-de6c",
     "published": 1,
     "stopped": null
   }

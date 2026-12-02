@@ -1,1 +1,20 @@
 {"ts":"2026-12-02T05:41:08.760Z","runId":"20261202054108-311b","level":"info","event":"cycle.start","date":"2026-12-02","due":[],"remainingToday":5,"dryRun":false}
+{"ts":"2026-12-02T08:12:36.869Z","runId":"20261202081236-de6c","level":"info","event":"cycle.start","date":"2026-12-02","due":["2026-12-02#0"],"remainingToday":5,"dryRun":false}
+{"ts":"2026-12-02T08:12:37.896Z","runId":"20261202081236-de6c","level":"info","event":"collect.feed_ok","feed":"franceinfo-une","parsed":31,"kept":25}
+{"ts":"2026-12-02T08:12:37.897Z","runId":"20261202081236-de6c","level":"info","event":"collect.feed_ok","feed":"lemonde-une","parsed":16,"kept":16}
+{"ts":"2026-12-02T08:12:37.897Z","runId":"20261202081236-de6c","level":"info","event":"collect.feed_ok","feed":"liberation","parsed":20,"kept":20}
+{"ts":"2026-12-02T08:12:37.897Z","runId":"20261202081236-de6c","level":"info","event":"collect.feed_ok","feed":"france24","parsed":24,"kept":24}
+{"ts":"2026-12-02T08:12:37.897Z","runId":"20261202081236-de6c","level":"info","event":"collect.feed_ok","feed":"lemonde-politique","parsed":20,"kept":17}
+{"ts":"2026-12-02T08:12:37.897Z","runId":"20261202081236-de6c","level":"info","event":"collect.feed_ok","feed":"franceinfo-politique","parsed":20,"kept":20}
+{"ts":"2026-12-02T08:12:37.897Z","runId":"20261202081236-de6c","level":"info","event":"collect.feed_ok","feed":"lemonde-international","parsed":20,"kept":14}
+{"ts":"2026-12-02T08:12:37.897Z","runId":"20261202081236-de6c","level":"info","event":"collect.feed_ok","feed":"lemonde-eco","parsed":20,"kept":7}
+{"ts":"2026-12-02T08:12:37.897Z","runId":"20261202081236-de6c","level":"info","event":"collect.feed_ok","feed":"lemonde-pixels","parsed":20,"kept":8}
+{"ts":"2026-12-02T08:12:37.897Z","runId":"20261202081236-de6c","level":"info","event":"collect.feed_ok","feed":"lemonde-culture","parsed":20,"kept":17}
+{"ts":"2026-12-02T08:12:37.898Z","runId":"20261202081236-de6c","level":"info","event":"collect.feed_ok","feed":"lemonde-sport","parsed":20,"kept":3}
+{"ts":"2026-12-02T08:12:37.898Z","runId":"20261202081236-de6c","level":"info","event":"collect.feed_ok","feed":"lemonde-planete","parsed":20,"kept":12}
+{"ts":"2026-12-02T08:12:37.898Z","runId":"20261202081236-de6c","level":"info","event":"collect.done","items":183}
+{"ts":"2026-12-02T08:12:38.207Z","runId":"20261202081236-de6c","level":"info","event":"topic.selection","slot":"2026-12-02#0","target":"editos","candidates":183,"rejected":30,"chosen":"\"On est plutôt renseignés\", \"pas vraiment pour\"… La proposition d'abaisser la majorité civique à 16 ans divise des lycéens parisiens","score":7.5}
+{"ts":"2026-12-02T08:13:19.018Z","runId":"20261202081236-de6c","level":"info","event":"gemini.call","purpose":"generate","model":"gemini-3.6-flash","inputTokens":4824,"outputTokens":2877,"costUsd":0.028814}
+{"ts":"2026-12-02T08:13:19.682Z","runId":"20261202081236-de6c","level":"info","event":"gemini.call","purpose":"judge","model":"gemini-3.5-flash-lite","inputTokens":929,"outputTokens":56,"costUsd":0.000419}
+{"ts":"2026-12-02T08:13:19.682Z","runId":"20261202081236-de6c","level":"info","event":"judge.result","slot":"2026-12-02#0","attempt":1,"humor":8,"coherence":9,"risk":0,"issues":[]}
+{"ts":"2026-12-02T08:13:19.696Z","runId":"20261202081236-de6c","level":"info","event":"publish.ok","slot":"2026-12-02#0","id":"04aa6db1f202","slug":"edito-abaisser-le-droit-de-vote-a-16-ans-est-une-demi","url":"/articles/edito-abaisser-le-droit-de-vote-a-16-ans-est-une-demi/","attempt":1,"dryRun":false}

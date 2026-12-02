@@ -6316,6 +6316,254 @@
       "seenAt": "2026-12-01T11:43:02.800Z",
       "status": "excluded",
       "reason": "sensitive"
+    },
+    "b4d17f904870": {
+      "title": "L'investisseur américain Warren Buffett, l'un des hommes les plus riches de la planète, est mort à l'âge de 96 ans",
+      "url": "https://www.franceinfo.fr/monde/usa/l-investisseur-americain-warren-buffett-l-un-des-hommes-les-plus-riches-de-la-planete-est-mort-a-l-age-de-96-ans_8310447.html#xtor=RSS-3-[lestitres]",
+      "category": "societe",
+      "seenAt": "2026-12-02T08:12:37.898Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "4fc9ca0751ae": {
+      "title": "Le chirurgien français Alain Carpentier, concepteur du cœur artificiel Carmat, est mort à l'âge de 93 ans",
+      "url": "https://www.franceinfo.fr/sante/le-chirurgien-francais-alain-carpentier-concepteur-du-c-ur-artificiel-carmat-est-mort-a-l-age-de-93-ans_8310594.html#xtor=RSS-3-[lestitres]",
+      "category": "societe",
+      "seenAt": "2026-12-02T08:12:37.898Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "fae5efe5dcad": {
+      "title": "Pourquoi Nicolas Sarkozy, Claude Guéant et Brice Hortefeux sont condamnés à verser 5 millions d'euros à l'Etat libyen et des dommages et intérêts aux autres parties civiles",
+      "url": "https://www.franceinfo.fr/politique/affaire/financement-de-la-campagne-de-sarkozy/pourquoi-nicolas-sarkozy-claude-gueant-et-brice-hortefeux-sont-condamnes-a-verser-5-millions-d-euros-a-l-etat-libyen-et-des-dommages-et-interets-aux-autres-parties-civiles_8308287.html#xtor=RSS-3-[lestitres]",
+      "category": "societe",
+      "seenAt": "2026-12-02T08:12:37.898Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "0cc30978605f": {
+      "title": "Disparition de Marion Wagon : ce que l'on sait de l'agriculteur qui possède la propriété sur laquelle des fouilles sont menées",
+      "url": "https://www.franceinfo.fr/faits-divers/disparition-de-marion-wagon-ce-que-l-on-sait-de-l-agriculteur-qui-possede-la-propriete-sur-laquelle-des-fouilles-sont-menees_8309697.html#xtor=RSS-3-[lestitres]",
+      "category": "societe",
+      "seenAt": "2026-12-02T08:12:37.898Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "7edb6cfc6b7d": {
+      "title": "Disparition inquiétante depuis trois jours d’un adolescent de 14 ans dans la Nièvre : un appel à témoins lancé par la gendarmerie",
+      "url": "https://france3-regions.franceinfo.fr/bourgogne-franche-comte/nievre/nevers/disparition-inquietante-depuis-trois-jours-d-un-adolescent-de-14-ans-dans-la-nievre-un-appel-a-temoins-lance-par-la-gendarmerie-3459377.html#xtor=RSS-3-[lestitres]",
+      "category": "societe",
+      "seenAt": "2026-12-02T08:12:37.898Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "640801d8b9f5": {
+      "title": "Le Parlement adopte définitivement une loi élargissant l'indemnisation des victimes des essais nucléaires français en Algérie et en Polynésie française",
+      "url": "https://www.franceinfo.fr/societe/armee-securite-defense/nucleaire-militaire/le-parlement-adopte-definitivement-une-loi-elargissant-l-indemnisation-des-victimes-des-essais-nucleaires-francais-en-algerie-et-en-polynesie-francaise_8310519.html#xtor=RSS-3-[lestitres]",
+      "category": "societe",
+      "seenAt": "2026-12-02T08:12:37.898Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "4f9b64b0f820": {
+      "title": "Candy Crush, Fortnite, EA Sports FC : Bruxelles veut mieux encadrer nos dépenses dans les jeux vidéo",
+      "url": "https://www.franceinfo.fr/replay-radio/le-monde-et-vous/candy-crush-fortnite-ea-sports-fc-bruxelles-veut-mieux-encadrer-nos-depenses-dans-les-jeux-video_8287382.html#xtor=RSS-3-[lestitres]",
+      "category": "societe",
+      "seenAt": "2026-12-02T08:12:37.898Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "dec99185c59a": {
+      "title": "\"C'est très humiliant d'en être arrivé là\", à Kiev, la précarité touche de plus en plus de personnes",
+      "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/c-est-tres-humiliant-d-en-etre-arrive-la-a-kiev-la-precarite-touche-de-plus-en-plus-de-personnes_8310603.html#xtor=RSS-3-[lestitres]",
+      "category": "societe",
+      "seenAt": "2026-12-02T08:12:37.898Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "28397c73697e": {
+      "title": "Warren Buffett, le grand oracle de la finance, est mort",
+      "url": "https://www.lemonde.fr/disparitions/article/2026/12/02/warren-buffett-le-grand-oracle-de-la-finance-est-mort_6817310_3382.html",
+      "category": "societe",
+      "seenAt": "2026-12-02T08:12:37.898Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "5a1bbd129954": {
+      "title": "Dans l’enfer carcéral israélien : « Les gardiens veulent briser votre âme »",
+      "url": "https://www.lemonde.fr/international/article/2026/12/01/dans-l-enfer-carceral-israelien-les-gardiens-veulent-briser-votre-ame_6817277_3210.html",
+      "category": "societe",
+      "seenAt": "2026-12-02T08:12:37.898Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "1167cea86d70": {
+      "title": "Les films à l’affiche : « Fatherland », « Un peu avant minuit », « Les Horizons disparus », « 27 ans et demi »…",
+      "url": "https://www.lemonde.fr/cinema/article/2026/12/02/les-films-a-l-affiche-fatherland-un-peu-avant-minuit-les-horizons-disparus-27-ans-et-demi_6817474_3476.html",
+      "category": "societe",
+      "seenAt": "2026-12-02T08:12:37.898Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "419aa500aff5": {
+      "title": "EN DIRECT, guerre en Ukraine : l’émissaire américain Jared Kushner évoque des « avancées positives » dans les échanges avec les Européens et les Ukrainiens",
+      "url": "https://www.lemonde.fr/international/live/2026/12/02/en-direct-guerre-en-ukraine-l-emissaire-americain-jared-kushner-evoque-des-avancees-positives-dans-les-echanges-avec-les-europeens-et-les-ukrainiens_6816226_3210.html",
+      "category": "societe",
+      "seenAt": "2026-12-02T08:12:37.898Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "be906086df48": {
+      "title": "Au deuxième jour du procès des viols de l’école Saint-Genès, le récit de l’alerte ignorée d’une mère d’élève en 2011",
+      "url": "https://www.lemonde.fr/societe/article/2026/12/02/au-deuxieme-jour-du-proces-des-viols-de-l-ecole-saint-genes-le-recit-de-l-alerte-ignoree-d-une-mere-d-eleve-en-2011_6817502_3224.html",
+      "category": "societe",
+      "seenAt": "2026-12-02T08:12:37.898Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "f0510461d13f": {
+      "title": "Alain Carpentier, chirurgien français, pionnier du cœur artificiel, est mort à l’âge de 93 ans",
+      "url": "https://www.lemonde.fr/sante/article/2026/12/02/alain-carpentier-chirurgien-francais-pionnier-du-c-ur-artificiel-est-mort-a-l-age-de-93-ans_6817498_1651302.html",
+      "category": "societe",
+      "seenAt": "2026-12-02T08:12:37.898Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "970659e45fcc": {
+      "title": "Face à la baisse d’activité physique des jeunes, il est urgent d’inverser la courbe",
+      "url": "https://www.lemonde.fr/sciences/article/2026/12/02/face-a-la-baisse-d-activite-physique-des-jeunes-il-est-urgent-d-inverser-la-courbe_6817496_1650684.html",
+      "category": "societe",
+      "seenAt": "2026-12-02T08:12:37.898Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "496b912ce31f": {
+      "title": "Mort à 96 ans du milliardaire Warren Buffett, immense fortune bon cœur",
+      "url": "https://www.liberation.fr/economie/mort-a-96-ans-du-milliardaire-warren-buffett-immense-fortune-bon-coeur-20261202_IALKEQIWSVCI5H7PKF75YQLAKY/",
+      "category": "societe",
+      "seenAt": "2026-12-02T08:12:37.898Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "d1980b5f2b46": {
+      "title": "Israël, mort de Warren Buffet, menace de 49.3 sur le budget… L’actu de ce mercredi 2 décembre au matin",
+      "url": "https://www.liberation.fr/international/europe/israel-mort-de-warren-buffet-menace-de-49-3-sur-le-budget-lactu-de-ce-mercredi-2-decembre-au-matin-20261202_LVCLFHB47JHNRAWVBMGJUG2FT4/",
+      "category": "societe",
+      "seenAt": "2026-12-02T08:12:37.898Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "ea2453000f47": {
+      "title": "L’origine professionnelle de nombreux cancers du sein doit être enfin reconnue",
+      "url": "https://www.liberation.fr/societe/sante/lorigine-professionnelle-de-nombreux-cancers-du-sein-doit-etre-enfin-reconnue-20261201_BYZI5ZUN45HODCVAMX2BFFKSME/",
+      "category": "societe",
+      "seenAt": "2026-12-02T08:12:37.898Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "f7fb5bac976e": {
+      "title": "Mort de l’acteur Michael Caine, de Londres à la lumière",
+      "url": "https://www.liberation.fr/culture/cinema/mort-de-lacteur-michael-caine-de-londres-a-la-lumiere-20261201_DRZIWUXSRFBNDHAOEPN7QAGIKA/",
+      "category": "societe",
+      "seenAt": "2026-12-02T08:12:37.898Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "5c929b57e5b6": {
+      "title": "Le chirurgien Alain Carpentier, pionnier du cœur artificiel, est mort à l'âge de 93 ans",
+      "url": "https://www.france24.com/fr/france/20261202-le-chirurgien-alain-carpentier-pionnier-du-c%C5%93ur-artificiel-est-mort-%C3%A0-l-%C3%A2ge-de-93-ans",
+      "category": "monde",
+      "seenAt": "2026-12-02T08:12:37.898Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "4d7782dcf0db": {
+      "title": "Le milliardaire américain Warren Buffett, grand oracle de la finance, est mort",
+      "url": "https://www.france24.com/fr/am%C3%A9riques/20261201-fortune-etats-unis-milliardaire-americain-warren-buffett-mort-berkshire-hathaway",
+      "category": "monde",
+      "seenAt": "2026-12-02T08:12:37.898Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "b2d1db06f00b": {
+      "title": "Nvidia, symbole de la guerre technologique entre les Etats-Unis et la Chine",
+      "url": "https://www.france24.com/fr/%C3%A9missions/info-%C3%A9co/20261201-nvidia-symbole-de-la-guerre-technologique-entre-les-etats-unis-et-la-chine",
+      "category": "monde",
+      "seenAt": "2026-12-02T08:12:37.898Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "d5d2c12946e5": {
+      "title": "États-Unis : Los Angeles en alerte face aux risques d'inondations \"potentiellement mortelles\"",
+      "url": "https://www.france24.com/fr/am%C3%A9riques/20261201-etats-unis-los-angeles-californie-alerte-risques-inondations-potentiellement-mortelles-crues-tempete-el-nino-evacuation-intemperies",
+      "category": "monde",
+      "seenAt": "2026-12-02T08:12:37.898Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "dc84660ac497": {
+      "title": "Guerre en Ukraine : des drones armés de lames menacent-ils vraiment le Kremlin ?",
+      "url": "https://www.france24.com/fr/%C3%A9missions/info-ou-intox/20261201-guerre-en-ukraine-des-drones-arm%C3%A9s-de-lames-menacent-ils-vraiment-le-kremlin",
+      "category": "monde",
+      "seenAt": "2026-12-02T08:12:37.898Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "866118e7d60a": {
+      "title": "Plus de 100 morts dans le naufrage de bateaux de migrants au large de la Mauritanie",
+      "url": "https://www.france24.com/fr/%C3%A9missions/journal-de-l-afrique/20261201-plus-de-100-morts-dans-le-naufrage-de-bateaux-de-migrants-au-large-de-la-mauritanie",
+      "category": "monde",
+      "seenAt": "2026-12-02T08:12:37.898Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "fdc018d7da77": {
+      "title": "Attaques chimiques en Syrie : le Liban va livrer à la France l'ex-général Bassam al-Hassan",
+      "url": "https://www.france24.com/fr/france/20261201-attaques-chimiques-syrie-liban-va-livrer-france-g%C3%A9n%C3%A9ral-bassam-al-hassan-ancien-conseiller-bachar-al-assad",
+      "category": "monde",
+      "seenAt": "2026-12-02T08:12:37.898Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "7e770a1de3ae": {
+      "title": "La Russie frappe l'Ukraine en plein jour et fait au moins cinq morts à Kiev",
+      "url": "https://www.france24.com/fr/europe/20261201-la-russie-frappe-l-ukraine-en-plein-jour-et-fait-au-moins-cinq-morts-%C3%A0-kiev",
+      "category": "monde",
+      "seenAt": "2026-12-02T08:12:37.898Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "ed05e59a7890": {
+      "title": "Michael Caine, icône oscarisée du cinéma britannique, est mort à l'âge de 93 ans",
+      "url": "https://www.france24.com/fr/culture/20261201-michael-caine-ic%C3%B4ne-oscaris%C3%A9e-cin%C3%A9ma-britannique-est-mort-93-ans",
+      "category": "monde",
+      "seenAt": "2026-12-02T08:12:37.898Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "c5df10a54a4a": {
+      "title": "Au Nigeria, plus de 50 morts dans des attaques de gangs armés dans le centre du pays",
+      "url": "https://www.lemonde.fr/afrique/article/2026/12/01/au-nigeria-plus-de-50-morts-dans-des-attaques-de-gangs-armes-dans-le-centre-du-pays_6817289_3212.html",
+      "category": "monde",
+      "seenAt": "2026-12-02T08:12:37.898Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "9ea56d930442": {
+      "title": "Massacre de Thiaroye : le Sénégal appelle la France à « ouvrir l’intégralité des archives »",
+      "url": "https://www.lemonde.fr/international/article/2026/12/01/massacre-de-thiaroye-le-senegal-appelle-la-france-a-ouvrir-l-integralite-des-archives_6817284_3210.html",
+      "category": "monde",
+      "seenAt": "2026-12-02T08:12:37.898Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "cf553c94d40a": {
+      "title": "\"On est plutôt renseignés\", \"pas vraiment pour\"… La proposition d'abaisser la majorité civique à 16 ans divise des lycéens parisiens",
+      "url": "https://www.franceinfo.fr/elections/reportage-assez-matures-ou-pas-pour-voter-la-proposition-d-abaisser-la-majorite-civique-a-16-ans-divise-des-lyceens-parisiens_8310537.html#xtor=RSS-3-[lestitres]",
+      "category": "editos",
+      "seenAt": "2026-12-02T08:12:37.898Z",
+      "status": "used",
+      "usedAt": "2026-12-02T08:12:37.898Z"
     }
   },
   "slots": {
@@ -7672,11 +7920,22 @@
         "topicId": "a21a19ea0976",
         "lastError": null
       }
+    },
+    "2026-12-02": {
+      "0": {
+        "attempts": 1,
+        "status": "published",
+        "startedAt": "2026-12-02T08:12:37.898Z",
+        "articleId": "04aa6db1f202",
+        "publishedAt": "2026-12-02T08:12:37.898Z",
+        "topicId": "cf553c94d40a",
+        "lastError": null
+      }
     }
   },
   "lastRun": {
-    "at": "2026-12-01T11:42:31.526Z",
-    "runId": "20261201114231-d227",
+    "at": "2026-12-02T08:12:36.844Z",
+    "runId": "20261202081236-de6c",
     "published": 1,
     "stopped": null
   },
