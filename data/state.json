@@ -6875,6 +6875,37 @@
       "seenAt": "2026-12-03T09:12:37.639Z",
       "status": "excluded",
       "reason": "sensitive"
+    },
+    "1918d1cb3faa": {
+      "title": "Maceo Parker, saxophoniste américain et un des plus grands architectes du funk, est mort",
+      "url": "https://www.lemonde.fr/culture/article/2026/12/02/le-saxophoniste-americain-maceo-parker-un-des-plus-grands-architectes-du-funk-est-mort_6817576_3246.html",
+      "category": "culture",
+      "seenAt": "2026-12-03T09:42:35.992Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "aff12bd78773": {
+      "title": "Michael Caine en images, après la mort de l’acteur britannique doublement oscarisé",
+      "url": "https://www.lemonde.fr/culture/video/2026/12/02/michael-caine-en-images-apres-la-mort-de-l-acteur-britannique-doublement-oscarise_6817508_3246.html",
+      "category": "culture",
+      "seenAt": "2026-12-03T09:42:35.992Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "057bb3341268": {
+      "title": "Les écoles d’art en danger de disparition, d’Aix-en-Provence et Marseille à Dunkerque",
+      "url": "https://www.lemonde.fr/culture/article/2026/12/02/les-ecoles-d-art-en-danger-de-disparition-d-aix-en-provence-et-marseille-a-dunkerque_6817485_3246.html",
+      "category": "culture",
+      "seenAt": "2026-12-03T09:42:35.992Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "f88ebf7d4e36": {
+      "title": "A Notre-Dame de Paris, en compagnie de Claire Tabouret, qui dévoile les secrets de ses vitraux : « On sent une vibration dans le verre »",
+      "url": "https://www.lemonde.fr/culture/article/2026/12/03/a-notre-dame-de-paris-en-compagnie-de-claire-tabouret-qui-devoile-les-secrets-de-ses-vitraux-on-sent-une-vibration-dans-le-verre_6817823_3246.html",
+      "category": "culture",
+      "seenAt": "2026-12-03T09:42:35.992Z",
+      "status": "in_progress"
     }
   },
   "slots": {
@@ -8282,12 +8313,18 @@
         "status": "failed",
         "startedAt": "2026-12-03T09:12:37.639Z",
         "lastError": "gemini_unavailable: Gemini indisponible apres 2 tentatives (503): {\"error\":{\"code\":503,\"message\":\"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\"status\":\"UNAVAILABLE\"}}"
+      },
+      "1": {
+        "attempts": 1,
+        "status": "failed",
+        "startedAt": "2026-12-03T09:42:35.992Z",
+        "lastError": "gemini_unavailable: Gemini indisponible apres 2 tentatives (503): {\"error\":{\"code\":503,\"message\":\"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\"status\":\"UNAVAILABLE\"}}"
       }
     }
   },
   "lastRun": {
-    "at": "2026-12-03T09:12:36.934Z",
-    "runId": "20261203091236-3fdd",
+    "at": "2026-12-03T09:42:35.342Z",
+    "runId": "20261203094235-7920",
     "published": 0,
     "stopped": "gemini_unavailable"
   },

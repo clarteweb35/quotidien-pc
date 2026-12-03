@@ -56,3 +56,22 @@
 {"ts":"2026-12-03T09:12:43.843Z","runId":"20261203091236-3fdd","level":"warn","event":"gemini.fallback_model","from":"gemini-3.6-flash","to":"gemini-3.8-flash"}
 {"ts":"2026-12-03T09:12:45.669Z","runId":"20261203091236-3fdd","level":"warn","event":"gemini.retry","purpose":"generate","status":503,"attempt":1,"delayMs":4391}
 {"ts":"2026-12-03T09:12:51.379Z","runId":"20261203091236-3fdd","level":"error","event":"cycle.stopped","reason":"gemini_unavailable","error":"Gemini indisponible apres 2 tentatives (503): {\"error\":{\"code\":503,\"message\":\"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\"status\":\"UNAVAILABLE\"}}"}
+{"ts":"2026-12-03T09:42:35.373Z","runId":"20261203094235-7920","level":"info","event":"cycle.start","date":"2026-12-03","due":["2026-12-03#1","2026-12-03#2"],"remainingToday":5,"dryRun":false}
+{"ts":"2026-12-03T09:42:35.989Z","runId":"20261203094235-7920","level":"info","event":"collect.feed_ok","feed":"franceinfo-une","parsed":28,"kept":25}
+{"ts":"2026-12-03T09:42:35.990Z","runId":"20261203094235-7920","level":"info","event":"collect.feed_ok","feed":"lemonde-une","parsed":16,"kept":16}
+{"ts":"2026-12-03T09:42:35.990Z","runId":"20261203094235-7920","level":"info","event":"collect.feed_ok","feed":"liberation","parsed":20,"kept":19}
+{"ts":"2026-12-03T09:42:35.990Z","runId":"20261203094235-7920","level":"info","event":"collect.feed_ok","feed":"france24","parsed":24,"kept":22}
+{"ts":"2026-12-03T09:42:35.990Z","runId":"20261203094235-7920","level":"info","event":"collect.feed_ok","feed":"lemonde-politique","parsed":20,"kept":18}
+{"ts":"2026-12-03T09:42:35.990Z","runId":"20261203094235-7920","level":"info","event":"collect.feed_ok","feed":"franceinfo-politique","parsed":20,"kept":20}
+{"ts":"2026-12-03T09:42:35.990Z","runId":"20261203094235-7920","level":"info","event":"collect.feed_ok","feed":"lemonde-international","parsed":20,"kept":10}
+{"ts":"2026-12-03T09:42:35.990Z","runId":"20261203094235-7920","level":"info","event":"collect.feed_ok","feed":"lemonde-eco","parsed":20,"kept":15}
+{"ts":"2026-12-03T09:42:35.991Z","runId":"20261203094235-7920","level":"info","event":"collect.feed_ok","feed":"lemonde-pixels","parsed":20,"kept":6}
+{"ts":"2026-12-03T09:42:35.991Z","runId":"20261203094235-7920","level":"info","event":"collect.feed_ok","feed":"lemonde-culture","parsed":20,"kept":12}
+{"ts":"2026-12-03T09:42:35.991Z","runId":"20261203094235-7920","level":"info","event":"collect.feed_ok","feed":"lemonde-sport","parsed":20,"kept":3}
+{"ts":"2026-12-03T09:42:35.991Z","runId":"20261203094235-7920","level":"info","event":"collect.feed_ok","feed":"lemonde-planete","parsed":20,"kept":11}
+{"ts":"2026-12-03T09:42:35.991Z","runId":"20261203094235-7920","level":"info","event":"collect.done","items":177}
+{"ts":"2026-12-03T09:42:36.063Z","runId":"20261203094235-7920","level":"info","event":"topic.selection","slot":"2026-12-03#1","target":"culture","candidates":177,"rejected":5,"chosen":"A Notre-Dame de Paris, en compagnie de Claire Tabouret, qui dévoile les secrets de ses vitraux : « On sent une vibration dans le verre »","score":5}
+{"ts":"2026-12-03T09:43:02.456Z","runId":"20261203094235-7920","level":"warn","event":"gemini.retry","purpose":"generate","status":503,"attempt":1,"delayMs":4677}
+{"ts":"2026-12-03T09:43:08.180Z","runId":"20261203094235-7920","level":"warn","event":"gemini.fallback_model","from":"gemini-3.6-flash","to":"gemini-3.8-flash"}
+{"ts":"2026-12-03T09:43:10.924Z","runId":"20261203094235-7920","level":"warn","event":"gemini.retry","purpose":"generate","status":503,"attempt":1,"delayMs":4091}
+{"ts":"2026-12-03T09:44:43.295Z","runId":"20261203094235-7920","level":"error","event":"cycle.stopped","reason":"gemini_unavailable","error":"Gemini indisponible apres 2 tentatives (503): {\"error\":{\"code\":503,\"message\":\"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\"status\":\"UNAVAILABLE\"}}"}
