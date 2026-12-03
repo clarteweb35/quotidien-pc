@@ -6904,8 +6904,24 @@
       "title": "A Notre-Dame de Paris, en compagnie de Claire Tabouret, qui dévoile les secrets de ses vitraux : « On sent une vibration dans le verre »",
       "url": "https://www.lemonde.fr/culture/article/2026/12/03/a-notre-dame-de-paris-en-compagnie-de-claire-tabouret-qui-devoile-les-secrets-de-ses-vitraux-on-sent-une-vibration-dans-le-verre_6817823_3246.html",
       "category": "culture",
-      "seenAt": "2026-12-03T10:42:35.299Z",
+      "seenAt": "2026-12-03T11:12:33.898Z",
       "status": "in_progress"
+    },
+    "0e8840110a4d": {
+      "title": "Sénégal : Le deuil à Bargny après un nouveau drame migratoire",
+      "url": "https://www.france24.com/fr/vid%C3%A9o/20261203-s%C3%A9n%C3%A9gal-le-deuil-%C3%A0-bargny-apr%C3%A8s-un-nouveau-drame-migratoire",
+      "category": "monde",
+      "seenAt": "2026-12-03T11:14:15.154Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "cae90b7fa11b": {
+      "title": "Ukraine : Nouvelles frappes meurtrières à Kiev, un centre commercial touché",
+      "url": "https://www.france24.com/fr/vid%C3%A9o/20261203-ukraine-nouvelles-frappes-meurtri%C3%A8res-%C3%A0-kiev-un-centre-commercial-touch%C3%A9",
+      "category": "monde",
+      "seenAt": "2026-12-03T11:14:15.154Z",
+      "status": "excluded",
+      "reason": "sensitive"
     }
   },
   "slots": {
@@ -8319,12 +8335,18 @@
         "status": "failed",
         "startedAt": "2026-12-03T10:42:35.299Z",
         "lastError": "gemini_unavailable: Gemini indisponible apres 2 tentatives (503): {\"error\":{\"code\":503,\"message\":\"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\"status\":\"UNAVAILABLE\"}}"
+      },
+      "2": {
+        "attempts": 1,
+        "status": "failed",
+        "startedAt": "2026-12-03T11:12:33.898Z",
+        "lastError": "gemini_unavailable: Gemini indisponible apres 2 tentatives (503): {\"error\":{\"code\":503,\"message\":\"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\"status\":\"UNAVAILABLE\"}}"
       }
     }
   },
   "lastRun": {
-    "at": "2026-12-03T10:42:34.676Z",
-    "runId": "20261203104234-a21c",
+    "at": "2026-12-03T11:12:33.175Z",
+    "runId": "20261203111233-bcfa",
     "published": 0,
     "stopped": "gemini_unavailable"
   },
@@ -8511,8 +8533,8 @@
     },
     "2026-12-03": {
       "status": "failed",
-      "attempts": 1,
-      "lastError": "UnavailableError: Gemini indisponible apres 2 tentatives (503): {\"error\":{\"code\":503,\"message\":\"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\"status"
+      "attempts": 2,
+      "lastError": "QuotaError: Quota Gemini epuise ou limite de debit (HTTP 429): {\"error\":{\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information on this error, head"
     }
   }
 }
