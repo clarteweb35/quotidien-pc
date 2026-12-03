@@ -6849,8 +6849,16 @@
       "title": "Après France 2030, Emmanuel Macron veut lancer France 2050",
       "url": "https://www.franceinfo.fr/replay-radio/le-decryptage-eco/information-franceinfo-apres-france-2030-emmanuel-macron-veut-lancer-france-2050_8289191.html#xtor=RSS-3-[lestitres]",
       "category": "editos",
-      "seenAt": "2026-12-03T08:12:35.046Z",
+      "seenAt": "2026-12-03T08:42:38.581Z",
       "status": "in_progress"
+    },
+    "2f4ed39bc8a7": {
+      "title": "\"Ce serait incroyable\" que le cancer du sein soit reconnu comme maladie professionnelle, salue Sophie Lainault, première femme à avoir obtenu cette reconnaissance",
+      "url": "https://www.franceinfo.fr/sante/ce-serait-incroyable-que-le-cancer-du-sein-soit-reconnu-comme-maladie-professionnelle-salue-sophie-lainault-premiere-femme-a-avoir-obtenu-cette-reconnaissance_8312292.html#xtor=RSS-3-[lestitres]",
+      "category": "societe",
+      "seenAt": "2026-12-03T08:42:38.581Z",
+      "status": "excluded",
+      "reason": "sensitive"
     }
   },
   "slots": {
@@ -8254,16 +8262,16 @@
     },
     "2026-12-03": {
       "0": {
-        "attempts": 1,
+        "attempts": 2,
         "status": "failed",
-        "startedAt": "2026-12-03T08:12:35.046Z",
+        "startedAt": "2026-12-03T08:42:38.581Z",
         "lastError": "gemini_unavailable: Gemini indisponible apres 2 tentatives (503): {\"error\":{\"code\":503,\"message\":\"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\"status\":\"UNAVAILABLE\"}}"
       }
     }
   },
   "lastRun": {
-    "at": "2026-12-03T08:12:34.284Z",
-    "runId": "20261203081234-5840",
+    "at": "2026-12-03T08:42:37.461Z",
+    "runId": "20261203084237-bc60",
     "published": 0,
     "stopped": "gemini_unavailable"
   },

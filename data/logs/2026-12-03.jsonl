@@ -18,3 +18,22 @@
 {"ts":"2026-12-03T08:12:40.249Z","runId":"20261203081234-5840","level":"warn","event":"gemini.fallback_model","from":"gemini-3.6-flash","to":"gemini-3.8-flash"}
 {"ts":"2026-12-03T08:14:09.450Z","runId":"20261203081234-5840","level":"warn","event":"gemini.retry","purpose":"generate","status":504,"attempt":1,"delayMs":4149}
 {"ts":"2026-12-03T08:14:17.525Z","runId":"20261203081234-5840","level":"error","event":"cycle.stopped","reason":"gemini_unavailable","error":"Gemini indisponible apres 2 tentatives (503): {\"error\":{\"code\":503,\"message\":\"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\"status\":\"UNAVAILABLE\"}}"}
+{"ts":"2026-12-03T08:42:37.907Z","runId":"20261203084237-bc60","level":"info","event":"cycle.start","date":"2026-12-03","due":["2026-12-03#0","2026-12-03#1"],"remainingToday":5,"dryRun":false}
+{"ts":"2026-12-03T08:42:38.579Z","runId":"20261203084237-bc60","level":"info","event":"collect.feed_ok","feed":"franceinfo-une","parsed":31,"kept":25}
+{"ts":"2026-12-03T08:42:38.579Z","runId":"20261203084237-bc60","level":"info","event":"collect.feed_ok","feed":"lemonde-une","parsed":16,"kept":16}
+{"ts":"2026-12-03T08:42:38.580Z","runId":"20261203084237-bc60","level":"info","event":"collect.feed_ok","feed":"liberation","parsed":20,"kept":19}
+{"ts":"2026-12-03T08:42:38.580Z","runId":"20261203084237-bc60","level":"info","event":"collect.feed_ok","feed":"france24","parsed":24,"kept":21}
+{"ts":"2026-12-03T08:42:38.580Z","runId":"20261203084237-bc60","level":"info","event":"collect.feed_ok","feed":"lemonde-politique","parsed":20,"kept":17}
+{"ts":"2026-12-03T08:42:38.580Z","runId":"20261203084237-bc60","level":"info","event":"collect.feed_ok","feed":"franceinfo-politique","parsed":20,"kept":20}
+{"ts":"2026-12-03T08:42:38.580Z","runId":"20261203084237-bc60","level":"info","event":"collect.feed_ok","feed":"lemonde-international","parsed":20,"kept":11}
+{"ts":"2026-12-03T08:42:38.580Z","runId":"20261203084237-bc60","level":"info","event":"collect.feed_ok","feed":"lemonde-eco","parsed":20,"kept":14}
+{"ts":"2026-12-03T08:42:38.580Z","runId":"20261203084237-bc60","level":"info","event":"collect.feed_ok","feed":"lemonde-pixels","parsed":20,"kept":5}
+{"ts":"2026-12-03T08:42:38.580Z","runId":"20261203084237-bc60","level":"info","event":"collect.feed_ok","feed":"lemonde-culture","parsed":20,"kept":11}
+{"ts":"2026-12-03T08:42:38.580Z","runId":"20261203084237-bc60","level":"info","event":"collect.feed_ok","feed":"lemonde-sport","parsed":20,"kept":3}
+{"ts":"2026-12-03T08:42:38.580Z","runId":"20261203084237-bc60","level":"info","event":"collect.feed_ok","feed":"lemonde-planete","parsed":20,"kept":10}
+{"ts":"2026-12-03T08:42:38.580Z","runId":"20261203084237-bc60","level":"info","event":"collect.done","items":172}
+{"ts":"2026-12-03T08:42:38.897Z","runId":"20261203084237-bc60","level":"info","event":"topic.selection","slot":"2026-12-03#0","target":"editos","candidates":172,"rejected":1,"chosen":"Après France 2030, Emmanuel Macron veut lancer France 2050","score":8.5}
+{"ts":"2026-12-03T08:43:17.631Z","runId":"20261203084237-bc60","level":"warn","event":"gemini.retry","purpose":"generate","status":503,"attempt":1,"delayMs":4094}
+{"ts":"2026-12-03T08:43:22.398Z","runId":"20261203084237-bc60","level":"warn","event":"gemini.fallback_model","from":"gemini-3.6-flash","to":"gemini-3.8-flash"}
+{"ts":"2026-12-03T08:43:24.709Z","runId":"20261203084237-bc60","level":"warn","event":"gemini.retry","purpose":"generate","status":503,"attempt":1,"delayMs":4570}
+{"ts":"2026-12-03T08:43:32.760Z","runId":"20261203084237-bc60","level":"error","event":"cycle.stopped","reason":"gemini_unavailable","error":"Gemini indisponible apres 2 tentatives (503): {\"error\":{\"code\":503,\"message\":\"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\"status\":\"UNAVAILABLE\"}}"}
