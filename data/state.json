@@ -6904,7 +6904,7 @@
       "title": "A Notre-Dame de Paris, en compagnie de Claire Tabouret, qui dévoile les secrets de ses vitraux : « On sent une vibration dans le verre »",
       "url": "https://www.lemonde.fr/culture/article/2026/12/03/a-notre-dame-de-paris-en-compagnie-de-claire-tabouret-qui-devoile-les-secrets-de-ses-vitraux-on-sent-une-vibration-dans-le-verre_6817823_3246.html",
       "category": "culture",
-      "seenAt": "2026-12-03T09:42:35.992Z",
+      "seenAt": "2026-12-03T10:12:37.062Z",
       "status": "in_progress"
     }
   },
@@ -8315,16 +8315,16 @@
         "lastError": "gemini_unavailable: Gemini indisponible apres 2 tentatives (503): {\"error\":{\"code\":503,\"message\":\"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\"status\":\"UNAVAILABLE\"}}"
       },
       "1": {
-        "attempts": 1,
+        "attempts": 2,
         "status": "failed",
-        "startedAt": "2026-12-03T09:42:35.992Z",
+        "startedAt": "2026-12-03T10:12:37.062Z",
         "lastError": "gemini_unavailable: Gemini indisponible apres 2 tentatives (503): {\"error\":{\"code\":503,\"message\":\"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\"status\":\"UNAVAILABLE\"}}"
       }
     }
   },
   "lastRun": {
-    "at": "2026-12-03T09:42:35.342Z",
-    "runId": "20261203094235-7920",
+    "at": "2026-12-03T10:12:36.547Z",
+    "runId": "20261203101236-c63e",
     "published": 0,
     "stopped": "gemini_unavailable"
   },
