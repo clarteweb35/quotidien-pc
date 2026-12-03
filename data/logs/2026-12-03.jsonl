@@ -164,3 +164,38 @@
 {"ts":"2026-12-03T11:14:21.299Z","runId":"20261203111233-bcfa","level":"warn","event":"caricature.fallback_model","from":"gemini-3.6-flash","to":"gemini-3.8-flash"}
 {"ts":"2026-12-03T11:14:29.711Z","runId":"20261203111233-bcfa","level":"warn","event":"gemini.retry","purpose":"caricature","status":503,"attempt":1,"delayMs":4251}
 {"ts":"2026-12-03T11:14:34.088Z","runId":"20261203111233-bcfa","level":"warn","event":"caricature.error","date":"2026-12-03","error":"Quota Gemini epuise ou limite de debit (HTTP 429): {\"error\":{\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information on this error, head"}
+{"ts":"2026-12-03T11:42:34.366Z","runId":"20261203114234-eee6","level":"info","event":"cycle.start","date":"2026-12-03","due":["2026-12-03#2","2026-12-03#3"],"remainingToday":5,"dryRun":false}
+{"ts":"2026-12-03T11:42:34.731Z","runId":"20261203114234-eee6","level":"info","event":"collect.feed_ok","feed":"franceinfo-une","parsed":29,"kept":25}
+{"ts":"2026-12-03T11:42:34.731Z","runId":"20261203114234-eee6","level":"info","event":"collect.feed_ok","feed":"lemonde-une","parsed":16,"kept":16}
+{"ts":"2026-12-03T11:42:34.732Z","runId":"20261203114234-eee6","level":"info","event":"collect.feed_ok","feed":"liberation","parsed":20,"kept":19}
+{"ts":"2026-12-03T11:42:34.732Z","runId":"20261203114234-eee6","level":"info","event":"collect.feed_ok","feed":"france24","parsed":24,"kept":22}
+{"ts":"2026-12-03T11:42:34.732Z","runId":"20261203114234-eee6","level":"info","event":"collect.feed_ok","feed":"lemonde-politique","parsed":20,"kept":17}
+{"ts":"2026-12-03T11:42:34.732Z","runId":"20261203114234-eee6","level":"info","event":"collect.feed_ok","feed":"franceinfo-politique","parsed":20,"kept":20}
+{"ts":"2026-12-03T11:42:34.732Z","runId":"20261203114234-eee6","level":"info","event":"collect.feed_ok","feed":"lemonde-international","parsed":20,"kept":11}
+{"ts":"2026-12-03T11:42:34.732Z","runId":"20261203114234-eee6","level":"info","event":"collect.feed_ok","feed":"lemonde-eco","parsed":20,"kept":15}
+{"ts":"2026-12-03T11:42:34.733Z","runId":"20261203114234-eee6","level":"info","event":"collect.feed_ok","feed":"lemonde-pixels","parsed":20,"kept":8}
+{"ts":"2026-12-03T11:42:34.733Z","runId":"20261203114234-eee6","level":"info","event":"collect.feed_ok","feed":"lemonde-culture","parsed":20,"kept":12}
+{"ts":"2026-12-03T11:42:34.733Z","runId":"20261203114234-eee6","level":"info","event":"collect.feed_ok","feed":"lemonde-sport","parsed":20,"kept":3}
+{"ts":"2026-12-03T11:42:34.733Z","runId":"20261203114234-eee6","level":"info","event":"collect.feed_ok","feed":"lemonde-planete","parsed":20,"kept":12}
+{"ts":"2026-12-03T11:42:34.733Z","runId":"20261203114234-eee6","level":"info","event":"collect.done","items":180}
+{"ts":"2026-12-03T11:42:34.816Z","runId":"20261203114234-eee6","level":"info","event":"topic.selection","slot":"2026-12-03#2","target":"culture","candidates":180,"rejected":4,"chosen":"A Notre-Dame de Paris, en compagnie de Claire Tabouret, qui dévoile les secrets de ses vitraux : « On sent une vibration dans le verre »","score":4.5}
+{"ts":"2026-12-03T11:42:35.065Z","runId":"20261203114234-eee6","level":"warn","event":"gemini.retry","purpose":"generate","status":503,"attempt":1,"delayMs":4130}
+{"ts":"2026-12-03T11:42:40.077Z","runId":"20261203114234-eee6","level":"warn","event":"gemini.fallback_model","from":"gemini-3.6-flash","to":"gemini-3.8-flash"}
+{"ts":"2026-12-03T11:43:20.260Z","runId":"20261203114234-eee6","level":"warn","event":"gemini.retry","purpose":"generate","status":503,"attempt":1,"delayMs":4409}
+{"ts":"2026-12-03T11:43:24.758Z","runId":"20261203114234-eee6","level":"error","event":"cycle.stopped","reason":"quota","error":"Quota Gemini epuise ou limite de debit (HTTP 429): {\"error\":{\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. "}
+{"ts":"2026-12-03T11:43:25.185Z","runId":"20261203114234-eee6","level":"info","event":"collect.feed_ok","feed":"franceinfo-une","parsed":31,"kept":25}
+{"ts":"2026-12-03T11:43:25.185Z","runId":"20261203114234-eee6","level":"info","event":"collect.feed_ok","feed":"lemonde-une","parsed":16,"kept":16}
+{"ts":"2026-12-03T11:43:25.185Z","runId":"20261203114234-eee6","level":"info","event":"collect.feed_ok","feed":"liberation","parsed":20,"kept":19}
+{"ts":"2026-12-03T11:43:25.185Z","runId":"20261203114234-eee6","level":"info","event":"collect.feed_ok","feed":"france24","parsed":24,"kept":22}
+{"ts":"2026-12-03T11:43:25.185Z","runId":"20261203114234-eee6","level":"info","event":"collect.feed_ok","feed":"lemonde-politique","parsed":20,"kept":17}
+{"ts":"2026-12-03T11:43:25.185Z","runId":"20261203114234-eee6","level":"info","event":"collect.feed_ok","feed":"franceinfo-politique","parsed":20,"kept":20}
+{"ts":"2026-12-03T11:43:25.185Z","runId":"20261203114234-eee6","level":"info","event":"collect.feed_ok","feed":"lemonde-international","parsed":20,"kept":11}
+{"ts":"2026-12-03T11:43:25.186Z","runId":"20261203114234-eee6","level":"info","event":"collect.feed_ok","feed":"lemonde-eco","parsed":20,"kept":15}
+{"ts":"2026-12-03T11:43:25.186Z","runId":"20261203114234-eee6","level":"info","event":"collect.feed_ok","feed":"lemonde-pixels","parsed":20,"kept":8}
+{"ts":"2026-12-03T11:43:25.186Z","runId":"20261203114234-eee6","level":"info","event":"collect.feed_ok","feed":"lemonde-culture","parsed":20,"kept":12}
+{"ts":"2026-12-03T11:43:25.186Z","runId":"20261203114234-eee6","level":"info","event":"collect.feed_ok","feed":"lemonde-sport","parsed":20,"kept":3}
+{"ts":"2026-12-03T11:43:25.186Z","runId":"20261203114234-eee6","level":"info","event":"collect.feed_ok","feed":"lemonde-planete","parsed":20,"kept":12}
+{"ts":"2026-12-03T11:43:26.643Z","runId":"20261203114234-eee6","level":"warn","event":"gemini.retry","purpose":"caricature","status":503,"attempt":1,"delayMs":4260}
+{"ts":"2026-12-03T11:43:31.361Z","runId":"20261203114234-eee6","level":"warn","event":"caricature.fallback_model","from":"gemini-3.6-flash","to":"gemini-3.8-flash"}
+{"ts":"2026-12-03T11:44:38.255Z","runId":"20261203114234-eee6","level":"warn","event":"gemini.retry","purpose":"caricature","status":503,"attempt":1,"delayMs":4097}
+{"ts":"2026-12-03T11:44:43.129Z","runId":"20261203114234-eee6","level":"warn","event":"caricature.error","date":"2026-12-03","error":"Gemini indisponible apres 2 tentatives (503): {\"error\":{\"code\":503,\"message\":\"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\"status"}

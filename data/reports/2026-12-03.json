@@ -23,10 +23,10 @@
     {
       "idx": 2,
       "hhmm": "10:10",
-      "attempts": 1,
+      "attempts": 2,
       "status": "failed",
-      "startedAt": "2026-12-03T11:12:33.898Z",
-      "lastError": "gemini_unavailable: Gemini indisponible apres 2 tentatives (503): {\"error\":{\"code\":503,\"message\":\"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\"status\":\"UNAVAILABLE\"}}"
+      "startedAt": "2026-12-03T11:42:34.734Z",
+      "lastError": "quota: Quota Gemini epuise ou limite de debit (HTTP 429): {\"error\":{\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. "
     },
     {
       "idx": 3,
@@ -54,9 +54,9 @@
   },
   "paused": false,
   "lastRun": {
-    "at": "2026-12-03T11:12:33.175Z",
-    "runId": "20261203111233-bcfa",
+    "at": "2026-12-03T11:42:34.328Z",
+    "runId": "20261203114234-eee6",
     "published": 0,
-    "stopped": "gemini_unavailable"
+    "stopped": "quota"
   }
 }
