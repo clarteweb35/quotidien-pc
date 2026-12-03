@@ -6684,6 +6684,173 @@
       "seenAt": "2026-12-02T11:15:45.121Z",
       "status": "excluded",
       "reason": "sensitive"
+    },
+    "f96651558877": {
+      "title": "\"Il faut se battre\" : un an après l'incendie de Crans-Montana, la \"rage de vivre\" d'Hugo, l'un des rescapés",
+      "url": "https://www.franceinfo.fr/faits-divers/incendie-dans-un-bar-de-crans-montana-en-suisse/temoignage-il-faut-se-battre-un-an-apres-l-incendie-de-crans-montana-la-rage-de-vivre-d-hugo-l-un-des-rescapes_8311053.html#xtor=RSS-3-[lestitres]",
+      "category": "societe",
+      "seenAt": "2026-12-03T08:12:35.046Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "194b812c5f89": {
+      "title": "Disparition de Marion Wagon en 1996 : le nom du propriétaire chez qui ont lieu des fouilles apparaît dans un autre cold case",
+      "url": "https://www.franceinfo.fr/faits-divers/disparition-de-marion-wagon-en-1996-le-nom-du-proprietaire-chez-qui-ont-lieu-des-fouilles-apparait-dans-un-autre-cold-case_8312268.html#xtor=RSS-3-[lestitres]",
+      "category": "societe",
+      "seenAt": "2026-12-03T08:12:35.046Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "a1c2c16997e5": {
+      "title": "Le Népal déclare mortes 3 915 personnes encore portées disparues après l'inondation catastrophique du 26 août dans l'Himalaya",
+      "url": "https://www.franceinfo.fr/environnement/evenements-meteorologiques-extremes/inondations-et-crues/crues-meurtrieres-au-nepal-et-au-tibet/le-bilan-officiel-de-l-inondation-catastrophique-du-26-aout-au-nepal-passe-a-5-366-morts-apres-la-decision-de-declarer-mortes-3-915-personnes-portees-disparues_8312052.html#xtor=RSS-3-[lestitres]",
+      "category": "societe",
+      "seenAt": "2026-12-03T08:12:35.046Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "cc4e392a5763": {
+      "title": "\"Les gens ne veulent pas y aller, mais ici il n'y a plus rien\" : l'émotion au Sénégal après un nouveau drame de la migration",
+      "url": "https://www.franceinfo.fr/monde/afrique/senegal/temoignages-les-gens-ne-veulent-pas-y-aller-mais-ici-il-n-y-a-plus-rien-l-emotion-au-senegal-apres-un-nouveau-drame-de-la-migration_8312253.html#xtor=RSS-3-[lestitres]",
+      "category": "societe",
+      "seenAt": "2026-12-03T08:12:35.046Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "d85b17b3a2c5": {
+      "title": "L'Opéra national d'Ukraine annule toutes ses prochaines représentations après la mort d'un musicien dans une frappe russe sur Kiev",
+      "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/l-opera-national-d-ukraine-annule-toutes-ses-prochaines-representations-apres-la-mort-d-un-musicien-dans-une-frappe-russe-sur-kiev_8312043.html#xtor=RSS-3-[lestitres]",
+      "category": "societe",
+      "seenAt": "2026-12-03T08:12:35.046Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "e61c977d6a13": {
+      "title": "\"C'est une question de santé publique, féministe et de droit du travail\" : le cancer du sein sera-t-il reconnu comme maladie professionnelle ?",
+      "url": "https://www.franceinfo.fr/sante/cancer/c-est-une-question-de-sante-publique-feministe-et-de-droit-du-travail-le-cancer-du-sein-sera-t-il-reconnu-comme-maladie-professionnelle_8311584.html#xtor=RSS-3-[lestitres]",
+      "category": "societe",
+      "seenAt": "2026-12-03T08:12:35.046Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "bdf24334286e": {
+      "title": "Guerre en Ukraine : en semant la terreur dans le quartier des ambassades à Kiev, Moscou provoque les alliés de Zelensky",
+      "url": "https://www.lemonde.fr/international/article/2026/12/03/guerre-en-ukraine-en-semant-la-terreur-dans-le-quartier-des-ambassades-a-kiev-moscou-provoque-les-allies-de-zelensky_6817812_3210.html",
+      "category": "societe",
+      "seenAt": "2026-12-03T08:12:35.046Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "20f9e6e50d41": {
+      "title": "Inondations dans l’Himalaya : le Népal déclare mortes près de 4 000 personnes portées disparues",
+      "url": "https://www.lemonde.fr/international/article/2026/12/03/inondations-dans-l-himalaya-le-nepal-declare-mortes-pres-de-4-000-personnes-portees-disparues_6817832_3210.html",
+      "category": "societe",
+      "seenAt": "2026-12-03T08:12:35.046Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "e971ac2333aa": {
+      "title": "La mort du saxophoniste Maceo Parker, légende du funk au service de James Brown et de Prince",
+      "url": "https://www.lemonde.fr/disparitions/article/2026/12/03/la-mort-du-saxophoniste-maceo-parker-legende-du-funk-au-service-de-james-brown-et-de-prince_6817809_3382.html",
+      "category": "societe",
+      "seenAt": "2026-12-03T08:12:35.046Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "1f74ec826486": {
+      "title": "Inscrire le cancer du sein comme maladie professionnelle : «On a déjà beaucoup de batailles à mener, si on pouvait nous alléger un peu»",
+      "url": "https://www.liberation.fr/economie/social/inscrire-le-cancer-du-sein-comme-maladie-professionnelle-on-a-deja-beaucoup-de-batailles-a-mener-si-on-pouvait-nous-alleger-un-peu-20261203_LIOT26ZVY5DF7PXPQDILK4FB7E/",
+      "category": "societe",
+      "seenAt": "2026-12-03T08:12:35.046Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "18828d6ef007": {
+      "title": "«Mémoire et blessures partagées» : une loi en débat sur la réparation des préjudices de la traite et de l’esclavage",
+      "url": "https://www.liberation.fr/politique/memoire-et-blessures-partagees-une-loi-en-debat-sur-la-reparation-des-prejudices-de-la-traite-et-de-lesclavage-20261203_ULJJJ7NCYVDIDEW5OLFGC6XB34/",
+      "category": "societe",
+      "seenAt": "2026-12-03T08:12:35.046Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "8d9b3475f873": {
+      "title": "Des centaines de drones lancés par l'Ukraine vers la Russie après des frappes sanglantes sur Kiev",
+      "url": "https://www.france24.com/fr/europe/20261203-centaines-drones-lanc%C3%A9s-ukraine-vers-russie-apr%C3%A8s-frappes-sanglantes-kiev",
+      "category": "monde",
+      "seenAt": "2026-12-03T08:12:35.046Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "8ca37a8f6bac": {
+      "title": "Moyen-Orient en direct : Houthis et Saoudiens s'accusent de nouvelles frappes sur leurs capitales",
+      "url": "https://www.france24.com/fr/moyen-orient/20261203-en-direct-moyen-orient-arabie-saoudite-intercepte-missile-houthi-yemen-iran-israel-liban",
+      "category": "monde",
+      "seenAt": "2026-12-03T08:12:35.046Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "f278406b48e5": {
+      "title": "Fusillade de Fort Hood en 2009 : l'auteur de la tuerie sera finalement exécuté samedi",
+      "url": "https://www.france24.com/fr/am%C3%A9riques/20261203-fusillade-fort-hood-2009-execution-nidal-hassan-sursis-accorde-tireur-rejete-appel",
+      "category": "monde",
+      "seenAt": "2026-12-03T08:12:35.046Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "5143049089d5": {
+      "title": "Warren Buffett, milliardaire atypique entre Wall Street et philanthropie",
+      "url": "https://www.france24.com/fr/am%C3%A9riques/20261202-warren-buffett-milliardaire-atypique-entre-wall-street-philanthropie",
+      "category": "monde",
+      "seenAt": "2026-12-03T08:12:35.046Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "35dbbc848daa": {
+      "title": "Sénégal : colère et tristesse à Bargny après un drame migratoire",
+      "url": "https://www.france24.com/fr/vid%C3%A9o/20261202-s%C3%A9n%C3%A9gal-col%C3%A8re-et-tristesse-%C3%A0-bargny-apr%C3%A8s-un-drame-migratoire",
+      "category": "monde",
+      "seenAt": "2026-12-03T08:12:35.046Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "6b76f3d303ff": {
+      "title": "En Espagne, les acquis féministes à l'épreuve de l'arrivée de l'alliance PP-Vox au pouvoir",
+      "url": "https://www.france24.com/fr/europe/20261202-espagne-acquis-f%C3%A9ministes-%C3%A9preuve-arriv%C3%A9e-alliance-pp-vox-pouvoir",
+      "category": "monde",
+      "seenAt": "2026-12-03T08:12:35.046Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "4502ff04945e": {
+      "title": "🔴 France 24 remporte le Prix Andrée Viollis, catégorie audiovisuel, pour \"Viol, l'arme d'Assad pour briser les Syriennes\"",
+      "url": "https://www.france24.com/fr/moyen-orient/20261202-france-24-remporte-premier-prix-andr%C3%A9e-viollis-cat%C3%A9gorie-audiovisuel",
+      "category": "monde",
+      "seenAt": "2026-12-03T08:12:35.046Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "5c8f93577f6e": {
+      "title": "EN DIRECT, guerre en Ukraine : au moins quatre morts dans une frappe contre un centre commercial de Kiev",
+      "url": "https://www.lemonde.fr/international/live/2026/12/03/en-direct-guerre-en-ukraine-au-moins-quatre-morts-dans-une-frappe-contre-un-centre-commercial-de-kiev_6816226_3210.html",
+      "category": "monde",
+      "seenAt": "2026-12-03T08:12:35.046Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "b4569941e386": {
+      "title": "Aux Etats-Unis, la justice autorise finalement l’exécution de Nidal Hasan, condamné à mort pour la tuerie de Fort Hood en 2009",
+      "url": "https://www.lemonde.fr/international/article/2026/12/03/aux-etats-unis-la-justice-autorise-finalement-l-execution-de-nidal-hasan-condamne-a-mort-pour-la-tuerie-de-fort-hood-en-2009_6817706_3210.html",
+      "category": "monde",
+      "seenAt": "2026-12-03T08:12:35.046Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "8116fc66b80c": {
+      "title": "Après France 2030, Emmanuel Macron veut lancer France 2050",
+      "url": "https://www.franceinfo.fr/replay-radio/le-decryptage-eco/information-franceinfo-apres-france-2030-emmanuel-macron-veut-lancer-france-2050_8289191.html#xtor=RSS-3-[lestitres]",
+      "category": "editos",
+      "seenAt": "2026-12-03T08:12:35.046Z",
+      "status": "in_progress"
     }
   },
   "slots": {
@@ -8084,13 +8251,21 @@
         "publishedAt": "2026-12-02T11:42:35.283Z",
         "topicId": "d117e13d51c0"
       }
+    },
+    "2026-12-03": {
+      "0": {
+        "attempts": 1,
+        "status": "failed",
+        "startedAt": "2026-12-03T08:12:35.046Z",
+        "lastError": "gemini_unavailable: Gemini indisponible apres 2 tentatives (503): {\"error\":{\"code\":503,\"message\":\"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\"status\":\"UNAVAILABLE\"}}"
+      }
     }
   },
   "lastRun": {
-    "at": "2026-12-02T11:42:34.646Z",
-    "runId": "20261202114234-d801",
-    "published": 1,
-    "stopped": null
+    "at": "2026-12-03T08:12:34.284Z",
+    "runId": "20261203081234-5840",
+    "published": 0,
+    "stopped": "gemini_unavailable"
   },
   "caricatures": {
     "2026-10-27": {
