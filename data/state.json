@@ -6849,7 +6849,7 @@
       "title": "Après France 2030, Emmanuel Macron veut lancer France 2050",
       "url": "https://www.franceinfo.fr/replay-radio/le-decryptage-eco/information-franceinfo-apres-france-2030-emmanuel-macron-veut-lancer-france-2050_8289191.html#xtor=RSS-3-[lestitres]",
       "category": "editos",
-      "seenAt": "2026-12-03T08:42:38.581Z",
+      "seenAt": "2026-12-03T09:12:37.639Z",
       "status": "in_progress"
     },
     "2f4ed39bc8a7": {
@@ -6857,6 +6857,22 @@
       "url": "https://www.franceinfo.fr/sante/ce-serait-incroyable-que-le-cancer-du-sein-soit-reconnu-comme-maladie-professionnelle-salue-sophie-lainault-premiere-femme-a-avoir-obtenu-cette-reconnaissance_8312292.html#xtor=RSS-3-[lestitres]",
       "category": "societe",
       "seenAt": "2026-12-03T08:42:38.581Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "1e4a16d2707f": {
+      "title": "\"J'appelle vraiment les enfants à convaincre leurs parents et leurs grands-parents\", lance la députée LFI Mathilde Panot en vue de l'élection présidentielle",
+      "url": "https://www.franceinfo.fr/elections/j-appelle-vraiment-les-enfants-a-convaincre-leurs-parents-et-leurs-grands-parents-lance-la-deputee-lfi-mathilde-panot-en-vue-de-l-election-presidentielle_8312352.html#xtor=RSS-3-[lestitres]",
+      "category": "societe",
+      "seenAt": "2026-12-03T09:12:37.639Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "f612e68d33c1": {
+      "title": "Etats-Unis : Nidal Hassan sera fusillé samedi, une première exécution de ce type dans le pays depuis la Seconde Guerre mondiale",
+      "url": "https://www.liberation.fr/international/amerique/etats-unis-nidal-hassan-sera-fusille-samedi-une-premiere-execution-de-ce-type-dans-le-pays-depuis-la-seconde-guerre-mondiale-20261203_GGLVL5FDGJF35HPPFQAMQCQEZE/",
+      "category": "societe",
+      "seenAt": "2026-12-03T09:12:37.639Z",
       "status": "excluded",
       "reason": "sensitive"
     }
@@ -8262,16 +8278,16 @@
     },
     "2026-12-03": {
       "0": {
-        "attempts": 2,
+        "attempts": 3,
         "status": "failed",
-        "startedAt": "2026-12-03T08:42:38.581Z",
+        "startedAt": "2026-12-03T09:12:37.639Z",
         "lastError": "gemini_unavailable: Gemini indisponible apres 2 tentatives (503): {\"error\":{\"code\":503,\"message\":\"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\"status\":\"UNAVAILABLE\"}}"
       }
     }
   },
   "lastRun": {
-    "at": "2026-12-03T08:42:37.461Z",
-    "runId": "20261203084237-bc60",
+    "at": "2026-12-03T09:12:36.934Z",
+    "runId": "20261203091236-3fdd",
     "published": 0,
     "stopped": "gemini_unavailable"
   },
