@@ -836,6 +836,95 @@
       "judge": null,
       "status": "quarantined",
       "retries": 0
+    },
+    {
+      "id": "3eaec2e41565",
+      "createdAt": "2026-12-04T09:42:31.574Z",
+      "slotKey": "2026-12-04#2",
+      "topic": {
+        "id": "47f44eb86f2e",
+        "title": "« L’introduction en Bourse d’Anthropic accroît la pression sur son image »",
+        "summary": "Si la start-up s’est toujours dite attachée à respecter l’éthique, sa cotation et son nouveau statut de leader de l’intelligence artificielle accentuent les critiques de la part de ses rivaux, mais aussi d’organisations préoccupées par les risques de l’IA, observe Alexandre Piquard, dans sa chronique au « Monde ».",
+        "url": "https://www.lemonde.fr/idees/article/2026/12/03/l-introduction-en-bourse-d-anthropic-accroit-la-pression-sur-son-image_6817909_3232.html",
+        "publishedAt": "2026-12-03T16:00:35.000Z",
+        "feedId": "lemonde-eco",
+        "sourceName": "Le Monde - Économie",
+        "category": "economie",
+        "score": 6.5,
+        "kind": "news",
+        "forcedCategory": "economie"
+      },
+      "article": {
+        "status": "ready_for_review",
+        "rejection_reason": "",
+        "title": "Bourse : Wall Street suggère à Anthropic d'amortir comptablement son éthique sur cinq ans",
+        "chapo": "Pour satisfaire les marchés financiers après son introduction en Bourse, la start-up d'IA est sommée de monétiser sa bonne conscience. Les analystes préconisent de céder une partie de ses principes moraux aux enchères.",
+        "category": "economie",
+        "tags": [
+          "bourse",
+          "intelligence artificielle",
+          "économie",
+          "wall street",
+          "entreprises"
+        ],
+        "seo_description": "Après son entrée en Bourse, la pression financière pousse à traiter les engagements éthiques comme des actifs négociables et amortissables.",
+        "angle": "Transformer les engagements éthiques d'une entreprise cotée en actifs financiers amortissables pour satisfaire les exigences des marchés.",
+        "fictional_elements": [
+          "L'amortissement comptable de l'éthique sur cinq ans",
+          "Les contrats à terme sur les réserves de scrupules",
+          "Le marché secondaire de cotation de la vertu d'entreprise"
+        ],
+        "author": "Hélène Vautrin",
+        "image_prompt": "Un grand tableau d'affichage de la Bourse en style dessin de presse humoristique avec des indices boursiers décalés et des traders vus de dos dans une salle de marché.",
+        "image_alt": "Dessin de presse d'une salle de marché où des traders vus de dos regardent un tableau financier.",
+        "quality_checks": {
+          "facts_verified": true,
+          "fiction_clearly_satirical": true,
+          "no_invented_quotes": true,
+          "no_personal_attack": true,
+          "original_angle": true,
+          "no_known_duplicate": true
+        },
+        "body": [
+          {
+            "kind": "p",
+            "text": "L’entrée sur les marchés boursiers impose de nouvelles exigences de rentabilité. Jusqu’ici reconnue pour son attachement aux principes de précaution et à l'éthique, la pépite de l’intelligence artificielle découvre les contraintes de la notation financière et des arbitrages trimestriels."
+          },
+          {
+            "kind": "p",
+            "text": "Selon plusieurs cabinets d'analyse, conserver une éthique intacte en période de haute volatilité représenterait un coût d’opportunité jugé déraisonnable par les investisseurs. Pour rassurer les actionnaires, des conseillers financiers préconisent désormais d'inscrire la vertu au bilan comptable, directement à la ligne des actifs immatériels amortissables."
+          },
+          {
+            "kind": "h2",
+            "text": "Un marché d'options sur la conscience"
+          },
+          {
+            "kind": "p",
+            "text": "La méthode préconisée consiste à créer un panier de principes négociables. Une entreprise pourrait ainsi céder 10 % de ses réserves de bienveillance lors des trimestres difficiles afin de financer un rachat d'actions ou d'émettre des obligations sécurisées par ses scrupules inutilisés."
+          },
+          {
+            "kind": "p",
+            "text": "Les concurrents du secteur observent la manœuvre avec un grand intérêt. Certains experts suggèrent déjà d’adosser la gouvernance à des contrats à terme, permettant d'acheter de la modération au comptant en cas de polémique médiatique, puis de la revendre à découvert dès le retour de la croissance."
+          },
+          {
+            "kind": "h2",
+            "text": "Vers une cotation continue de la morale"
+          },
+          {
+            "kind": "p",
+            "text": "Dans les salles de marché, les courtiers saluent cette tentative de rationalisation économique. Le cours de la conscience d'entreprise pourrait désormais fluctuer en temps réel sur les écrans de courtage, offrant aux investisseurs la possibilité de spéculer sur la baisse imminente des principes moraux avant chaque publication de résultats."
+          }
+        ]
+      },
+      "issues": [
+        {
+          "code": "corps_trop_court",
+          "msg": "Corps: 235 mots (minimum 280)"
+        }
+      ],
+      "judge": null,
+      "status": "quarantined",
+      "retries": 0
     }
   ],
   "history": [
@@ -954,6 +1043,18 @@
       ],
       "messages": [
         "Chapo: 264 caracteres (maximum 260)"
+      ]
+    },
+    {
+      "ts": "2026-12-04T09:42:31.574Z",
+      "slot": "2026-12-04#2",
+      "topic": "« L’introduction en Bourse d’Anthropic accroît la pression sur son image »",
+      "stage": "validation",
+      "reasons": [
+        "corps_trop_court"
+      ],
+      "messages": [
+        "Corps: 235 mots (minimum 280)"
       ]
     }
   ]

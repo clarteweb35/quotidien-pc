@@ -61,3 +61,29 @@
 {"ts":"2026-12-04T09:13:10.657Z","runId":"20261204091231-ba6f","level":"info","event":"gemini.call","purpose":"generate","model":"gemini-3.6-flash","inputTokens":4714,"outputTokens":3159,"costUsd":0.030764}
 {"ts":"2026-12-04T09:13:10.968Z","runId":"20261204091231-ba6f","level":"warn","event":"gemini.retry","purpose":"judge","status":503,"attempt":1,"delayMs":4951}
 {"ts":"2026-12-04T09:13:16.188Z","runId":"20261204091231-ba6f","level":"error","event":"cycle.stopped","reason":"gemini_unavailable","error":"Gemini indisponible apres 2 tentatives (503): {\"error\":{\"code\":503,\"message\":\"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\"status\":\"UNAVAILABLE\"}}"}
+{"ts":"2026-12-04T09:42:31.177Z","runId":"20261204094231-8920","level":"info","event":"cycle.start","date":"2026-12-04","due":["2026-12-04#2","2026-12-04#3"],"remainingToday":3,"dryRun":false}
+{"ts":"2026-12-04T09:42:31.572Z","runId":"20261204094231-8920","level":"info","event":"collect.feed_ok","feed":"franceinfo-une","parsed":35,"kept":25}
+{"ts":"2026-12-04T09:42:31.572Z","runId":"20261204094231-8920","level":"info","event":"collect.feed_ok","feed":"lemonde-une","parsed":16,"kept":16}
+{"ts":"2026-12-04T09:42:31.572Z","runId":"20261204094231-8920","level":"info","event":"collect.feed_ok","feed":"liberation","parsed":20,"kept":20}
+{"ts":"2026-12-04T09:42:31.572Z","runId":"20261204094231-8920","level":"info","event":"collect.feed_ok","feed":"france24","parsed":24,"kept":23}
+{"ts":"2026-12-04T09:42:31.572Z","runId":"20261204094231-8920","level":"info","event":"collect.feed_ok","feed":"lemonde-politique","parsed":20,"kept":14}
+{"ts":"2026-12-04T09:42:31.572Z","runId":"20261204094231-8920","level":"info","event":"collect.feed_ok","feed":"franceinfo-politique","parsed":20,"kept":20}
+{"ts":"2026-12-04T09:42:31.573Z","runId":"20261204094231-8920","level":"info","event":"collect.feed_ok","feed":"lemonde-international","parsed":20,"kept":13}
+{"ts":"2026-12-04T09:42:31.573Z","runId":"20261204094231-8920","level":"info","event":"collect.feed_ok","feed":"lemonde-eco","parsed":20,"kept":11}
+{"ts":"2026-12-04T09:42:31.573Z","runId":"20261204094231-8920","level":"info","event":"collect.feed_ok","feed":"lemonde-pixels","parsed":20,"kept":15}
+{"ts":"2026-12-04T09:42:31.573Z","runId":"20261204094231-8920","level":"info","event":"collect.feed_ok","feed":"lemonde-culture","parsed":20,"kept":13}
+{"ts":"2026-12-04T09:42:31.573Z","runId":"20261204094231-8920","level":"info","event":"collect.feed_ok","feed":"lemonde-sport","parsed":20,"kept":1}
+{"ts":"2026-12-04T09:42:31.573Z","runId":"20261204094231-8920","level":"info","event":"collect.feed_ok","feed":"lemonde-planete","parsed":20,"kept":8}
+{"ts":"2026-12-04T09:42:31.573Z","runId":"20261204094231-8920","level":"info","event":"collect.done","items":179}
+{"ts":"2026-12-04T09:42:31.657Z","runId":"20261204094231-8920","level":"info","event":"topic.selection","slot":"2026-12-04#2","target":"economie","candidates":179,"rejected":0,"chosen":"« L’introduction en Bourse d’Anthropic accroît la pression sur son image »","score":6.5}
+{"ts":"2026-12-04T09:42:49.855Z","runId":"20261204094231-8920","level":"info","event":"gemini.call","purpose":"generate","model":"gemini-3.6-flash","inputTokens":4670,"outputTokens":2864,"costUsd":0.028485}
+{"ts":"2026-12-04T09:42:49.910Z","runId":"20261204094231-8920","level":"warn","event":"validate.deterministic_failed","slot":"2026-12-04#2","attempt":1,"issues":["chapo_trop_long"]}
+{"ts":"2026-12-04T09:43:05.643Z","runId":"20261204094231-8920","level":"info","event":"gemini.call","purpose":"generate","model":"gemini-3.6-flash","inputTokens":4720,"outputTokens":2712,"costUsd":0.02742}
+{"ts":"2026-12-04T09:43:05.686Z","runId":"20261204094231-8920","level":"warn","event":"validate.deterministic_failed","slot":"2026-12-04#2","attempt":2,"issues":["corps_trop_court"]}
+{"ts":"2026-12-04T09:43:05.686Z","runId":"20261204094231-8920","level":"warn","event":"slot.quarantined","slot":"2026-12-04#2","reasons":["corps_trop_court"]}
+{"ts":"2026-12-04T09:43:05.691Z","runId":"20261204094231-8920","level":"warn","event":"slot.failed","slot":"2026-12-04#2","reason":"corps_trop_court"}
+{"ts":"2026-12-04T09:43:05.758Z","runId":"20261204094231-8920","level":"info","event":"topic.selection","slot":"2026-12-04#3","target":"economie","candidates":179,"rejected":0,"chosen":"« L’introduction en Bourse d’Anthropic accroît la pression sur son image »","score":6.5}
+{"ts":"2026-12-04T09:43:13.192Z","runId":"20261204094231-8920","level":"info","event":"gemini.call","purpose":"generate","model":"gemini-3.6-flash","inputTokens":4667,"outputTokens":1052,"costUsd":0.014891}
+{"ts":"2026-12-04T09:43:14.046Z","runId":"20261204094231-8920","level":"info","event":"gemini.call","purpose":"judge","model":"gemini-3.5-flash-lite","inputTokens":810,"outputTokens":91,"costUsd":0.000471}
+{"ts":"2026-12-04T09:43:14.046Z","runId":"20261204094231-8920","level":"info","event":"judge.result","slot":"2026-12-04#3","attempt":1,"humor":7,"coherence":9,"risk":1,"issues":[]}
+{"ts":"2026-12-04T09:43:14.050Z","runId":"20261204094231-8920","level":"info","event":"publish.ok","slot":"2026-12-04#3","id":"0800a5a4bf5c","slug":"entree-en-bourse-d-un-geant-de-l-ia-l-actionnaire-reclame","url":"/articles/entree-en-bourse-d-un-geant-de-l-ia-l-actionnaire-reclame/","attempt":1,"dryRun":false}

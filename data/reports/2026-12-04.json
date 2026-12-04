@@ -1,7 +1,7 @@
 {
   "date": "2026-12-04",
   "target": 5,
-  "publishedCount": 2,
+  "publishedCount": 3,
   "articles": [
     {
       "id": "5a41c36f78ba",
@@ -9,6 +9,13 @@
       "title": "Édito : Si l’algorithme m’a trouvé un « jumeau musical », qu’il commence par régler la moitié de mon abonnement",
       "category": "editos",
       "slug": "edito-si-l-algorithme-m-a-trouve-un-jumeau-musical-qu-il"
+    },
+    {
+      "id": "0800a5a4bf5c",
+      "ref": "261204-04",
+      "title": "Entrée en Bourse d’un géant de l’IA : l’actionnaire réclame 12 % de rentabilité et au moins 4 % d’éthique",
+      "category": "economie",
+      "slug": "entree-en-bourse-d-un-geant-de-l-ia-l-actionnaire-reclame"
     },
     {
       "id": "d4a7e02aac1c",
@@ -44,16 +51,21 @@
     {
       "idx": 2,
       "hhmm": "10:10",
-      "attempts": 1,
+      "attempts": 2,
       "status": "failed",
-      "startedAt": "2026-12-04T09:12:32.008Z",
-      "lastError": "gemini_unavailable: Gemini indisponible apres 2 tentatives (503): {\"error\":{\"code\":503,\"message\":\"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\"status\":\"UNAVAILABLE\"}}"
+      "startedAt": "2026-12-04T09:42:31.574Z",
+      "lastError": "corps_trop_court"
     },
     {
       "idx": 3,
       "hhmm": "10:40",
-      "status": "pending",
-      "attempts": 0
+      "attempts": 1,
+      "status": "published",
+      "startedAt": "2026-12-04T09:43:05.691Z",
+      "articleId": "0800a5a4bf5c",
+      "publishedAt": "2026-12-04T09:43:05.691Z",
+      "topicId": "47f44eb86f2e",
+      "lastError": null
     },
     {
       "idx": 4,
@@ -62,22 +74,22 @@
       "attempts": 0
     }
   ],
-  "rejections": 0,
-  "quarantined": 9,
+  "rejections": 1,
+  "quarantined": 10,
   "api": {
-    "calls": 9,
-    "inputTokens": 26647,
-    "outputTokens": 16019,
-    "costUsd": 0.155354,
+    "calls": 13,
+    "inputTokens": 41514,
+    "outputTokens": 22738,
+    "costUsd": 0.226621,
     "dailyCapUsd": 1,
-    "monthCostUsd": 0.578935,
+    "monthCostUsd": 0.650202,
     "monthlyCapUsd": 15
   },
   "paused": false,
   "lastRun": {
-    "at": "2026-12-04T09:12:31.564Z",
-    "runId": "20261204091231-ba6f",
-    "published": 0,
-    "stopped": "gemini_unavailable"
+    "at": "2026-12-04T09:42:31.146Z",
+    "runId": "20261204094231-8920",
+    "published": 1,
+    "stopped": null
   }
 }
