@@ -1,1 +1,20 @@
 {"ts":"2026-12-04T06:46:23.128Z","runId":"20261204064622-0641","level":"info","event":"cycle.start","date":"2026-12-04","due":[],"remainingToday":5,"dryRun":false}
+{"ts":"2026-12-04T08:12:35.246Z","runId":"20261204081235-ca5e","level":"info","event":"cycle.start","date":"2026-12-04","due":["2026-12-04#0"],"remainingToday":5,"dryRun":false}
+{"ts":"2026-12-04T08:12:35.990Z","runId":"20261204081235-ca5e","level":"info","event":"collect.feed_ok","feed":"franceinfo-une","parsed":31,"kept":25}
+{"ts":"2026-12-04T08:12:35.990Z","runId":"20261204081235-ca5e","level":"info","event":"collect.feed_ok","feed":"lemonde-une","parsed":16,"kept":16}
+{"ts":"2026-12-04T08:12:35.990Z","runId":"20261204081235-ca5e","level":"info","event":"collect.feed_ok","feed":"liberation","parsed":20,"kept":20}
+{"ts":"2026-12-04T08:12:35.990Z","runId":"20261204081235-ca5e","level":"info","event":"collect.feed_ok","feed":"france24","parsed":24,"kept":24}
+{"ts":"2026-12-04T08:12:35.991Z","runId":"20261204081235-ca5e","level":"info","event":"collect.feed_ok","feed":"lemonde-politique","parsed":20,"kept":15}
+{"ts":"2026-12-04T08:12:35.991Z","runId":"20261204081235-ca5e","level":"info","event":"collect.feed_ok","feed":"franceinfo-politique","parsed":20,"kept":20}
+{"ts":"2026-12-04T08:12:35.991Z","runId":"20261204081235-ca5e","level":"info","event":"collect.feed_ok","feed":"lemonde-international","parsed":20,"kept":9}
+{"ts":"2026-12-04T08:12:35.991Z","runId":"20261204081235-ca5e","level":"info","event":"collect.feed_ok","feed":"lemonde-eco","parsed":20,"kept":14}
+{"ts":"2026-12-04T08:12:35.991Z","runId":"20261204081235-ca5e","level":"info","event":"collect.feed_ok","feed":"lemonde-pixels","parsed":20,"kept":15}
+{"ts":"2026-12-04T08:12:35.991Z","runId":"20261204081235-ca5e","level":"info","event":"collect.feed_ok","feed":"lemonde-culture","parsed":20,"kept":13}
+{"ts":"2026-12-04T08:12:35.992Z","runId":"20261204081235-ca5e","level":"info","event":"collect.feed_ok","feed":"lemonde-sport","parsed":20,"kept":1}
+{"ts":"2026-12-04T08:12:35.992Z","runId":"20261204081235-ca5e","level":"info","event":"collect.feed_ok","feed":"lemonde-planete","parsed":20,"kept":8}
+{"ts":"2026-12-04T08:12:35.992Z","runId":"20261204081235-ca5e","level":"info","event":"collect.done","items":180}
+{"ts":"2026-12-04T08:12:36.368Z","runId":"20261204081235-ca5e","level":"info","event":"topic.selection","slot":"2026-12-04#0","target":"editos","candidates":180,"rejected":29,"chosen":"\"Audio Twin\" : pourquoi cette nouveauté de Spotify suscite autant de curiosité sur les réseaux sociaux","score":7.5}
+{"ts":"2026-12-04T08:12:51.858Z","runId":"20261204081235-ca5e","level":"info","event":"gemini.call","purpose":"generate","model":"gemini-3.6-flash","inputTokens":4771,"outputTokens":2848,"costUsd":0.028517}
+{"ts":"2026-12-04T08:12:53.278Z","runId":"20261204081235-ca5e","level":"info","event":"gemini.call","purpose":"judge","model":"gemini-3.5-flash-lite","inputTokens":950,"outputTokens":56,"costUsd":0.000425}
+{"ts":"2026-12-04T08:12:53.278Z","runId":"20261204081235-ca5e","level":"info","event":"judge.result","slot":"2026-12-04#0","attempt":1,"humor":7,"coherence":9,"risk":0,"issues":[]}
+{"ts":"2026-12-04T08:12:53.283Z","runId":"20261204081235-ca5e","level":"info","event":"publish.ok","slot":"2026-12-04#0","id":"5a41c36f78ba","slug":"edito-si-l-algorithme-m-a-trouve-un-jumeau-musical-qu-il","url":"/articles/edito-si-l-algorithme-m-a-trouve-un-jumeau-musical-qu-il/","attempt":1,"dryRun":false}

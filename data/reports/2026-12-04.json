@@ -1,14 +1,27 @@
 {
   "date": "2026-12-04",
   "target": 5,
-  "publishedCount": 0,
-  "articles": [],
+  "publishedCount": 1,
+  "articles": [
+    {
+      "id": "5a41c36f78ba",
+      "ref": "261204-01",
+      "title": "Édito : Si l’algorithme m’a trouvé un « jumeau musical », qu’il commence par régler la moitié de mon abonnement",
+      "category": "editos",
+      "slug": "edito-si-l-algorithme-m-a-trouve-un-jumeau-musical-qu-il"
+    }
+  ],
   "slots": [
     {
       "idx": 0,
       "hhmm": "09:10",
-      "status": "pending",
-      "attempts": 0
+      "attempts": 1,
+      "status": "published",
+      "startedAt": "2026-12-04T08:12:35.992Z",
+      "articleId": "5a41c36f78ba",
+      "publishedAt": "2026-12-04T08:12:35.992Z",
+      "topicId": "b84cfc40bf69",
+      "lastError": null
     },
     {
       "idx": 1,
@@ -38,19 +51,19 @@
   "rejections": 0,
   "quarantined": 9,
   "api": {
-    "calls": 0,
-    "inputTokens": 0,
-    "outputTokens": 0,
-    "costUsd": 0,
+    "calls": 2,
+    "inputTokens": 5721,
+    "outputTokens": 2904,
+    "costUsd": 0.028942,
     "dailyCapUsd": 1,
-    "monthCostUsd": 0.423581,
+    "monthCostUsd": 0.452523,
     "monthlyCapUsd": 15
   },
   "paused": false,
   "lastRun": {
-    "at": "2026-12-03T11:42:34.328Z",
-    "runId": "20261203114234-eee6",
-    "published": 0,
-    "stopped": "quota"
+    "at": "2026-12-04T08:12:35.213Z",
+    "runId": "20261204081235-ca5e",
+    "published": 1,
+    "stopped": null
   }
 }
