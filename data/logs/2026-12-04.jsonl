@@ -87,3 +87,27 @@
 {"ts":"2026-12-04T09:43:14.046Z","runId":"20261204094231-8920","level":"info","event":"gemini.call","purpose":"judge","model":"gemini-3.5-flash-lite","inputTokens":810,"outputTokens":91,"costUsd":0.000471}
 {"ts":"2026-12-04T09:43:14.046Z","runId":"20261204094231-8920","level":"info","event":"judge.result","slot":"2026-12-04#3","attempt":1,"humor":7,"coherence":9,"risk":1,"issues":[]}
 {"ts":"2026-12-04T09:43:14.050Z","runId":"20261204094231-8920","level":"info","event":"publish.ok","slot":"2026-12-04#3","id":"0800a5a4bf5c","slug":"entree-en-bourse-d-un-geant-de-l-ia-l-actionnaire-reclame","url":"/articles/entree-en-bourse-d-un-geant-de-l-ia-l-actionnaire-reclame/","attempt":1,"dryRun":false}
+{"ts":"2026-12-04T10:12:36.387Z","runId":"20261204101236-9165","level":"info","event":"cycle.start","date":"2026-12-04","due":["2026-12-04#2","2026-12-04#4"],"remainingToday":2,"dryRun":false}
+{"ts":"2026-12-04T10:12:37.177Z","runId":"20261204101236-9165","level":"info","event":"collect.feed_ok","feed":"franceinfo-une","parsed":35,"kept":25}
+{"ts":"2026-12-04T10:12:37.177Z","runId":"20261204101236-9165","level":"info","event":"collect.feed_ok","feed":"lemonde-une","parsed":16,"kept":16}
+{"ts":"2026-12-04T10:12:37.177Z","runId":"20261204101236-9165","level":"info","event":"collect.feed_ok","feed":"liberation","parsed":20,"kept":20}
+{"ts":"2026-12-04T10:12:37.178Z","runId":"20261204101236-9165","level":"info","event":"collect.feed_ok","feed":"france24","parsed":24,"kept":23}
+{"ts":"2026-12-04T10:12:37.178Z","runId":"20261204101236-9165","level":"info","event":"collect.feed_ok","feed":"lemonde-politique","parsed":20,"kept":14}
+{"ts":"2026-12-04T10:12:37.178Z","runId":"20261204101236-9165","level":"info","event":"collect.feed_ok","feed":"franceinfo-politique","parsed":20,"kept":20}
+{"ts":"2026-12-04T10:12:37.178Z","runId":"20261204101236-9165","level":"info","event":"collect.feed_ok","feed":"lemonde-international","parsed":20,"kept":13}
+{"ts":"2026-12-04T10:12:37.178Z","runId":"20261204101236-9165","level":"info","event":"collect.feed_ok","feed":"lemonde-eco","parsed":20,"kept":11}
+{"ts":"2026-12-04T10:12:37.178Z","runId":"20261204101236-9165","level":"info","event":"collect.feed_ok","feed":"lemonde-pixels","parsed":20,"kept":15}
+{"ts":"2026-12-04T10:12:37.179Z","runId":"20261204101236-9165","level":"info","event":"collect.feed_ok","feed":"lemonde-culture","parsed":20,"kept":13}
+{"ts":"2026-12-04T10:12:37.179Z","runId":"20261204101236-9165","level":"info","event":"collect.feed_ok","feed":"lemonde-sport","parsed":20,"kept":1}
+{"ts":"2026-12-04T10:12:37.179Z","runId":"20261204101236-9165","level":"info","event":"collect.feed_ok","feed":"lemonde-planete","parsed":20,"kept":10}
+{"ts":"2026-12-04T10:12:37.179Z","runId":"20261204101236-9165","level":"info","event":"collect.done","items":181}
+{"ts":"2026-12-04T10:12:37.342Z","runId":"20261204101236-9165","level":"info","event":"topic.selection","slot":"2026-12-04#2","target":"monde","candidates":181,"rejected":2,"chosen":"Gambie : l'interdiction de l'excision au cœur de la bataille présidentielle","score":6}
+{"ts":"2026-12-04T10:12:44.840Z","runId":"20261204101236-9165","level":"info","event":"gemini.call","purpose":"generate","model":"gemini-3.6-flash","inputTokens":4703,"outputTokens":1408,"costUsd":0.017615}
+{"ts":"2026-12-04T10:12:44.840Z","runId":"20261204101236-9165","level":"warn","event":"generate.refused","slot":"2026-12-04#2","reason":"Sujet abordant des violences physiques et des atteintes graves a l'integrite corporelle (mutilations genitales feminines), entrant dans le cadre des sujets a proscrire selon la charte editoriale sur l"}
+{"ts":"2026-12-04T10:12:44.845Z","runId":"20261204101236-9165","level":"warn","event":"slot.failed","slot":"2026-12-04#2","reason":"sujet_refuse_par_le_modele"}
+{"ts":"2026-12-04T10:12:44.975Z","runId":"20261204101236-9165","level":"info","event":"topic.selection","slot":"2026-12-04#4","target":"monde","candidates":181,"rejected":0,"chosen":"A Montréal, le « mac and cheese », symbole de la colère sociale","score":6}
+{"ts":"2026-12-04T10:13:01.887Z","runId":"20261204101236-9165","level":"info","event":"gemini.call","purpose":"generate","model":"gemini-3.6-flash","inputTokens":4652,"outputTokens":3149,"costUsd":0.030596}
+{"ts":"2026-12-04T10:13:01.954Z","runId":"20261204101236-9165","level":"warn","event":"validate.deterministic_failed","slot":"2026-12-04#4","attempt":1,"issues":["titre_trop_long","chapo_trop_long"]}
+{"ts":"2026-12-04T10:13:18.182Z","runId":"20261204101236-9165","level":"info","event":"gemini.call","purpose":"generate","model":"gemini-3.6-flash","inputTokens":4719,"outputTokens":3476,"costUsd":0.033149}
+{"ts":"2026-12-04T10:13:19.771Z","runId":"20261204101236-9165","level":"warn","event":"gemini.retry","purpose":"judge","status":503,"attempt":1,"delayMs":4542}
+{"ts":"2026-12-04T10:13:25.227Z","runId":"20261204101236-9165","level":"error","event":"cycle.stopped","reason":"gemini_unavailable","error":"Gemini indisponible apres 2 tentatives (503): {\"error\":{\"code\":503,\"message\":\"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\"status\":\"UNAVAILABLE\"}}"}

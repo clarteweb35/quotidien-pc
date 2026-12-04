@@ -7194,6 +7194,37 @@
       "seenAt": "2026-12-04T09:43:05.691Z",
       "status": "used",
       "usedAt": "2026-12-04T09:43:05.691Z"
+    },
+    "9abb1459938c": {
+      "title": "Hakimi Ballon d'Or africain, drame migratoire au Sénégal, 6 000 morts d'Ebola en RD Congo : l'hebdo Afrique",
+      "url": "https://www.france24.com/fr/afrique/20261204-hakimi-ballon-d-or-africain-drame-migratoire-s%C3%A9n%C3%A9gal-6-000-morts-ebola-rd-congo-l-hebdo-afrique",
+      "category": "monde",
+      "seenAt": "2026-12-04T10:12:37.179Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "633199cd33fb": {
+      "title": "En direct : un incendie sur un site nucléaire russe fait au moins cinq morts",
+      "url": "https://www.france24.com/fr/europe/20261204-ukraine-en-direct-russie-frappe-postes-%C3%A9lectriques-r%C3%A9gions-kiev-dnipro-guerre",
+      "category": "monde",
+      "seenAt": "2026-12-04T10:12:37.179Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "5e85c06f5019": {
+      "title": "Gambie : l'interdiction de l'excision au cœur de la bataille présidentielle",
+      "url": "https://www.france24.com/fr/%C3%A9missions/focus/20261204-gambie-l-interdiction-de-l-excision-au-c%C5%93ur-de-la-bataille-pr%C3%A9sidentielle",
+      "category": "monde",
+      "seenAt": "2026-12-04T10:12:37.179Z",
+      "status": "excluded",
+      "reason": "refused_by_model"
+    },
+    "ae5263cdcf59": {
+      "title": "A Montréal, le « mac and cheese », symbole de la colère sociale",
+      "url": "https://www.lemonde.fr/international/article/2026/12/04/a-montreal-le-mac-and-cheese-symbole-de-la-colere-sociale_6818210_3210.html",
+      "category": "monde",
+      "seenAt": "2026-12-04T10:12:44.845Z",
+      "status": "in_progress"
     }
   },
   "slots": {
@@ -8635,10 +8666,10 @@
         "lastError": null
       },
       "2": {
-        "attempts": 2,
+        "attempts": 3,
         "status": "failed",
-        "startedAt": "2026-12-04T09:42:31.574Z",
-        "lastError": "corps_trop_court"
+        "startedAt": "2026-12-04T10:12:37.179Z",
+        "lastError": "sujet_refuse_par_le_modele"
       },
       "3": {
         "attempts": 1,
@@ -8648,14 +8679,20 @@
         "publishedAt": "2026-12-04T09:43:05.691Z",
         "topicId": "47f44eb86f2e",
         "lastError": null
+      },
+      "4": {
+        "attempts": 1,
+        "status": "failed",
+        "startedAt": "2026-12-04T10:12:44.845Z",
+        "lastError": "gemini_unavailable: Gemini indisponible apres 2 tentatives (503): {\"error\":{\"code\":503,\"message\":\"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\"status\":\"UNAVAILABLE\"}}"
       }
     }
   },
   "lastRun": {
-    "at": "2026-12-04T09:42:31.146Z",
-    "runId": "20261204094231-8920",
-    "published": 1,
-    "stopped": null
+    "at": "2026-12-04T10:12:36.349Z",
+    "runId": "20261204101236-9165",
+    "published": 0,
+    "stopped": "gemini_unavailable"
   },
   "caricatures": {
     "2026-10-27": {
