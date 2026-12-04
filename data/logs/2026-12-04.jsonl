@@ -186,3 +186,4 @@
 {"ts":"2026-12-04T11:15:30.098Z","runId":"20261204111240-e336","level":"info","event":"image.ok","slot":"caricature#2026-12-04","bytes":108510,"costUsd":0}
 {"ts":"2026-12-04T11:15:30.104Z","runId":"20261204111240-e336","level":"info","event":"caricature.ok","date":"2026-12-04","titre":"Le grand bain de foule synthétique"}
 {"ts":"2026-12-04T11:42:36.356Z","runId":"20261204114236-06fb","level":"info","event":"cycle.start","date":"2026-12-04","due":[],"remainingToday":2,"dryRun":false}
+{"ts":"2026-12-04T15:49:58.194Z","runId":"20261204154958-9933","level":"info","event":"cycle.start","date":"2026-12-04","due":[],"remainingToday":2,"dryRun":false}
