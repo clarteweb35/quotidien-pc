@@ -70,27 +70,27 @@
     {
       "idx": 4,
       "hhmm": "11:10",
-      "attempts": 2,
+      "attempts": 3,
       "status": "failed",
-      "startedAt": "2026-12-04T10:42:32.812Z",
-      "lastError": "titre_trop_long"
+      "startedAt": "2026-12-04T11:12:42.029Z",
+      "lastError": "corps_trop_court"
     }
   ],
-  "rejections": 3,
-  "quarantined": 11,
+  "rejections": 4,
+  "quarantined": 12,
   "api": {
-    "calls": 21,
-    "inputTokens": 66638,
-    "outputTokens": 37368,
-    "costUsd": 0.372121,
+    "calls": 26,
+    "inputTokens": 77696,
+    "outputTokens": 43182,
+    "costUsd": 0.430496,
     "dailyCapUsd": 1,
-    "monthCostUsd": 0.795702,
+    "monthCostUsd": 0.854077,
     "monthlyCapUsd": 15
   },
   "paused": false,
   "lastRun": {
-    "at": "2026-12-04T10:42:32.398Z",
-    "runId": "20261204104232-b663",
+    "at": "2026-12-04T11:12:40.649Z",
+    "runId": "20261204111240-e336",
     "published": 0,
     "stopped": null
   }

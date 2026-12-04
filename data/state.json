@@ -7262,8 +7262,41 @@
       "title": "Enquête – 100 000 posts analysés : la percée de David Lisnard sur les réseaux est-elle authentique ?",
       "url": "https://www.france24.com/fr/france/20261204-enqu%C3%AAte-100-000-posts-analys%C3%A9s-perc%C3%A9e-david-lisnard-r%C3%A9seaux-est-elle-authentique-presidentielle",
       "category": "monde",
-      "seenAt": "2026-12-04T10:42:32.812Z",
-      "status": "rejected"
+      "seenAt": "2026-12-04T11:15:02.166Z",
+      "status": "used",
+      "usedAt": "2026-12-04T11:15:02.166Z"
+    },
+    "d71dd35811cb": {
+      "title": "Attentat de Trappes : un hommage et des fractures",
+      "url": "https://www.france24.com/fr/%C3%A9missions/dans-la-presse/20261204-attentat-de-trappes-un-hommage-et-des-fractures",
+      "category": "monde",
+      "seenAt": "2026-12-04T11:12:42.029Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "4de5362e8ae5": {
+      "title": "Indonésie : 62 morts dans des émeutes liées aux aspirations indépendantistes de la Papouasie",
+      "url": "https://www.france24.com/fr/asie-pacifique/20261204-indon%C3%A9sie-62-morts-%C3%A9meutes-li%C3%A9es-aspirations-ind%C3%A9pendantistes-papouasie-%C3%A9tudiant-d%C3%A9plac%C3%A9s",
+      "category": "monde",
+      "seenAt": "2026-12-04T11:12:42.029Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "c153f7c98943": {
+      "title": "Guerre en Ukraine : frappes russes mortelles dans la région de Kherson",
+      "url": "https://www.france24.com/fr/vid%C3%A9o/20261204-guerre-en-ukraine-frappes-russes-mortelles-dans-la-r%C3%A9gion-de-kherson",
+      "category": "monde",
+      "seenAt": "2026-12-04T11:12:42.029Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "17a2c5f63ab2": {
+      "title": "Replay : hommage aux victimes de l'attentat de Trappes et La Verrière",
+      "url": "https://www.france24.com/fr/vid%C3%A9o/20261204-replay-hommage-aux-victimes-de-l-attentat-de-trappes-et-la-verri%C3%A8re",
+      "category": "monde",
+      "seenAt": "2026-12-04T11:12:42.029Z",
+      "status": "excluded",
+      "reason": "sensitive"
     }
   },
   "slots": {
@@ -8720,16 +8753,16 @@
         "lastError": null
       },
       "4": {
-        "attempts": 2,
+        "attempts": 3,
         "status": "failed",
-        "startedAt": "2026-12-04T10:42:32.812Z",
-        "lastError": "titre_trop_long"
+        "startedAt": "2026-12-04T11:12:42.029Z",
+        "lastError": "corps_trop_court"
       }
     }
   },
   "lastRun": {
-    "at": "2026-12-04T10:42:32.398Z",
-    "runId": "20261204104232-b663",
+    "at": "2026-12-04T11:12:40.649Z",
+    "runId": "20261204111240-e336",
     "published": 0,
     "stopped": null
   },
@@ -8920,9 +8953,9 @@
       "lastError": "UnavailableError: Gemini indisponible apres 2 tentatives (503): {\"error\":{\"code\":503,\"message\":\"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\"status"
     },
     "2026-12-04": {
-      "status": "failed",
-      "attempts": 1,
-      "lastError": "image_indisponible"
+      "status": "published",
+      "attempts": 2,
+      "lastError": null
     }
   }
 }

@@ -1013,6 +1013,91 @@
       "judge": null,
       "status": "quarantined",
       "retries": 0
+    },
+    {
+      "id": "e4b558b6e3b4",
+      "createdAt": "2026-12-04T11:12:42.029Z",
+      "slotKey": "2026-12-04#4",
+      "topic": {
+        "id": "1e8965fd766b",
+        "title": "Enquête – 100 000 posts analysés : la percée de David Lisnard sur les réseaux est-elle authentique ?",
+        "summary": "Depuis le mois de septembre, le candidat à la présidentielle David Lisnard réalise une percée sur les réseaux sociaux, qui s'est traduite par une progression dans les sondages. Mais cette popularité rapidement acquise a suscité des doutes : serait-elle artificielle ? La rédaction des Observateurs a analysé plus de 105 000 publications sur X : bien qu'organisé, le succès de cette communication para",
+        "url": "https://www.france24.com/fr/france/20261204-enqu%C3%AAte-100-000-posts-analys%C3%A9s-perc%C3%A9e-david-lisnard-r%C3%A9seaux-est-elle-authentique-presidentielle",
+        "publishedAt": "2026-12-04T10:27:30.000Z",
+        "feedId": "france24",
+        "sourceName": "France 24",
+        "category": "monde",
+        "score": 6,
+        "kind": "news",
+        "forcedCategory": "monde"
+      },
+      "article": {
+        "status": "ready_for_review",
+        "rejection_reason": "",
+        "title": "Popularité en ligne : un audit mondial révèle que 94 % des interactions proviennent d'algorithmes perplexes",
+        "chapo": "Une grande étude internationale décortique l'explosion de popularité des personnalités politiques sur les réseaux sociaux. Les experts confirment que l'engouement est réel, bien que majoritairement généré par des aspirateurs connectés hésitants.",
+        "category": "monde",
+        "tags": [
+          "reseaux sociaux",
+          "diplomatie",
+          "audit",
+          "statistiques",
+          "technologie"
+        ],
+        "seo_description": "Un audit international analyse la popularité numérique des dirigeants et conclut à un engouement massif généré par des objets connectés perplexes.",
+        "angle": "L'analyse minutieuse des statistiques numériques démontre que l'enthousiasme sur les réseaux provient essentiellement d'appareils électroménagers intelligents.",
+        "fictional_elements": [
+          "L'Observatoire mondial des métriques virtuelles",
+          "Le rapport annuel d'Helsinki sur la ferveur numérique",
+          "Les aspirateurs connectés inscrits sur les réseaux"
+        ],
+        "author": "Alexandre Villedieu",
+        "image_prompt": "Un diplomate en costume sombre présentant un graphique géant devant un parterre d'aspirateurs robots et de grille-pains connectés assis sur des chaises dorées.",
+        "image_alt": "Un diplomate montre un graphique devant une assemblée d'appareils électroménagers.",
+        "quality_checks": {
+          "facts_verified": true,
+          "fiction_clearly_satirical": true,
+          "no_invented_quotes": true,
+          "no_personal_attack": true,
+          "original_angle": true,
+          "no_known_duplicate": true
+        },
+        "body": [
+          {
+            "kind": "p",
+            "text": "L'engouement virtuel dont bénéficient plusieurs personnalités publiques depuis l'automne a enfin trouvé une explication scientifique internationale. Réunis lors d'un sommet extraordinaire à Genève, les spécialistes de l'Observatoire mondial des métriques virtuelles ont publié les conclusions d'une enquête portant sur plus de deux millions de mentions, partages et clics d'encouragement."
+          },
+          {
+            "kind": "h2",
+            "text": "Un électorat essentiellement composé de friteuses intelligentes"
+          },
+          {
+            "kind": "p",
+            "text": "Selon le rapport confidentiel de 400 pages, la progression fulgurante enregistrée sur les plateformes numériques ne doit rien au hasard. Elle repose sur un mécanisme d'une précision remarquable : 94 % des partages enthousiastes sont émis par des processeurs domestiques en phase de mise à jour nocturne. Les friteuses sans huile, les thermostats connectés et certains modèles de lave-linge séchants représenteraient ainsi la composante la plus dynamique du débat public mondial."
+          },
+          {
+            "kind": "h2",
+            "text": "Des algorithmes sincèrement séduits"
+          },
+          {
+            "kind": "p",
+            "text": "Les chercheurs soulignent néanmoins que cette adhésion massive ne saurait être qualifiée de frauduleuse. Les programmes informatiques ne trichent pas, ils sont simplement très impressionnés par les graphiques colorés et les visuels synthétiques. Après analyse du langage binaire, il apparaît que les lignes de code traduisent un véritable attachement émotionnel pour les tableaux statistiques diffusés en ligne."
+          },
+          {
+            "kind": "p",
+            "text": "L'étude conclut toutefois que ce soutien numérique comporte une limite institutionnelle majeure : la quasi-totalité des appareils ménagers consultés ne dispose pas encore du droit de vote dans les démocraties modernes, ce qui pourrait légèrement nuancer l'impact réel de ces métriques lors des futurs scrutins."
+          }
+        ]
+      },
+      "issues": [
+        {
+          "code": "corps_trop_court",
+          "msg": "Corps: 233 mots (minimum 280)"
+        }
+      ],
+      "judge": null,
+      "status": "quarantined",
+      "retries": 0
     }
   ],
   "history": [
@@ -1164,6 +1249,18 @@
       ],
       "messages": [
         "Titre: 131 caracteres (maximum 120)"
+      ]
+    },
+    {
+      "ts": "2026-12-04T11:12:42.029Z",
+      "slot": "2026-12-04#4",
+      "topic": "Enquête – 100 000 posts analysés : la percée de David Lisnard sur les réseaux est-elle authentique ?",
+      "stage": "validation",
+      "reasons": [
+        "corps_trop_court"
+      ],
+      "messages": [
+        "Corps: 233 mots (minimum 280)"
       ]
     }
   ]
