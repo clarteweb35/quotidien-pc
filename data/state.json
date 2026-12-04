@@ -7225,6 +7225,45 @@
       "category": "monde",
       "seenAt": "2026-12-04T10:12:44.845Z",
       "status": "in_progress"
+    },
+    "3417d2fbe540": {
+      "title": "Attentat raciste de Trappes : l'hommage national aux Invalides",
+      "url": "https://www.france24.com/fr/vid%C3%A9o/20261204-attentat-raciste-de-trappes-l-hommage-national-aux-invalides",
+      "category": "monde",
+      "seenAt": "2026-12-04T10:42:32.812Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "5997e1d0e459": {
+      "title": "Non au RN à l'hommage aux victimes de l'attentat raciste de Trappes",
+      "url": "https://www.france24.com/fr/vid%C3%A9o/20261204-non-au-rn-%C3%A0-l-hommage-aux-victimes-de-l-attentat-raciste-de-trappes",
+      "category": "monde",
+      "seenAt": "2026-12-04T10:42:32.812Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "1adf6bffaf0d": {
+      "title": "\"Le racisme tue toujours\": Dominique Sopo répond à nos questions",
+      "url": "https://www.france24.com/fr/vid%C3%A9o/20261204-le-racisme-tue-toujours-dominique-sopo-r%C3%A9pond-%C3%A0-nos-questions",
+      "category": "monde",
+      "seenAt": "2026-12-04T10:42:32.812Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "585c796d17df": {
+      "title": "Attentat de Trappes : les victimes contre la présence du RN à l'hommage national",
+      "url": "https://www.france24.com/fr/vid%C3%A9o/20261204-attentat-de-trappes-les-victimes-contre-la-pr%C3%A9sence-du-rn-%C3%A0-l-hommage-national",
+      "category": "monde",
+      "seenAt": "2026-12-04T10:42:32.812Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "1e8965fd766b": {
+      "title": "Enquête – 100 000 posts analysés : la percée de David Lisnard sur les réseaux est-elle authentique ?",
+      "url": "https://www.france24.com/fr/france/20261204-enqu%C3%AAte-100-000-posts-analys%C3%A9s-perc%C3%A9e-david-lisnard-r%C3%A9seaux-est-elle-authentique-presidentielle",
+      "category": "monde",
+      "seenAt": "2026-12-04T10:42:32.812Z",
+      "status": "rejected"
     }
   },
   "slots": {
@@ -8681,18 +8720,18 @@
         "lastError": null
       },
       "4": {
-        "attempts": 1,
+        "attempts": 2,
         "status": "failed",
-        "startedAt": "2026-12-04T10:12:44.845Z",
-        "lastError": "gemini_unavailable: Gemini indisponible apres 2 tentatives (503): {\"error\":{\"code\":503,\"message\":\"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\"status\":\"UNAVAILABLE\"}}"
+        "startedAt": "2026-12-04T10:42:32.812Z",
+        "lastError": "titre_trop_long"
       }
     }
   },
   "lastRun": {
-    "at": "2026-12-04T10:12:36.349Z",
-    "runId": "20261204101236-9165",
+    "at": "2026-12-04T10:42:32.398Z",
+    "runId": "20261204104232-b663",
     "published": 0,
-    "stopped": "gemini_unavailable"
+    "stopped": null
   },
   "caricatures": {
     "2026-10-27": {
@@ -8879,6 +8918,11 @@
       "status": "failed",
       "attempts": 3,
       "lastError": "UnavailableError: Gemini indisponible apres 2 tentatives (503): {\"error\":{\"code\":503,\"message\":\"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\"status"
+    },
+    "2026-12-04": {
+      "status": "failed",
+      "attempts": 1,
+      "lastError": "image_indisponible"
     }
   }
 }

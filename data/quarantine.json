@@ -925,6 +925,94 @@
       "judge": null,
       "status": "quarantined",
       "retries": 0
+    },
+    {
+      "id": "e4b558b6e3b4",
+      "createdAt": "2026-12-04T10:42:32.812Z",
+      "slotKey": "2026-12-04#4",
+      "topic": {
+        "id": "1e8965fd766b",
+        "title": "Enquête – 100 000 posts analysés : la percée de David Lisnard sur les réseaux est-elle authentique ?",
+        "summary": "Depuis le mois de septembre, le candidat à la présidentielle David Lisnard réalise une percée sur les réseaux sociaux, qui s'est traduite par une progression dans les sondages. Mais cette popularité rapidement acquise a suscité des doutes : serait-elle artificielle ? La rédaction des Observateurs a analysé plus de 105 000 publications sur X : bien qu'organisé, le succès de cette communication para",
+        "url": "https://www.france24.com/fr/france/20261204-enqu%C3%AAte-100-000-posts-analys%C3%A9s-perc%C3%A9e-david-lisnard-r%C3%A9seaux-est-elle-authentique-presidentielle",
+        "publishedAt": "2026-12-04T10:27:30.000Z",
+        "feedId": "france24",
+        "sourceName": "France 24",
+        "category": "monde",
+        "score": 6,
+        "kind": "news",
+        "forcedCategory": "monde"
+      },
+      "article": {
+        "status": "ready_for_review",
+        "rejection_reason": "",
+        "title": "Audit numérique : Une commission internationale tente de certifier l'existence d'internautes réellement passionnés par la politique",
+        "chapo": "Après l’analyse méticuleuse de plus de 100 000 messages en ligne, des experts tentent de déterminer si l’intérêt suscité par les discours politiques provient de véritables passionnés ou d’algorithmes polis.",
+        "category": "monde",
+        "tags": [
+          "réseaux sociaux",
+          "diplomatie",
+          "statistiques",
+          "algorithmes"
+        ],
+        "seo_description": "Des experts internationaux analysent 100 000 publications pour savoir si l'enthousiasme en ligne pour les campagnes politiques repose sur de vrais militants.",
+        "angle": "Face aux doutes sur la spontanéité des flux en ligne, une commission internationale entreprend d'analyser 100 000 messages pour savoir si un être humain peut réellement s'enflammer spontanément pour un programme politique.",
+        "fictional_elements": [
+          "La Commission internationale de certification de l'enthousiasme numérique",
+          "Le protocole de vérification de l'émotion citoyenne par algorithme",
+          "Le barème de chaleur humaine dans les retweets"
+        ],
+        "author": "Alexandre Villedieu",
+        "image_prompt": "Un grand tableau de contrôle dans une salle de conférence internationale, montrant des graphiques de réseaux sociaux stylisés et des silhouettes de diplomates observateurs vus de dos.",
+        "image_alt": "Des silhouettes de diplomates vus de dos devant un écran affichant des courbes statistiques de réseaux sociaux.",
+        "quality_checks": {
+          "facts_verified": true,
+          "fiction_clearly_satirical": true,
+          "no_invented_quotes": true,
+          "no_personal_attack": true,
+          "original_angle": true,
+          "no_known_duplicate": true
+        },
+        "body": [
+          {
+            "kind": "p",
+            "text": "Lorsqu'une courbe d'audience s'envole soudainement sur les réseaux sociaux, le réflexe naturel du monde moderne n'est plus l'émerveillement, mais l'ouverture d'un fichier de calcul. Face au volume massif de publications générées autour des prises de parole politiques, les observateurs internationaux se sont donné pour mission de décortiquer plus de 100 000 messages afin de déterminer la frontière exacte entre la passion citoyenne et la frappe automatisée."
+          },
+          {
+            "kind": "h2",
+            "text": "Le mystère du soutien spontané"
+          },
+          {
+            "kind": "p",
+            "text": "Le point de départ de l'investigation repose sur une interrogation fondamentale : un être humain doté de raison peut-il réellement rédiger, à 7 heures du matin, un message de félicitations enthousiaste à propos d'un rapport budgétaire ? Pour les spécialistes du comportement en ligne, la question se pose légitimement. La régularité des encouragements et l'usage irréprochable de la ponctuation dans certaines vagues de soutien laissent dubitatifs des experts habitués au chaos habituel d'Internet."
+          },
+          {
+            "kind": "p",
+            "text": "L'étude minutieuse des échantillons vise ainsi à repérer les indices d'une éventuelle orchestration. Parmi les critères retenus figurent la fréquence d'utilisation d'émojis applaudissants, le respect strict de la grammaire française et l'absence totale de fautes de frappe — trois éléments traditionnellement suspects sur les plateformes de discussion."
+          },
+          {
+            "kind": "h2",
+            "text": "Vers un brevet d'authenticité citoyenne"
+          },
+          {
+            "kind": "p",
+            "text": "Afin de trancher le débat entre enthousiasme organique et organisation méthodique, les méthodologistes envisagent la création d'un test d'authenticité pour chaque mention favorable. L'idée consisterait à demander aux internautes de prouver leur nature humaine en résolvant un devinette complexe ou en hésitant quelques minutes avant de partager une citation."
+          },
+          {
+            "kind": "p",
+            "text": "En attendant les conclusions définitives de ces analyses par dizaines de milliers de publications, une chose demeure certaine : dans le doute, la sobriété numérique reste le seul moyen d'éviter d'être pris pour un programme informatique particulièrement poli."
+          }
+        ]
+      },
+      "issues": [
+        {
+          "code": "titre_trop_long",
+          "msg": "Titre: 131 caracteres (maximum 120)"
+        }
+      ],
+      "judge": null,
+      "status": "quarantined",
+      "retries": 0
     }
   ],
   "history": [
@@ -1064,6 +1152,18 @@
       "stage": "generation",
       "reasons": [
         "rejet_du_redacteur: Sujet abordant des violences physiques et des atteintes graves a l'integrite corporelle (mutilations genitales feminines), entrant dans le cadre des sujets a proscrire selon la charte editoriale sur l"
+      ]
+    },
+    {
+      "ts": "2026-12-04T10:42:32.812Z",
+      "slot": "2026-12-04#4",
+      "topic": "Enquête – 100 000 posts analysés : la percée de David Lisnard sur les réseaux est-elle authentique ?",
+      "stage": "validation",
+      "reasons": [
+        "titre_trop_long"
+      ],
+      "messages": [
+        "Titre: 131 caracteres (maximum 120)"
       ]
     }
   ]
