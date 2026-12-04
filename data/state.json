@@ -7162,6 +7162,30 @@
       "seenAt": "2026-12-04T08:12:35.992Z",
       "status": "used",
       "usedAt": "2026-12-04T08:12:35.992Z"
+    },
+    "85843a869a9c": {
+      "title": "Le chanteur -M- et la dessinatrice Pénélope Bagieu revisitent les comptines pour enfants",
+      "url": "https://www.lemonde.fr/culture/article/2026/12/03/le-chanteur-m-et-la-dessinatrice-penelope-bagieu-revisitent-les-comptines-pour-enfants_6817935_3246.html",
+      "category": "culture",
+      "seenAt": "2026-12-04T08:42:36.712Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "4be427cf16be": {
+      "title": "« Carmen », de Bizet, le féminicide le plus célèbre et le plus applaudi au monde",
+      "url": "https://www.lemonde.fr/culture/article/2026/12/03/carmen-de-bizet-le-feminicide-le-plus-celebre-et-applaudi-au-monde_6817906_3246.html",
+      "category": "culture",
+      "seenAt": "2026-12-04T08:42:36.712Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "748b229ca5b4": {
+      "title": "La fermeture de la MJC de Persan, loin d’être un cas isolé, illustre la menace qui pèse sur ces lieux de culture",
+      "url": "https://www.lemonde.fr/culture/article/2026/12/04/la-fermeture-de-la-mjc-de-persan-loin-d-etre-un-cas-isole-illustre-la-menace-qui-pese-sur-ces-lieux-de-culture_6818200_3246.html",
+      "category": "culture",
+      "seenAt": "2026-12-04T08:42:36.712Z",
+      "status": "used",
+      "usedAt": "2026-12-04T08:42:36.712Z"
     }
   },
   "slots": {
@@ -8592,12 +8616,21 @@
         "publishedAt": "2026-12-04T08:12:35.992Z",
         "topicId": "b84cfc40bf69",
         "lastError": null
+      },
+      "1": {
+        "attempts": 1,
+        "status": "published",
+        "startedAt": "2026-12-04T08:42:36.712Z",
+        "articleId": "d4a7e02aac1c",
+        "publishedAt": "2026-12-04T08:42:36.712Z",
+        "topicId": "748b229ca5b4",
+        "lastError": null
       }
     }
   },
   "lastRun": {
-    "at": "2026-12-04T08:12:35.213Z",
-    "runId": "20261204081235-ca5e",
+    "at": "2026-12-04T08:42:36.199Z",
+    "runId": "20261204084236-9197",
     "published": 1,
     "stopped": null
   },

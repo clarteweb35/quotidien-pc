@@ -1,7 +1,7 @@
 {
   "date": "2026-12-04",
   "target": 5,
-  "publishedCount": 1,
+  "publishedCount": 2,
   "articles": [
     {
       "id": "5a41c36f78ba",
@@ -9,6 +9,13 @@
       "title": "Édito : Si l’algorithme m’a trouvé un « jumeau musical », qu’il commence par régler la moitié de mon abonnement",
       "category": "editos",
       "slug": "edito-si-l-algorithme-m-a-trouve-un-jumeau-musical-qu-il"
+    },
+    {
+      "id": "d4a7e02aac1c",
+      "ref": "261204-02",
+      "title": "Fermeture des MJC : les usagers invités à faire du théâtre d'improvisation chez eux à voix basse",
+      "category": "culture",
+      "slug": "fermeture-des-mjc-les-usagers-invites-a-faire-du-theatre-d"
     }
   ],
   "slots": [
@@ -26,8 +33,13 @@
     {
       "idx": 1,
       "hhmm": "09:40",
-      "status": "pending",
-      "attempts": 0
+      "attempts": 1,
+      "status": "published",
+      "startedAt": "2026-12-04T08:42:36.712Z",
+      "articleId": "d4a7e02aac1c",
+      "publishedAt": "2026-12-04T08:42:36.712Z",
+      "topicId": "748b229ca5b4",
+      "lastError": null
     },
     {
       "idx": 2,
@@ -51,18 +63,18 @@
   "rejections": 0,
   "quarantined": 9,
   "api": {
-    "calls": 2,
-    "inputTokens": 5721,
-    "outputTokens": 2904,
-    "costUsd": 0.028942,
+    "calls": 7,
+    "inputTokens": 17269,
+    "outputTokens": 9972,
+    "costUsd": 0.095934,
     "dailyCapUsd": 1,
-    "monthCostUsd": 0.452523,
+    "monthCostUsd": 0.519515,
     "monthlyCapUsd": 15
   },
   "paused": false,
   "lastRun": {
-    "at": "2026-12-04T08:12:35.213Z",
-    "runId": "20261204081235-ca5e",
+    "at": "2026-12-04T08:42:36.199Z",
+    "runId": "20261204084236-9197",
     "published": 1,
     "stopped": null
   }

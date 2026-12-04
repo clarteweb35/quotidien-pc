@@ -18,3 +18,26 @@
 {"ts":"2026-12-04T08:12:53.278Z","runId":"20261204081235-ca5e","level":"info","event":"gemini.call","purpose":"judge","model":"gemini-3.5-flash-lite","inputTokens":950,"outputTokens":56,"costUsd":0.000425}
 {"ts":"2026-12-04T08:12:53.278Z","runId":"20261204081235-ca5e","level":"info","event":"judge.result","slot":"2026-12-04#0","attempt":1,"humor":7,"coherence":9,"risk":0,"issues":[]}
 {"ts":"2026-12-04T08:12:53.283Z","runId":"20261204081235-ca5e","level":"info","event":"publish.ok","slot":"2026-12-04#0","id":"5a41c36f78ba","slug":"edito-si-l-algorithme-m-a-trouve-un-jumeau-musical-qu-il","url":"/articles/edito-si-l-algorithme-m-a-trouve-un-jumeau-musical-qu-il/","attempt":1,"dryRun":false}
+{"ts":"2026-12-04T08:42:36.226Z","runId":"20261204084236-9197","level":"info","event":"cycle.start","date":"2026-12-04","due":["2026-12-04#1"],"remainingToday":4,"dryRun":false}
+{"ts":"2026-12-04T08:42:36.710Z","runId":"20261204084236-9197","level":"info","event":"collect.feed_ok","feed":"franceinfo-une","parsed":36,"kept":25}
+{"ts":"2026-12-04T08:42:36.710Z","runId":"20261204084236-9197","level":"info","event":"collect.feed_ok","feed":"lemonde-une","parsed":16,"kept":16}
+{"ts":"2026-12-04T08:42:36.710Z","runId":"20261204084236-9197","level":"info","event":"collect.feed_ok","feed":"liberation","parsed":20,"kept":20}
+{"ts":"2026-12-04T08:42:36.710Z","runId":"20261204084236-9197","level":"info","event":"collect.feed_ok","feed":"france24","parsed":24,"kept":24}
+{"ts":"2026-12-04T08:42:36.710Z","runId":"20261204084236-9197","level":"info","event":"collect.feed_ok","feed":"lemonde-politique","parsed":20,"kept":16}
+{"ts":"2026-12-04T08:42:36.711Z","runId":"20261204084236-9197","level":"info","event":"collect.feed_ok","feed":"franceinfo-politique","parsed":20,"kept":20}
+{"ts":"2026-12-04T08:42:36.711Z","runId":"20261204084236-9197","level":"info","event":"collect.feed_ok","feed":"lemonde-international","parsed":20,"kept":10}
+{"ts":"2026-12-04T08:42:36.711Z","runId":"20261204084236-9197","level":"info","event":"collect.feed_ok","feed":"lemonde-eco","parsed":20,"kept":13}
+{"ts":"2026-12-04T08:42:36.711Z","runId":"20261204084236-9197","level":"info","event":"collect.feed_ok","feed":"lemonde-pixels","parsed":20,"kept":15}
+{"ts":"2026-12-04T08:42:36.711Z","runId":"20261204084236-9197","level":"info","event":"collect.feed_ok","feed":"lemonde-culture","parsed":20,"kept":13}
+{"ts":"2026-12-04T08:42:36.711Z","runId":"20261204084236-9197","level":"info","event":"collect.feed_ok","feed":"lemonde-sport","parsed":20,"kept":1}
+{"ts":"2026-12-04T08:42:36.711Z","runId":"20261204084236-9197","level":"info","event":"collect.feed_ok","feed":"lemonde-planete","parsed":20,"kept":8}
+{"ts":"2026-12-04T08:42:36.712Z","runId":"20261204084236-9197","level":"info","event":"collect.done","items":181}
+{"ts":"2026-12-04T08:42:36.808Z","runId":"20261204084236-9197","level":"info","event":"topic.selection","slot":"2026-12-04#1","target":"culture","candidates":181,"rejected":3,"chosen":"La fermeture de la MJC de Persan, loin d’être un cas isolé, illustre la menace qui pèse sur ces lieux de culture","score":4}
+{"ts":"2026-12-04T08:42:56.512Z","runId":"20261204084236-9197","level":"info","event":"gemini.call","purpose":"generate","model":"gemini-3.6-flash","inputTokens":4649,"outputTokens":3675,"costUsd":0.034536}
+{"ts":"2026-12-04T08:42:56.584Z","runId":"20261204084236-9197","level":"warn","event":"validate.deterministic_failed","slot":"2026-12-04#1","attempt":1,"issues":["chapo_trop_long"]}
+{"ts":"2026-12-04T08:43:13.333Z","runId":"20261204084236-9197","level":"info","event":"gemini.call","purpose":"generate","model":"gemini-3.6-flash","inputTokens":4699,"outputTokens":3253,"costUsd":0.031446}
+{"ts":"2026-12-04T08:43:14.152Z","runId":"20261204084236-9197","level":"info","event":"gemini.call","purpose":"judge","model":"gemini-3.5-flash-lite","inputTokens":959,"outputTokens":80,"costUsd":0.000488}
+{"ts":"2026-12-04T08:43:14.153Z","runId":"20261204084236-9197","level":"info","event":"judge.result","slot":"2026-12-04#1","attempt":2,"humor":7,"coherence":9,"risk":1,"issues":[]}
+{"ts":"2026-12-04T08:43:20.436Z","runId":"20261204084236-9197","level":"info","event":"gemini.call","purpose":"image_judge","model":"gemini-3.5-flash-lite","inputTokens":1241,"outputTokens":60,"costUsd":0.000522}
+{"ts":"2026-12-04T08:43:20.436Z","runId":"20261204084236-9197","level":"info","event":"image.ok","slot":"2026-12-04#1","bytes":56076,"costUsd":0}
+{"ts":"2026-12-04T08:43:20.444Z","runId":"20261204084236-9197","level":"info","event":"publish.ok","slot":"2026-12-04#1","id":"d4a7e02aac1c","slug":"fermeture-des-mjc-les-usagers-invites-a-faire-du-theatre-d","url":"/articles/fermeture-des-mjc-les-usagers-invites-a-faire-du-theatre-d/","attempt":2,"dryRun":false}
