@@ -44,8 +44,10 @@
     {
       "idx": 2,
       "hhmm": "10:10",
-      "status": "pending",
-      "attempts": 0
+      "attempts": 1,
+      "status": "failed",
+      "startedAt": "2026-12-04T09:12:32.008Z",
+      "lastError": "gemini_unavailable: Gemini indisponible apres 2 tentatives (503): {\"error\":{\"code\":503,\"message\":\"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\"status\":\"UNAVAILABLE\"}}"
     },
     {
       "idx": 3,
@@ -63,19 +65,19 @@
   "rejections": 0,
   "quarantined": 9,
   "api": {
-    "calls": 7,
-    "inputTokens": 17269,
-    "outputTokens": 9972,
-    "costUsd": 0.095934,
+    "calls": 9,
+    "inputTokens": 26647,
+    "outputTokens": 16019,
+    "costUsd": 0.155354,
     "dailyCapUsd": 1,
-    "monthCostUsd": 0.519515,
+    "monthCostUsd": 0.578935,
     "monthlyCapUsd": 15
   },
   "paused": false,
   "lastRun": {
-    "at": "2026-12-04T08:42:36.199Z",
-    "runId": "20261204084236-9197",
-    "published": 1,
-    "stopped": null
+    "at": "2026-12-04T09:12:31.564Z",
+    "runId": "20261204091231-ba6f",
+    "published": 0,
+    "stopped": "gemini_unavailable"
   }
 }

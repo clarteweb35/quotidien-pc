@@ -41,3 +41,23 @@
 {"ts":"2026-12-04T08:43:20.436Z","runId":"20261204084236-9197","level":"info","event":"gemini.call","purpose":"image_judge","model":"gemini-3.5-flash-lite","inputTokens":1241,"outputTokens":60,"costUsd":0.000522}
 {"ts":"2026-12-04T08:43:20.436Z","runId":"20261204084236-9197","level":"info","event":"image.ok","slot":"2026-12-04#1","bytes":56076,"costUsd":0}
 {"ts":"2026-12-04T08:43:20.444Z","runId":"20261204084236-9197","level":"info","event":"publish.ok","slot":"2026-12-04#1","id":"d4a7e02aac1c","slug":"fermeture-des-mjc-les-usagers-invites-a-faire-du-theatre-d","url":"/articles/fermeture-des-mjc-les-usagers-invites-a-faire-du-theatre-d/","attempt":2,"dryRun":false}
+{"ts":"2026-12-04T09:12:31.602Z","runId":"20261204091231-ba6f","level":"info","event":"cycle.start","date":"2026-12-04","due":["2026-12-04#2"],"remainingToday":3,"dryRun":false}
+{"ts":"2026-12-04T09:12:32.007Z","runId":"20261204091231-ba6f","level":"info","event":"collect.feed_ok","feed":"franceinfo-une","parsed":37,"kept":25}
+{"ts":"2026-12-04T09:12:32.007Z","runId":"20261204091231-ba6f","level":"info","event":"collect.feed_ok","feed":"lemonde-une","parsed":16,"kept":16}
+{"ts":"2026-12-04T09:12:32.007Z","runId":"20261204091231-ba6f","level":"info","event":"collect.feed_ok","feed":"liberation","parsed":20,"kept":20}
+{"ts":"2026-12-04T09:12:32.008Z","runId":"20261204091231-ba6f","level":"info","event":"collect.feed_ok","feed":"france24","parsed":24,"kept":24}
+{"ts":"2026-12-04T09:12:32.008Z","runId":"20261204091231-ba6f","level":"info","event":"collect.feed_ok","feed":"lemonde-politique","parsed":20,"kept":16}
+{"ts":"2026-12-04T09:12:32.008Z","runId":"20261204091231-ba6f","level":"info","event":"collect.feed_ok","feed":"franceinfo-politique","parsed":20,"kept":20}
+{"ts":"2026-12-04T09:12:32.008Z","runId":"20261204091231-ba6f","level":"info","event":"collect.feed_ok","feed":"lemonde-international","parsed":20,"kept":9}
+{"ts":"2026-12-04T09:12:32.008Z","runId":"20261204091231-ba6f","level":"info","event":"collect.feed_ok","feed":"lemonde-eco","parsed":20,"kept":12}
+{"ts":"2026-12-04T09:12:32.008Z","runId":"20261204091231-ba6f","level":"info","event":"collect.feed_ok","feed":"lemonde-pixels","parsed":20,"kept":15}
+{"ts":"2026-12-04T09:12:32.008Z","runId":"20261204091231-ba6f","level":"info","event":"collect.feed_ok","feed":"lemonde-culture","parsed":20,"kept":14}
+{"ts":"2026-12-04T09:12:32.008Z","runId":"20261204091231-ba6f","level":"info","event":"collect.feed_ok","feed":"lemonde-sport","parsed":20,"kept":1}
+{"ts":"2026-12-04T09:12:32.008Z","runId":"20261204091231-ba6f","level":"info","event":"collect.feed_ok","feed":"lemonde-planete","parsed":20,"kept":8}
+{"ts":"2026-12-04T09:12:32.008Z","runId":"20261204091231-ba6f","level":"info","event":"collect.done","items":180}
+{"ts":"2026-12-04T09:12:32.072Z","runId":"20261204091231-ba6f","level":"info","event":"topic.selection","slot":"2026-12-04#2","target":"economie","candidates":180,"rejected":0,"chosen":"« L’introduction en Bourse d’Anthropic accroît la pression sur son image »","score":6.5}
+{"ts":"2026-12-04T09:12:51.635Z","runId":"20261204091231-ba6f","level":"info","event":"gemini.call","purpose":"generate","model":"gemini-3.6-flash","inputTokens":4664,"outputTokens":2888,"costUsd":0.028656}
+{"ts":"2026-12-04T09:12:51.676Z","runId":"20261204091231-ba6f","level":"warn","event":"validate.deterministic_failed","slot":"2026-12-04#2","attempt":1,"issues":["chapo_trop_long"]}
+{"ts":"2026-12-04T09:13:10.657Z","runId":"20261204091231-ba6f","level":"info","event":"gemini.call","purpose":"generate","model":"gemini-3.6-flash","inputTokens":4714,"outputTokens":3159,"costUsd":0.030764}
+{"ts":"2026-12-04T09:13:10.968Z","runId":"20261204091231-ba6f","level":"warn","event":"gemini.retry","purpose":"judge","status":503,"attempt":1,"delayMs":4951}
+{"ts":"2026-12-04T09:13:16.188Z","runId":"20261204091231-ba6f","level":"error","event":"cycle.stopped","reason":"gemini_unavailable","error":"Gemini indisponible apres 2 tentatives (503): {\"error\":{\"code\":503,\"message\":\"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\"status\":\"UNAVAILABLE\"}}"}

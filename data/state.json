@@ -7186,6 +7186,13 @@
       "seenAt": "2026-12-04T08:42:36.712Z",
       "status": "used",
       "usedAt": "2026-12-04T08:42:36.712Z"
+    },
+    "47f44eb86f2e": {
+      "title": "« L’introduction en Bourse d’Anthropic accroît la pression sur son image »",
+      "url": "https://www.lemonde.fr/idees/article/2026/12/03/l-introduction-en-bourse-d-anthropic-accroit-la-pression-sur-son-image_6817909_3232.html",
+      "category": "economie",
+      "seenAt": "2026-12-04T09:12:32.008Z",
+      "status": "in_progress"
     }
   },
   "slots": {
@@ -8625,14 +8632,20 @@
         "publishedAt": "2026-12-04T08:42:36.712Z",
         "topicId": "748b229ca5b4",
         "lastError": null
+      },
+      "2": {
+        "attempts": 1,
+        "status": "failed",
+        "startedAt": "2026-12-04T09:12:32.008Z",
+        "lastError": "gemini_unavailable: Gemini indisponible apres 2 tentatives (503): {\"error\":{\"code\":503,\"message\":\"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\"status\":\"UNAVAILABLE\"}}"
       }
     }
   },
   "lastRun": {
-    "at": "2026-12-04T08:42:36.199Z",
-    "runId": "20261204084236-9197",
-    "published": 1,
-    "stopped": null
+    "at": "2026-12-04T09:12:31.564Z",
+    "runId": "20261204091231-ba6f",
+    "published": 0,
+    "stopped": "gemini_unavailable"
   },
   "caricatures": {
     "2026-10-27": {
