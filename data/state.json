@@ -7569,6 +7569,22 @@
       "seenAt": "2026-12-05T09:42:31.108Z",
       "status": "used",
       "usedAt": "2026-12-05T09:42:31.108Z"
+    },
+    "f563f13a9123": {
+      "title": "Nouvelle journée de mobilisation des pompiers professionnels vendredi",
+      "url": "https://www.lemonde.fr/societe/article/2026/12/04/nouvelle-journee-de-mobilisation-des-pompiers-professionnels-vendredi_6818002_3224.html",
+      "category": "environnement",
+      "seenAt": "2026-12-05T10:12:31.760Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "5977bce1a93c": {
+      "title": "Comment la fonte de la banquise arctique affecte les rendements de blé en Europe",
+      "url": "https://www.lemonde.fr/sciences/article/2026/12/04/comment-la-fonte-de-la-banquise-arctique-affecte-les-rendements-de-ble-en-europe_6818183_1650684.html",
+      "category": "environnement",
+      "seenAt": "2026-12-05T10:12:31.760Z",
+      "status": "used",
+      "usedAt": "2026-12-05T10:12:31.760Z"
     }
   },
   "slots": {
@@ -9067,12 +9083,21 @@
         "publishedAt": "2026-12-05T09:42:31.108Z",
         "topicId": "e1b72502f6bf",
         "lastError": null
+      },
+      "4": {
+        "attempts": 1,
+        "status": "published",
+        "startedAt": "2026-12-05T10:12:31.760Z",
+        "articleId": "c74fca28489e",
+        "publishedAt": "2026-12-05T10:12:31.760Z",
+        "topicId": "5977bce1a93c",
+        "lastError": null
       }
     }
   },
   "lastRun": {
-    "at": "2026-12-05T09:42:30.614Z",
-    "runId": "20261205094230-2ae9",
+    "at": "2026-12-05T10:12:30.863Z",
+    "runId": "20261205101230-4b07",
     "published": 1,
     "stopped": null
   },

@@ -93,3 +93,24 @@
 {"ts":"2026-12-05T09:43:13.169Z","runId":"20261205094230-2ae9","level":"info","event":"gemini.call","purpose":"judge","model":"gemini-3.5-flash-lite","inputTokens":837,"outputTokens":100,"costUsd":0.000501}
 {"ts":"2026-12-05T09:43:13.170Z","runId":"20261205094230-2ae9","level":"info","event":"judge.result","slot":"2026-12-05#3","attempt":1,"humor":7,"coherence":9,"risk":0,"issues":[]}
 {"ts":"2026-12-05T09:43:13.224Z","runId":"20261205094230-2ae9","level":"info","event":"publish.ok","slot":"2026-12-05#3","id":"5bacb4dc800f","slug":"droit-de-vote-a-16-ans-la-commission-speciale-parvient-a","url":"/articles/droit-de-vote-a-16-ans-la-commission-speciale-parvient-a/","attempt":1,"dryRun":false}
+{"ts":"2026-12-05T10:12:30.887Z","runId":"20261205101230-4b07","level":"info","event":"cycle.start","date":"2026-12-05","due":["2026-12-05#4"],"remainingToday":1,"dryRun":false}
+{"ts":"2026-12-05T10:12:31.759Z","runId":"20261205101230-4b07","level":"info","event":"collect.feed_ok","feed":"franceinfo-une","parsed":31,"kept":25}
+{"ts":"2026-12-05T10:12:31.759Z","runId":"20261205101230-4b07","level":"info","event":"collect.feed_ok","feed":"lemonde-une","parsed":16,"kept":16}
+{"ts":"2026-12-05T10:12:31.759Z","runId":"20261205101230-4b07","level":"info","event":"collect.feed_ok","feed":"liberation","parsed":20,"kept":20}
+{"ts":"2026-12-05T10:12:31.759Z","runId":"20261205101230-4b07","level":"info","event":"collect.feed_ok","feed":"france24","parsed":24,"kept":23}
+{"ts":"2026-12-05T10:12:31.759Z","runId":"20261205101230-4b07","level":"info","event":"collect.feed_ok","feed":"lemonde-politique","parsed":20,"kept":17}
+{"ts":"2026-12-05T10:12:31.759Z","runId":"20261205101230-4b07","level":"info","event":"collect.feed_ok","feed":"franceinfo-politique","parsed":20,"kept":20}
+{"ts":"2026-12-05T10:12:31.759Z","runId":"20261205101230-4b07","level":"info","event":"collect.feed_ok","feed":"lemonde-international","parsed":20,"kept":13}
+{"ts":"2026-12-05T10:12:31.759Z","runId":"20261205101230-4b07","level":"info","event":"collect.feed_ok","feed":"lemonde-eco","parsed":20,"kept":17}
+{"ts":"2026-12-05T10:12:31.760Z","runId":"20261205101230-4b07","level":"info","event":"collect.feed_ok","feed":"lemonde-pixels","parsed":20,"kept":11}
+{"ts":"2026-12-05T10:12:31.760Z","runId":"20261205101230-4b07","level":"info","event":"collect.feed_ok","feed":"lemonde-culture","parsed":20,"kept":17}
+{"ts":"2026-12-05T10:12:31.760Z","runId":"20261205101230-4b07","level":"info","event":"collect.feed_ok","feed":"lemonde-sport","parsed":20,"kept":3}
+{"ts":"2026-12-05T10:12:31.760Z","runId":"20261205101230-4b07","level":"info","event":"collect.feed_ok","feed":"lemonde-planete","parsed":20,"kept":7}
+{"ts":"2026-12-05T10:12:31.760Z","runId":"20261205101230-4b07","level":"info","event":"collect.done","items":189}
+{"ts":"2026-12-05T10:12:31.831Z","runId":"20261205101230-4b07","level":"info","event":"topic.selection","slot":"2026-12-05#4","target":"environnement","candidates":189,"rejected":5,"chosen":"Comment la fonte de la banquise arctique affecte les rendements de blé en Europe","score":5.5}
+{"ts":"2026-12-05T10:12:42.232Z","runId":"20261205101230-4b07","level":"info","event":"gemini.call","purpose":"generate","model":"gemini-3.6-flash","inputTokens":4675,"outputTokens":2252,"costUsd":0.023903}
+{"ts":"2026-12-05T10:12:42.294Z","runId":"20261205101230-4b07","level":"warn","event":"validate.deterministic_failed","slot":"2026-12-05#4","attempt":1,"issues":["titre_trop_long","copie_source"]}
+{"ts":"2026-12-05T10:13:14.038Z","runId":"20261205101230-4b07","level":"info","event":"gemini.call","purpose":"generate","model":"gemini-3.6-flash","inputTokens":4733,"outputTokens":3042,"costUsd":0.029915}
+{"ts":"2026-12-05T10:13:15.373Z","runId":"20261205101230-4b07","level":"info","event":"gemini.call","purpose":"judge","model":"gemini-3.5-flash-lite","inputTokens":947,"outputTokens":56,"costUsd":0.000424}
+{"ts":"2026-12-05T10:13:15.373Z","runId":"20261205101230-4b07","level":"info","event":"judge.result","slot":"2026-12-05#4","attempt":2,"humor":7,"coherence":9,"risk":0,"issues":[]}
+{"ts":"2026-12-05T10:13:15.379Z","runId":"20261205101230-4b07","level":"info","event":"publish.ok","slot":"2026-12-05#4","id":"c74fca28489e","slug":"agriculture-des-cerealiers-de-la-sarthe-surveillent-la","url":"/articles/agriculture-des-cerealiers-de-la-sarthe-surveillent-la/","attempt":2,"dryRun":false}

@@ -1,8 +1,15 @@
 {
   "date": "2026-12-05",
   "target": 5,
-  "publishedCount": 4,
+  "publishedCount": 5,
   "articles": [
+    {
+      "id": "c74fca28489e",
+      "ref": "261205-05",
+      "title": "Agriculture : des céréaliers de la Sarthe surveillent la banquise arctique pour ajuster la cuisson du pain",
+      "category": "environnement",
+      "slug": "agriculture-des-cerealiers-de-la-sarthe-surveillent-la"
+    },
     {
       "id": "5bacb4dc800f",
       "ref": "261205-04",
@@ -80,25 +87,30 @@
     {
       "idx": 4,
       "hhmm": "11:10",
-      "status": "pending",
-      "attempts": 0
+      "attempts": 1,
+      "status": "published",
+      "startedAt": "2026-12-05T10:12:31.760Z",
+      "articleId": "c74fca28489e",
+      "publishedAt": "2026-12-05T10:12:31.760Z",
+      "topicId": "5977bce1a93c",
+      "lastError": null
     }
   ],
   "rejections": 2,
   "quarantined": 14,
   "api": {
-    "calls": 15,
-    "inputTokens": 47686,
-    "outputTokens": 27612,
-    "costUsd": 0.27054,
+    "calls": 18,
+    "inputTokens": 58041,
+    "outputTokens": 32962,
+    "costUsd": 0.324782,
     "dailyCapUsd": 1,
-    "monthCostUsd": 1.124617,
+    "monthCostUsd": 1.178859,
     "monthlyCapUsd": 15
   },
   "paused": false,
   "lastRun": {
-    "at": "2026-12-05T09:42:30.614Z",
-    "runId": "20261205094230-2ae9",
+    "at": "2026-12-05T10:12:30.863Z",
+    "runId": "20261205101230-4b07",
     "published": 1,
     "stopped": null
   }

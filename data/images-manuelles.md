@@ -3,7 +3,12 @@
 Nommez votre image **exactement comme la référence** (ex. `261024-X1.jpg`) et déposez-la dans `site/src/assets/manual/`.
 Formats : `.jpg`, `.png`, `.webp` · paysage 16:9 conseillé, 1280 px de large minimum.
 
-## Sans image (28)
+## Sans image (29)
+
+### `261205-05` — Agriculture : des céréaliers de la Sarthe surveillent la banquise arctique pour ajuster la cuisson du pain
+- Rubrique : environnement
+- Description suggérée : Un agriculteur en bottes de paille et casquette de travail, debout dans un champ de blé sous le soleil, tenant une tablette affichant une carte météo du cercle arctique avec des blocs de glace. Style dessin de presse satirique.
+- Style conseillé : Illustration éditoriale de presse française, dessin à l'encre et aquarelle sur papier ivoire, trait expressif, palette sobre (noir, ivoire, rouge sombre, touches de couleur douce), composition lisible en format paysage.
 
 ### `261205-04` — Droit de vote à 16 ans : la commission spéciale parvient à siéger quatre heures sans prononcer un seul chiffre
 - Rubrique : politique
@@ -145,7 +150,7 @@ Formats : `.jpg`, `.png`, `.webp` · paysage 16:9 conseillé, 1280 px de large m
 - Description suggérée : Un robot humanoïde élégant vêtu d'un costume-cravate mal ajusté debout devant une machine à café d'entreprise, tenant une tasse en céramique, style dessin de presse.
 - Style conseillé : Illustration éditoriale de presse française, dessin à l'encre et aquarelle sur papier ivoire, trait expressif, palette sobre (noir, ivoire, rouge sombre, touches de couleur douce), composition lisible en format paysage.
 
-## Déjà illustrés (12)
+## Déjà illustrés (11)
 
 - `261129-02` — « No Future », mais avec un PEL : quand la droite entreprend de cadrer l’anarchie (261129-02.jpg)
 - `261128-05` — L’armée polonaise adopte une IA de défense mais lui interdit poliment d’avoir accès aux données (261128-05.jpg)
@@ -158,4 +163,3 @@ Formats : `.jpg`, `.png`, `.webp` · paysage 16:9 conseillé, 1280 px de large m
 - `261125-05` — GTA VI sur PC : ces héroïques hackeurs qui sacrifient leur jeunesse pour sauver les joueurs sans console (261125-05.jpg)
 - `261125-04` — Élections en Espagne : les partis politiques remplacent leurs militants par des algorithmes de rancœur (261125-04.jpg)
 - `261125-03` — Emploi : Pour sauver le marché du travail, des experts suggèrent d’imposer aux IA le rythme des réunions de cadrage (261125-03.jpg)
-- `261124-05` — JO d’hiver 2030 : 12 000 gendarmes déployés dans les Alpes pour vérifier que les skieurs font bien leur chasse-neige (261124-05.jpg)
