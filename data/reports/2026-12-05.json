@@ -1,22 +1,35 @@
 {
   "date": "2026-12-05",
   "target": 5,
-  "publishedCount": 0,
-  "articles": [],
+  "publishedCount": 1,
+  "articles": [
+    {
+      "id": "fbaa199b7859",
+      "ref": "261205-01",
+      "title": "Édito : 112 milliards d'euros de dégâts climatiques ? Il est grand temps d'assainir les finances de la météo",
+      "category": "editos",
+      "slug": "edito-112-milliards-d-euros-de-degats-climatiques-il-est"
+    }
+  ],
   "slots": [
     {
       "idx": 0,
       "hhmm": "09:10",
-      "attempts": 1,
-      "status": "failed",
-      "startedAt": "2026-12-05T08:12:38.612Z",
-      "lastError": "signature_dans_le_texte"
+      "attempts": 2,
+      "status": "published",
+      "startedAt": "2026-12-05T08:42:32.481Z",
+      "lastError": null,
+      "articleId": "fbaa199b7859",
+      "publishedAt": "2026-12-05T08:42:32.481Z",
+      "topicId": "5153c99e20e5"
     },
     {
       "idx": 1,
       "hhmm": "09:40",
-      "status": "pending",
-      "attempts": 0
+      "attempts": 1,
+      "status": "failed",
+      "startedAt": "2026-12-05T08:43:00.006Z",
+      "lastError": "corps_trop_court"
     },
     {
       "idx": 2,
@@ -37,22 +50,22 @@
       "attempts": 0
     }
   ],
-  "rejections": 1,
-  "quarantined": 13,
+  "rejections": 2,
+  "quarantined": 14,
   "api": {
-    "calls": 2,
-    "inputTokens": 9687,
-    "outputTokens": 6341,
-    "costUsd": 0.062089,
+    "calls": 6,
+    "inputTokens": 24885,
+    "outputTokens": 14919,
+    "costUsd": 0.14775,
     "dailyCapUsd": 1,
-    "monthCostUsd": 0.916166,
+    "monthCostUsd": 1.001827,
     "monthlyCapUsd": 15
   },
   "paused": false,
   "lastRun": {
-    "at": "2026-12-05T08:12:36.436Z",
-    "runId": "20261205081236-5b7b",
-    "published": 0,
+    "at": "2026-12-05T08:42:32.082Z",
+    "runId": "20261205084232-34b5",
+    "published": 1,
     "stopped": null
   }
 }

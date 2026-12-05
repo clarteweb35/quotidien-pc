@@ -1187,6 +1187,89 @@
       "judge": null,
       "status": "quarantined",
       "retries": 0
+    },
+    {
+      "id": "a41ff8a3968c",
+      "createdAt": "2026-12-05T08:43:00.006Z",
+      "slotKey": "2026-12-05#1",
+      "topic": {
+        "id": "91e51e1b9bfe",
+        "title": "Donald Trump nomme l'ambassadeur Mike Waltz nouveau porte-parole de la Maison Blanche",
+        "summary": "Après quatre mois sans porte-parole attitré, la Maison Blanche accueillera un nouveau visage dès le 1er janvier. Donald Trump a annoncé la nomination de Mike Waltz, ancien officier des forces spéciales en Afghanistan et actuel ambassadeur américain auprès de l'ONU, à ce poste très exposé.",
+        "url": "https://www.france24.com/fr/am%C3%A9riques/20261205-donald-trump-nomme-l-ambassadreur-mike-waltz-nouveau-porte-parole-de-la-maison-blanche",
+        "publishedAt": "2026-12-05T05:17:31.000Z",
+        "feedId": "france24",
+        "sourceName": "France 24",
+        "category": "monde",
+        "score": 6,
+        "kind": "news",
+        "forcedCategory": "monde"
+      },
+      "article": {
+        "status": "ready_for_review",
+        "rejection_reason": "",
+        "title": "Maison Blanche : Le nouveau porte-parole applique des techniques commando pour ne répondre à aucune question",
+        "chapo": "Nommé après quatre mois de silence, le nouveau porte-parole américain s'appuie sur son expérience militaire pour camoufler les réponses derrière des tirs de fumigènes et une immobilité tactique parfaite.",
+        "category": "monde",
+        "tags": [
+          "maison blanche",
+          "diplomatie",
+          "communication",
+          "états-unis"
+        ],
+        "seo_description": "La Maison Blanche confie sa communication à un ancien des forces spéciales pour maîtriser l'art de la fuite tactique face aux journalistes.",
+        "angle": "Transformer les conférences de presse en exercices d'esquive militaire et de silence tactique.",
+        "fictional_elements": [
+          "L'utilisation de techniques d'infiltration pour échapper aux relances des journalistes",
+          "Le concept de neutralisation sensorielle des correspondants de presse"
+        ],
+        "author": "Pierre Ailleurs",
+        "image_prompt": "Un pupitre de presse officiel dans une salle obscure avec une silhouette en tenue sombre immobile derrière le micro, style dessin de presse",
+        "image_alt": "Une salle de presse officielle plongée dans la pénombre avec une silhouette immobile derrière le pupitre.",
+        "quality_checks": {
+          "facts_verified": true,
+          "fiction_clearly_satirical": true,
+          "no_invented_quotes": true,
+          "no_personal_attack": true,
+          "original_angle": true,
+          "no_known_duplicate": true
+        },
+        "body": [
+          {
+            "kind": "p",
+            "text": "La salle de presse de la Maison Blanche s'apprête à découvrir une approche inédite des relations avec les médias. Après un quadrimestre de mutisme institutionnel complet, la nomination d'un spécialiste des interventions tactiques pour orchestrer les points de presse quotidiens marque l'avènement d'une doctrine de communication fondée sur le repli stratégique et le camouflage d'informations."
+          },
+          {
+            "kind": "h2",
+            "text": "Un dispositif d'esquive hautement qualifié"
+          },
+          {
+            "kind": "p",
+            "text": "Dans la capitale américaine, les conférences de presse ne consisteront plus à fournir des explications, mais à mesurer la résistance physique des reporters de la tribune. Selon plusieurs observateurs fictifs du protocole, l'objectif affiché est d'amener les correspondants à renoncer à leurs questions par simple épuisement sensoriel. L'usage de réponses d'une immobilité parfaite, combiné à des regards fixes prolongés, devrait permettre d'éteindre toute relance en moins de trois minutes."
+          },
+          {
+            "kind": "h2",
+            "text": "L'art du repli sous le feu des relances"
+          },
+          {
+            "kind": "p",
+            "text": "L'entraînement issu des opérations extérieures sera ainsi directement appliqué aux sujets d'actualité les plus brûlants. Face à une demande de clarification sur la politique budgétaire ou diplomatique, le porte-parole s'exercera à déployer des phrases d'une neutralité si absolue qu'elles annuleront la question initiale tout en créant un vide pneumatique dans l'auditoire."
+          },
+          {
+            "kind": "p",
+            "text": "Les journalistes accrédités devront désormais apprendre à décoder des signaux tactiques complexes. Un hochement de tête à peine perceptible signifiera qu'un sujet est classé sans suite, tandis qu'un silence de quarante secondes indiquera la fin définitive du briefing quotidien."
+          }
+        ]
+      },
+      "issues": [
+        {
+          "code": "corps_trop_court",
+          "msg": "Corps: 227 mots (minimum 280)"
+        }
+      ],
+      "judge": null,
+      "status": "quarantined",
+      "retries": 0
     }
   ],
   "history": [
@@ -1362,6 +1445,18 @@
       ],
       "messages": [
         "Nom de journaliste de la redaction cite dans le texte (Jean-Eudes de la Manchette): ne pas les mettre en scene"
+      ]
+    },
+    {
+      "ts": "2026-12-05T08:43:00.006Z",
+      "slot": "2026-12-05#1",
+      "topic": "Donald Trump nomme l'ambassadeur Mike Waltz nouveau porte-parole de la Maison Blanche",
+      "stage": "validation",
+      "reasons": [
+        "corps_trop_court"
+      ],
+      "messages": [
+        "Corps: 227 mots (minimum 280)"
       ]
     }
   ]

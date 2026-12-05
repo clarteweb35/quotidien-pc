@@ -19,3 +19,29 @@
 {"ts":"2026-12-05T08:13:17.941Z","runId":"20261205081236-5b7b","level":"warn","event":"validate.deterministic_failed","slot":"2026-12-05#0","attempt":2,"issues":["signature_dans_le_texte"]}
 {"ts":"2026-12-05T08:13:17.941Z","runId":"20261205081236-5b7b","level":"warn","event":"slot.quarantined","slot":"2026-12-05#0","reasons":["signature_dans_le_texte"]}
 {"ts":"2026-12-05T08:13:17.947Z","runId":"20261205081236-5b7b","level":"warn","event":"slot.failed","slot":"2026-12-05#0","reason":"signature_dans_le_texte"}
+{"ts":"2026-12-05T08:42:32.110Z","runId":"20261205084232-34b5","level":"info","event":"cycle.start","date":"2026-12-05","due":["2026-12-05#0","2026-12-05#1"],"remainingToday":5,"dryRun":false}
+{"ts":"2026-12-05T08:42:32.479Z","runId":"20261205084232-34b5","level":"info","event":"collect.feed_ok","feed":"franceinfo-une","parsed":31,"kept":25}
+{"ts":"2026-12-05T08:42:32.480Z","runId":"20261205084232-34b5","level":"info","event":"collect.feed_ok","feed":"lemonde-une","parsed":16,"kept":16}
+{"ts":"2026-12-05T08:42:32.480Z","runId":"20261205084232-34b5","level":"info","event":"collect.feed_ok","feed":"liberation","parsed":20,"kept":20}
+{"ts":"2026-12-05T08:42:32.480Z","runId":"20261205084232-34b5","level":"info","event":"collect.feed_ok","feed":"france24","parsed":24,"kept":23}
+{"ts":"2026-12-05T08:42:32.480Z","runId":"20261205084232-34b5","level":"info","event":"collect.feed_ok","feed":"lemonde-politique","parsed":20,"kept":18}
+{"ts":"2026-12-05T08:42:32.480Z","runId":"20261205084232-34b5","level":"info","event":"collect.feed_ok","feed":"franceinfo-politique","parsed":20,"kept":20}
+{"ts":"2026-12-05T08:42:32.480Z","runId":"20261205084232-34b5","level":"info","event":"collect.feed_ok","feed":"lemonde-international","parsed":20,"kept":10}
+{"ts":"2026-12-05T08:42:32.480Z","runId":"20261205084232-34b5","level":"info","event":"collect.feed_ok","feed":"lemonde-eco","parsed":20,"kept":15}
+{"ts":"2026-12-05T08:42:32.480Z","runId":"20261205084232-34b5","level":"info","event":"collect.feed_ok","feed":"lemonde-pixels","parsed":20,"kept":11}
+{"ts":"2026-12-05T08:42:32.480Z","runId":"20261205084232-34b5","level":"info","event":"collect.feed_ok","feed":"lemonde-culture","parsed":20,"kept":16}
+{"ts":"2026-12-05T08:42:32.480Z","runId":"20261205084232-34b5","level":"info","event":"collect.feed_ok","feed":"lemonde-sport","parsed":20,"kept":3}
+{"ts":"2026-12-05T08:42:32.481Z","runId":"20261205084232-34b5","level":"info","event":"collect.feed_ok","feed":"lemonde-planete","parsed":20,"kept":6}
+{"ts":"2026-12-05T08:42:32.481Z","runId":"20261205084232-34b5","level":"info","event":"collect.done","items":183}
+{"ts":"2026-12-05T08:42:32.826Z","runId":"20261205084232-34b5","level":"info","event":"topic.selection","slot":"2026-12-05#0","target":"editos","candidates":183,"rejected":1,"chosen":"Les événements climatiques de l'été 2026 ont coûté près de 112 milliards d'euros à l'économie européenne","score":8.5}
+{"ts":"2026-12-05T08:42:53.542Z","runId":"20261205084232-34b5","level":"info","event":"gemini.call","purpose":"generate","model":"gemini-3.6-flash","inputTokens":4828,"outputTokens":3875,"costUsd":0.036305}
+{"ts":"2026-12-05T08:42:59.864Z","runId":"20261205084232-34b5","level":"info","event":"gemini.call","purpose":"judge","model":"gemini-3.5-flash-lite","inputTokens":939,"outputTokens":69,"costUsd":0.000454}
+{"ts":"2026-12-05T08:42:59.864Z","runId":"20261205084232-34b5","level":"info","event":"judge.result","slot":"2026-12-05#0","attempt":1,"humor":8,"coherence":9,"risk":1,"issues":[]}
+{"ts":"2026-12-05T08:43:00.005Z","runId":"20261205084232-34b5","level":"info","event":"publish.ok","slot":"2026-12-05#0","id":"fbaa199b7859","slug":"edito-112-milliards-d-euros-de-degats-climatiques-il-est","url":"/articles/edito-112-milliards-d-euros-de-degats-climatiques-il-est/","attempt":1,"dryRun":false}
+{"ts":"2026-12-05T08:43:00.124Z","runId":"20261205084232-34b5","level":"info","event":"topic.selection","slot":"2026-12-05#1","target":"monde","candidates":183,"rejected":0,"chosen":"Donald Trump nomme l'ambassadeur Mike Waltz nouveau porte-parole de la Maison Blanche","score":6}
+{"ts":"2026-12-05T08:43:16.353Z","runId":"20261205084232-34b5","level":"info","event":"gemini.call","purpose":"generate","model":"gemini-3.6-flash","inputTokens":4682,"outputTokens":2415,"costUsd":0.025136}
+{"ts":"2026-12-05T08:43:16.407Z","runId":"20261205084232-34b5","level":"warn","event":"validate.deterministic_failed","slot":"2026-12-05#1","attempt":1,"issues":["titre_trop_long","chapo_trop_long"]}
+{"ts":"2026-12-05T08:43:31.713Z","runId":"20261205084232-34b5","level":"info","event":"gemini.call","purpose":"generate","model":"gemini-3.6-flash","inputTokens":4749,"outputTokens":2219,"costUsd":0.023766}
+{"ts":"2026-12-05T08:43:31.756Z","runId":"20261205084232-34b5","level":"warn","event":"validate.deterministic_failed","slot":"2026-12-05#1","attempt":2,"issues":["corps_trop_court"]}
+{"ts":"2026-12-05T08:43:31.756Z","runId":"20261205084232-34b5","level":"warn","event":"slot.quarantined","slot":"2026-12-05#1","reasons":["corps_trop_court"]}
+{"ts":"2026-12-05T08:43:31.761Z","runId":"20261205084232-34b5","level":"warn","event":"slot.failed","slot":"2026-12-05#1","reason":"corps_trop_court"}

@@ -7494,7 +7494,23 @@
       "title": "Les événements climatiques de l'été 2026 ont coûté près de 112 milliards d'euros à l'économie européenne",
       "url": "https://www.franceinfo.fr/environnement/crise-climatique/les-evenements-climatiques-de-l-ete-2026-ont-coute-pres-de-112-milliards-d-euros-a-l-economie-europeenne_8315349.html#xtor=RSS-3-[lestitres]",
       "category": "editos",
-      "seenAt": "2026-12-05T08:12:38.612Z",
+      "seenAt": "2026-12-05T08:42:32.481Z",
+      "status": "used",
+      "usedAt": "2026-12-05T08:42:32.481Z"
+    },
+    "fbb2925966b8": {
+      "title": "Yolaine de Kepper, fondatrice de l'AFM : le combat d'une mère à l'origine des énormes progrès contre la myopathie",
+      "url": "https://france3-regions.franceinfo.fr/pays-de-la-loire/maine-et-loire/angers/portrait-yolaine-de-kepper-fondatrice-de-l-afm-le-combat-d-une-mere-a-l-origine-des-enormes-progres-contre-la-myopathie-3461150.html#xtor=RSS-3-[lestitres]",
+      "category": "societe",
+      "seenAt": "2026-12-05T08:42:32.481Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "91e51e1b9bfe": {
+      "title": "Donald Trump nomme l'ambassadeur Mike Waltz nouveau porte-parole de la Maison Blanche",
+      "url": "https://www.france24.com/fr/am%C3%A9riques/20261205-donald-trump-nomme-l-ambassadreur-mike-waltz-nouveau-porte-parole-de-la-maison-blanche",
+      "category": "monde",
+      "seenAt": "2026-12-05T08:43:00.006Z",
       "status": "rejected"
     }
   },
@@ -8960,17 +8976,26 @@
     },
     "2026-12-05": {
       "0": {
+        "attempts": 2,
+        "status": "published",
+        "startedAt": "2026-12-05T08:42:32.481Z",
+        "lastError": null,
+        "articleId": "fbaa199b7859",
+        "publishedAt": "2026-12-05T08:42:32.481Z",
+        "topicId": "5153c99e20e5"
+      },
+      "1": {
         "attempts": 1,
         "status": "failed",
-        "startedAt": "2026-12-05T08:12:38.612Z",
-        "lastError": "signature_dans_le_texte"
+        "startedAt": "2026-12-05T08:43:00.006Z",
+        "lastError": "corps_trop_court"
       }
     }
   },
   "lastRun": {
-    "at": "2026-12-05T08:12:36.436Z",
-    "runId": "20261205081236-5b7b",
-    "published": 0,
+    "at": "2026-12-05T08:42:32.082Z",
+    "runId": "20261205084232-34b5",
+    "published": 1,
     "stopped": null
   },
   "caricatures": {
