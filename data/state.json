@@ -7633,6 +7633,22 @@
       "seenAt": "2026-12-05T11:12:29.533Z",
       "status": "excluded",
       "reason": "sensitive"
+    },
+    "83ac5eef695a": {
+      "title": "Ouganda : inquiétude après la disparition d'une militante",
+      "url": "https://www.france24.com/fr/vid%C3%A9o/20261205-ouganda-inqui%C3%A9tude-apr%C3%A8s-la-disparition-d-une-militante",
+      "category": "monde",
+      "seenAt": "2026-12-05T11:42:29.779Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "d819d9801e34": {
+      "title": "Affaire Nvidia : le groupe reconnaît des « faiblesses importantes » dans ses contrôles internes ; Donald Trump continue de soutenir Jensen Huang",
+      "url": "https://www.lemonde.fr/international/article/2026/12/05/affaire-nvidia-le-groupe-reconnait-des-faiblesses-importantes-dans-ses-controles-internes-donald-trump-continue-de-soutenir-jensen-huang_6818332_3210.html",
+      "category": "monde",
+      "seenAt": "2026-12-05T11:42:29.779Z",
+      "status": "used",
+      "usedAt": "2026-12-05T11:42:29.779Z"
     }
   },
   "slots": {
@@ -9341,9 +9357,9 @@
       "lastError": null
     },
     "2026-12-05": {
-      "status": "failed",
-      "attempts": 2,
-      "lastError": "image_indisponible"
+      "status": "published",
+      "attempts": 3,
+      "lastError": null
     }
   }
 }
