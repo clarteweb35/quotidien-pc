@@ -7529,6 +7529,46 @@
       "seenAt": "2026-12-05T09:14:56.763Z",
       "status": "used",
       "usedAt": "2026-12-05T09:14:56.763Z"
+    },
+    "179556375e4d": {
+      "title": "Violences dans le périscolaire à Paris : 281 agents suspendus en 2026, dont 108 pour « violences sexuelles supposées » sur des enfants",
+      "url": "https://www.lemonde.fr/societe/article/2026/12/04/violences-dans-le-periscolaire-parisien-281-agents-suspendus-en-2026-dont-108-pour-violences-sexuelles-supposees-sur-des-enfants_6818265_3224.html",
+      "category": "politique",
+      "seenAt": "2026-12-05T09:42:31.108Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "ba483dbf0442": {
+      "title": "Hommage aux victimes de l'attentat dans les Yvelines, banquets du Canon français, campagne présidentielle de Raphaël Glucksmann... Le \"8h30 franceinfo\" de Yannick Jadot",
+      "url": "https://www.franceinfo.fr/replay-radio/8h30-fauvelle-dely/hommage-aux-victimes-de-l-attentat-dans-les-yvelines-banquets-du-canon-francais-campagne-presidentielle-de-raphael-glucksmann-le-8h30-franceinfo-de-yannick-jadot_8293184.html#xtor=RSS-3-%5Bpolitique%5D",
+      "category": "politique",
+      "seenAt": "2026-12-05T09:42:31.108Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "1876183b1cce": {
+      "title": "Hommage national aux victimes de l'attentat raciste de Trappes : le maire Ali Rabeh déplore la présence d'élus du RN",
+      "url": "https://www.franceinfo.fr/faits-divers/terrorisme/attentat-raciste-a-trappes/hommage-national-aux-victimes-de-l-attentat-raciste-de-trappes-le-maire-ali-rabeh-deplore-la-presence-d-elus-du-rn_8315364.html#xtor=RSS-3-%5Bpolitique%5D",
+      "category": "politique",
+      "seenAt": "2026-12-05T09:42:31.108Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "82e3500f1929": {
+      "title": "Attentat de Trappes : \"Après l'hommage d'aujourd'hui, j'espère que chacun d'entre nous fait son examen de conscience\", réagit Nathalie Loiseau, porte-parole d'Édouard Philippe",
+      "url": "https://www.franceinfo.fr/faits-divers/terrorisme/attentat-raciste-a-trappes/attentat-de-trappes-apres-l-hommage-d-aujourd-hui-j-espere-que-chacun-d-entre-nous-fait-son-examen-de-conscience-reagit-nathalie-loiseau-porte-parole-d-edouard-philippe_8315319.html#xtor=RSS-3-%5Bpolitique%5D",
+      "category": "politique",
+      "seenAt": "2026-12-05T09:42:31.108Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "e1b72502f6bf": {
+      "title": "Droit de vote à 16 ans : la réforme est-elle possible avant l’élection présidentielle ?",
+      "url": "https://www.lemonde.fr/les-decodeurs/article/2026/12/05/droit-de-vote-a-16-ans-la-reforme-est-elle-possible-avant-l-election-presidentielle_6818515_4355770.html",
+      "category": "politique",
+      "seenAt": "2026-12-05T09:42:31.108Z",
+      "status": "used",
+      "usedAt": "2026-12-05T09:42:31.108Z"
     }
   },
   "slots": {
@@ -9018,13 +9058,22 @@
         "publishedAt": "2026-12-05T09:14:56.763Z",
         "topicId": "a190bcf2c7af",
         "lastError": null
+      },
+      "3": {
+        "attempts": 1,
+        "status": "published",
+        "startedAt": "2026-12-05T09:42:31.108Z",
+        "articleId": "5bacb4dc800f",
+        "publishedAt": "2026-12-05T09:42:31.108Z",
+        "topicId": "e1b72502f6bf",
+        "lastError": null
       }
     }
   },
   "lastRun": {
-    "at": "2026-12-05T09:12:34.419Z",
-    "runId": "20261205091234-6d04",
-    "published": 2,
+    "at": "2026-12-05T09:42:30.614Z",
+    "runId": "20261205094230-2ae9",
+    "published": 1,
     "stopped": null
   },
   "caricatures": {

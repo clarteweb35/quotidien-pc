@@ -3,7 +3,12 @@
 Nommez votre image **exactement comme la référence** (ex. `261024-X1.jpg`) et déposez-la dans `site/src/assets/manual/`.
 Formats : `.jpg`, `.png`, `.webp` · paysage 16:9 conseillé, 1280 px de large minimum.
 
-## Sans image (27)
+## Sans image (28)
+
+### `261205-04` — Droit de vote à 16 ans : la commission spéciale parvient à siéger quatre heures sans prononcer un seul chiffre
+- Rubrique : politique
+- Description suggérée : Une salle de commission parlementaire en dessin de presse avec des sieges en velours rouge, des micros sur table et un tableau blanc totalement vierge devant lequel des silhouettes d elus hochent la tete de maniere indecise.
+- Style conseillé : Illustration éditoriale de presse française, dessin à l'encre et aquarelle sur papier ivoire, trait expressif, palette sobre (noir, ivoire, rouge sombre, touches de couleur douce), composition lisible en format paysage.
 
 ### `261205-03` — Face aux progrès de l’IA, le Haut Comité des Mathématiques se réunit en urgence pour ne surtout rien préciser
 - Rubrique : tech
@@ -140,7 +145,7 @@ Formats : `.jpg`, `.png`, `.webp` · paysage 16:9 conseillé, 1280 px de large m
 - Description suggérée : Un robot humanoïde élégant vêtu d'un costume-cravate mal ajusté debout devant une machine à café d'entreprise, tenant une tasse en céramique, style dessin de presse.
 - Style conseillé : Illustration éditoriale de presse française, dessin à l'encre et aquarelle sur papier ivoire, trait expressif, palette sobre (noir, ivoire, rouge sombre, touches de couleur douce), composition lisible en format paysage.
 
-## Déjà illustrés (13)
+## Déjà illustrés (12)
 
 - `261129-02` — « No Future », mais avec un PEL : quand la droite entreprend de cadrer l’anarchie (261129-02.jpg)
 - `261128-05` — L’armée polonaise adopte une IA de défense mais lui interdit poliment d’avoir accès aux données (261128-05.jpg)
@@ -154,4 +159,3 @@ Formats : `.jpg`, `.png`, `.webp` · paysage 16:9 conseillé, 1280 px de large m
 - `261125-04` — Élections en Espagne : les partis politiques remplacent leurs militants par des algorithmes de rancœur (261125-04.jpg)
 - `261125-03` — Emploi : Pour sauver le marché du travail, des experts suggèrent d’imposer aux IA le rythme des réunions de cadrage (261125-03.jpg)
 - `261124-05` — JO d’hiver 2030 : 12 000 gendarmes déployés dans les Alpes pour vérifier que les skieurs font bien leur chasse-neige (261124-05.jpg)
-- `261124-03` — Livret A : le gouvernement rappelle que l'épargne est faite pour rester sur un compte, pas pour être dépensée (261124-03.jpg)

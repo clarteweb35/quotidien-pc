@@ -74,3 +74,22 @@
 {"ts":"2026-12-05T09:15:21.598Z","runId":"20261205091234-6d04","level":"info","event":"gemini.call","purpose":"judge","model":"gemini-3.5-flash-lite","inputTokens":1034,"outputTokens":84,"costUsd":0.00052}
 {"ts":"2026-12-05T09:15:21.598Z","runId":"20261205091234-6d04","level":"info","event":"judge.result","slot":"2026-12-05#2","attempt":1,"humor":8,"coherence":9,"risk":1,"issues":[]}
 {"ts":"2026-12-05T09:15:21.604Z","runId":"20261205091234-6d04","level":"info","event":"publish.ok","slot":"2026-12-05#2","id":"632550a85621","slug":"face-aux-progres-de-l-ia-le-haut-comite-des-mathematiques","url":"/articles/face-aux-progres-de-l-ia-le-haut-comite-des-mathematiques/","attempt":1,"dryRun":false}
+{"ts":"2026-12-05T09:42:30.627Z","runId":"20261205094230-2ae9","level":"info","event":"cycle.start","date":"2026-12-05","due":["2026-12-05#3"],"remainingToday":2,"dryRun":false}
+{"ts":"2026-12-05T09:42:31.106Z","runId":"20261205094230-2ae9","level":"info","event":"collect.feed_ok","feed":"franceinfo-une","parsed":31,"kept":25}
+{"ts":"2026-12-05T09:42:31.106Z","runId":"20261205094230-2ae9","level":"info","event":"collect.feed_ok","feed":"lemonde-une","parsed":16,"kept":16}
+{"ts":"2026-12-05T09:42:31.106Z","runId":"20261205094230-2ae9","level":"info","event":"collect.feed_ok","feed":"liberation","parsed":20,"kept":20}
+{"ts":"2026-12-05T09:42:31.106Z","runId":"20261205094230-2ae9","level":"info","event":"collect.feed_ok","feed":"france24","parsed":24,"kept":23}
+{"ts":"2026-12-05T09:42:31.106Z","runId":"20261205094230-2ae9","level":"info","event":"collect.feed_ok","feed":"lemonde-politique","parsed":20,"kept":16}
+{"ts":"2026-12-05T09:42:31.106Z","runId":"20261205094230-2ae9","level":"info","event":"collect.feed_ok","feed":"franceinfo-politique","parsed":20,"kept":20}
+{"ts":"2026-12-05T09:42:31.107Z","runId":"20261205094230-2ae9","level":"info","event":"collect.feed_ok","feed":"lemonde-international","parsed":20,"kept":12}
+{"ts":"2026-12-05T09:42:31.107Z","runId":"20261205094230-2ae9","level":"info","event":"collect.feed_ok","feed":"lemonde-eco","parsed":20,"kept":16}
+{"ts":"2026-12-05T09:42:31.107Z","runId":"20261205094230-2ae9","level":"info","event":"collect.feed_ok","feed":"lemonde-pixels","parsed":20,"kept":11}
+{"ts":"2026-12-05T09:42:31.107Z","runId":"20261205094230-2ae9","level":"info","event":"collect.feed_ok","feed":"lemonde-culture","parsed":20,"kept":17}
+{"ts":"2026-12-05T09:42:31.107Z","runId":"20261205094230-2ae9","level":"info","event":"collect.feed_ok","feed":"lemonde-sport","parsed":20,"kept":3}
+{"ts":"2026-12-05T09:42:31.107Z","runId":"20261205094230-2ae9","level":"info","event":"collect.feed_ok","feed":"lemonde-planete","parsed":20,"kept":7}
+{"ts":"2026-12-05T09:42:31.107Z","runId":"20261205094230-2ae9","level":"info","event":"collect.done","items":186}
+{"ts":"2026-12-05T09:42:31.294Z","runId":"20261205094230-2ae9","level":"info","event":"topic.selection","slot":"2026-12-05#3","target":"politique","candidates":186,"rejected":4,"chosen":"Droit de vote à 16 ans : la réforme est-elle possible avant l’élection présidentielle ?","score":8.5}
+{"ts":"2026-12-05T09:43:10.452Z","runId":"20261205094230-2ae9","level":"info","event":"gemini.call","purpose":"generate","model":"gemini-3.6-flash","inputTokens":4687,"outputTokens":2905,"costUsd":0.028818}
+{"ts":"2026-12-05T09:43:13.169Z","runId":"20261205094230-2ae9","level":"info","event":"gemini.call","purpose":"judge","model":"gemini-3.5-flash-lite","inputTokens":837,"outputTokens":100,"costUsd":0.000501}
+{"ts":"2026-12-05T09:43:13.170Z","runId":"20261205094230-2ae9","level":"info","event":"judge.result","slot":"2026-12-05#3","attempt":1,"humor":7,"coherence":9,"risk":0,"issues":[]}
+{"ts":"2026-12-05T09:43:13.224Z","runId":"20261205094230-2ae9","level":"info","event":"publish.ok","slot":"2026-12-05#3","id":"5bacb4dc800f","slug":"droit-de-vote-a-16-ans-la-commission-speciale-parvient-a","url":"/articles/droit-de-vote-a-16-ans-la-commission-speciale-parvient-a/","attempt":1,"dryRun":false}

@@ -1,8 +1,15 @@
 {
   "date": "2026-12-05",
   "target": 5,
-  "publishedCount": 3,
+  "publishedCount": 4,
   "articles": [
+    {
+      "id": "5bacb4dc800f",
+      "ref": "261205-04",
+      "title": "Droit de vote à 16 ans : la commission spéciale parvient à siéger quatre heures sans prononcer un seul chiffre",
+      "category": "politique",
+      "slug": "droit-de-vote-a-16-ans-la-commission-speciale-parvient-a"
+    },
     {
       "id": "fbaa199b7859",
       "ref": "261205-01",
@@ -62,8 +69,13 @@
     {
       "idx": 3,
       "hhmm": "10:40",
-      "status": "pending",
-      "attempts": 0
+      "attempts": 1,
+      "status": "published",
+      "startedAt": "2026-12-05T09:42:31.108Z",
+      "articleId": "5bacb4dc800f",
+      "publishedAt": "2026-12-05T09:42:31.108Z",
+      "topicId": "e1b72502f6bf",
+      "lastError": null
     },
     {
       "idx": 4,
@@ -75,19 +87,19 @@
   "rejections": 2,
   "quarantined": 14,
   "api": {
-    "calls": 13,
-    "inputTokens": 42162,
-    "outputTokens": 24607,
-    "costUsd": 0.241221,
+    "calls": 15,
+    "inputTokens": 47686,
+    "outputTokens": 27612,
+    "costUsd": 0.27054,
     "dailyCapUsd": 1,
-    "monthCostUsd": 1.095298,
+    "monthCostUsd": 1.124617,
     "monthlyCapUsd": 15
   },
   "paused": false,
   "lastRun": {
-    "at": "2026-12-05T09:12:34.419Z",
-    "runId": "20261205091234-6d04",
-    "published": 2,
+    "at": "2026-12-05T09:42:30.614Z",
+    "runId": "20261205094230-2ae9",
+    "published": 1,
     "stopped": null
   }
 }
