@@ -3,7 +3,17 @@
 Nommez votre image **exactement comme la référence** (ex. `261024-X1.jpg`) et déposez-la dans `site/src/assets/manual/`.
 Formats : `.jpg`, `.png`, `.webp` · paysage 16:9 conseillé, 1280 px de large minimum.
 
-## Sans image (26)
+## Sans image (27)
+
+### `261205-03` — Face aux progrès de l’IA, le Haut Comité des Mathématiques se réunit en urgence pour ne surtout rien préciser
+- Rubrique : tech
+- Description suggérée : Dans un grand amphithéâtre universitaire, des scientifiques vus de dos observent un immense tableau noir complètement vierge de toute équation.
+- Style conseillé : Illustration éditoriale de presse française, dessin à l'encre et aquarelle sur papier ivoire, trait expressif, palette sobre (noir, ivoire, rouge sombre, touches de couleur douce), composition lisible en format paysage.
+
+### `261205-02` — Maison Blanche : un bilan chiffré salue quatre mois d’efficacité garantie sans la moindre question
+- Rubrique : monde
+- Description suggérée : Une salle de presse américaine officielle entièrement vide, avec des rangées de fauteuils et un pupitre en bois avec des micros sans personne derrière, ambiance calme et solennelle, style dessin de presse.
+- Style conseillé : Illustration éditoriale de presse française, dessin à l'encre et aquarelle sur papier ivoire, trait expressif, palette sobre (noir, ivoire, rouge sombre, touches de couleur douce), composition lisible en format paysage.
 
 ### `261205-01` — Édito : 112 milliards d'euros de dégâts climatiques ? Il est grand temps d'assainir les finances de la météo
 - Rubrique : editos
@@ -130,12 +140,7 @@ Formats : `.jpg`, `.png`, `.webp` · paysage 16:9 conseillé, 1280 px de large m
 - Description suggérée : Un robot humanoïde élégant vêtu d'un costume-cravate mal ajusté debout devant une machine à café d'entreprise, tenant une tasse en céramique, style dessin de presse.
 - Style conseillé : Illustration éditoriale de presse française, dessin à l'encre et aquarelle sur papier ivoire, trait expressif, palette sobre (noir, ivoire, rouge sombre, touches de couleur douce), composition lisible en format paysage.
 
-### `261124-01` — Pourquoi la léthargie économique est notre meilleure arme contre la hausse des prix
-- Rubrique : editos
-- Description suggérée : Un homme en costume chic assis parfaitement immobile au milieu d'une rue commerçante totalement vide, style dessin de presse humoristique.
-- Style conseillé : Illustration éditoriale de presse française, dessin à l'encre et aquarelle sur papier ivoire, trait expressif, palette sobre (noir, ivoire, rouge sombre, touches de couleur douce), composition lisible en format paysage.
-
-## Déjà illustrés (14)
+## Déjà illustrés (13)
 
 - `261129-02` — « No Future », mais avec un PEL : quand la droite entreprend de cadrer l’anarchie (261129-02.jpg)
 - `261128-05` — L’armée polonaise adopte une IA de défense mais lui interdit poliment d’avoir accès aux données (261128-05.jpg)
@@ -150,4 +155,3 @@ Formats : `.jpg`, `.png`, `.webp` · paysage 16:9 conseillé, 1280 px de large m
 - `261125-03` — Emploi : Pour sauver le marché du travail, des experts suggèrent d’imposer aux IA le rythme des réunions de cadrage (261125-03.jpg)
 - `261124-05` — JO d’hiver 2030 : 12 000 gendarmes déployés dans les Alpes pour vérifier que les skieurs font bien leur chasse-neige (261124-05.jpg)
 - `261124-03` — Livret A : le gouvernement rappelle que l'épargne est faite pour rester sur un compte, pas pour être dépensée (261124-03.jpg)
-- `261124-02` — Chimie : la direction félicite des salariés devenus entièrement imperméables grâce aux PFAS (261124-02.jpg)

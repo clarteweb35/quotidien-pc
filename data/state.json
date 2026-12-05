@@ -7510,8 +7510,25 @@
       "title": "Donald Trump nomme l'ambassadeur Mike Waltz nouveau porte-parole de la Maison Blanche",
       "url": "https://www.france24.com/fr/am%C3%A9riques/20261205-donald-trump-nomme-l-ambassadreur-mike-waltz-nouveau-porte-parole-de-la-maison-blanche",
       "category": "monde",
-      "seenAt": "2026-12-05T08:43:00.006Z",
-      "status": "rejected"
+      "seenAt": "2026-12-05T09:12:35.429Z",
+      "status": "used",
+      "usedAt": "2026-12-05T09:12:35.429Z"
+    },
+    "4c267499e670": {
+      "title": "IA : « Les plus belles heures des mathématiques sont peut-être devant nous, comme le télescope n’a pas tué l’astronome »",
+      "url": "https://www.lemonde.fr/idees/article/2026/12/05/ia-les-plus-belles-heures-des-mathematiques-sont-peut-etre-devant-nous-comme-le-telescope-n-a-pas-tue-l-astronome_6818524_3232.html",
+      "category": "tech",
+      "seenAt": "2026-12-05T09:14:56.763Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "a190bcf2c7af": {
+      "title": "Cédric Villani, médaille Fields : face à l’IA, « il faut retaper le grand édifice mathématique de la cave au grenier »",
+      "url": "https://www.lemonde.fr/idees/article/2026/12/05/cedric-villani-medaille-fields-face-a-l-ia-il-faut-retaper-le-grand-edifice-mathematique-de-la-cave-au-grenier_6818512_3232.html",
+      "category": "tech",
+      "seenAt": "2026-12-05T09:14:56.763Z",
+      "status": "used",
+      "usedAt": "2026-12-05T09:14:56.763Z"
     }
   },
   "slots": {
@@ -8985,17 +9002,29 @@
         "topicId": "5153c99e20e5"
       },
       "1": {
+        "attempts": 2,
+        "status": "published",
+        "startedAt": "2026-12-05T09:12:35.429Z",
+        "lastError": null,
+        "articleId": "a41ff8a3968c",
+        "publishedAt": "2026-12-05T09:12:35.429Z",
+        "topicId": "91e51e1b9bfe"
+      },
+      "2": {
         "attempts": 1,
-        "status": "failed",
-        "startedAt": "2026-12-05T08:43:00.006Z",
-        "lastError": "corps_trop_court"
+        "status": "published",
+        "startedAt": "2026-12-05T09:14:56.763Z",
+        "articleId": "632550a85621",
+        "publishedAt": "2026-12-05T09:14:56.763Z",
+        "topicId": "a190bcf2c7af",
+        "lastError": null
       }
     }
   },
   "lastRun": {
-    "at": "2026-12-05T08:42:32.082Z",
-    "runId": "20261205084232-34b5",
-    "published": 1,
+    "at": "2026-12-05T09:12:34.419Z",
+    "runId": "20261205091234-6d04",
+    "published": 2,
     "stopped": null
   },
   "caricatures": {

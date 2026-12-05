@@ -1,7 +1,7 @@
 {
   "date": "2026-12-05",
   "target": 5,
-  "publishedCount": 1,
+  "publishedCount": 3,
   "articles": [
     {
       "id": "fbaa199b7859",
@@ -9,6 +9,20 @@
       "title": "Édito : 112 milliards d'euros de dégâts climatiques ? Il est grand temps d'assainir les finances de la météo",
       "category": "editos",
       "slug": "edito-112-milliards-d-euros-de-degats-climatiques-il-est"
+    },
+    {
+      "id": "632550a85621",
+      "ref": "261205-03",
+      "title": "Face aux progrès de l’IA, le Haut Comité des Mathématiques se réunit en urgence pour ne surtout rien préciser",
+      "category": "tech",
+      "slug": "face-aux-progres-de-l-ia-le-haut-comite-des-mathematiques"
+    },
+    {
+      "id": "a41ff8a3968c",
+      "ref": "261205-02",
+      "title": "Maison Blanche : un bilan chiffré salue quatre mois d’efficacité garantie sans la moindre question",
+      "category": "monde",
+      "slug": "maison-blanche-un-bilan-chiffre-salue-quatre-mois-d"
     }
   ],
   "slots": [
@@ -26,16 +40,24 @@
     {
       "idx": 1,
       "hhmm": "09:40",
-      "attempts": 1,
-      "status": "failed",
-      "startedAt": "2026-12-05T08:43:00.006Z",
-      "lastError": "corps_trop_court"
+      "attempts": 2,
+      "status": "published",
+      "startedAt": "2026-12-05T09:12:35.429Z",
+      "lastError": null,
+      "articleId": "a41ff8a3968c",
+      "publishedAt": "2026-12-05T09:12:35.429Z",
+      "topicId": "91e51e1b9bfe"
     },
     {
       "idx": 2,
       "hhmm": "10:10",
-      "status": "pending",
-      "attempts": 0
+      "attempts": 1,
+      "status": "published",
+      "startedAt": "2026-12-05T09:14:56.763Z",
+      "articleId": "632550a85621",
+      "publishedAt": "2026-12-05T09:14:56.763Z",
+      "topicId": "a190bcf2c7af",
+      "lastError": null
     },
     {
       "idx": 3,
@@ -53,19 +75,19 @@
   "rejections": 2,
   "quarantined": 14,
   "api": {
-    "calls": 6,
-    "inputTokens": 24885,
-    "outputTokens": 14919,
-    "costUsd": 0.14775,
+    "calls": 13,
+    "inputTokens": 42162,
+    "outputTokens": 24607,
+    "costUsd": 0.241221,
     "dailyCapUsd": 1,
-    "monthCostUsd": 1.001827,
+    "monthCostUsd": 1.095298,
     "monthlyCapUsd": 15
   },
   "paused": false,
   "lastRun": {
-    "at": "2026-12-05T08:42:32.082Z",
-    "runId": "20261205084232-34b5",
-    "published": 1,
+    "at": "2026-12-05T09:12:34.419Z",
+    "runId": "20261205091234-6d04",
+    "published": 2,
     "stopped": null
   }
 }
