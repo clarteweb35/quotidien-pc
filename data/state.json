@@ -7585,6 +7585,14 @@
       "seenAt": "2026-12-05T10:12:31.760Z",
       "status": "used",
       "usedAt": "2026-12-05T10:12:31.760Z"
+    },
+    "5e03b44a3504": {
+      "title": "EN DIRECT, guerre en Ukraine : une « attaque de grande envergure » fait quatre morts à Kiev et à Kaniv, selon Volodymyr Zelensky",
+      "url": "https://www.lemonde.fr/international/live/2026/12/05/en-direct-guerre-en-ukraine-une-attaque-de-grande-envergure-fait-quatre-morts-a-kiev-et-kaniv-selon-volodymyr-zelensky_6816226_3210.html",
+      "category": "monde",
+      "seenAt": "2026-12-05T10:42:38.806Z",
+      "status": "excluded",
+      "reason": "sensitive"
     }
   },
   "slots": {
@@ -9291,6 +9299,11 @@
       "status": "published",
       "attempts": 2,
       "lastError": null
+    },
+    "2026-12-05": {
+      "status": "failed",
+      "attempts": 1,
+      "lastError": "image_indisponible"
     }
   }
 }
