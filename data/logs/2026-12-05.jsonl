@@ -167,3 +167,4 @@
 {"ts":"2026-12-05T11:43:05.970Z","runId":"20261205114229-b4c5","level":"info","event":"gemini.call","purpose":"image_judge","model":"gemini-3.5-flash-lite","inputTokens":1262,"outputTokens":60,"costUsd":0.000529}
 {"ts":"2026-12-05T11:43:05.970Z","runId":"20261205114229-b4c5","level":"info","event":"image.ok","slot":"caricature#2026-12-05","bytes":123622,"costUsd":0}
 {"ts":"2026-12-05T11:43:05.978Z","runId":"20261205114229-b4c5","level":"info","event":"caricature.ok","date":"2026-12-05","titre":"Garantie Haute Technologie"}
+{"ts":"2026-12-05T14:11:25.271Z","runId":"20261205141125-d632","level":"info","event":"cycle.start","date":"2026-12-05","due":[],"remainingToday":0,"dryRun":false}
