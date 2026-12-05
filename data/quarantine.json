@@ -1098,6 +1098,95 @@
       "judge": null,
       "status": "quarantined",
       "retries": 0
+    },
+    {
+      "id": "fbaa199b7859",
+      "createdAt": "2026-12-05T08:12:38.612Z",
+      "slotKey": "2026-12-05#0",
+      "topic": {
+        "id": "5153c99e20e5",
+        "title": "Les événements climatiques de l'été 2026 ont coûté près de 112 milliards d'euros à l'économie européenne",
+        "summary": "Ce sont les estimations publiées dans la revue \"Nature\". Ce coût pourrait s'élever à plus de 304 milliards d'euros par an d'ici 2030, en raison de la baisse de l'activité économique et de l'inflation sur les prix à la consommation.",
+        "url": "https://www.franceinfo.fr/environnement/crise-climatique/les-evenements-climatiques-de-l-ete-2026-ont-coute-pres-de-112-milliards-d-euros-a-l-economie-europeenne_8315349.html#xtor=RSS-3-[lestitres]",
+        "publishedAt": "2026-12-05T05:00:06.000Z",
+        "feedId": "franceinfo-une",
+        "sourceName": "franceinfo",
+        "category": "editos",
+        "score": 8.5,
+        "kind": "news",
+        "forcedCategory": "editos"
+      },
+      "article": {
+        "status": "ready_for_review",
+        "rejection_reason": "",
+        "title": "Édito : Si le climat nous coûte plus de cent milliards d’euros, envoyons-lui la facture",
+        "chapo": "Face aux pertes colossales attribuées aux dérèglements atmosphériques de l'été, Jean-Eudes de la Manchette refuse la fatalité comptable et préconise une mise en demeure fiscale immédiate des perturbations météo.",
+        "category": "editos",
+        "tags": [
+          "climat",
+          "économie",
+          "édito",
+          "impôts",
+          "finance"
+        ],
+        "seo_description": "Face aux milliards perdus à cause du climat, Jean-Eudes de la Manchette propose d'imposer les nuages et de placer les canicules sous redressement judiciaire.",
+        "angle": "Considérer le climat non pas comme une urgence environnementale mais comme un mauvais payeur qu'il convient de poursuivre aux impôts.",
+        "fictional_elements": [
+          "Attribution d'un numéro SIRET aux dépressions atlantiques",
+          "Saisie à tiers détenteur retenue sur les pluies estivales",
+          "Assignation du Ciel devant le tribunal de commerce par Jean-Eudes de la Manchette"
+        ],
+        "author": "Jean-Eudes de la Manchette",
+        "image_prompt": "Dessin de presse satirique montrant un inspecteur des impôts en costume sombre tendant un bordereau d'imposition vers un gros nuage d'orage menaçant.",
+        "image_alt": "Un inspecteur des impôts en costume tend un avis d'imposition en direction d'un nuage sombre.",
+        "quality_checks": {
+          "facts_verified": true,
+          "fiction_clearly_satirical": true,
+          "no_invented_quotes": true,
+          "no_personal_attack": true,
+          "original_angle": true,
+          "no_known_duplicate": true
+        },
+        "body": [
+          {
+            "kind": "p",
+            "text": "J’entends déjà monter les lamentations des esprits chagrins et des comptables en détresse. On nous annonce, chiffres à l'appui tirés d'enquêtes savantes, que les caprices du ciel de l'été écoulé auraient volatilisé plus d'une centaine de milliards d'euros à l'échelle de notre continent. Et l'on nous prédit pire encore d'ici la fin de la décennie, avec une note annuelle qui franchirait la barre des trois cents milliards. Ma question est simple, et je la pose les yeux dans les yeux à nos dirigeants : jusqu'à quand allons-nous laisser la météo s'étaler dans nos bilans sans lui réclamer un RIB ?"
+          },
+          {
+            "kind": "h2",
+            "text": "Un laisser-aller budgétaire à l'échelle stratosphérique"
+          },
+          {
+            "kind": "p",
+            "text": "Dans quelle entreprise sérieuse accepterait-on qu'un intervenant extérieur ralentisse les chaînes de production et enchérisse le panier de la ménagère sans recevoir immédiatement un avis d'imposition corrective ? Le climat se comporte depuis des mois comme un prestataire insolent qui accumule les dégâts sans fournir de devis préalable. Quand un artisan endommage votre toiture, vous lui envoyez un huissier. Quand une canicule perturbe la vie des affaires, nos élites s'inclinent humblement devant la carte des températures. Ce renoncement républicain me choque."
+          },
+          {
+            "kind": "p",
+            "text": "Il est grand temps de rappeler la stratosphère à ses devoirs de contribuable. Pourquoi n'avoir pas encore attribué de numéro SIRET aux dépressions venues de l'Atlantique ? Tout phénomène météorologique responsable d'un repli du produit intérieur brut devrait se voir notifier sans délai une amende pour incivilité financière. Si la pluie s'invite en plein mois de juillet, qu'elle s'acquitte d'un droit d'occupation du domaine public. Si le thermomètre s'affole, appliquons-lui une taxe exceptionnelle sur les super-bénéfices thermiques."
+          },
+          {
+            "kind": "h2",
+            "text": "Mettre les nuages sous redressement judiciaire"
+          },
+          {
+            "kind": "p",
+            "text": "On me répondra, avec cette naïveté désarmante propre aux technocrates, qu'on ne peut pas prélever d'impôt sur du vent. Quelle étroitesse de vue ! La fiscalité moderne a su prélever des taxes sur l'économie numérique et le streaming ; elle saura parfaitement appliquer des agios sur les cumulonimbus. Il suffirait d'assigner les perturbations devant le tribunal de commerce le plus proche et de geler leurs avoirs en pluviométrie tant qu'elles n'auront pas épongé leurs dettes."
+          },
+          {
+            "kind": "p",
+            "text": "Si nous continuons à baisser les bras, les pertes annuelles finiront par ruiner nos finances d'ici quatre ans pour solder les fantaisies du baromètre. Je le dis fermement : il n'y a pas de problème de réchauffement, il n'y a qu'un problème de recouvrement des créances. Attaquons le temps qu'il fait directement au portefeuille, et vous verrez que les anticyclones réapprendront très vite le sens du devoir civique."
+          }
+        ]
+      },
+      "issues": [
+        {
+          "code": "signature_dans_le_texte",
+          "msg": "Nom de journaliste de la redaction cite dans le texte (Jean-Eudes de la Manchette): ne pas les mettre en scene"
+        }
+      ],
+      "judge": null,
+      "status": "quarantined",
+      "retries": 0
     }
   ],
   "history": [
@@ -1261,6 +1350,18 @@
       ],
       "messages": [
         "Corps: 233 mots (minimum 280)"
+      ]
+    },
+    {
+      "ts": "2026-12-05T08:12:38.612Z",
+      "slot": "2026-12-05#0",
+      "topic": "Les événements climatiques de l'été 2026 ont coûté près de 112 milliards d'euros à l'économie européenne",
+      "stage": "validation",
+      "reasons": [
+        "signature_dans_le_texte"
+      ],
+      "messages": [
+        "Nom de journaliste de la redaction cite dans le texte (Jean-Eudes de la Manchette): ne pas les mettre en scene"
       ]
     }
   ]

@@ -7,8 +7,10 @@
     {
       "idx": 0,
       "hhmm": "09:10",
-      "status": "pending",
-      "attempts": 0
+      "attempts": 1,
+      "status": "failed",
+      "startedAt": "2026-12-05T08:12:38.612Z",
+      "lastError": "signature_dans_le_texte"
     },
     {
       "idx": 1,
@@ -35,21 +37,21 @@
       "attempts": 0
     }
   ],
-  "rejections": 0,
-  "quarantined": 12,
+  "rejections": 1,
+  "quarantined": 13,
   "api": {
-    "calls": 0,
-    "inputTokens": 0,
-    "outputTokens": 0,
-    "costUsd": 0,
+    "calls": 2,
+    "inputTokens": 9687,
+    "outputTokens": 6341,
+    "costUsd": 0.062089,
     "dailyCapUsd": 1,
-    "monthCostUsd": 0.854077,
+    "monthCostUsd": 0.916166,
     "monthlyCapUsd": 15
   },
   "paused": false,
   "lastRun": {
-    "at": "2026-12-04T11:12:40.649Z",
-    "runId": "20261204111240-e336",
+    "at": "2026-12-05T08:12:36.436Z",
+    "runId": "20261205081236-5b7b",
     "published": 0,
     "stopped": null
   }

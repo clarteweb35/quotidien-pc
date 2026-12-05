@@ -1,0 +1,21 @@
+{"ts":"2026-12-05T08:12:36.468Z","runId":"20261205081236-5b7b","level":"info","event":"cycle.start","date":"2026-12-05","due":["2026-12-05#0"],"remainingToday":5,"dryRun":false}
+{"ts":"2026-12-05T08:12:38.609Z","runId":"20261205081236-5b7b","level":"info","event":"collect.feed_ok","feed":"franceinfo-une","parsed":28,"kept":25}
+{"ts":"2026-12-05T08:12:38.610Z","runId":"20261205081236-5b7b","level":"info","event":"collect.feed_ok","feed":"lemonde-une","parsed":15,"kept":15}
+{"ts":"2026-12-05T08:12:38.610Z","runId":"20261205081236-5b7b","level":"info","event":"collect.feed_ok","feed":"liberation","parsed":20,"kept":20}
+{"ts":"2026-12-05T08:12:38.610Z","runId":"20261205081236-5b7b","level":"info","event":"collect.feed_ok","feed":"france24","parsed":24,"kept":23}
+{"ts":"2026-12-05T08:12:38.610Z","runId":"20261205081236-5b7b","level":"info","event":"collect.feed_ok","feed":"lemonde-politique","parsed":20,"kept":18}
+{"ts":"2026-12-05T08:12:38.610Z","runId":"20261205081236-5b7b","level":"info","event":"collect.feed_ok","feed":"franceinfo-politique","parsed":20,"kept":20}
+{"ts":"2026-12-05T08:12:38.610Z","runId":"20261205081236-5b7b","level":"info","event":"collect.feed_ok","feed":"lemonde-international","parsed":20,"kept":10}
+{"ts":"2026-12-05T08:12:38.611Z","runId":"20261205081236-5b7b","level":"info","event":"collect.feed_ok","feed":"lemonde-eco","parsed":20,"kept":14}
+{"ts":"2026-12-05T08:12:38.611Z","runId":"20261205081236-5b7b","level":"info","event":"collect.feed_ok","feed":"lemonde-pixels","parsed":20,"kept":11}
+{"ts":"2026-12-05T08:12:38.611Z","runId":"20261205081236-5b7b","level":"info","event":"collect.feed_ok","feed":"lemonde-culture","parsed":20,"kept":17}
+{"ts":"2026-12-05T08:12:38.611Z","runId":"20261205081236-5b7b","level":"info","event":"collect.feed_ok","feed":"lemonde-sport","parsed":20,"kept":3}
+{"ts":"2026-12-05T08:12:38.611Z","runId":"20261205081236-5b7b","level":"info","event":"collect.feed_ok","feed":"lemonde-planete","parsed":20,"kept":6}
+{"ts":"2026-12-05T08:12:38.611Z","runId":"20261205081236-5b7b","level":"info","event":"collect.done","items":182}
+{"ts":"2026-12-05T08:12:39.029Z","runId":"20261205081236-5b7b","level":"info","event":"topic.selection","slot":"2026-12-05#0","target":"editos","candidates":182,"rejected":24,"chosen":"Les événements climatiques de l'été 2026 ont coûté près de 112 milliards d'euros à l'économie européenne","score":8.5}
+{"ts":"2026-12-05T08:12:58.550Z","runId":"20261205081236-5b7b","level":"info","event":"gemini.call","purpose":"generate","model":"gemini-3.6-flash","inputTokens":4823,"outputTokens":2782,"costUsd":0.0281}
+{"ts":"2026-12-05T08:12:58.611Z","runId":"20261205081236-5b7b","level":"warn","event":"validate.deterministic_failed","slot":"2026-12-05#0","attempt":1,"issues":["copie_source"]}
+{"ts":"2026-12-05T08:13:17.873Z","runId":"20261205081236-5b7b","level":"info","event":"gemini.call","purpose":"generate","model":"gemini-3.6-flash","inputTokens":4864,"outputTokens":3559,"costUsd":0.033989}
+{"ts":"2026-12-05T08:13:17.941Z","runId":"20261205081236-5b7b","level":"warn","event":"validate.deterministic_failed","slot":"2026-12-05#0","attempt":2,"issues":["signature_dans_le_texte"]}
+{"ts":"2026-12-05T08:13:17.941Z","runId":"20261205081236-5b7b","level":"warn","event":"slot.quarantined","slot":"2026-12-05#0","reasons":["signature_dans_le_texte"]}
+{"ts":"2026-12-05T08:13:17.947Z","runId":"20261205081236-5b7b","level":"warn","event":"slot.failed","slot":"2026-12-05#0","reason":"signature_dans_le_texte"}
