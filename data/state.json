@@ -7593,6 +7593,46 @@
       "seenAt": "2026-12-05T10:42:38.806Z",
       "status": "excluded",
       "reason": "sensitive"
+    },
+    "ef6019e50a2c": {
+      "title": "Manifestation et banquet du Canon français : Vannes sous haute sécurité",
+      "url": "https://www.france24.com/fr/vid%C3%A9o/20261205-manifestation-et-banquet-du-canon-fran%C3%A7ais-vannes-sous-haute-s%C3%A9curit%C3%A9",
+      "category": "monde",
+      "seenAt": "2026-12-05T11:12:29.533Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "d80c07b24647": {
+      "title": "États-Unis : un agent de l'ICE blesse grièvement par balle un homme à San Antonio",
+      "url": "https://www.france24.com/fr/vid%C3%A9o/20261205-%C3%A9tats-unis-un-agent-de-l-ice-blesse-gri%C3%A8vement-par-balle-un-homme-%C3%A0-san-antonio",
+      "category": "monde",
+      "seenAt": "2026-12-05T11:12:29.533Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "35d7c3c39261": {
+      "title": "Nidal Hasan : la Cour suprême américaine autorise son exécution par l'armée",
+      "url": "https://www.france24.com/fr/vid%C3%A9o/20261205-nidal-hasan-la-cour-supr%C3%AAme-am%C3%A9ricaine-autorise-son-ex%C3%A9cution-par-l-arm%C3%A9e",
+      "category": "monde",
+      "seenAt": "2026-12-05T11:12:29.533Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "8a0585336dab": {
+      "title": "Pakistan : au moins cinq morts dans l'attaque d'une mine suivie d'une prise d'otages",
+      "url": "https://www.france24.com/fr/vid%C3%A9o/20261205-pakistan-au-moins-cinq-morts-dans-l-attaque-d-une-mine-suivie-d-une-prise-d-otages",
+      "category": "monde",
+      "seenAt": "2026-12-05T11:12:29.533Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "e441c153c9d7": {
+      "title": "\"Les Rochambelles\" : au théâtre, ces héroïnes de la Libération sorties de l'oubli",
+      "url": "https://www.france24.com/fr/%C3%A9missions/%C3%A0-l-affiche/20261205-les-rochambelles-au-th%C3%A9%C3%A2tre-ces-h%C3%A9ro%C3%AFnes-de-la-lib%C3%A9ration-sorties-de-l-oubli",
+      "category": "monde",
+      "seenAt": "2026-12-05T11:12:29.533Z",
+      "status": "excluded",
+      "reason": "sensitive"
     }
   },
   "slots": {
@@ -9302,7 +9342,7 @@
     },
     "2026-12-05": {
       "status": "failed",
-      "attempts": 1,
+      "attempts": 2,
       "lastError": "image_indisponible"
     }
   }
