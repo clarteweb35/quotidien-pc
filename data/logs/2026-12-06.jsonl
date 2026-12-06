@@ -57,3 +57,24 @@
 {"ts":"2026-12-06T09:13:00.596Z","runId":"20261206091233-14c5","level":"info","event":"gemini.call","purpose":"judge","model":"gemini-3.5-flash-lite","inputTokens":847,"outputTokens":56,"costUsd":0.000394}
 {"ts":"2026-12-06T09:13:00.597Z","runId":"20261206091233-14c5","level":"info","event":"judge.result","slot":"2026-12-06#2","attempt":1,"humor":8,"coherence":9,"risk":0,"issues":[]}
 {"ts":"2026-12-06T09:13:00.604Z","runId":"20261206091233-14c5","level":"info","event":"publish.ok","slot":"2026-12-06#2","id":"a3981c992a16","slug":"mondiaux-de-natation-la-federation-internationale","url":"/articles/mondiaux-de-natation-la-federation-internationale/","attempt":1,"dryRun":false}
+{"ts":"2026-12-06T09:42:32.138Z","runId":"20261206094232-439e","level":"info","event":"cycle.start","date":"2026-12-06","due":["2026-12-06#3"],"remainingToday":2,"dryRun":false}
+{"ts":"2026-12-06T09:42:32.749Z","runId":"20261206094232-439e","level":"info","event":"collect.feed_ok","feed":"franceinfo-une","parsed":27,"kept":25}
+{"ts":"2026-12-06T09:42:32.749Z","runId":"20261206094232-439e","level":"info","event":"collect.feed_ok","feed":"lemonde-une","parsed":16,"kept":16}
+{"ts":"2026-12-06T09:42:32.750Z","runId":"20261206094232-439e","level":"info","event":"collect.feed_ok","feed":"liberation","parsed":20,"kept":19}
+{"ts":"2026-12-06T09:42:32.750Z","runId":"20261206094232-439e","level":"info","event":"collect.feed_ok","feed":"france24","parsed":24,"kept":24}
+{"ts":"2026-12-06T09:42:32.750Z","runId":"20261206094232-439e","level":"info","event":"collect.feed_ok","feed":"lemonde-politique","parsed":20,"kept":16}
+{"ts":"2026-12-06T09:42:32.750Z","runId":"20261206094232-439e","level":"info","event":"collect.feed_ok","feed":"franceinfo-politique","parsed":20,"kept":20}
+{"ts":"2026-12-06T09:42:32.750Z","runId":"20261206094232-439e","level":"info","event":"collect.feed_ok","feed":"lemonde-international","parsed":20,"kept":14}
+{"ts":"2026-12-06T09:42:32.750Z","runId":"20261206094232-439e","level":"info","event":"collect.feed_ok","feed":"lemonde-eco","parsed":20,"kept":9}
+{"ts":"2026-12-06T09:42:32.751Z","runId":"20261206094232-439e","level":"info","event":"collect.feed_ok","feed":"lemonde-pixels","parsed":20,"kept":4}
+{"ts":"2026-12-06T09:42:32.751Z","runId":"20261206094232-439e","level":"info","event":"collect.feed_ok","feed":"lemonde-culture","parsed":20,"kept":16}
+{"ts":"2026-12-06T09:42:32.751Z","runId":"20261206094232-439e","level":"info","event":"collect.feed_ok","feed":"lemonde-sport","parsed":20,"kept":7}
+{"ts":"2026-12-06T09:42:32.751Z","runId":"20261206094232-439e","level":"info","event":"collect.feed_ok","feed":"lemonde-planete","parsed":20,"kept":2}
+{"ts":"2026-12-06T09:42:32.751Z","runId":"20261206094232-439e","level":"info","event":"collect.done","items":172}
+{"ts":"2026-12-06T09:42:32.926Z","runId":"20261206094232-439e","level":"info","event":"topic.selection","slot":"2026-12-06#3","target":"culture","candidates":172,"rejected":10,"chosen":"La 40ᵉ édition du Téléthon récolte près de 84 millions d’euros de promesses de dons, un montant similaire à l’année précédente","score":4.5}
+{"ts":"2026-12-06T09:42:54.409Z","runId":"20261206094232-439e","level":"info","event":"gemini.call","purpose":"generate","model":"gemini-3.6-flash","inputTokens":4695,"outputTokens":3364,"costUsd":0.032273}
+{"ts":"2026-12-06T09:42:54.484Z","runId":"20261206094232-439e","level":"warn","event":"validate.deterministic_failed","slot":"2026-12-06#3","attempt":1,"issues":["chapo_trop_long","copie_source"]}
+{"ts":"2026-12-06T09:43:09.132Z","runId":"20261206094232-439e","level":"info","event":"gemini.call","purpose":"generate","model":"gemini-3.6-flash","inputTokens":4753,"outputTokens":2201,"costUsd":0.023637}
+{"ts":"2026-12-06T09:43:09.186Z","runId":"20261206094232-439e","level":"warn","event":"validate.deterministic_failed","slot":"2026-12-06#3","attempt":2,"issues":["corps_trop_court"]}
+{"ts":"2026-12-06T09:43:09.186Z","runId":"20261206094232-439e","level":"warn","event":"slot.quarantined","slot":"2026-12-06#3","reasons":["corps_trop_court"]}
+{"ts":"2026-12-06T09:43:09.192Z","runId":"20261206094232-439e","level":"warn","event":"slot.failed","slot":"2026-12-06#3","reason":"corps_trop_court"}

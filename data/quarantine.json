@@ -1270,6 +1270,90 @@
       "judge": null,
       "status": "quarantined",
       "retries": 0
+    },
+    {
+      "id": "ab81b51105d3",
+      "createdAt": "2026-12-06T09:42:32.752Z",
+      "slotKey": "2026-12-06#3",
+      "topic": {
+        "id": "2b3f18f13a5b",
+        "title": "La 40ᵉ édition du Téléthon récolte près de 84 millions d’euros de promesses de dons, un montant similaire à l’année précédente",
+        "summary": "Les donateurs peuvent encore contribuer jusqu’au 11 décembre en appelant le 3637 ou sur le site Telethon.fr. C’est en 2006 que le compteur avait atteint son record, avec plus de 106 millions d’euros collectés.",
+        "url": "https://www.lemonde.fr/sante/article/2026/12/06/la-40e-edition-du-telethon-recolte-pres-de-84-millions-d-euros-de-promesses-de-dons-un-montant-similaire-a-l-annee-precedente_6818728_1651302.html",
+        "publishedAt": "2026-12-06T02:44:53.000Z",
+        "feedId": "lemonde-culture",
+        "sourceName": "Le Monde - Culture",
+        "category": "culture",
+        "score": 4.5,
+        "kind": "news",
+        "forcedCategory": "culture"
+      },
+      "article": {
+        "status": "ready_for_review",
+        "rejection_reason": "",
+        "title": "Téléthon : les spécialistes saluent une performance dramatique ininterrompue de trente heures",
+        "chapo": "À l’issue de la quarantième édition de l'événement télévisuel, les observateurs saluent un marathon scénique impeccable où le moindre silence a été méthodiquement comblé par des prestations artistiques et des relances d'antenne.",
+        "category": "culture",
+        "tags": [
+          "telethon",
+          "television",
+          "culture",
+          "spectacle",
+          "direct"
+        ],
+        "seo_description": "Après des dizaines d'heures d'antenne, le monde du spectacle salue la prouesse technique d'une retransmission continue sans la moindre seconde de vide.",
+        "angle": "Traiter le Téléthon télévisé comme une performance d'art dramatique d'endurance où le principal exploit est l'occupation ininterrompue de l'antenne.",
+        "fictional_elements": [
+          "Le bilan dramatique de l'occupation d'antenne",
+          "L'analyse du spectacle en tant que performance théâtrale d'endurance"
+        ],
+        "author": "Juliette Bellune",
+        "image_prompt": "Un grand plateau de télévision illuminé par des projecteurs bleus et rouges, vu de dos depuis une régie technique sombre remplie de moniteurs vidéo.",
+        "image_alt": "Un plateau de télévision moderne vu depuis une régie technique avec de nombreux écrans.",
+        "quality_checks": {
+          "facts_verified": true,
+          "fiction_clearly_satirical": true,
+          "no_invented_quotes": true,
+          "no_personal_attack": true,
+          "original_angle": true,
+          "no_known_duplicate": true
+        },
+        "body": [
+          {
+            "kind": "h2",
+            "text": "Une chorégraphie du direct parfaitement synchronisée"
+          },
+          {
+            "kind": "p",
+            "text": "Au terme d'un week-end complet de retransmission continue, les analystes de la scène audiovisuelle s'accordent sur un point : maintenir une antenne ouverte sans la moindre seconde d'interruption relève de la haute performance artistique. Durant des dizaines d'heures, le plateau a déroulé une mécanique rodée où la prise de parole ne s'arrête jamais."
+          },
+          {
+            "kind": "p",
+            "text": "Pour cette quarantième édition, la structure du spectacle est restée fidèle à ses traditions. Chaque transition entre deux séquences a été exécutée avec une précision d'horloger, garantissant au téléspectateur une présence visuelle et sonore constante, sans le moindre blanc à l'antenne."
+          },
+          {
+            "kind": "h2",
+            "text": "L'art d'occuper l'espace sonore sans temps mort"
+          },
+          {
+            "kind": "p",
+            "text": "Le secret de cette longévité réside dans l'art d'enchaîner les appels à la mobilisation, les appels téléphoniques en plateau et les prestations musicales improvisées. Dès qu'un léger silence menace de s'installer, un nouvel invité prend le relais avec une régularité mathématique."
+          },
+          {
+            "kind": "p",
+            "text": "Cette occupation systématique du temps d'antenne confirme le statut particulier de ce rendez-vous annuel dans le paysage culturel. Alors que la collecte continue sur les plateformes dédiées, le monde de la télévision peut célébrer la réussite d'un exercice d'endurance dramatique unique en son genre."
+          }
+        ]
+      },
+      "issues": [
+        {
+          "code": "corps_trop_court",
+          "msg": "Corps: 192 mots (minimum 280)"
+        }
+      ],
+      "judge": null,
+      "status": "quarantined",
+      "retries": 0
     }
   ],
   "history": [
@@ -1457,6 +1541,18 @@
       ],
       "messages": [
         "Corps: 227 mots (minimum 280)"
+      ]
+    },
+    {
+      "ts": "2026-12-06T09:42:32.752Z",
+      "slot": "2026-12-06#3",
+      "topic": "La 40ᵉ édition du Téléthon récolte près de 84 millions d’euros de promesses de dons, un montant similaire à l’année précédente",
+      "stage": "validation",
+      "reasons": [
+        "corps_trop_court"
+      ],
+      "messages": [
+        "Corps: 192 mots (minimum 280)"
       ]
     }
   ]

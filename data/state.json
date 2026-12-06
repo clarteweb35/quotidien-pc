@@ -7601,6 +7601,29 @@
       "seenAt": "2026-12-06T09:12:34.159Z",
       "status": "used",
       "usedAt": "2026-12-06T09:12:34.159Z"
+    },
+    "a32c29a2b414": {
+      "title": "De Cannes à Hollywood, le phénomène « Los Javis », réalisateurs de « La bola negra »",
+      "url": "https://www.lemonde.fr/m-le-mag/article/2026/12/06/de-cannes-a-hollywood-le-phenomene-los-javis-realisateurs-de-la-bola-negra_6818764_4500055.html",
+      "category": "culture",
+      "seenAt": "2026-12-06T09:42:32.752Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "596735d56a7f": {
+      "title": "Julien Elie, réalisateur des « Horizons disparus » : « Le ciel n’est plus celui que j’ai connu, gamin »",
+      "url": "https://www.lemonde.fr/culture/article/2026/12/05/julien-elie-realisateur-des-horizons-disparus-le-ciel-n-est-plus-celui-que-j-ai-connu-gamin_6818548_3246.html",
+      "category": "culture",
+      "seenAt": "2026-12-06T09:42:32.752Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "2b3f18f13a5b": {
+      "title": "La 40ᵉ édition du Téléthon récolte près de 84 millions d’euros de promesses de dons, un montant similaire à l’année précédente",
+      "url": "https://www.lemonde.fr/sante/article/2026/12/06/la-40e-edition-du-telethon-recolte-pres-de-84-millions-d-euros-de-promesses-de-dons-un-montant-similaire-a-l-annee-precedente_6818728_1651302.html",
+      "category": "culture",
+      "seenAt": "2026-12-06T09:42:32.752Z",
+      "status": "rejected"
     }
   },
   "slots": {
@@ -9137,13 +9160,19 @@
         "publishedAt": "2026-12-06T09:12:34.159Z",
         "topicId": "f83b966e0653",
         "lastError": null
+      },
+      "3": {
+        "attempts": 1,
+        "status": "failed",
+        "startedAt": "2026-12-06T09:42:32.752Z",
+        "lastError": "corps_trop_court"
       }
     }
   },
   "lastRun": {
-    "at": "2026-12-06T09:12:33.305Z",
-    "runId": "20261206091233-14c5",
-    "published": 1,
+    "at": "2026-12-06T09:42:32.111Z",
+    "runId": "20261206094232-439e",
+    "published": 0,
     "stopped": null
   },
   "caricatures": {
