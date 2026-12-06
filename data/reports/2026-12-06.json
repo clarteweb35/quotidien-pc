@@ -99,12 +99,12 @@
   "rejections": 1,
   "quarantined": 15,
   "api": {
-    "calls": 20,
-    "inputTokens": 42069,
-    "outputTokens": 21615,
-    "costUsd": 0.21203,
+    "calls": 23,
+    "inputTokens": 43594,
+    "outputTokens": 22860,
+    "costUsd": 0.221869,
     "dailyCapUsd": 1,
-    "monthCostUsd": 1.415871,
+    "monthCostUsd": 1.42571,
     "monthlyCapUsd": 15
   },
   "paused": false,

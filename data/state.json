@@ -7657,6 +7657,14 @@
       "seenAt": "2026-12-06T11:12:31.943Z",
       "status": "excluded",
       "reason": "sensitive"
+    },
+    "ec94ed62aa8c": {
+      "title": "Mondiaux en petit bassin : Léon Marchand toujours aussi grand",
+      "url": "https://www.france24.com/fr/%C3%A9missions/sports/20261206-mondiaux-natation-petit-bassin-l%C3%A9on-marchand-toujours-aussi-grand",
+      "category": "monde",
+      "seenAt": "2026-12-06T11:42:29.837Z",
+      "status": "used",
+      "usedAt": "2026-12-06T11:42:29.837Z"
     }
   },
   "slots": {
@@ -9417,9 +9425,9 @@
       "lastError": null
     },
     "2026-12-06": {
-      "status": "failed",
-      "attempts": 2,
-      "lastError": "image_indisponible"
+      "status": "published",
+      "attempts": 3,
+      "lastError": null
     }
   }
 }
