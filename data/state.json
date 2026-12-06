@@ -7649,6 +7649,14 @@
       "seenAt": "2026-12-06T10:44:55.478Z",
       "status": "excluded",
       "reason": "sensitive"
+    },
+    "d426ca96c056": {
+      "title": "Quarante ans après sa mort, Malik Oussekine va donner son nom à une avenue parisienne",
+      "url": "https://www.france24.com/fr/france/20261206-quarante-ans-apres-mort-malik-oussekine-donne-nom-avenue-parisienne-lamoriciere",
+      "category": "monde",
+      "seenAt": "2026-12-06T11:12:31.943Z",
+      "status": "excluded",
+      "reason": "sensitive"
     }
   },
   "slots": {
@@ -9410,7 +9418,7 @@
     },
     "2026-12-06": {
       "status": "failed",
-      "attempts": 1,
+      "attempts": 2,
       "lastError": "image_indisponible"
     }
   }
