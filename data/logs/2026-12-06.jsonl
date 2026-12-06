@@ -17,3 +17,24 @@
 {"ts":"2026-12-06T08:13:01.796Z","runId":"20261206081230-dc6c","level":"info","event":"gemini.call","purpose":"judge","model":"gemini-3.5-flash-lite","inputTokens":915,"outputTokens":56,"costUsd":0.000415}
 {"ts":"2026-12-06T08:13:01.796Z","runId":"20261206081230-dc6c","level":"info","event":"judge.result","slot":"2026-12-06#0","attempt":1,"humor":7,"coherence":9,"risk":0,"issues":[]}
 {"ts":"2026-12-06T08:13:01.802Z","runId":"20261206081230-dc6c","level":"info","event":"publish.ok","slot":"2026-12-06#0","id":"fbdcdb8a16f7","slug":"edito-83-8-millions-de-promesses-de-dons-il-est-grand-temps","url":"/articles/edito-83-8-millions-de-promesses-de-dons-il-est-grand-temps/","attempt":1,"dryRun":false}
+{"ts":"2026-12-06T08:42:37.172Z","runId":"20261206084236-5d1e","level":"info","event":"cycle.start","date":"2026-12-06","due":["2026-12-06#1"],"remainingToday":4,"dryRun":false}
+{"ts":"2026-12-06T08:42:37.948Z","runId":"20261206084236-5d1e","level":"info","event":"collect.feed_ok","feed":"franceinfo-une","parsed":29,"kept":25}
+{"ts":"2026-12-06T08:42:37.948Z","runId":"20261206084236-5d1e","level":"info","event":"collect.feed_ok","feed":"lemonde-une","parsed":16,"kept":16}
+{"ts":"2026-12-06T08:42:37.948Z","runId":"20261206084236-5d1e","level":"info","event":"collect.feed_ok","feed":"liberation","parsed":20,"kept":19}
+{"ts":"2026-12-06T08:42:37.948Z","runId":"20261206084236-5d1e","level":"info","event":"collect.feed_ok","feed":"france24","parsed":24,"kept":24}
+{"ts":"2026-12-06T08:42:37.948Z","runId":"20261206084236-5d1e","level":"info","event":"collect.feed_ok","feed":"lemonde-politique","parsed":20,"kept":17}
+{"ts":"2026-12-06T08:42:37.948Z","runId":"20261206084236-5d1e","level":"info","event":"collect.feed_ok","feed":"franceinfo-politique","parsed":20,"kept":20}
+{"ts":"2026-12-06T08:42:37.948Z","runId":"20261206084236-5d1e","level":"info","event":"collect.feed_ok","feed":"lemonde-international","parsed":20,"kept":14}
+{"ts":"2026-12-06T08:42:37.948Z","runId":"20261206084236-5d1e","level":"info","event":"collect.feed_ok","feed":"lemonde-eco","parsed":20,"kept":11}
+{"ts":"2026-12-06T08:42:37.949Z","runId":"20261206084236-5d1e","level":"info","event":"collect.feed_ok","feed":"lemonde-pixels","parsed":20,"kept":4}
+{"ts":"2026-12-06T08:42:37.949Z","runId":"20261206084236-5d1e","level":"info","event":"collect.feed_ok","feed":"lemonde-culture","parsed":20,"kept":15}
+{"ts":"2026-12-06T08:42:37.949Z","runId":"20261206084236-5d1e","level":"info","event":"collect.feed_ok","feed":"lemonde-sport","parsed":20,"kept":6}
+{"ts":"2026-12-06T08:42:37.949Z","runId":"20261206084236-5d1e","level":"info","event":"collect.feed_ok","feed":"lemonde-planete","parsed":20,"kept":2}
+{"ts":"2026-12-06T08:42:37.949Z","runId":"20261206084236-5d1e","level":"info","event":"collect.done","items":173}
+{"ts":"2026-12-06T08:42:38.237Z","runId":"20261206084236-5d1e","level":"info","event":"topic.selection","slot":"2026-12-06#1","target":"societe","candidates":173,"rejected":1,"chosen":"Giorgia Meloni de retour à Atreju, la fête de son parti devenue un rendez-vous de l’internationale réactionnaire","score":7.5}
+{"ts":"2026-12-06T08:43:26.612Z","runId":"20261206084236-5d1e","level":"info","event":"gemini.call","purpose":"generate","model":"gemini-3.6-flash","inputTokens":4681,"outputTokens":2102,"costUsd":0.022787}
+{"ts":"2026-12-06T08:43:27.879Z","runId":"20261206084236-5d1e","level":"info","event":"gemini.call","purpose":"judge","model":"gemini-3.5-flash-lite","inputTokens":975,"outputTokens":109,"costUsd":0.000565}
+{"ts":"2026-12-06T08:43:27.880Z","runId":"20261206084236-5d1e","level":"info","event":"judge.result","slot":"2026-12-06#1","attempt":1,"humor":7,"coherence":8,"risk":1,"issues":[]}
+{"ts":"2026-12-06T08:43:31.584Z","runId":"20261206084236-5d1e","level":"info","event":"gemini.call","purpose":"image_judge","model":"gemini-3.5-flash-lite","inputTokens":1247,"outputTokens":60,"costUsd":0.000524}
+{"ts":"2026-12-06T08:43:31.584Z","runId":"20261206084236-5d1e","level":"info","event":"image.ok","slot":"2026-12-06#1","bytes":134064,"costUsd":0}
+{"ts":"2026-12-06T08:43:31.592Z","runId":"20261206084236-5d1e","level":"info","event":"publish.ok","slot":"2026-12-06#1","id":"a20f4391ab6f","slug":"quand-les-rassemblements-politiques-se-transforment","url":"/articles/quand-les-rassemblements-politiques-se-transforment/","attempt":1,"dryRun":false}

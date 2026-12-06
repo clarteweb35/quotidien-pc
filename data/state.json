@@ -7585,6 +7585,14 @@
       "seenAt": "2026-12-06T08:12:31.389Z",
       "status": "used",
       "usedAt": "2026-12-06T08:12:31.389Z"
+    },
+    "e077dc666e15": {
+      "title": "Giorgia Meloni de retour à Atreju, la fête de son parti devenue un rendez-vous de l’internationale réactionnaire",
+      "url": "https://www.lemonde.fr/international/article/2026/12/06/giorgia-meloni-de-retour-a-atreju-la-fete-de-son-parti-devenue-un-rendez-vous-de-l-internationale-reactionnaire_6818767_3210.html",
+      "category": "societe",
+      "seenAt": "2026-12-06T08:42:37.949Z",
+      "status": "used",
+      "usedAt": "2026-12-06T08:42:37.949Z"
     }
   },
   "slots": {
@@ -9103,12 +9111,21 @@
         "publishedAt": "2026-12-06T08:12:31.389Z",
         "topicId": "c9a44a860a55",
         "lastError": null
+      },
+      "1": {
+        "attempts": 1,
+        "status": "published",
+        "startedAt": "2026-12-06T08:42:37.949Z",
+        "articleId": "a20f4391ab6f",
+        "publishedAt": "2026-12-06T08:42:37.949Z",
+        "topicId": "e077dc666e15",
+        "lastError": null
       }
     }
   },
   "lastRun": {
-    "at": "2026-12-06T08:12:30.664Z",
-    "runId": "20261206081230-dc6c",
+    "at": "2026-12-06T08:42:36.846Z",
+    "runId": "20261206084236-5d1e",
     "published": 1,
     "stopped": null
   },

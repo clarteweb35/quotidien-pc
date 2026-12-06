@@ -5,6 +5,11 @@ Formats : `.jpg`, `.png`, `.webp` · paysage 16:9 conseillé, 1280 px de large m
 
 ## Sans image (29)
 
+### `261206-02` — Quand les rassemblements politiques se transforment définitivement en parties de jeu de rôle grandeur nature
+- Rubrique : societe
+- Description suggérée : Un grand hall d'exposition ou une foire, avec une tribune officielle où se tient une foule de silhouettes vues de dos portant des capes médiévales et tenant des pancartes d'administration publique, ambiance cartoon de presse.
+- Style conseillé : Illustration éditoriale de presse française, dessin à l'encre et aquarelle sur papier ivoire, trait expressif, palette sobre (noir, ivoire, rouge sombre, touches de couleur douce), composition lisible en format paysage.
+
 ### `261206-01` — Édito : 83,8 millions de promesses de dons ? Il est grand temps d’exiger des chiffres ronds
 - Rubrique : editos
 - Description suggérée : Un compteur électronique géant sur un plateau de télévision sombre, affichant un chiffre lumineux avec une virgule géante légèrement de travers sous les spots.
@@ -143,11 +148,6 @@ Formats : `.jpg`, `.png`, `.webp` · paysage 16:9 conseillé, 1280 px de large m
 ### `261126-01` — Suspension de chaîne : et si l’on remplaçait le pluralisme par du silence ?
 - Rubrique : editos
 - Description suggérée : Un chronomètre géant posé devant un écran de télévision cathodique éteint dans un salon français classique, style dessin de presse satirique.
-- Style conseillé : Illustration éditoriale de presse française, dessin à l'encre et aquarelle sur papier ivoire, trait expressif, palette sobre (noir, ivoire, rouge sombre, touches de couleur douce), composition lisible en format paysage.
-
-### `261125-02` — Cinéma : Disney teste un film si prévisible que les spectateurs connaissent la fin dès l'affiche
-- Rubrique : culture
-- Description suggérée : Une salle de cinéma sombre vue de dos où des spectateurs observent un écran géant affichant une courbe statistique parfaitement plate à la place d'un dessin animé.
 - Style conseillé : Illustration éditoriale de presse française, dessin à l'encre et aquarelle sur papier ivoire, trait expressif, palette sobre (noir, ivoire, rouge sombre, touches de couleur douce), composition lisible en format paysage.
 
 ## Déjà illustrés (11)

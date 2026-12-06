@@ -1,7 +1,7 @@
 {
   "date": "2026-12-06",
   "target": 5,
-  "publishedCount": 1,
+  "publishedCount": 2,
   "articles": [
     {
       "id": "fbdcdb8a16f7",
@@ -9,6 +9,13 @@
       "title": "Édito : 83,8 millions de promesses de dons ? Il est grand temps d’exiger des chiffres ronds",
       "category": "editos",
       "slug": "edito-83-8-millions-de-promesses-de-dons-il-est-grand-temps"
+    },
+    {
+      "id": "a20f4391ab6f",
+      "ref": "261206-02",
+      "title": "Quand les rassemblements politiques se transforment définitivement en parties de jeu de rôle grandeur nature",
+      "category": "societe",
+      "slug": "quand-les-rassemblements-politiques-se-transforment"
     }
   ],
   "slots": [
@@ -26,8 +33,13 @@
     {
       "idx": 1,
       "hhmm": "09:40",
-      "status": "pending",
-      "attempts": 0
+      "attempts": 1,
+      "status": "published",
+      "startedAt": "2026-12-06T08:42:37.949Z",
+      "articleId": "a20f4391ab6f",
+      "publishedAt": "2026-12-06T08:42:37.949Z",
+      "topicId": "e077dc666e15",
+      "lastError": null
     },
     {
       "idx": 2,
@@ -51,18 +63,18 @@
   "rejections": 0,
   "quarantined": 14,
   "api": {
-    "calls": 2,
-    "inputTokens": 5725,
-    "outputTokens": 2951,
-    "costUsd": 0.029343,
+    "calls": 6,
+    "inputTokens": 12628,
+    "outputTokens": 5222,
+    "costUsd": 0.053219,
     "dailyCapUsd": 1,
-    "monthCostUsd": 1.233184,
+    "monthCostUsd": 1.25706,
     "monthlyCapUsd": 15
   },
   "paused": false,
   "lastRun": {
-    "at": "2026-12-06T08:12:30.664Z",
-    "runId": "20261206081230-dc6c",
+    "at": "2026-12-06T08:42:36.846Z",
+    "runId": "20261206084236-5d1e",
     "published": 1,
     "stopped": null
   }
