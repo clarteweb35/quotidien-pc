@@ -1,0 +1,19 @@
+{"ts":"2026-12-06T08:12:30.911Z","runId":"20261206081230-dc6c","level":"info","event":"cycle.start","date":"2026-12-06","due":["2026-12-06#0"],"remainingToday":5,"dryRun":false}
+{"ts":"2026-12-06T08:12:31.386Z","runId":"20261206081230-dc6c","level":"info","event":"collect.feed_ok","feed":"franceinfo-une","parsed":29,"kept":25}
+{"ts":"2026-12-06T08:12:31.386Z","runId":"20261206081230-dc6c","level":"info","event":"collect.feed_ok","feed":"lemonde-une","parsed":16,"kept":16}
+{"ts":"2026-12-06T08:12:31.387Z","runId":"20261206081230-dc6c","level":"info","event":"collect.feed_ok","feed":"liberation","parsed":20,"kept":19}
+{"ts":"2026-12-06T08:12:31.387Z","runId":"20261206081230-dc6c","level":"info","event":"collect.feed_ok","feed":"france24","parsed":24,"kept":24}
+{"ts":"2026-12-06T08:12:31.387Z","runId":"20261206081230-dc6c","level":"info","event":"collect.feed_ok","feed":"lemonde-politique","parsed":20,"kept":17}
+{"ts":"2026-12-06T08:12:31.387Z","runId":"20261206081230-dc6c","level":"info","event":"collect.feed_ok","feed":"franceinfo-politique","parsed":20,"kept":20}
+{"ts":"2026-12-06T08:12:31.387Z","runId":"20261206081230-dc6c","level":"info","event":"collect.feed_ok","feed":"lemonde-international","parsed":20,"kept":14}
+{"ts":"2026-12-06T08:12:31.387Z","runId":"20261206081230-dc6c","level":"info","event":"collect.feed_ok","feed":"lemonde-eco","parsed":20,"kept":11}
+{"ts":"2026-12-06T08:12:31.388Z","runId":"20261206081230-dc6c","level":"info","event":"collect.feed_ok","feed":"lemonde-pixels","parsed":20,"kept":4}
+{"ts":"2026-12-06T08:12:31.388Z","runId":"20261206081230-dc6c","level":"info","event":"collect.feed_ok","feed":"lemonde-culture","parsed":20,"kept":15}
+{"ts":"2026-12-06T08:12:31.388Z","runId":"20261206081230-dc6c","level":"info","event":"collect.feed_ok","feed":"lemonde-sport","parsed":20,"kept":6}
+{"ts":"2026-12-06T08:12:31.388Z","runId":"20261206081230-dc6c","level":"info","event":"collect.feed_ok","feed":"lemonde-planete","parsed":20,"kept":3}
+{"ts":"2026-12-06T08:12:31.388Z","runId":"20261206081230-dc6c","level":"info","event":"collect.done","items":174}
+{"ts":"2026-12-06T08:12:31.806Z","runId":"20261206081230-dc6c","level":"info","event":"topic.selection","slot":"2026-12-06#0","target":"editos","candidates":174,"rejected":32,"chosen":"Le Téléthon 2026 s'est achevé avec 83,8 millions d'euros de promesses de dons, en légère hausse par rapport à l'année dernière","score":8.5}
+{"ts":"2026-12-06T08:13:00.923Z","runId":"20261206081230-dc6c","level":"info","event":"gemini.call","purpose":"generate","model":"gemini-3.6-flash","inputTokens":4810,"outputTokens":2895,"costUsd":0.028928}
+{"ts":"2026-12-06T08:13:01.796Z","runId":"20261206081230-dc6c","level":"info","event":"gemini.call","purpose":"judge","model":"gemini-3.5-flash-lite","inputTokens":915,"outputTokens":56,"costUsd":0.000415}
+{"ts":"2026-12-06T08:13:01.796Z","runId":"20261206081230-dc6c","level":"info","event":"judge.result","slot":"2026-12-06#0","attempt":1,"humor":7,"coherence":9,"risk":0,"issues":[]}
+{"ts":"2026-12-06T08:13:01.802Z","runId":"20261206081230-dc6c","level":"info","event":"publish.ok","slot":"2026-12-06#0","id":"fbdcdb8a16f7","slug":"edito-83-8-millions-de-promesses-de-dons-il-est-grand-temps","url":"/articles/edito-83-8-millions-de-promesses-de-dons-il-est-grand-temps/","attempt":1,"dryRun":false}

@@ -5,6 +5,11 @@ Formats : `.jpg`, `.png`, `.webp` · paysage 16:9 conseillé, 1280 px de large m
 
 ## Sans image (29)
 
+### `261206-01` — Édito : 83,8 millions de promesses de dons ? Il est grand temps d’exiger des chiffres ronds
+- Rubrique : editos
+- Description suggérée : Un compteur électronique géant sur un plateau de télévision sombre, affichant un chiffre lumineux avec une virgule géante légèrement de travers sous les spots.
+- Style conseillé : Illustration éditoriale de presse française, dessin à l'encre et aquarelle sur papier ivoire, trait expressif, palette sobre (noir, ivoire, rouge sombre, touches de couleur douce), composition lisible en format paysage.
+
 ### `261205-05` — Agriculture : des céréaliers de la Sarthe surveillent la banquise arctique pour ajuster la cuisson du pain
 - Rubrique : environnement
 - Description suggérée : Un agriculteur en bottes de paille et casquette de travail, debout dans un champ de blé sous le soleil, tenant une tablette affichant une carte météo du cercle arctique avec des blocs de glace. Style dessin de presse satirique.
@@ -143,11 +148,6 @@ Formats : `.jpg`, `.png`, `.webp` · paysage 16:9 conseillé, 1280 px de large m
 ### `261125-02` — Cinéma : Disney teste un film si prévisible que les spectateurs connaissent la fin dès l'affiche
 - Rubrique : culture
 - Description suggérée : Une salle de cinéma sombre vue de dos où des spectateurs observent un écran géant affichant une courbe statistique parfaitement plate à la place d'un dessin animé.
-- Style conseillé : Illustration éditoriale de presse française, dessin à l'encre et aquarelle sur papier ivoire, trait expressif, palette sobre (noir, ivoire, rouge sombre, touches de couleur douce), composition lisible en format paysage.
-
-### `261125-01` — Robots de la « Gen Z » : enfin des travailleurs qui s’adaptent sans réclamer de RTT
-- Rubrique : editos
-- Description suggérée : Un robot humanoïde élégant vêtu d'un costume-cravate mal ajusté debout devant une machine à café d'entreprise, tenant une tasse en céramique, style dessin de presse.
 - Style conseillé : Illustration éditoriale de presse française, dessin à l'encre et aquarelle sur papier ivoire, trait expressif, palette sobre (noir, ivoire, rouge sombre, touches de couleur douce), composition lisible en format paysage.
 
 ## Déjà illustrés (11)

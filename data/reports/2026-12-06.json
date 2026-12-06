@@ -1,0 +1,69 @@
+{
+  "date": "2026-12-06",
+  "target": 5,
+  "publishedCount": 1,
+  "articles": [
+    {
+      "id": "fbdcdb8a16f7",
+      "ref": "261206-01",
+      "title": "Édito : 83,8 millions de promesses de dons ? Il est grand temps d’exiger des chiffres ronds",
+      "category": "editos",
+      "slug": "edito-83-8-millions-de-promesses-de-dons-il-est-grand-temps"
+    }
+  ],
+  "slots": [
+    {
+      "idx": 0,
+      "hhmm": "09:10",
+      "attempts": 1,
+      "status": "published",
+      "startedAt": "2026-12-06T08:12:31.389Z",
+      "articleId": "fbdcdb8a16f7",
+      "publishedAt": "2026-12-06T08:12:31.389Z",
+      "topicId": "c9a44a860a55",
+      "lastError": null
+    },
+    {
+      "idx": 1,
+      "hhmm": "09:40",
+      "status": "pending",
+      "attempts": 0
+    },
+    {
+      "idx": 2,
+      "hhmm": "10:10",
+      "status": "pending",
+      "attempts": 0
+    },
+    {
+      "idx": 3,
+      "hhmm": "10:40",
+      "status": "pending",
+      "attempts": 0
+    },
+    {
+      "idx": 4,
+      "hhmm": "11:10",
+      "status": "pending",
+      "attempts": 0
+    }
+  ],
+  "rejections": 0,
+  "quarantined": 14,
+  "api": {
+    "calls": 2,
+    "inputTokens": 5725,
+    "outputTokens": 2951,
+    "costUsd": 0.029343,
+    "dailyCapUsd": 1,
+    "monthCostUsd": 1.233184,
+    "monthlyCapUsd": 15
+  },
+  "paused": false,
+  "lastRun": {
+    "at": "2026-12-06T08:12:30.664Z",
+    "runId": "20261206081230-dc6c",
+    "published": 1,
+    "stopped": null
+  }
+}
