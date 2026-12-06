@@ -1,7 +1,7 @@
 {
   "date": "2026-12-06",
   "target": 5,
-  "publishedCount": 2,
+  "publishedCount": 3,
   "articles": [
     {
       "id": "fbdcdb8a16f7",
@@ -9,6 +9,13 @@
       "title": "Édito : 83,8 millions de promesses de dons ? Il est grand temps d’exiger des chiffres ronds",
       "category": "editos",
       "slug": "edito-83-8-millions-de-promesses-de-dons-il-est-grand-temps"
+    },
+    {
+      "id": "a3981c992a16",
+      "ref": "261206-03",
+      "title": "Mondiaux de natation : la Fédération internationale contrainte d’inventer de nouvelles nages pour occuper Léon Marchand",
+      "category": "sport",
+      "slug": "mondiaux-de-natation-la-federation-internationale"
     },
     {
       "id": "a20f4391ab6f",
@@ -44,8 +51,13 @@
     {
       "idx": 2,
       "hhmm": "10:10",
-      "status": "pending",
-      "attempts": 0
+      "attempts": 1,
+      "status": "published",
+      "startedAt": "2026-12-06T09:12:34.159Z",
+      "articleId": "a3981c992a16",
+      "publishedAt": "2026-12-06T09:12:34.159Z",
+      "topicId": "f83b966e0653",
+      "lastError": null
     },
     {
       "idx": 3,
@@ -63,18 +75,18 @@
   "rejections": 0,
   "quarantined": 14,
   "api": {
-    "calls": 6,
-    "inputTokens": 12628,
-    "outputTokens": 5222,
-    "costUsd": 0.053219,
+    "calls": 8,
+    "inputTokens": 18192,
+    "outputTokens": 8385,
+    "costUsd": 0.083991,
     "dailyCapUsd": 1,
-    "monthCostUsd": 1.25706,
+    "monthCostUsd": 1.287832,
     "monthlyCapUsd": 15
   },
   "paused": false,
   "lastRun": {
-    "at": "2026-12-06T08:42:36.846Z",
-    "runId": "20261206084236-5d1e",
+    "at": "2026-12-06T09:12:33.305Z",
+    "runId": "20261206091233-14c5",
     "published": 1,
     "stopped": null
   }

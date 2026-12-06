@@ -7593,6 +7593,14 @@
       "seenAt": "2026-12-06T08:42:37.949Z",
       "status": "used",
       "usedAt": "2026-12-06T08:42:37.949Z"
+    },
+    "f83b966e0653": {
+      "title": "Mondiaux de natation : Léon Marchand s’impose sur 400 m quatre nages et signe un quatrième record du monde en quatre courses",
+      "url": "https://www.lemonde.fr/sport/article/2026/12/05/mondiaux-de-natation-leon-marchand-s-impose-sur-400-m-4-nages-et-signe-un-quatrieme-record-du-monde-en-quatre-courses_6818556_3242.html",
+      "category": "sport",
+      "seenAt": "2026-12-06T09:12:34.159Z",
+      "status": "used",
+      "usedAt": "2026-12-06T09:12:34.159Z"
     }
   },
   "slots": {
@@ -9120,12 +9128,21 @@
         "publishedAt": "2026-12-06T08:42:37.949Z",
         "topicId": "e077dc666e15",
         "lastError": null
+      },
+      "2": {
+        "attempts": 1,
+        "status": "published",
+        "startedAt": "2026-12-06T09:12:34.159Z",
+        "articleId": "a3981c992a16",
+        "publishedAt": "2026-12-06T09:12:34.159Z",
+        "topicId": "f83b966e0653",
+        "lastError": null
       }
     }
   },
   "lastRun": {
-    "at": "2026-12-06T08:42:36.846Z",
-    "runId": "20261206084236-5d1e",
+    "at": "2026-12-06T09:12:33.305Z",
+    "runId": "20261206091233-14c5",
     "published": 1,
     "stopped": null
   },
