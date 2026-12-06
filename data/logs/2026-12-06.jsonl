@@ -172,3 +172,4 @@
 {"ts":"2026-12-06T11:42:42.748Z","runId":"20261206114229-cc8a","level":"info","event":"image.ok","slot":"caricature#2026-12-06","bytes":85116,"costUsd":0}
 {"ts":"2026-12-06T11:42:42.754Z","runId":"20261206114229-cc8a","level":"info","event":"caricature.ok","date":"2026-12-06","titre":"Économie de bassin"}
 {"ts":"2026-12-06T14:18:47.542Z","runId":"20261206141847-1bdb","level":"info","event":"cycle.start","date":"2026-12-06","due":[],"remainingToday":0,"dryRun":false}
+{"ts":"2026-12-06T22:01:38.031Z","runId":"20261206220138-18b0","level":"info","event":"cycle.start","date":"2026-12-06","due":[],"remainingToday":0,"dryRun":false}
