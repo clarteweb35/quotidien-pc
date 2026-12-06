@@ -78,3 +78,22 @@
 {"ts":"2026-12-06T09:43:09.186Z","runId":"20261206094232-439e","level":"warn","event":"validate.deterministic_failed","slot":"2026-12-06#3","attempt":2,"issues":["corps_trop_court"]}
 {"ts":"2026-12-06T09:43:09.186Z","runId":"20261206094232-439e","level":"warn","event":"slot.quarantined","slot":"2026-12-06#3","reasons":["corps_trop_court"]}
 {"ts":"2026-12-06T09:43:09.192Z","runId":"20261206094232-439e","level":"warn","event":"slot.failed","slot":"2026-12-06#3","reason":"corps_trop_court"}
+{"ts":"2026-12-06T10:12:31.414Z","runId":"20261206101231-e72e","level":"info","event":"cycle.start","date":"2026-12-06","due":["2026-12-06#3","2026-12-06#4"],"remainingToday":2,"dryRun":false}
+{"ts":"2026-12-06T10:12:31.863Z","runId":"20261206101231-e72e","level":"info","event":"collect.feed_ok","feed":"franceinfo-une","parsed":27,"kept":25}
+{"ts":"2026-12-06T10:12:31.864Z","runId":"20261206101231-e72e","level":"info","event":"collect.feed_ok","feed":"lemonde-une","parsed":16,"kept":16}
+{"ts":"2026-12-06T10:12:31.864Z","runId":"20261206101231-e72e","level":"info","event":"collect.feed_ok","feed":"liberation","parsed":20,"kept":19}
+{"ts":"2026-12-06T10:12:31.864Z","runId":"20261206101231-e72e","level":"info","event":"collect.feed_ok","feed":"france24","parsed":24,"kept":24}
+{"ts":"2026-12-06T10:12:31.864Z","runId":"20261206101231-e72e","level":"info","event":"collect.feed_ok","feed":"lemonde-politique","parsed":20,"kept":17}
+{"ts":"2026-12-06T10:12:31.864Z","runId":"20261206101231-e72e","level":"info","event":"collect.feed_ok","feed":"franceinfo-politique","parsed":20,"kept":20}
+{"ts":"2026-12-06T10:12:31.865Z","runId":"20261206101231-e72e","level":"info","event":"collect.feed_ok","feed":"lemonde-international","parsed":20,"kept":14}
+{"ts":"2026-12-06T10:12:31.865Z","runId":"20261206101231-e72e","level":"info","event":"collect.feed_ok","feed":"lemonde-eco","parsed":20,"kept":10}
+{"ts":"2026-12-06T10:12:31.865Z","runId":"20261206101231-e72e","level":"info","event":"collect.feed_ok","feed":"lemonde-pixels","parsed":20,"kept":4}
+{"ts":"2026-12-06T10:12:31.865Z","runId":"20261206101231-e72e","level":"info","event":"collect.feed_ok","feed":"lemonde-culture","parsed":20,"kept":16}
+{"ts":"2026-12-06T10:12:31.865Z","runId":"20261206101231-e72e","level":"info","event":"collect.feed_ok","feed":"lemonde-sport","parsed":20,"kept":6}
+{"ts":"2026-12-06T10:12:31.865Z","runId":"20261206101231-e72e","level":"info","event":"collect.feed_ok","feed":"lemonde-planete","parsed":20,"kept":2}
+{"ts":"2026-12-06T10:12:31.865Z","runId":"20261206101231-e72e","level":"info","event":"collect.done","items":173}
+{"ts":"2026-12-06T10:12:32.001Z","runId":"20261206101231-e72e","level":"info","event":"topic.selection","slot":"2026-12-06#3","target":"culture","candidates":173,"rejected":8,"chosen":"La 40ᵉ édition du Téléthon récolte près de 84 millions d’euros de promesses de dons, un montant similaire à l’année précédente","score":4.5}
+{"ts":"2026-12-06T10:12:32.383Z","runId":"20261206101231-e72e","level":"warn","event":"gemini.retry","purpose":"generate","status":503,"attempt":1,"delayMs":4966}
+{"ts":"2026-12-06T10:12:41.168Z","runId":"20261206101231-e72e","level":"warn","event":"gemini.fallback_model","from":"gemini-3.6-flash","to":"gemini-3.8-flash"}
+{"ts":"2026-12-06T10:14:09.682Z","runId":"20261206101231-e72e","level":"warn","event":"gemini.retry","purpose":"generate","status":504,"attempt":1,"delayMs":4191}
+{"ts":"2026-12-06T10:15:41.995Z","runId":"20261206101231-e72e","level":"error","event":"cycle.stopped","reason":"gemini_unavailable","error":"Gemini indisponible apres 2 tentatives (503): {\"error\":{\"code\":503,\"message\":\"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\"status\":\"UNAVAILABLE\"}}"}

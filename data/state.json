@@ -7622,8 +7622,8 @@
       "title": "La 40ᵉ édition du Téléthon récolte près de 84 millions d’euros de promesses de dons, un montant similaire à l’année précédente",
       "url": "https://www.lemonde.fr/sante/article/2026/12/06/la-40e-edition-du-telethon-recolte-pres-de-84-millions-d-euros-de-promesses-de-dons-un-montant-similaire-a-l-annee-precedente_6818728_1651302.html",
       "category": "culture",
-      "seenAt": "2026-12-06T09:42:32.752Z",
-      "status": "rejected"
+      "seenAt": "2026-12-06T10:12:31.866Z",
+      "status": "in_progress"
     }
   },
   "slots": {
@@ -9162,18 +9162,18 @@
         "lastError": null
       },
       "3": {
-        "attempts": 1,
+        "attempts": 2,
         "status": "failed",
-        "startedAt": "2026-12-06T09:42:32.752Z",
-        "lastError": "corps_trop_court"
+        "startedAt": "2026-12-06T10:12:31.866Z",
+        "lastError": "gemini_unavailable: Gemini indisponible apres 2 tentatives (503): {\"error\":{\"code\":503,\"message\":\"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\"status\":\"UNAVAILABLE\"}}"
       }
     }
   },
   "lastRun": {
-    "at": "2026-12-06T09:42:32.111Z",
-    "runId": "20261206094232-439e",
+    "at": "2026-12-06T10:12:31.382Z",
+    "runId": "20261206101231-e72e",
     "published": 0,
-    "stopped": null
+    "stopped": "gemini_unavailable"
   },
   "caricatures": {
     "2026-10-27": {
