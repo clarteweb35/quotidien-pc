@@ -3,7 +3,17 @@
 Nommez votre image **exactement comme la référence** (ex. `261024-X1.jpg`) et déposez-la dans `site/src/assets/manual/`.
 Formats : `.jpg`, `.png`, `.webp` · paysage 16:9 conseillé, 1280 px de large minimum.
 
-## Sans image (30)
+## Sans image (32)
+
+### `261206-05` — Reconversion : Selon une étude d'impact, masser un teckel procure 84 % de sens en plus que de remplir un fichier Excel
+- Rubrique : economie
+- Description suggérée : Dans une boutique élégante et lumineuse pour animaux au sol en parquet, un homme de trente-cinq ans en tablier chic tend délicatement une tasse en céramique à un petit chien assis sur un coussin.
+- Style conseillé : Illustration éditoriale de presse française, dessin à l'encre et aquarelle sur papier ivoire, trait expressif, palette sobre (noir, ivoire, rouge sombre, touches de couleur douce), composition lisible en format paysage.
+
+### `261206-04` — Téléthon : la dramaturgie du 3637 élevée au rang de patrimoine culturel inmatériel
+- Rubrique : culture
+- Description suggérée : Dessin de presse représentant un plateau de télévision désert avec un immense compteur lumineux à chiffres rouges au centre, éclairé par un seul projecteur dans une ambiance théâtrale.
+- Style conseillé : Illustration éditoriale de presse française, dessin à l'encre et aquarelle sur papier ivoire, trait expressif, palette sobre (noir, ivoire, rouge sombre, touches de couleur douce), composition lisible en format paysage.
 
 ### `261206-03` — Mondiaux de natation : la Fédération internationale contrainte d’inventer de nouvelles nages pour occuper Léon Marchand
 - Rubrique : sport
@@ -155,7 +165,7 @@ Formats : `.jpg`, `.png`, `.webp` · paysage 16:9 conseillé, 1280 px de large m
 - Description suggérée : Un chronomètre géant posé devant un écran de télévision cathodique éteint dans un salon français classique, style dessin de presse satirique.
 - Style conseillé : Illustration éditoriale de presse française, dessin à l'encre et aquarelle sur papier ivoire, trait expressif, palette sobre (noir, ivoire, rouge sombre, touches de couleur douce), composition lisible en format paysage.
 
-## Déjà illustrés (10)
+## Déjà illustrés (8)
 
 - `261129-02` — « No Future », mais avec un PEL : quand la droite entreprend de cadrer l’anarchie (261129-02.jpg)
 - `261128-05` — L’armée polonaise adopte une IA de défense mais lui interdit poliment d’avoir accès aux données (261128-05.jpg)
@@ -165,5 +175,3 @@ Formats : `.jpg`, `.png`, `.webp` · paysage 16:9 conseillé, 1280 px de large m
 - `261127-04` — Économie de précision : les Français invités à respirer 0,2 % moins fort pour respecter les chiffres de l'Insee (261127-04.jpg)
 - `261127-03` — Rénovation énergétique : l’État conseille d'attendre le réchauffement climatique pour chauffer les logements (261127-03.jpg)
 - `261127-02` — Présidentielle 2027 : La stratégie audacieuse d'une campagne visant la perfection absolue du 0 % (261127-02.jpg)
-- `261125-05` — GTA VI sur PC : ces héroïques hackeurs qui sacrifient leur jeunesse pour sauver les joueurs sans console (261125-05.jpg)
-- `261125-04` — Élections en Espagne : les partis politiques remplacent leurs militants par des algorithmes de rancœur (261125-04.jpg)

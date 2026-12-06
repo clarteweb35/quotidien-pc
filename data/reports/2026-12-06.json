@@ -1,7 +1,7 @@
 {
   "date": "2026-12-06",
   "target": 5,
-  "publishedCount": 3,
+  "publishedCount": 5,
   "articles": [
     {
       "id": "fbdcdb8a16f7",
@@ -23,6 +23,20 @@
       "title": "Quand les rassemblements politiques se transforment définitivement en parties de jeu de rôle grandeur nature",
       "category": "societe",
       "slug": "quand-les-rassemblements-politiques-se-transforment"
+    },
+    {
+      "id": "d81fa58582c1",
+      "ref": "261206-05",
+      "title": "Reconversion : Selon une étude d'impact, masser un teckel procure 84 % de sens en plus que de remplir un fichier Excel",
+      "category": "economie",
+      "slug": "reconversion-selon-une-etude-d-impact-masser-un-teckel"
+    },
+    {
+      "id": "ab81b51105d3",
+      "ref": "261206-04",
+      "title": "Téléthon : la dramaturgie du 3637 élevée au rang de patrimoine culturel inmatériel",
+      "category": "culture",
+      "slug": "telethon-la-dramaturgie-du-3637-elevee-au-rang-de"
     }
   ],
   "slots": [
@@ -62,34 +76,42 @@
     {
       "idx": 3,
       "hhmm": "10:40",
-      "attempts": 2,
-      "status": "failed",
-      "startedAt": "2026-12-06T10:12:31.866Z",
-      "lastError": "gemini_unavailable: Gemini indisponible apres 2 tentatives (503): {\"error\":{\"code\":503,\"message\":\"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\"status\":\"UNAVAILABLE\"}}"
+      "attempts": 3,
+      "status": "published",
+      "startedAt": "2026-12-06T10:42:35.326Z",
+      "lastError": null,
+      "articleId": "ab81b51105d3",
+      "publishedAt": "2026-12-06T10:42:35.326Z",
+      "topicId": "2b3f18f13a5b"
     },
     {
       "idx": 4,
       "hhmm": "11:10",
-      "status": "pending",
-      "attempts": 0
+      "attempts": 1,
+      "status": "published",
+      "startedAt": "2026-12-06T10:44:32.892Z",
+      "articleId": "d81fa58582c1",
+      "publishedAt": "2026-12-06T10:44:32.892Z",
+      "topicId": "3310c0d58a2b",
+      "lastError": null
     }
   ],
   "rejections": 1,
   "quarantined": 15,
   "api": {
-    "calls": 10,
-    "inputTokens": 27640,
-    "outputTokens": 13950,
-    "costUsd": 0.139901,
+    "calls": 17,
+    "inputTokens": 40516,
+    "outputTokens": 20390,
+    "costUsd": 0.202442,
     "dailyCapUsd": 1,
-    "monthCostUsd": 1.343742,
+    "monthCostUsd": 1.406283,
     "monthlyCapUsd": 15
   },
   "paused": false,
   "lastRun": {
-    "at": "2026-12-06T10:12:31.382Z",
-    "runId": "20261206101231-e72e",
-    "published": 0,
-    "stopped": "gemini_unavailable"
+    "at": "2026-12-06T10:42:34.244Z",
+    "runId": "20261206104234-03f8",
+    "published": 2,
+    "stopped": null
   }
 }

@@ -7622,8 +7622,33 @@
       "title": "La 40ᵉ édition du Téléthon récolte près de 84 millions d’euros de promesses de dons, un montant similaire à l’année précédente",
       "url": "https://www.lemonde.fr/sante/article/2026/12/06/la-40e-edition-du-telethon-recolte-pres-de-84-millions-d-euros-de-promesses-de-dons-un-montant-similaire-a-l-annee-precedente_6818728_1651302.html",
       "category": "culture",
-      "seenAt": "2026-12-06T10:12:31.866Z",
-      "status": "in_progress"
+      "seenAt": "2026-12-06T10:42:35.326Z",
+      "status": "used",
+      "usedAt": "2026-12-06T10:42:35.326Z"
+    },
+    "b5613d2d298f": {
+      "title": "Avec « Monsieur et les siens », la journaliste Emilie Lanez plonge dans les secrets de la famille Arnault",
+      "url": "https://www.lemonde.fr/idees/article/2026/12/05/avec-monsieur-et-les-siens-la-journaliste-emilie-lanez-plonge-dans-les-secrets-de-la-famille-arnault_6818583_3232.html",
+      "category": "economie",
+      "seenAt": "2026-12-06T10:44:32.892Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "3310c0d58a2b": {
+      "title": "Les concept stores canins, une reconversion de niche pour des cadres lassés de leurs « bullshit jobs »",
+      "url": "https://www.lemonde.fr/m-perso/article/2026/12/06/les-concept-stores-canins-une-reconversion-de-niche-pour-des-cadres-lasses-de-leurs-bullshit-jobs_6818798_4497916.html",
+      "category": "economie",
+      "seenAt": "2026-12-06T10:44:32.892Z",
+      "status": "used",
+      "usedAt": "2026-12-06T10:44:32.892Z"
+    },
+    "4a73176fddb4": {
+      "title": "Liban : pourquoi une mère ne peut toujours pas donner sa nationalité à ses enfants",
+      "url": "https://www.france24.com/fr/moyen-orient/20261206-liban-pourquoi-une-m%C3%A8re-ne-peut-toujours-pas-donner-sa-nationalit%C3%A9-%C3%A0-ses-enfants",
+      "category": "monde",
+      "seenAt": "2026-12-06T10:44:55.478Z",
+      "status": "excluded",
+      "reason": "sensitive"
     }
   },
   "slots": {
@@ -9162,18 +9187,30 @@
         "lastError": null
       },
       "3": {
-        "attempts": 2,
-        "status": "failed",
-        "startedAt": "2026-12-06T10:12:31.866Z",
-        "lastError": "gemini_unavailable: Gemini indisponible apres 2 tentatives (503): {\"error\":{\"code\":503,\"message\":\"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\"status\":\"UNAVAILABLE\"}}"
+        "attempts": 3,
+        "status": "published",
+        "startedAt": "2026-12-06T10:42:35.326Z",
+        "lastError": null,
+        "articleId": "ab81b51105d3",
+        "publishedAt": "2026-12-06T10:42:35.326Z",
+        "topicId": "2b3f18f13a5b"
+      },
+      "4": {
+        "attempts": 1,
+        "status": "published",
+        "startedAt": "2026-12-06T10:44:32.892Z",
+        "articleId": "d81fa58582c1",
+        "publishedAt": "2026-12-06T10:44:32.892Z",
+        "topicId": "3310c0d58a2b",
+        "lastError": null
       }
     }
   },
   "lastRun": {
-    "at": "2026-12-06T10:12:31.382Z",
-    "runId": "20261206101231-e72e",
-    "published": 0,
-    "stopped": "gemini_unavailable"
+    "at": "2026-12-06T10:42:34.244Z",
+    "runId": "20261206104234-03f8",
+    "published": 2,
+    "stopped": null
   },
   "caricatures": {
     "2026-10-27": {
@@ -9370,6 +9407,11 @@
       "status": "published",
       "attempts": 3,
       "lastError": null
+    },
+    "2026-12-06": {
+      "status": "failed",
+      "attempts": 1,
+      "lastError": "image_indisponible"
     }
   }
 }
