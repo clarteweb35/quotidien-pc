@@ -7769,6 +7769,45 @@
       "seenAt": "2026-12-07T09:14:47.458Z",
       "status": "used",
       "usedAt": "2026-12-07T09:14:47.458Z"
+    },
+    "ebdd730bbf59": {
+      "title": "Déterrer de vieux tweets de candidats à la présidentielle, une guerre des archives « un peu fouille-merde, un peu barbouze »",
+      "url": "https://www.lemonde.fr/les-decodeurs/article/2026/12/07/un-cote-un-peu-fouille-merde-un-peu-barbouze-sur-les-reseaux-sociaux-la-guerre-des-archives-de-candidats-a-la-presidentielle_6819074_4355770.html",
+      "category": "politique",
+      "seenAt": "2026-12-07T09:42:32.269Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "d327596446dc": {
+      "title": "Mort de Quentin Deranque : \"Raphaël Arnault n'a rien à se reprocher, il ne démissionnera pas\", soutient la cheffe des députés insoumis Mathilde Panot",
+      "url": "https://www.franceinfo.fr/faits-divers/mort-de-quentin-militant-identitaire-agresse-a-lyon/mort-de-quentin-deranque-raphael-arnault-n-a-rien-a-se-reprocher-il-ne-demissionnera-pas-soutient-la-cheffe-des-deputes-insoumis-mathilde-panot_8317986.html#xtor=RSS-3-%5Bpolitique%5D",
+      "category": "politique",
+      "seenAt": "2026-12-07T09:42:32.269Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "fbfa0c943106": {
+      "title": "Présidentielle, mort de Quentin Deranque, liberté de la presse... Le \"8h30 franceinfo\" de Mathilde Panot",
+      "url": "https://www.franceinfo.fr/replay-radio/8h30-fauvelle-dely/presidentielle-mort-de-quentin-deranque-liberte-de-la-presse-le-8h30-franceinfo-de-mathilde-panot_8295311.html#xtor=RSS-3-%5Bpolitique%5D",
+      "category": "politique",
+      "seenAt": "2026-12-07T09:42:32.269Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "06299f0cca24": {
+      "title": "Guerre en Ukraine : le soutien de la France à Kiev fait débat à l'approche de la présidentielle",
+      "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/guerre-en-ukraine-le-soutien-de-la-france-a-kiev-fait-debat-a-l-approche-de-la-presidentielle_8317512.html#xtor=RSS-3-%5Bpolitique%5D",
+      "category": "politique",
+      "seenAt": "2026-12-07T09:42:32.269Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "eb294e14273f": {
+      "title": "Présidentielle 2027 : à Avion, Fabien Roussel lance sa campagne en assurant qu’il ira jusqu’au bout",
+      "url": "https://www.lemonde.fr/politique/article/2026/12/07/presidentielle-2027-a-avion-fabien-roussel-lance-sa-campagne-en-assurant-qu-il-ira-jusqu-au-bout_6819065_823448.html",
+      "category": "politique",
+      "seenAt": "2026-12-07T09:42:32.269Z",
+      "status": "rejected"
     }
   },
   "slots": {
@@ -9352,13 +9391,19 @@
         "publishedAt": "2026-12-07T09:14:47.458Z",
         "topicId": "ev-ia-assistant",
         "lastError": null
+      },
+      "3": {
+        "attempts": 1,
+        "status": "failed",
+        "startedAt": "2026-12-07T09:42:32.269Z",
+        "lastError": "copie_source"
       }
     }
   },
   "lastRun": {
-    "at": "2026-12-07T09:12:31.099Z",
-    "runId": "20261207091231-aeff",
-    "published": 2,
+    "at": "2026-12-07T09:42:31.327Z",
+    "runId": "20261207094231-10ec",
+    "published": 0,
     "stopped": null
   },
   "caricatures": {

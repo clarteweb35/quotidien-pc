@@ -64,3 +64,24 @@
 {"ts":"2026-12-07T09:15:28.102Z","runId":"20261207091231-aeff","level":"info","event":"gemini.call","purpose":"judge","model":"gemini-3.5-flash-lite","inputTokens":1030,"outputTokens":56,"costUsd":0.000449}
 {"ts":"2026-12-07T09:15:28.102Z","runId":"20261207091231-aeff","level":"info","event":"judge.result","slot":"2026-12-07#2","attempt":1,"humor":8,"coherence":9,"risk":0,"issues":[]}
 {"ts":"2026-12-07T09:15:28.107Z","runId":"20261207091231-aeff","level":"info","event":"publish.ok","slot":"2026-12-07#2","id":"56d4e547d3c7","slug":"tech-un-assistant-vocal-entre-dans-le-livre-des-records","url":"/articles/tech-un-assistant-vocal-entre-dans-le-livre-des-records/","attempt":1,"dryRun":false}
+{"ts":"2026-12-07T09:42:31.566Z","runId":"20261207094231-10ec","level":"info","event":"cycle.start","date":"2026-12-07","due":["2026-12-07#3"],"remainingToday":2,"dryRun":false}
+{"ts":"2026-12-07T09:42:32.267Z","runId":"20261207094231-10ec","level":"info","event":"collect.feed_ok","feed":"franceinfo-une","parsed":28,"kept":25}
+{"ts":"2026-12-07T09:42:32.267Z","runId":"20261207094231-10ec","level":"info","event":"collect.feed_ok","feed":"lemonde-une","parsed":16,"kept":16}
+{"ts":"2026-12-07T09:42:32.267Z","runId":"20261207094231-10ec","level":"info","event":"collect.feed_ok","feed":"liberation","parsed":20,"kept":20}
+{"ts":"2026-12-07T09:42:32.267Z","runId":"20261207094231-10ec","level":"info","event":"collect.feed_ok","feed":"france24","parsed":24,"kept":23}
+{"ts":"2026-12-07T09:42:32.268Z","runId":"20261207094231-10ec","level":"info","event":"collect.feed_ok","feed":"lemonde-politique","parsed":20,"kept":16}
+{"ts":"2026-12-07T09:42:32.268Z","runId":"20261207094231-10ec","level":"info","event":"collect.feed_ok","feed":"franceinfo-politique","parsed":20,"kept":20}
+{"ts":"2026-12-07T09:42:32.268Z","runId":"20261207094231-10ec","level":"info","event":"collect.feed_ok","feed":"lemonde-international","parsed":20,"kept":12}
+{"ts":"2026-12-07T09:42:32.268Z","runId":"20261207094231-10ec","level":"info","event":"collect.feed_ok","feed":"lemonde-eco","parsed":20,"kept":13}
+{"ts":"2026-12-07T09:42:32.268Z","runId":"20261207094231-10ec","level":"info","event":"collect.feed_ok","feed":"lemonde-pixels","parsed":20,"kept":0}
+{"ts":"2026-12-07T09:42:32.268Z","runId":"20261207094231-10ec","level":"info","event":"collect.feed_ok","feed":"lemonde-culture","parsed":20,"kept":12}
+{"ts":"2026-12-07T09:42:32.268Z","runId":"20261207094231-10ec","level":"info","event":"collect.feed_ok","feed":"lemonde-sport","parsed":20,"kept":12}
+{"ts":"2026-12-07T09:42:32.268Z","runId":"20261207094231-10ec","level":"info","event":"collect.feed_ok","feed":"lemonde-planete","parsed":20,"kept":5}
+{"ts":"2026-12-07T09:42:32.269Z","runId":"20261207094231-10ec","level":"info","event":"collect.done","items":174}
+{"ts":"2026-12-07T09:42:32.539Z","runId":"20261207094231-10ec","level":"info","event":"topic.selection","slot":"2026-12-07#3","target":"politique","candidates":174,"rejected":4,"chosen":"Présidentielle 2027 : à Avion, Fabien Roussel lance sa campagne en assurant qu’il ira jusqu’au bout","score":7.5}
+{"ts":"2026-12-07T09:42:48.824Z","runId":"20261207094231-10ec","level":"info","event":"gemini.call","purpose":"generate","model":"gemini-3.6-flash","inputTokens":4683,"outputTokens":3183,"costUsd":0.030897}
+{"ts":"2026-12-07T09:42:48.891Z","runId":"20261207094231-10ec","level":"warn","event":"validate.deterministic_failed","slot":"2026-12-07#3","attempt":1,"issues":["titre_trop_long"]}
+{"ts":"2026-12-07T09:43:06.446Z","runId":"20261207094231-10ec","level":"info","event":"gemini.call","purpose":"generate","model":"gemini-3.6-flash","inputTokens":4733,"outputTokens":3885,"costUsd":0.036237}
+{"ts":"2026-12-07T09:43:06.513Z","runId":"20261207094231-10ec","level":"warn","event":"validate.deterministic_failed","slot":"2026-12-07#3","attempt":2,"issues":["copie_source"]}
+{"ts":"2026-12-07T09:43:06.513Z","runId":"20261207094231-10ec","level":"warn","event":"slot.quarantined","slot":"2026-12-07#3","reasons":["copie_source"]}
+{"ts":"2026-12-07T09:43:06.519Z","runId":"20261207094231-10ec","level":"warn","event":"slot.failed","slot":"2026-12-07#3","reason":"copie_source"}

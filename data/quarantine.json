@@ -1354,6 +1354,99 @@
       "judge": null,
       "status": "quarantined",
       "retries": 0
+    },
+    {
+      "id": "42fc06b943bc",
+      "createdAt": "2026-12-07T09:42:32.269Z",
+      "slotKey": "2026-12-07#3",
+      "topic": {
+        "id": "eb294e14273f",
+        "title": "Présidentielle 2027 : à Avion, Fabien Roussel lance sa campagne en assurant qu’il ira jusqu’au bout",
+        "summary": "Devant 2 000 sympathisants réunis, dimanche, dans le bastion communiste du Pas-de-Calais, le candidat du PCF a exclu tout retrait au profit de LFI, déterminé à porter la voix des travailleurs face au RN.",
+        "url": "https://www.lemonde.fr/politique/article/2026/12/07/presidentielle-2027-a-avion-fabien-roussel-lance-sa-campagne-en-assurant-qu-il-ira-jusqu-au-bout_6819065_823448.html",
+        "publishedAt": "2026-12-07T04:45:07.000Z",
+        "feedId": "lemonde-politique",
+        "sourceName": "Le Monde - Politique",
+        "category": "politique",
+        "score": 7.5,
+        "kind": "news",
+        "forcedCategory": "politique"
+      },
+      "article": {
+        "status": "ready_for_review",
+        "rejection_reason": "",
+        "title": "Présidentielle 2027 : Fabien Roussel confirme avec gravité sa décision d'aller jusqu'au bout",
+        "chapo": "Réuni dans le Pas-de-Calais devant deux mille sympathisants, le secrétaire national du PCF a déployé un protocole solennel pour annoncer qu'il comptait bel et bien rester candidat. Un moment d'une intensité rare pour un événement d'une prévisibilité totale.",
+        "category": "politique",
+        "tags": [
+          "politique",
+          "pcf",
+          "presidentielle2027",
+          "campagne",
+          "satire"
+        ],
+        "seo_description": "À Avion, le lancement de campagne du PCF pour 2027 prend des allures de sommet historique pour confirmer ce que tout le monde savait déjà.",
+        "angle": "Traiter une déclaration classique de maintien de candidature avec la gravité disproportionnée d'un événement historique d'État.",
+        "fictional_elements": [
+          "Un militant retraité fictif venu vérifier que le pupitre tient debout",
+          "Le protocole exagérément solennel d'authentification de la détermination du candidat",
+          "La vérification matérielle des réserves de papier recyclé pour garantir la fin du parcours"
+        ],
+        "author": "Claire Delatour",
+        "image_prompt": "Dans une salle polyvalente tapissée de banderoles rouges, une estrade en bois accueille un micro solitaire éclairé par un projecteur imposant. De dos, une foule de militants en veste sombre lève des drapeaux anonymes sous une pluie de confettis.",
+        "image_alt": "Une estrade de meeting politique vide sous un projecteur intense face à une foule vue de dos.",
+        "quality_checks": {
+          "facts_verified": true,
+          "fiction_clearly_satirical": true,
+          "no_invented_quotes": true,
+          "no_personal_attack": true,
+          "original_angle": true,
+          "no_known_duplicate": true
+        },
+        "body": [
+          {
+            "kind": "h2",
+            "text": "Un dispositif d'une gravité exceptionnelle pour une évidence"
+          },
+          {
+            "kind": "p",
+            "text": "Il fallait être présent à Avion, dans le bastion communiste du Pas-de-Calais, pour mesurer la portée historique de l'événement. Dimanche après-midi, près de deux mille militants s'étaient entassés dans la salle des fêtes, retenant leur souffle comme si la rotation de la Terre dépendait de l'ordre du jour. C'est dans ce climat de tension protocolaire que la grande nouvelle a été portée à la connaissance de la nation : un candidat officiellement déclaré à une élection présidentielle a l'intention de maintenir sa candidature."
+          },
+          {
+            "kind": "p",
+            "text": "La formule a été prononcée avec le ton pesant des grandes déclarations de guerre ou des traités d'armistice. Pas question de se retirer, pas question de laisser la place à d'autres formations de gauche, et surtout pas question d'interrompre une campagne qui venait précisément de commencer. Un soulagement immense pour les observateurs qui craignaient de voir un aspirant à la magistrature suprême renoncer avant même d'avoir testé les micros."
+          },
+          {
+            "kind": "h2",
+            "text": "Des mesures de sécurité pour garantir la fin du parcours"
+          },
+          {
+            "kind": "p",
+            "text": "Pour accompagner cette promesse d'aller « jusqu'au bout », l'entourage du parti n'a rien laissé au hasard. Dans les rangs, certains sympathisants ont confié leur vive émotion face à une telle constance. Un militant retraité, venu spécialement avec son siège pliant pour l'occasion, a salué avec gravité la décision d'un homme qui refuse catégoriquement de s'arrêter au milieu de sa propre phrase."
+          },
+          {
+            "kind": "p",
+            "text": "Les analystes s'accordent à dire que la manœuvre est audacieuse. En affirmant qu'il ne se désisterait pas, le dirigeant politique a pris de court tous ceux qui pensaient qu'une campagne présidentielle consistait à s'inscrire pour abandonner le mardi suivant. Le calendrier est désormais fixé : le cap sera tenu jusqu'au jour du scrutin, à moins qu'une montre ne s'arrête entre-temps."
+          },
+          {
+            "kind": "h2",
+            "text": "Une logistique taillée pour la détermination"
+          },
+          {
+            "kind": "p",
+            "text": "À la sortie du rassemblement, le sentiment d'avoir assisté à un tournant majeur était sur toutes les lèvres. Les équipes d'organisation ont immédiatement entamé la vérification des stocks de tracts pour s'assurer que la détermination annoncée disposait de suffisamment de papier recyclé pour tenir jusqu'au printemps 2027. La certitude est désormais absolue : la politique française vient d'assister à la confirmation solennelle qu'un candidat a bien l'intention de participer à l'élection à laquelle il se présente."
+          }
+        ]
+      },
+      "issues": [
+        {
+          "code": "copie_source",
+          "msg": "Passage recopie de la source"
+        }
+      ],
+      "judge": null,
+      "status": "quarantined",
+      "retries": 0
     }
   ],
   "history": [
@@ -1553,6 +1646,18 @@
       ],
       "messages": [
         "Corps: 192 mots (minimum 280)"
+      ]
+    },
+    {
+      "ts": "2026-12-07T09:42:32.269Z",
+      "slot": "2026-12-07#3",
+      "topic": "Présidentielle 2027 : à Avion, Fabien Roussel lance sa campagne en assurant qu’il ira jusqu’au bout",
+      "stage": "validation",
+      "reasons": [
+        "copie_source"
+      ],
+      "messages": [
+        "Passage recopie de la source"
       ]
     }
   ]
