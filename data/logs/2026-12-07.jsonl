@@ -85,3 +85,22 @@
 {"ts":"2026-12-07T09:43:06.513Z","runId":"20261207094231-10ec","level":"warn","event":"validate.deterministic_failed","slot":"2026-12-07#3","attempt":2,"issues":["copie_source"]}
 {"ts":"2026-12-07T09:43:06.513Z","runId":"20261207094231-10ec","level":"warn","event":"slot.quarantined","slot":"2026-12-07#3","reasons":["copie_source"]}
 {"ts":"2026-12-07T09:43:06.519Z","runId":"20261207094231-10ec","level":"warn","event":"slot.failed","slot":"2026-12-07#3","reason":"copie_source"}
+{"ts":"2026-12-07T10:12:31.546Z","runId":"20261207101231-3b29","level":"info","event":"cycle.start","date":"2026-12-07","due":["2026-12-07#3","2026-12-07#4"],"remainingToday":2,"dryRun":false}
+{"ts":"2026-12-07T10:12:31.948Z","runId":"20261207101231-3b29","level":"info","event":"collect.feed_ok","feed":"franceinfo-une","parsed":27,"kept":25}
+{"ts":"2026-12-07T10:12:31.948Z","runId":"20261207101231-3b29","level":"info","event":"collect.feed_ok","feed":"lemonde-une","parsed":16,"kept":16}
+{"ts":"2026-12-07T10:12:31.948Z","runId":"20261207101231-3b29","level":"info","event":"collect.feed_ok","feed":"liberation","parsed":20,"kept":20}
+{"ts":"2026-12-07T10:12:31.948Z","runId":"20261207101231-3b29","level":"info","event":"collect.feed_ok","feed":"france24","parsed":24,"kept":24}
+{"ts":"2026-12-07T10:12:31.948Z","runId":"20261207101231-3b29","level":"info","event":"collect.feed_ok","feed":"lemonde-politique","parsed":20,"kept":16}
+{"ts":"2026-12-07T10:12:31.949Z","runId":"20261207101231-3b29","level":"info","event":"collect.feed_ok","feed":"franceinfo-politique","parsed":20,"kept":20}
+{"ts":"2026-12-07T10:12:31.949Z","runId":"20261207101231-3b29","level":"info","event":"collect.feed_ok","feed":"lemonde-international","parsed":20,"kept":13}
+{"ts":"2026-12-07T10:12:31.949Z","runId":"20261207101231-3b29","level":"info","event":"collect.feed_ok","feed":"lemonde-eco","parsed":20,"kept":14}
+{"ts":"2026-12-07T10:12:31.949Z","runId":"20261207101231-3b29","level":"info","event":"collect.feed_ok","feed":"lemonde-pixels","parsed":20,"kept":0}
+{"ts":"2026-12-07T10:12:31.949Z","runId":"20261207101231-3b29","level":"info","event":"collect.feed_ok","feed":"lemonde-culture","parsed":20,"kept":12}
+{"ts":"2026-12-07T10:12:31.949Z","runId":"20261207101231-3b29","level":"info","event":"collect.feed_ok","feed":"lemonde-sport","parsed":20,"kept":12}
+{"ts":"2026-12-07T10:12:31.950Z","runId":"20261207101231-3b29","level":"info","event":"collect.feed_ok","feed":"lemonde-planete","parsed":20,"kept":5}
+{"ts":"2026-12-07T10:12:31.950Z","runId":"20261207101231-3b29","level":"info","event":"collect.done","items":177}
+{"ts":"2026-12-07T10:12:32.222Z","runId":"20261207101231-3b29","level":"info","event":"topic.selection","slot":"2026-12-07#3","target":"politique","candidates":177,"rejected":0,"chosen":"Écoles, hôpitaux, logements… Un plan climat à 50 milliards d'euros pour faire face au réchauffement climatique","score":8.5}
+{"ts":"2026-12-07T10:12:33.772Z","runId":"20261207101231-3b29","level":"warn","event":"gemini.retry","purpose":"generate","status":503,"attempt":1,"delayMs":4360}
+{"ts":"2026-12-07T10:12:39.372Z","runId":"20261207101231-3b29","level":"warn","event":"gemini.fallback_model","from":"gemini-3.6-flash","to":"gemini-3.8-flash"}
+{"ts":"2026-12-07T10:12:45.293Z","runId":"20261207101231-3b29","level":"warn","event":"gemini.retry","purpose":"generate","status":503,"attempt":1,"delayMs":4947}
+{"ts":"2026-12-07T10:12:58.701Z","runId":"20261207101231-3b29","level":"error","event":"cycle.stopped","reason":"gemini_unavailable","error":"Gemini indisponible apres 2 tentatives (503): {\"error\":{\"code\":503,\"message\":\"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\"status\":\"UNAVAILABLE\"}}"}

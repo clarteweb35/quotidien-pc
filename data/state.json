@@ -7808,6 +7808,13 @@
       "category": "politique",
       "seenAt": "2026-12-07T09:42:32.269Z",
       "status": "rejected"
+    },
+    "85b8681dcf4c": {
+      "title": "Écoles, hôpitaux, logements… Un plan climat à 50 milliards d'euros pour faire face au réchauffement climatique",
+      "url": "https://www.franceinfo.fr/replay-jt/france-2/8-heures/ecoles-hopitaux-logements-un-plan-climat-a-50-milliards-d-euros-pour-faire-face-au-rechauffement-climatique_8318028.html#xtor=RSS-3-%5Bpolitique%5D",
+      "category": "politique",
+      "seenAt": "2026-12-07T10:12:31.950Z",
+      "status": "in_progress"
     }
   },
   "slots": {
@@ -9393,18 +9400,18 @@
         "lastError": null
       },
       "3": {
-        "attempts": 1,
+        "attempts": 2,
         "status": "failed",
-        "startedAt": "2026-12-07T09:42:32.269Z",
-        "lastError": "copie_source"
+        "startedAt": "2026-12-07T10:12:31.950Z",
+        "lastError": "gemini_unavailable: Gemini indisponible apres 2 tentatives (503): {\"error\":{\"code\":503,\"message\":\"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\"status\":\"UNAVAILABLE\"}}"
       }
     }
   },
   "lastRun": {
-    "at": "2026-12-07T09:42:31.327Z",
-    "runId": "20261207094231-10ec",
+    "at": "2026-12-07T10:12:31.510Z",
+    "runId": "20261207101231-3b29",
     "published": 0,
-    "stopped": null
+    "stopped": "gemini_unavailable"
   },
   "caricatures": {
     "2026-10-27": {
