@@ -5,6 +5,11 @@ Formats : `.jpg`, `.png`, `.webp` · paysage 16:9 conseillé, 1280 px de large m
 
 ## Sans image (32)
 
+### `261207-01` — Édito : Saluons enfin la formidable paresse des cyberpirates modernes
+- Rubrique : editos
+- Description suggérée : Un dessin de presse stylisé représentant la silhouette d'un pirate informatique en pyjama, les pieds posés sur un bureau, lisant un magazine pendant que son ordinateur travaille tout seul avec des petits graphiques animés.
+- Style conseillé : Illustration éditoriale de presse française, dessin à l'encre et aquarelle sur papier ivoire, trait expressif, palette sobre (noir, ivoire, rouge sombre, touches de couleur douce), composition lisible en format paysage.
+
 ### `261206-05` — Reconversion : Selon une étude d'impact, masser un teckel procure 84 % de sens en plus que de remplir un fichier Excel
 - Rubrique : economie
 - Description suggérée : Dans une boutique élégante et lumineuse pour animaux au sol en parquet, un homme de trente-cinq ans en tablier chic tend délicatement une tasse en céramique à un petit chien assis sur un coussin.
@@ -158,11 +163,6 @@ Formats : `.jpg`, `.png`, `.webp` · paysage 16:9 conseillé, 1280 px de large m
 ### `261127-01` — Logement : et si nous remerciions enfin ceux qui ont le courage de posséder plusieurs appartements ?
 - Rubrique : editos
 - Description suggérée : Dessin de presse humoristique représentant un homme en costume élégant portant avec peine sur son dos une pyramide de petits immeubles haussmanniens en miniature, un trousseau de clés géant à la ceinture.
-- Style conseillé : Illustration éditoriale de presse française, dessin à l'encre et aquarelle sur papier ivoire, trait expressif, palette sobre (noir, ivoire, rouge sombre, touches de couleur douce), composition lisible en format paysage.
-
-### `261126-01` — Suspension de chaîne : et si l’on remplaçait le pluralisme par du silence ?
-- Rubrique : editos
-- Description suggérée : Un chronomètre géant posé devant un écran de télévision cathodique éteint dans un salon français classique, style dessin de presse satirique.
 - Style conseillé : Illustration éditoriale de presse française, dessin à l'encre et aquarelle sur papier ivoire, trait expressif, palette sobre (noir, ivoire, rouge sombre, touches de couleur douce), composition lisible en format paysage.
 
 ## Déjà illustrés (8)
