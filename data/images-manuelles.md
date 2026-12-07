@@ -3,7 +3,12 @@
 Nommez votre image **exactement comme la référence** (ex. `261024-X1.jpg`) et déposez-la dans `site/src/assets/manual/`.
 Formats : `.jpg`, `.png`, `.webp` · paysage 16:9 conseillé, 1280 px de large minimum.
 
-## Sans image (33)
+## Sans image (34)
+
+### `261207-05` — Plan climat à 50 milliards : le gouvernement exige un réchauffement d'au moins 4 °C pour rentabiliser l'investissement
+- Rubrique : politique
+- Description suggérée : Un thermometre geant en verre pose sur un pupitre officiel de ministere, entoure de piles de dossiers administratifs et de graphiques financiers ascendants, dessin de presse.
+- Style conseillé : Illustration éditoriale de presse française, dessin à l'encre et aquarelle sur papier ivoire, trait expressif, palette sobre (noir, ivoire, rouge sombre, touches de couleur douce), composition lisible en format paysage.
 
 ### `261207-03` — Tech : Un assistant vocal entre dans le Livre des records après 14 000 excuses consécutives
 - Rubrique : tech
@@ -170,7 +175,7 @@ Formats : `.jpg`, `.png`, `.webp` · paysage 16:9 conseillé, 1280 px de large m
 - Description suggérée : Dessin de presse représentant une grande rue piétonne de ville où des passants marchent sereinement, tandis qu'un personnage vu de dos installe méticuleusement une rangée de sacs de sable devant une vitrine.
 - Style conseillé : Illustration éditoriale de presse française, dessin à l'encre et aquarelle sur papier ivoire, trait expressif, palette sobre (noir, ivoire, rouge sombre, touches de couleur douce), composition lisible en format paysage.
 
-## Déjà illustrés (7)
+## Déjà illustrés (6)
 
 - `261129-02` — « No Future », mais avec un PEL : quand la droite entreprend de cadrer l’anarchie (261129-02.jpg)
 - `261128-05` — L’armée polonaise adopte une IA de défense mais lui interdit poliment d’avoir accès aux données (261128-05.jpg)
@@ -178,4 +183,3 @@ Formats : `.jpg`, `.png`, `.webp` · paysage 16:9 conseillé, 1280 px de large m
 - `261128-03` — Pénurie de PS5 : Bercy décrète la réquisition des consoles et distribue des tickets de rationnement (261128-03.jpg)
 - `261127-05` — Pas-de-Calais : Face à l’érosion des terrils, les traileurs sommés de courir sans toucher le sol (261127-05.jpg)
 - `261127-04` — Économie de précision : les Français invités à respirer 0,2 % moins fort pour respecter les chiffres de l'Insee (261127-04.jpg)
-- `261127-03` — Rénovation énergétique : l’État conseille d'attendre le réchauffement climatique pour chauffer les logements (261127-03.jpg)

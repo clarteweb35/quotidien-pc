@@ -7813,8 +7813,9 @@
       "title": "Écoles, hôpitaux, logements… Un plan climat à 50 milliards d'euros pour faire face au réchauffement climatique",
       "url": "https://www.franceinfo.fr/replay-jt/france-2/8-heures/ecoles-hopitaux-logements-un-plan-climat-a-50-milliards-d-euros-pour-faire-face-au-rechauffement-climatique_8318028.html#xtor=RSS-3-%5Bpolitique%5D",
       "category": "politique",
-      "seenAt": "2026-12-07T10:42:34.639Z",
-      "status": "in_progress"
+      "seenAt": "2026-12-07T11:12:37.478Z",
+      "status": "used",
+      "usedAt": "2026-12-07T11:12:37.478Z"
     },
     "56898dcf8719": {
       "title": "Sénégal : après le drame de Bargny, une marche pour réclamer \"des politiques de visas justes\"",
@@ -7839,6 +7840,38 @@
       "seenAt": "2026-12-07T10:44:14.625Z",
       "status": "excluded",
       "reason": "sensitive"
+    },
+    "0331ea699918": {
+      "title": "Plaidoyer accablant contre la guerre à Gaza, le documentaire israélien \"Naza\" enfin disponible",
+      "url": "https://www.france24.com/fr/moyen-orient/20261207-plaidoyer-accablant-contre-guerre-gaza-documentaire-israel-naza-enfin-disponible",
+      "category": "monde",
+      "seenAt": "2026-12-07T11:13:17.449Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "9b6591fc87d2": {
+      "title": "La Malaisie relance les recherches pour retrouver les débris du vol MH370",
+      "url": "https://www.france24.com/fr/vid%C3%A9o/20261207-la-malaisie-relance-les-recherches-pour-retrouver-les-d%C3%A9bris-du-vol-mh370",
+      "category": "monde",
+      "seenAt": "2026-12-07T11:13:17.449Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "cc18bf78c7fe": {
+      "title": "« La Cour internationale de justice reconnaît le génocide des Rohingya : pourquoi l’Europe refuse-t-elle de le nommer ? »",
+      "url": "https://www.lemonde.fr/idees/article/2026/12/07/la-cour-internationale-de-justice-reconnait-le-genocide-des-rohingya-pourquoi-l-europe-refuse-t-elle-de-le-nommer_6819104_3232.html",
+      "category": "monde",
+      "seenAt": "2026-12-07T11:13:17.449Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "d800c32d0495": {
+      "title": "Gadi Eisenkot présente un \"gouvernement d'urgence\" minoritaire en Israël",
+      "url": "https://www.france24.com/fr/vid%C3%A9o/20261207-gadi-eisenkot-pr%C3%A9sente-un-gouvernement-d-urgence-minoritaire-en-isra%C3%ABl",
+      "category": "monde",
+      "seenAt": "2026-12-07T11:13:17.449Z",
+      "status": "used",
+      "usedAt": "2026-12-07T11:13:17.449Z"
     }
   },
   "slots": {
@@ -9428,14 +9461,23 @@
         "status": "failed",
         "startedAt": "2026-12-07T10:42:34.639Z",
         "lastError": "gemini_unavailable: Gemini indisponible apres 2 tentatives (503): {\"error\":{\"code\":503,\"message\":\"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\"status\":\"UNAVAILABLE\"}}"
+      },
+      "4": {
+        "attempts": 1,
+        "status": "published",
+        "startedAt": "2026-12-07T11:12:37.478Z",
+        "articleId": "f10ceef3ebdf",
+        "publishedAt": "2026-12-07T11:12:37.478Z",
+        "topicId": "85b8681dcf4c",
+        "lastError": null
       }
     }
   },
   "lastRun": {
-    "at": "2026-12-07T10:42:33.748Z",
-    "runId": "20261207104233-397f",
-    "published": 0,
-    "stopped": "gemini_unavailable"
+    "at": "2026-12-07T11:12:36.698Z",
+    "runId": "20261207111236-0bf2",
+    "published": 1,
+    "stopped": null
   },
   "caricatures": {
     "2026-10-27": {
@@ -9639,9 +9681,9 @@
       "lastError": null
     },
     "2026-12-07": {
-      "status": "failed",
-      "attempts": 1,
-      "lastError": "UnavailableError: Gemini indisponible apres 2 tentatives (503): {\"error\":{\"code\":503,\"message\":\"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\"status"
+      "status": "published",
+      "attempts": 2,
+      "lastError": null
     }
   }
 }

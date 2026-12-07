@@ -1,7 +1,7 @@
 {
   "date": "2026-12-07",
   "target": 5,
-  "publishedCount": 3,
+  "publishedCount": 4,
   "articles": [
     {
       "id": "2fb3360b8675",
@@ -9,6 +9,13 @@
       "title": "Édito : Saluons enfin la formidable paresse des cyberpirates modernes",
       "category": "editos",
       "slug": "edito-saluons-enfin-la-formidable-paresse-des-cyberpirates"
+    },
+    {
+      "id": "f10ceef3ebdf",
+      "ref": "261207-05",
+      "title": "Plan climat à 50 milliards : le gouvernement exige un réchauffement d'au moins 4 °C pour rentabiliser l'investissement",
+      "category": "politique",
+      "slug": "plan-climat-a-50-milliards-le-gouvernement-exige-un"
     },
     {
       "id": "4866598977db",
@@ -70,26 +77,31 @@
     {
       "idx": 4,
       "hhmm": "11:10",
-      "status": "pending",
-      "attempts": 0
+      "attempts": 1,
+      "status": "published",
+      "startedAt": "2026-12-07T11:12:37.478Z",
+      "articleId": "f10ceef3ebdf",
+      "publishedAt": "2026-12-07T11:12:37.478Z",
+      "topicId": "85b8681dcf4c",
+      "lastError": null
     }
   ],
   "rejections": 1,
   "quarantined": 16,
   "api": {
-    "calls": 10,
-    "inputTokens": 27719,
-    "outputTokens": 15787,
-    "costUsd": 0.15371,
+    "calls": 15,
+    "inputTokens": 34834,
+    "outputTokens": 19846,
+    "costUsd": 0.191521,
     "dailyCapUsd": 1,
-    "monthCostUsd": 1.57942,
+    "monthCostUsd": 1.617231,
     "monthlyCapUsd": 15
   },
   "paused": false,
   "lastRun": {
-    "at": "2026-12-07T10:42:33.748Z",
-    "runId": "20261207104233-397f",
-    "published": 0,
-    "stopped": "gemini_unavailable"
+    "at": "2026-12-07T11:12:36.698Z",
+    "runId": "20261207111236-0bf2",
+    "published": 1,
+    "stopped": null
   }
 }
