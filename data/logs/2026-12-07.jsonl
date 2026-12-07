@@ -17,3 +17,22 @@
 {"ts":"2026-12-07T08:12:50.454Z","runId":"20261207081233-4be0","level":"info","event":"gemini.call","purpose":"judge","model":"gemini-3.5-flash-lite","inputTokens":986,"outputTokens":56,"costUsd":0.000436}
 {"ts":"2026-12-07T08:12:50.454Z","runId":"20261207081233-4be0","level":"info","event":"judge.result","slot":"2026-12-07#0","attempt":1,"humor":8,"coherence":9,"risk":1,"issues":[]}
 {"ts":"2026-12-07T08:12:50.461Z","runId":"20261207081233-4be0","level":"info","event":"publish.ok","slot":"2026-12-07#0","id":"2fb3360b8675","slug":"edito-saluons-enfin-la-formidable-paresse-des-cyberpirates","url":"/articles/edito-saluons-enfin-la-formidable-paresse-des-cyberpirates/","attempt":1,"dryRun":false}
+{"ts":"2026-12-07T08:42:37.697Z","runId":"20261207084237-8187","level":"info","event":"cycle.start","date":"2026-12-07","due":["2026-12-07#1"],"remainingToday":4,"dryRun":false}
+{"ts":"2026-12-07T08:42:38.923Z","runId":"20261207084237-8187","level":"info","event":"collect.feed_ok","feed":"franceinfo-une","parsed":28,"kept":25}
+{"ts":"2026-12-07T08:42:38.923Z","runId":"20261207084237-8187","level":"info","event":"collect.feed_ok","feed":"lemonde-une","parsed":16,"kept":16}
+{"ts":"2026-12-07T08:42:38.924Z","runId":"20261207084237-8187","level":"info","event":"collect.feed_ok","feed":"liberation","parsed":20,"kept":20}
+{"ts":"2026-12-07T08:42:38.924Z","runId":"20261207084237-8187","level":"info","event":"collect.feed_ok","feed":"france24","parsed":24,"kept":23}
+{"ts":"2026-12-07T08:42:38.924Z","runId":"20261207084237-8187","level":"info","event":"collect.feed_ok","feed":"lemonde-politique","parsed":20,"kept":16}
+{"ts":"2026-12-07T08:42:38.924Z","runId":"20261207084237-8187","level":"info","event":"collect.feed_ok","feed":"franceinfo-politique","parsed":20,"kept":20}
+{"ts":"2026-12-07T08:42:38.924Z","runId":"20261207084237-8187","level":"info","event":"collect.feed_ok","feed":"lemonde-international","parsed":20,"kept":12}
+{"ts":"2026-12-07T08:42:38.924Z","runId":"20261207084237-8187","level":"info","event":"collect.feed_ok","feed":"lemonde-eco","parsed":20,"kept":13}
+{"ts":"2026-12-07T08:42:38.924Z","runId":"20261207084237-8187","level":"info","event":"collect.feed_ok","feed":"lemonde-pixels","parsed":20,"kept":0}
+{"ts":"2026-12-07T08:42:38.924Z","runId":"20261207084237-8187","level":"info","event":"collect.feed_ok","feed":"lemonde-culture","parsed":20,"kept":12}
+{"ts":"2026-12-07T08:42:38.925Z","runId":"20261207084237-8187","level":"info","event":"collect.feed_ok","feed":"lemonde-sport","parsed":20,"kept":12}
+{"ts":"2026-12-07T08:42:38.925Z","runId":"20261207084237-8187","level":"info","event":"collect.feed_ok","feed":"lemonde-planete","parsed":20,"kept":3}
+{"ts":"2026-12-07T08:42:38.925Z","runId":"20261207084237-8187","level":"info","event":"collect.done","items":172}
+{"ts":"2026-12-07T08:42:39.106Z","runId":"20261207084237-8187","level":"info","event":"topic.selection","slot":"2026-12-07#1","target":"monde","candidates":172,"rejected":0,"chosen":"\"On ira jusqu'au bout\" : au meeting de Fabien Roussel, les communistes derrière leur candidat","score":6.5}
+{"ts":"2026-12-07T08:44:06.041Z","runId":"20261207084237-8187","level":"warn","event":"gemini.retry","purpose":"generate","status":504,"attempt":1,"delayMs":4318}
+{"ts":"2026-12-07T08:45:39.498Z","runId":"20261207084237-8187","level":"warn","event":"gemini.fallback_model","from":"gemini-3.6-flash","to":"gemini-3.8-flash"}
+{"ts":"2026-12-07T08:46:16.027Z","runId":"20261207084237-8187","level":"warn","event":"gemini.retry","purpose":"generate","status":503,"attempt":1,"delayMs":4943}
+{"ts":"2026-12-07T08:47:49.050Z","runId":"20261207084237-8187","level":"error","event":"cycle.stopped","reason":"gemini_unavailable","error":"Gemini indisponible apres 2 tentatives (504): {\"error\":{\"code\":504,\"message\":\"Deadline expired before operation could complete.\",\"status\":\"DEADLINE_EXCEEDED\"}}"}

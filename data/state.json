@@ -7753,6 +7753,13 @@
       "seenAt": "2026-12-07T08:12:33.410Z",
       "status": "used",
       "usedAt": "2026-12-07T08:12:33.410Z"
+    },
+    "4954bee569b0": {
+      "title": "\"On ira jusqu'au bout\" : au meeting de Fabien Roussel, les communistes derrière leur candidat",
+      "url": "https://www.france24.com/fr/france/20261206-on-ira-jusqu-au-bout-au-meeting-de-roussel-les-communistes-font-bloc-derri%C3%A8re-leur-candidat",
+      "category": "monde",
+      "seenAt": "2026-12-07T08:42:38.926Z",
+      "status": "in_progress"
     }
   },
   "slots": {
@@ -9318,14 +9325,20 @@
         "publishedAt": "2026-12-07T08:12:33.410Z",
         "topicId": "b7f862ae39a8",
         "lastError": null
+      },
+      "1": {
+        "attempts": 1,
+        "status": "failed",
+        "startedAt": "2026-12-07T08:42:38.926Z",
+        "lastError": "gemini_unavailable: Gemini indisponible apres 2 tentatives (504): {\"error\":{\"code\":504,\"message\":\"Deadline expired before operation could complete.\",\"status\":\"DEADLINE_EXCEEDED\"}}"
       }
     }
   },
   "lastRun": {
-    "at": "2026-12-07T08:12:33.066Z",
-    "runId": "20261207081233-4be0",
-    "published": 1,
-    "stopped": null
+    "at": "2026-12-07T08:42:37.681Z",
+    "runId": "20261207084237-8187",
+    "published": 0,
+    "stopped": "gemini_unavailable"
   },
   "caricatures": {
     "2026-10-27": {
