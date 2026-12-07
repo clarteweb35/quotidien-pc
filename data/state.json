@@ -7758,8 +7758,17 @@
       "title": "\"On ira jusqu'au bout\" : au meeting de Fabien Roussel, les communistes derrière leur candidat",
       "url": "https://www.france24.com/fr/france/20261206-on-ira-jusqu-au-bout-au-meeting-de-roussel-les-communistes-font-bloc-derri%C3%A8re-leur-candidat",
       "category": "monde",
-      "seenAt": "2026-12-07T08:42:38.926Z",
-      "status": "in_progress"
+      "seenAt": "2026-12-07T09:12:32.067Z",
+      "status": "used",
+      "usedAt": "2026-12-07T09:12:32.067Z"
+    },
+    "ev-ia-assistant": {
+      "title": "L'assistant virtuel qui s'excuse de ne pas comprendre pour la septième fois",
+      "url": "",
+      "category": "tech",
+      "seenAt": "2026-12-07T09:14:47.458Z",
+      "status": "used",
+      "usedAt": "2026-12-07T09:14:47.458Z"
     }
   },
   "slots": {
@@ -9327,18 +9336,30 @@
         "lastError": null
       },
       "1": {
+        "attempts": 2,
+        "status": "published",
+        "startedAt": "2026-12-07T09:12:32.067Z",
+        "lastError": null,
+        "articleId": "4866598977db",
+        "publishedAt": "2026-12-07T09:12:32.067Z",
+        "topicId": "4954bee569b0"
+      },
+      "2": {
         "attempts": 1,
-        "status": "failed",
-        "startedAt": "2026-12-07T08:42:38.926Z",
-        "lastError": "gemini_unavailable: Gemini indisponible apres 2 tentatives (504): {\"error\":{\"code\":504,\"message\":\"Deadline expired before operation could complete.\",\"status\":\"DEADLINE_EXCEEDED\"}}"
+        "status": "published",
+        "startedAt": "2026-12-07T09:14:47.458Z",
+        "articleId": "56d4e547d3c7",
+        "publishedAt": "2026-12-07T09:14:47.458Z",
+        "topicId": "ev-ia-assistant",
+        "lastError": null
       }
     }
   },
   "lastRun": {
-    "at": "2026-12-07T08:42:37.681Z",
-    "runId": "20261207084237-8187",
-    "published": 0,
-    "stopped": "gemini_unavailable"
+    "at": "2026-12-07T09:12:31.099Z",
+    "runId": "20261207091231-aeff",
+    "published": 2,
+    "stopped": null
   },
   "caricatures": {
     "2026-10-27": {

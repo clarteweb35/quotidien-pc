@@ -36,3 +36,31 @@
 {"ts":"2026-12-07T08:45:39.498Z","runId":"20261207084237-8187","level":"warn","event":"gemini.fallback_model","from":"gemini-3.6-flash","to":"gemini-3.8-flash"}
 {"ts":"2026-12-07T08:46:16.027Z","runId":"20261207084237-8187","level":"warn","event":"gemini.retry","purpose":"generate","status":503,"attempt":1,"delayMs":4943}
 {"ts":"2026-12-07T08:47:49.050Z","runId":"20261207084237-8187","level":"error","event":"cycle.stopped","reason":"gemini_unavailable","error":"Gemini indisponible apres 2 tentatives (504): {\"error\":{\"code\":504,\"message\":\"Deadline expired before operation could complete.\",\"status\":\"DEADLINE_EXCEEDED\"}}"}
+{"ts":"2026-12-07T09:12:31.349Z","runId":"20261207091231-aeff","level":"info","event":"cycle.start","date":"2026-12-07","due":["2026-12-07#1","2026-12-07#2"],"remainingToday":4,"dryRun":false}
+{"ts":"2026-12-07T09:12:32.066Z","runId":"20261207091231-aeff","level":"info","event":"collect.feed_ok","feed":"franceinfo-une","parsed":28,"kept":25}
+{"ts":"2026-12-07T09:12:32.066Z","runId":"20261207091231-aeff","level":"info","event":"collect.feed_ok","feed":"lemonde-une","parsed":16,"kept":16}
+{"ts":"2026-12-07T09:12:32.066Z","runId":"20261207091231-aeff","level":"info","event":"collect.feed_ok","feed":"liberation","parsed":20,"kept":20}
+{"ts":"2026-12-07T09:12:32.066Z","runId":"20261207091231-aeff","level":"info","event":"collect.feed_ok","feed":"france24","parsed":24,"kept":23}
+{"ts":"2026-12-07T09:12:32.066Z","runId":"20261207091231-aeff","level":"info","event":"collect.feed_ok","feed":"lemonde-politique","parsed":20,"kept":16}
+{"ts":"2026-12-07T09:12:32.066Z","runId":"20261207091231-aeff","level":"info","event":"collect.feed_ok","feed":"franceinfo-politique","parsed":20,"kept":20}
+{"ts":"2026-12-07T09:12:32.066Z","runId":"20261207091231-aeff","level":"info","event":"collect.feed_ok","feed":"lemonde-international","parsed":20,"kept":11}
+{"ts":"2026-12-07T09:12:32.066Z","runId":"20261207091231-aeff","level":"info","event":"collect.feed_ok","feed":"lemonde-eco","parsed":20,"kept":14}
+{"ts":"2026-12-07T09:12:32.067Z","runId":"20261207091231-aeff","level":"info","event":"collect.feed_ok","feed":"lemonde-pixels","parsed":20,"kept":0}
+{"ts":"2026-12-07T09:12:32.067Z","runId":"20261207091231-aeff","level":"info","event":"collect.feed_ok","feed":"lemonde-culture","parsed":20,"kept":12}
+{"ts":"2026-12-07T09:12:32.067Z","runId":"20261207091231-aeff","level":"info","event":"collect.feed_ok","feed":"lemonde-sport","parsed":20,"kept":12}
+{"ts":"2026-12-07T09:12:32.067Z","runId":"20261207091231-aeff","level":"info","event":"collect.feed_ok","feed":"lemonde-planete","parsed":20,"kept":5}
+{"ts":"2026-12-07T09:12:32.067Z","runId":"20261207091231-aeff","level":"info","event":"collect.done","items":174}
+{"ts":"2026-12-07T09:12:32.190Z","runId":"20261207091231-aeff","level":"info","event":"topic.selection","slot":"2026-12-07#1","target":"monde","candidates":174,"rejected":0,"chosen":"\"On ira jusqu'au bout\" : au meeting de Fabien Roussel, les communistes derrière leur candidat","score":6.5}
+{"ts":"2026-12-07T09:14:00.045Z","runId":"20261207091231-aeff","level":"warn","event":"gemini.retry","purpose":"generate","status":504,"attempt":1,"delayMs":4495}
+{"ts":"2026-12-07T09:14:42.461Z","runId":"20261207091231-aeff","level":"info","event":"gemini.call","purpose":"generate","model":"gemini-3.6-flash","inputTokens":4696,"outputTokens":2557,"costUsd":0.026222}
+{"ts":"2026-12-07T09:14:43.321Z","runId":"20261207091231-aeff","level":"info","event":"gemini.call","purpose":"judge","model":"gemini-3.5-flash-lite","inputTokens":968,"outputTokens":70,"costUsd":0.000465}
+{"ts":"2026-12-07T09:14:43.321Z","runId":"20261207091231-aeff","level":"info","event":"judge.result","slot":"2026-12-07#1","attempt":1,"humor":7,"coherence":8,"risk":1,"issues":[]}
+{"ts":"2026-12-07T09:14:47.452Z","runId":"20261207091231-aeff","level":"info","event":"gemini.call","purpose":"image_judge","model":"gemini-3.5-flash-lite","inputTokens":1235,"outputTokens":60,"costUsd":0.000521}
+{"ts":"2026-12-07T09:14:47.452Z","runId":"20261207091231-aeff","level":"info","event":"image.ok","slot":"2026-12-07#1","bytes":94344,"costUsd":0}
+{"ts":"2026-12-07T09:14:47.458Z","runId":"20261207091231-aeff","level":"info","event":"publish.ok","slot":"2026-12-07#1","id":"4866598977db","slug":"sommet-d-avion-une-determination-de-fer-pour-ne-rien-ceder","url":"/articles/sommet-d-avion-une-determination-de-fer-pour-ne-rien-ceder/","attempt":1,"dryRun":false}
+{"ts":"2026-12-07T09:14:47.473Z","runId":"20261207091231-aeff","level":"info","event":"topic.selection","slot":"2026-12-07#2","target":"tech","candidates":174,"rejected":0,"chosen":null}
+{"ts":"2026-12-07T09:14:47.473Z","runId":"20261207091231-aeff","level":"warn","event":"topic.evergreen_fallback","slot":"2026-12-07#2","theme":"L'assistant virtuel qui s'excuse de ne pas comprendre pour la septième fois","target":"tech"}
+{"ts":"2026-12-07T09:15:27.498Z","runId":"20261207091231-aeff","level":"info","event":"gemini.call","purpose":"generate","model":"gemini-3.6-flash","inputTokens":4555,"outputTokens":2990,"costUsd":0.029258}
+{"ts":"2026-12-07T09:15:28.102Z","runId":"20261207091231-aeff","level":"info","event":"gemini.call","purpose":"judge","model":"gemini-3.5-flash-lite","inputTokens":1030,"outputTokens":56,"costUsd":0.000449}
+{"ts":"2026-12-07T09:15:28.102Z","runId":"20261207091231-aeff","level":"info","event":"judge.result","slot":"2026-12-07#2","attempt":1,"humor":8,"coherence":9,"risk":0,"issues":[]}
+{"ts":"2026-12-07T09:15:28.107Z","runId":"20261207091231-aeff","level":"info","event":"publish.ok","slot":"2026-12-07#2","id":"56d4e547d3c7","slug":"tech-un-assistant-vocal-entre-dans-le-livre-des-records","url":"/articles/tech-un-assistant-vocal-entre-dans-le-livre-des-records/","attempt":1,"dryRun":false}

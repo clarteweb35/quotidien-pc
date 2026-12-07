@@ -3,7 +3,17 @@
 Nommez votre image **exactement comme la référence** (ex. `261024-X1.jpg`) et déposez-la dans `site/src/assets/manual/`.
 Formats : `.jpg`, `.png`, `.webp` · paysage 16:9 conseillé, 1280 px de large minimum.
 
-## Sans image (32)
+## Sans image (33)
+
+### `261207-03` — Tech : Un assistant vocal entre dans le Livre des records après 14 000 excuses consécutives
+- Rubrique : tech
+- Description suggérée : Une enceinte connectée posée sur une table dans un salon moderne, entourée de bulles de bande dessinée remplies de points d'interrogation et de petits émoticônes désolés, style dessin de presse humoristique.
+- Style conseillé : Illustration éditoriale de presse française, dessin à l'encre et aquarelle sur papier ivoire, trait expressif, palette sobre (noir, ivoire, rouge sombre, touches de couleur douce), composition lisible en format paysage.
+
+### `261207-02` — Sommet d'Avion : une détermination de fer pour ne rien céder et surtout ne rien préciser
+- Rubrique : monde
+- Description suggérée : Vue de dos d'un pupitre officiel sur une scène éclairée par des projecteurs bleus et rouges, devant un parterre de chaises de parrainage vides.
+- Style conseillé : Illustration éditoriale de presse française, dessin à l'encre et aquarelle sur papier ivoire, trait expressif, palette sobre (noir, ivoire, rouge sombre, touches de couleur douce), composition lisible en format paysage.
 
 ### `261207-01` — Édito : Saluons enfin la formidable paresse des cyberpirates modernes
 - Rubrique : editos
@@ -160,12 +170,7 @@ Formats : `.jpg`, `.png`, `.webp` · paysage 16:9 conseillé, 1280 px de large m
 - Description suggérée : Dessin de presse représentant une grande rue piétonne de ville où des passants marchent sereinement, tandis qu'un personnage vu de dos installe méticuleusement une rangée de sacs de sable devant une vitrine.
 - Style conseillé : Illustration éditoriale de presse française, dessin à l'encre et aquarelle sur papier ivoire, trait expressif, palette sobre (noir, ivoire, rouge sombre, touches de couleur douce), composition lisible en format paysage.
 
-### `261127-01` — Logement : et si nous remerciions enfin ceux qui ont le courage de posséder plusieurs appartements ?
-- Rubrique : editos
-- Description suggérée : Dessin de presse humoristique représentant un homme en costume élégant portant avec peine sur son dos une pyramide de petits immeubles haussmanniens en miniature, un trousseau de clés géant à la ceinture.
-- Style conseillé : Illustration éditoriale de presse française, dessin à l'encre et aquarelle sur papier ivoire, trait expressif, palette sobre (noir, ivoire, rouge sombre, touches de couleur douce), composition lisible en format paysage.
-
-## Déjà illustrés (8)
+## Déjà illustrés (7)
 
 - `261129-02` — « No Future », mais avec un PEL : quand la droite entreprend de cadrer l’anarchie (261129-02.jpg)
 - `261128-05` — L’armée polonaise adopte une IA de défense mais lui interdit poliment d’avoir accès aux données (261128-05.jpg)
@@ -174,4 +179,3 @@ Formats : `.jpg`, `.png`, `.webp` · paysage 16:9 conseillé, 1280 px de large m
 - `261127-05` — Pas-de-Calais : Face à l’érosion des terrils, les traileurs sommés de courir sans toucher le sol (261127-05.jpg)
 - `261127-04` — Économie de précision : les Français invités à respirer 0,2 % moins fort pour respecter les chiffres de l'Insee (261127-04.jpg)
 - `261127-03` — Rénovation énergétique : l’État conseille d'attendre le réchauffement climatique pour chauffer les logements (261127-03.jpg)
-- `261127-02` — Présidentielle 2027 : La stratégie audacieuse d'une campagne visant la perfection absolue du 0 % (261127-02.jpg)

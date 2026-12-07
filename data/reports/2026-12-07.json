@@ -1,7 +1,7 @@
 {
   "date": "2026-12-07",
   "target": 5,
-  "publishedCount": 1,
+  "publishedCount": 3,
   "articles": [
     {
       "id": "2fb3360b8675",
@@ -9,6 +9,20 @@
       "title": "Édito : Saluons enfin la formidable paresse des cyberpirates modernes",
       "category": "editos",
       "slug": "edito-saluons-enfin-la-formidable-paresse-des-cyberpirates"
+    },
+    {
+      "id": "4866598977db",
+      "ref": "261207-02",
+      "title": "Sommet d'Avion : une détermination de fer pour ne rien céder et surtout ne rien préciser",
+      "category": "monde",
+      "slug": "sommet-d-avion-une-determination-de-fer-pour-ne-rien-ceder"
+    },
+    {
+      "id": "56d4e547d3c7",
+      "ref": "261207-03",
+      "title": "Tech : Un assistant vocal entre dans le Livre des records après 14 000 excuses consécutives",
+      "category": "tech",
+      "slug": "tech-un-assistant-vocal-entre-dans-le-livre-des-records"
     }
   ],
   "slots": [
@@ -26,16 +40,24 @@
     {
       "idx": 1,
       "hhmm": "09:40",
-      "attempts": 1,
-      "status": "failed",
-      "startedAt": "2026-12-07T08:42:38.926Z",
-      "lastError": "gemini_unavailable: Gemini indisponible apres 2 tentatives (504): {\"error\":{\"code\":504,\"message\":\"Deadline expired before operation could complete.\",\"status\":\"DEADLINE_EXCEEDED\"}}"
+      "attempts": 2,
+      "status": "published",
+      "startedAt": "2026-12-07T09:12:32.067Z",
+      "lastError": null,
+      "articleId": "4866598977db",
+      "publishedAt": "2026-12-07T09:12:32.067Z",
+      "topicId": "4954bee569b0"
     },
     {
       "idx": 2,
       "hhmm": "10:10",
-      "status": "pending",
-      "attempts": 0
+      "attempts": 1,
+      "status": "published",
+      "startedAt": "2026-12-07T09:14:47.458Z",
+      "articleId": "56d4e547d3c7",
+      "publishedAt": "2026-12-07T09:14:47.458Z",
+      "topicId": "ev-ia-assistant",
+      "lastError": null
     },
     {
       "idx": 3,
@@ -53,19 +75,19 @@
   "rejections": 0,
   "quarantined": 15,
   "api": {
-    "calls": 2,
-    "inputTokens": 5819,
-    "outputTokens": 2986,
-    "costUsd": 0.029661,
+    "calls": 8,
+    "inputTokens": 18303,
+    "outputTokens": 8719,
+    "costUsd": 0.086576,
     "dailyCapUsd": 1,
-    "monthCostUsd": 1.455371,
+    "monthCostUsd": 1.512286,
     "monthlyCapUsd": 15
   },
   "paused": false,
   "lastRun": {
-    "at": "2026-12-07T08:42:37.681Z",
-    "runId": "20261207084237-8187",
-    "published": 0,
-    "stopped": "gemini_unavailable"
+    "at": "2026-12-07T09:12:31.099Z",
+    "runId": "20261207091231-aeff",
+    "published": 2,
+    "stopped": null
   }
 }
