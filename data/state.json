@@ -7813,8 +7813,32 @@
       "title": "Écoles, hôpitaux, logements… Un plan climat à 50 milliards d'euros pour faire face au réchauffement climatique",
       "url": "https://www.franceinfo.fr/replay-jt/france-2/8-heures/ecoles-hopitaux-logements-un-plan-climat-a-50-milliards-d-euros-pour-faire-face-au-rechauffement-climatique_8318028.html#xtor=RSS-3-%5Bpolitique%5D",
       "category": "politique",
-      "seenAt": "2026-12-07T10:12:31.950Z",
+      "seenAt": "2026-12-07T10:42:34.639Z",
       "status": "in_progress"
+    },
+    "56898dcf8719": {
+      "title": "Sénégal : après le drame de Bargny, une marche pour réclamer \"des politiques de visas justes\"",
+      "url": "https://www.france24.com/fr/%C3%A9missions/journal-de-l-afrique/20261207-s%C3%A9n%C3%A9gal-apr%C3%A8s-le-drame-de-bargny-une-marche-pour-r%C3%A9clamer-des-politiques-de-visas-justes",
+      "category": "monde",
+      "seenAt": "2026-12-07T10:44:14.625Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "e2b7d588dbee": {
+      "title": "Le tueur en série Francis Heaulme est mort en détention à 67 ans",
+      "url": "https://www.france24.com/fr/france/20261207-tueur-en-s%C3%A9rie-francis-heaulme-est-mort-d%C3%A9tention-67-ans-homicides-perp%C3%A9tuit%C3%A9",
+      "category": "monde",
+      "seenAt": "2026-12-07T10:44:14.625Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "e1f9e46cba09": {
+      "title": "La journaliste algérienne Hadda Hazem condamnée à un an de prison pour diffamation",
+      "url": "https://www.france24.com/fr/afrique/20261207-journaliste-algerienne-hadda-hazem-condamnation-prison-mosquee",
+      "category": "monde",
+      "seenAt": "2026-12-07T10:44:14.625Z",
+      "status": "excluded",
+      "reason": "sensitive"
     }
   },
   "slots": {
@@ -9400,16 +9424,16 @@
         "lastError": null
       },
       "3": {
-        "attempts": 2,
+        "attempts": 3,
         "status": "failed",
-        "startedAt": "2026-12-07T10:12:31.950Z",
+        "startedAt": "2026-12-07T10:42:34.639Z",
         "lastError": "gemini_unavailable: Gemini indisponible apres 2 tentatives (503): {\"error\":{\"code\":503,\"message\":\"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\"status\":\"UNAVAILABLE\"}}"
       }
     }
   },
   "lastRun": {
-    "at": "2026-12-07T10:12:31.510Z",
-    "runId": "20261207101231-3b29",
+    "at": "2026-12-07T10:42:33.748Z",
+    "runId": "20261207104233-397f",
     "published": 0,
     "stopped": "gemini_unavailable"
   },
@@ -9613,6 +9637,11 @@
       "status": "published",
       "attempts": 3,
       "lastError": null
+    },
+    "2026-12-07": {
+      "status": "failed",
+      "attempts": 1,
+      "lastError": "UnavailableError: Gemini indisponible apres 2 tentatives (503): {\"error\":{\"code\":503,\"message\":\"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\"status"
     }
   }
 }

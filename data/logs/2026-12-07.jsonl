@@ -104,3 +104,38 @@
 {"ts":"2026-12-07T10:12:39.372Z","runId":"20261207101231-3b29","level":"warn","event":"gemini.fallback_model","from":"gemini-3.6-flash","to":"gemini-3.8-flash"}
 {"ts":"2026-12-07T10:12:45.293Z","runId":"20261207101231-3b29","level":"warn","event":"gemini.retry","purpose":"generate","status":503,"attempt":1,"delayMs":4947}
 {"ts":"2026-12-07T10:12:58.701Z","runId":"20261207101231-3b29","level":"error","event":"cycle.stopped","reason":"gemini_unavailable","error":"Gemini indisponible apres 2 tentatives (503): {\"error\":{\"code\":503,\"message\":\"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\"status\":\"UNAVAILABLE\"}}"}
+{"ts":"2026-12-07T10:42:33.786Z","runId":"20261207104233-397f","level":"info","event":"cycle.start","date":"2026-12-07","due":["2026-12-07#3","2026-12-07#4"],"remainingToday":2,"dryRun":false}
+{"ts":"2026-12-07T10:42:34.637Z","runId":"20261207104233-397f","level":"info","event":"collect.feed_ok","feed":"franceinfo-une","parsed":29,"kept":25}
+{"ts":"2026-12-07T10:42:34.638Z","runId":"20261207104233-397f","level":"info","event":"collect.feed_ok","feed":"lemonde-une","parsed":16,"kept":16}
+{"ts":"2026-12-07T10:42:34.638Z","runId":"20261207104233-397f","level":"info","event":"collect.feed_ok","feed":"liberation","parsed":20,"kept":20}
+{"ts":"2026-12-07T10:42:34.638Z","runId":"20261207104233-397f","level":"info","event":"collect.feed_ok","feed":"france24","parsed":24,"kept":24}
+{"ts":"2026-12-07T10:42:34.638Z","runId":"20261207104233-397f","level":"info","event":"collect.feed_ok","feed":"lemonde-politique","parsed":20,"kept":16}
+{"ts":"2026-12-07T10:42:34.638Z","runId":"20261207104233-397f","level":"info","event":"collect.feed_ok","feed":"franceinfo-politique","parsed":20,"kept":20}
+{"ts":"2026-12-07T10:42:34.638Z","runId":"20261207104233-397f","level":"info","event":"collect.feed_ok","feed":"lemonde-international","parsed":20,"kept":12}
+{"ts":"2026-12-07T10:42:34.638Z","runId":"20261207104233-397f","level":"info","event":"collect.feed_ok","feed":"lemonde-eco","parsed":20,"kept":12}
+{"ts":"2026-12-07T10:42:34.638Z","runId":"20261207104233-397f","level":"info","event":"collect.feed_ok","feed":"lemonde-pixels","parsed":20,"kept":0}
+{"ts":"2026-12-07T10:42:34.638Z","runId":"20261207104233-397f","level":"info","event":"collect.feed_ok","feed":"lemonde-culture","parsed":20,"kept":12}
+{"ts":"2026-12-07T10:42:34.638Z","runId":"20261207104233-397f","level":"info","event":"collect.feed_ok","feed":"lemonde-sport","parsed":20,"kept":12}
+{"ts":"2026-12-07T10:42:34.639Z","runId":"20261207104233-397f","level":"info","event":"collect.feed_ok","feed":"lemonde-planete","parsed":20,"kept":5}
+{"ts":"2026-12-07T10:42:34.639Z","runId":"20261207104233-397f","level":"info","event":"collect.done","items":174}
+{"ts":"2026-12-07T10:42:34.901Z","runId":"20261207104233-397f","level":"info","event":"topic.selection","slot":"2026-12-07#3","target":"politique","candidates":174,"rejected":0,"chosen":"Écoles, hôpitaux, logements… Un plan climat à 50 milliards d'euros pour faire face au réchauffement climatique","score":8.5}
+{"ts":"2026-12-07T10:43:19.721Z","runId":"20261207104233-397f","level":"warn","event":"gemini.retry","purpose":"generate","status":503,"attempt":1,"delayMs":4962}
+{"ts":"2026-12-07T10:44:02.240Z","runId":"20261207104233-397f","level":"warn","event":"gemini.fallback_model","from":"gemini-3.6-flash","to":"gemini-3.8-flash"}
+{"ts":"2026-12-07T10:44:05.894Z","runId":"20261207104233-397f","level":"warn","event":"gemini.retry","purpose":"generate","status":503,"attempt":1,"delayMs":4720}
+{"ts":"2026-12-07T10:44:14.618Z","runId":"20261207104233-397f","level":"error","event":"cycle.stopped","reason":"gemini_unavailable","error":"Gemini indisponible apres 2 tentatives (503): {\"error\":{\"code\":503,\"message\":\"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\"status\":\"UNAVAILABLE\"}}"}
+{"ts":"2026-12-07T10:44:15.111Z","runId":"20261207104233-397f","level":"info","event":"collect.feed_ok","feed":"franceinfo-une","parsed":29,"kept":25}
+{"ts":"2026-12-07T10:44:15.112Z","runId":"20261207104233-397f","level":"info","event":"collect.feed_ok","feed":"lemonde-une","parsed":16,"kept":16}
+{"ts":"2026-12-07T10:44:15.112Z","runId":"20261207104233-397f","level":"info","event":"collect.feed_ok","feed":"liberation","parsed":20,"kept":20}
+{"ts":"2026-12-07T10:44:15.112Z","runId":"20261207104233-397f","level":"info","event":"collect.feed_ok","feed":"france24","parsed":24,"kept":24}
+{"ts":"2026-12-07T10:44:15.112Z","runId":"20261207104233-397f","level":"info","event":"collect.feed_ok","feed":"lemonde-politique","parsed":20,"kept":16}
+{"ts":"2026-12-07T10:44:15.112Z","runId":"20261207104233-397f","level":"info","event":"collect.feed_ok","feed":"franceinfo-politique","parsed":20,"kept":20}
+{"ts":"2026-12-07T10:44:15.112Z","runId":"20261207104233-397f","level":"info","event":"collect.feed_ok","feed":"lemonde-international","parsed":20,"kept":12}
+{"ts":"2026-12-07T10:44:15.112Z","runId":"20261207104233-397f","level":"info","event":"collect.feed_ok","feed":"lemonde-eco","parsed":20,"kept":12}
+{"ts":"2026-12-07T10:44:15.112Z","runId":"20261207104233-397f","level":"info","event":"collect.feed_ok","feed":"lemonde-pixels","parsed":20,"kept":0}
+{"ts":"2026-12-07T10:44:15.112Z","runId":"20261207104233-397f","level":"info","event":"collect.feed_ok","feed":"lemonde-culture","parsed":20,"kept":12}
+{"ts":"2026-12-07T10:44:15.113Z","runId":"20261207104233-397f","level":"info","event":"collect.feed_ok","feed":"lemonde-sport","parsed":20,"kept":12}
+{"ts":"2026-12-07T10:44:15.113Z","runId":"20261207104233-397f","level":"info","event":"collect.feed_ok","feed":"lemonde-planete","parsed":20,"kept":5}
+{"ts":"2026-12-07T10:45:44.240Z","runId":"20261207104233-397f","level":"warn","event":"gemini.retry","purpose":"caricature","status":504,"attempt":1,"delayMs":4559}
+{"ts":"2026-12-07T10:45:54.092Z","runId":"20261207104233-397f","level":"warn","event":"caricature.fallback_model","from":"gemini-3.6-flash","to":"gemini-3.8-flash"}
+{"ts":"2026-12-07T10:45:54.587Z","runId":"20261207104233-397f","level":"warn","event":"gemini.retry","purpose":"caricature","status":503,"attempt":1,"delayMs":4754}
+{"ts":"2026-12-07T10:46:21.097Z","runId":"20261207104233-397f","level":"warn","event":"caricature.error","date":"2026-12-07","error":"Gemini indisponible apres 2 tentatives (503): {\"error\":{\"code\":503,\"message\":\"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\"status"}
