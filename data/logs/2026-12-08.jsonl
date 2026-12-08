@@ -195,3 +195,41 @@
 {"ts":"2026-12-08T11:14:29.323Z","runId":"20261208111233-7813","level":"warn","event":"gemini.retry","purpose":"image_judge","status":503,"attempt":1,"delayMs":4296}
 {"ts":"2026-12-08T11:14:35.012Z","runId":"20261208111233-7813","level":"info","event":"gemini.call","purpose":"image_judge","model":"gemini-3.5-flash-lite","inputTokens":1242,"outputTokens":85,"costUsd":0.000585}
 {"ts":"2026-12-08T11:14:35.013Z","runId":"20261208111233-7813","level":"warn","event":"image.rejected","slot":"caricature#2026-12-08","problems":["Présence de texte illisible ou gribouillis imitant une signature ou du texte."],"flags":{"person":false,"text":true,"photo":false,"disturbing":false}}
+{"ts":"2026-12-08T11:42:39.495Z","runId":"20261208114239-503d","level":"info","event":"cycle.start","date":"2026-12-08","due":["2026-12-08#4"],"remainingToday":2,"dryRun":false}
+{"ts":"2026-12-08T11:42:40.263Z","runId":"20261208114239-503d","level":"info","event":"collect.feed_ok","feed":"franceinfo-une","parsed":30,"kept":25}
+{"ts":"2026-12-08T11:42:40.263Z","runId":"20261208114239-503d","level":"info","event":"collect.feed_ok","feed":"lemonde-une","parsed":16,"kept":16}
+{"ts":"2026-12-08T11:42:40.264Z","runId":"20261208114239-503d","level":"info","event":"collect.feed_ok","feed":"liberation","parsed":20,"kept":20}
+{"ts":"2026-12-08T11:42:40.264Z","runId":"20261208114239-503d","level":"info","event":"collect.feed_ok","feed":"france24","parsed":24,"kept":24}
+{"ts":"2026-12-08T11:42:40.264Z","runId":"20261208114239-503d","level":"info","event":"collect.feed_ok","feed":"lemonde-politique","parsed":20,"kept":19}
+{"ts":"2026-12-08T11:42:40.264Z","runId":"20261208114239-503d","level":"info","event":"collect.feed_ok","feed":"franceinfo-politique","parsed":20,"kept":20}
+{"ts":"2026-12-08T11:42:40.264Z","runId":"20261208114239-503d","level":"info","event":"collect.feed_ok","feed":"lemonde-international","parsed":20,"kept":13}
+{"ts":"2026-12-08T11:42:40.264Z","runId":"20261208114239-503d","level":"info","event":"collect.feed_ok","feed":"lemonde-eco","parsed":20,"kept":10}
+{"ts":"2026-12-08T11:42:40.264Z","runId":"20261208114239-503d","level":"info","event":"collect.feed_ok","feed":"lemonde-pixels","parsed":20,"kept":10}
+{"ts":"2026-12-08T11:42:40.265Z","runId":"20261208114239-503d","level":"info","event":"collect.feed_ok","feed":"lemonde-culture","parsed":20,"kept":12}
+{"ts":"2026-12-08T11:42:40.265Z","runId":"20261208114239-503d","level":"info","event":"collect.feed_ok","feed":"lemonde-sport","parsed":20,"kept":3}
+{"ts":"2026-12-08T11:42:40.265Z","runId":"20261208114239-503d","level":"info","event":"collect.feed_ok","feed":"lemonde-planete","parsed":20,"kept":8}
+{"ts":"2026-12-08T11:42:40.265Z","runId":"20261208114239-503d","level":"info","event":"collect.done","items":180}
+{"ts":"2026-12-08T11:42:40.327Z","runId":"20261208114239-503d","level":"info","event":"topic.selection","slot":"2026-12-08#4","target":"sport","candidates":180,"rejected":1,"chosen":"JO d’hiver 2030 : une feuille de route environnementale ambitieuse mais très incomplète","score":6.5}
+{"ts":"2026-12-08T11:42:40.487Z","runId":"20261208114239-503d","level":"warn","event":"gemini.retry","purpose":"generate","status":429,"attempt":1,"delayMs":4648}
+{"ts":"2026-12-08T11:43:09.737Z","runId":"20261208114239-503d","level":"info","event":"gemini.call","purpose":"generate","model":"gemini-3.6-flash","inputTokens":4699,"outputTokens":2097,"costUsd":0.022776}
+{"ts":"2026-12-08T11:43:09.815Z","runId":"20261208114239-503d","level":"warn","event":"validate.deterministic_failed","slot":"2026-12-08#4","attempt":1,"issues":["titre_trop_long","chapo_trop_long"]}
+{"ts":"2026-12-08T11:43:09.910Z","runId":"20261208114239-503d","level":"warn","event":"gemini.retry","purpose":"generate","status":429,"attempt":1,"delayMs":4664}
+{"ts":"2026-12-08T11:44:43.810Z","runId":"20261208114239-503d","level":"warn","event":"gemini.fallback_model","from":"gemini-3.6-flash","to":"gemini-3.8-flash"}
+{"ts":"2026-12-08T11:46:12.257Z","runId":"20261208114239-503d","level":"warn","event":"gemini.retry","purpose":"generate","status":504,"attempt":1,"delayMs":4926}
+{"ts":"2026-12-08T11:46:20.663Z","runId":"20261208114239-503d","level":"error","event":"cycle.stopped","reason":"gemini_unavailable","error":"Gemini indisponible apres 2 tentatives (504): {\"error\":{\"code\":504,\"message\":\"Deadline expired before operation could complete.\",\"status\":\"DEADLINE_EXCEEDED\"}}"}
+{"ts":"2026-12-08T11:46:21.567Z","runId":"20261208114239-503d","level":"info","event":"collect.feed_ok","feed":"franceinfo-une","parsed":30,"kept":25}
+{"ts":"2026-12-08T11:46:21.567Z","runId":"20261208114239-503d","level":"info","event":"collect.feed_ok","feed":"lemonde-une","parsed":16,"kept":16}
+{"ts":"2026-12-08T11:46:21.567Z","runId":"20261208114239-503d","level":"info","event":"collect.feed_ok","feed":"liberation","parsed":20,"kept":20}
+{"ts":"2026-12-08T11:46:21.567Z","runId":"20261208114239-503d","level":"warn","event":"collect.feed_failed","feed":"france24","error":"HTTP 403"}
+{"ts":"2026-12-08T11:46:21.567Z","runId":"20261208114239-503d","level":"info","event":"collect.feed_ok","feed":"lemonde-politique","parsed":20,"kept":19}
+{"ts":"2026-12-08T11:46:21.567Z","runId":"20261208114239-503d","level":"info","event":"collect.feed_ok","feed":"franceinfo-politique","parsed":20,"kept":20}
+{"ts":"2026-12-08T11:46:21.567Z","runId":"20261208114239-503d","level":"info","event":"collect.feed_ok","feed":"lemonde-international","parsed":20,"kept":13}
+{"ts":"2026-12-08T11:46:21.568Z","runId":"20261208114239-503d","level":"info","event":"collect.feed_ok","feed":"lemonde-eco","parsed":20,"kept":10}
+{"ts":"2026-12-08T11:46:21.568Z","runId":"20261208114239-503d","level":"info","event":"collect.feed_ok","feed":"lemonde-pixels","parsed":20,"kept":10}
+{"ts":"2026-12-08T11:46:21.568Z","runId":"20261208114239-503d","level":"info","event":"collect.feed_ok","feed":"lemonde-culture","parsed":20,"kept":12}
+{"ts":"2026-12-08T11:46:21.568Z","runId":"20261208114239-503d","level":"info","event":"collect.feed_ok","feed":"lemonde-sport","parsed":20,"kept":3}
+{"ts":"2026-12-08T11:46:21.568Z","runId":"20261208114239-503d","level":"info","event":"collect.feed_ok","feed":"lemonde-planete","parsed":20,"kept":8}
+{"ts":"2026-12-08T11:46:21.671Z","runId":"20261208114239-503d","level":"warn","event":"gemini.retry","purpose":"caricature","status":429,"attempt":1,"delayMs":4221}
+{"ts":"2026-12-08T11:46:52.425Z","runId":"20261208114239-503d","level":"info","event":"gemini.call","purpose":"caricature","model":"gemini-3.6-flash","inputTokens":316,"outputTokens":1257,"costUsd":0.009902}
+{"ts":"2026-12-08T11:46:59.471Z","runId":"20261208114239-503d","level":"info","event":"gemini.call","purpose":"image_judge","model":"gemini-3.5-flash-lite","inputTokens":1278,"outputTokens":78,"costUsd":0.000578}
+{"ts":"2026-12-08T11:46:59.471Z","runId":"20261208114239-503d","level":"warn","event":"image.rejected","slot":"caricature#2026-12-08","problems":["Presence of readable text or signature/logo in the cartoon"],"flags":{"person":false,"text":true,"photo":false,"disturbing":false}}

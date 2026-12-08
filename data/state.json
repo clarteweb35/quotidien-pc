@@ -7900,7 +7900,7 @@
       "title": "JO d’hiver 2030 : une feuille de route environnementale ambitieuse mais très incomplète",
       "url": "https://www.lemonde.fr/planete/article/2026/12/07/jo-d-hiver-2030-une-feuille-de-route-environnementale-ambitieuse-mais-tres-incomplete_6819165_3244.html",
       "category": "sport",
-      "seenAt": "2026-12-08T11:12:35.040Z",
+      "seenAt": "2026-12-08T11:42:40.266Z",
       "status": "in_progress"
     },
     "a16802849caf": {
@@ -7924,6 +7924,14 @@
       "url": "https://www.lemonde.fr/international/article/2026/12/08/le-pakistan-annonce-avoir-mene-un-bombardement-en-afghanistan-et-affirme-avoir-tue-plus-de-30-personnes_6819456_3210.html",
       "category": "monde",
       "seenAt": "2026-12-08T10:47:38.455Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "22aedee26dcf": {
+      "title": "Neuf mois de prison avec sursis requis pour « apologie du terrorisme » contre Omar Alsoumi, cofondateur et porte-parole d’Urgence Palestine",
+      "url": "https://www.lemonde.fr/societe/article/2026/12/08/neuf-mois-de-prison-avec-sursis-requis-pour-apologie-du-terrorisme-contre-omar-alsoumi-cofondateur-et-porte-parole-d-urgence-palestine_6819445_3224.html",
+      "category": "monde",
+      "seenAt": "2026-12-08T11:46:20.670Z",
       "status": "excluded",
       "reason": "sensitive"
     }
@@ -9561,16 +9569,16 @@
         "lastError": "gemini_unavailable: Gemini indisponible apres 2 tentatives (504): {\"error\":{\"code\":504,\"message\":\"Deadline expired before operation could complete.\",\"status\":\"DEADLINE_EXCEEDED\"}}"
       },
       "4": {
-        "attempts": 2,
+        "attempts": 3,
         "status": "failed",
-        "startedAt": "2026-12-08T11:12:35.040Z",
-        "lastError": "gemini_unavailable: Gemini indisponible apres 2 tentatives (503): {\"error\":{\"code\":503,\"message\":\"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\"status\":\"UNAVAILABLE\"}}"
+        "startedAt": "2026-12-08T11:42:40.266Z",
+        "lastError": "gemini_unavailable: Gemini indisponible apres 2 tentatives (504): {\"error\":{\"code\":504,\"message\":\"Deadline expired before operation could complete.\",\"status\":\"DEADLINE_EXCEEDED\"}}"
       }
     }
   },
   "lastRun": {
-    "at": "2026-12-08T11:12:33.764Z",
-    "runId": "20261208111233-7813",
+    "at": "2026-12-08T11:42:39.478Z",
+    "runId": "20261208114239-503d",
     "published": 0,
     "stopped": "gemini_unavailable"
   },
@@ -9782,7 +9790,7 @@
     },
     "2026-12-08": {
       "status": "failed",
-      "attempts": 2,
+      "attempts": 3,
       "lastError": "image_indisponible"
     }
   }
