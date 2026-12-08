@@ -233,3 +233,4 @@
 {"ts":"2026-12-08T11:46:52.425Z","runId":"20261208114239-503d","level":"info","event":"gemini.call","purpose":"caricature","model":"gemini-3.6-flash","inputTokens":316,"outputTokens":1257,"costUsd":0.009902}
 {"ts":"2026-12-08T11:46:59.471Z","runId":"20261208114239-503d","level":"info","event":"gemini.call","purpose":"image_judge","model":"gemini-3.5-flash-lite","inputTokens":1278,"outputTokens":78,"costUsd":0.000578}
 {"ts":"2026-12-08T11:46:59.471Z","runId":"20261208114239-503d","level":"warn","event":"image.rejected","slot":"caricature#2026-12-08","problems":["Presence of readable text or signature/logo in the cartoon"],"flags":{"person":false,"text":true,"photo":false,"disturbing":false}}
+{"ts":"2026-12-08T18:05:43.968Z","runId":"20261208180543-b032","level":"info","event":"cycle.start","date":"2026-12-08","due":[],"remainingToday":2,"dryRun":false}
