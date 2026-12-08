@@ -7900,8 +7900,32 @@
       "title": "JO d’hiver 2030 : une feuille de route environnementale ambitieuse mais très incomplète",
       "url": "https://www.lemonde.fr/planete/article/2026/12/07/jo-d-hiver-2030-une-feuille-de-route-environnementale-ambitieuse-mais-tres-incomplete_6819165_3244.html",
       "category": "sport",
-      "seenAt": "2026-12-08T10:14:05.823Z",
-      "status": "rejected"
+      "seenAt": "2026-12-08T10:42:31.560Z",
+      "status": "in_progress"
+    },
+    "a16802849caf": {
+      "title": "En Corée du Sud, des entreprises \"ressuscitent\" les morts grâce à l'IA",
+      "url": "https://www.france24.com/fr/%C3%A9missions/focus/20261208-en-cor%C3%A9e-du-sud-des-entreprises-ressuscitent-les-morts-gr%C3%A2ce-%C3%A0-l-ia",
+      "category": "monde",
+      "seenAt": "2026-12-08T10:47:38.455Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "07f571c72f69": {
+      "title": "L'AfD à la tête d'un Land, un tournant historique pour l'Allemagne ?",
+      "url": "https://www.france24.com/fr/vid%C3%A9o/20261208-l-afd-%C3%A0-la-t%C3%AAte-d-un-land-un-tournant-historique-pour-l-allemagne",
+      "category": "monde",
+      "seenAt": "2026-12-08T10:47:38.455Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "27e1d296d023": {
+      "title": "Le Pakistan annonce avoir mené un bombardement en Afghanistan et affirme avoir tué plus de 30 personnes",
+      "url": "https://www.lemonde.fr/international/article/2026/12/08/le-pakistan-annonce-avoir-mene-un-bombardement-en-afghanistan-et-affirme-avoir-tue-plus-de-30-personnes_6819456_3210.html",
+      "category": "monde",
+      "seenAt": "2026-12-08T10:47:38.455Z",
+      "status": "excluded",
+      "reason": "sensitive"
     }
   },
   "slots": {
@@ -9531,10 +9555,10 @@
         "lastError": null
       },
       "3": {
-        "attempts": 2,
+        "attempts": 3,
         "status": "failed",
-        "startedAt": "2026-12-08T10:12:31.246Z",
-        "lastError": "copie_source"
+        "startedAt": "2026-12-08T10:42:31.560Z",
+        "lastError": "gemini_unavailable: Gemini indisponible apres 2 tentatives (504): {\"error\":{\"code\":504,\"message\":\"Deadline expired before operation could complete.\",\"status\":\"DEADLINE_EXCEEDED\"}}"
       },
       "4": {
         "attempts": 1,
@@ -9545,10 +9569,10 @@
     }
   },
   "lastRun": {
-    "at": "2026-12-08T10:12:30.608Z",
-    "runId": "20261208101230-1e92",
+    "at": "2026-12-08T10:42:30.892Z",
+    "runId": "20261208104230-6acd",
     "published": 0,
-    "stopped": null
+    "stopped": "gemini_unavailable"
   },
   "caricatures": {
     "2026-10-27": {
@@ -9755,6 +9779,11 @@
       "status": "published",
       "attempts": 2,
       "lastError": null
+    },
+    "2026-12-08": {
+      "status": "failed",
+      "attempts": 1,
+      "lastError": "image_indisponible"
     }
   }
 }

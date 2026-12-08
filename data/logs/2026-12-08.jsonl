@@ -124,3 +124,37 @@
 {"ts":"2026-12-08T10:17:57.667Z","runId":"20261208101230-1e92","level":"warn","event":"validate.deterministic_failed","slot":"2026-12-08#4","attempt":2,"issues":["copie_source"]}
 {"ts":"2026-12-08T10:17:57.668Z","runId":"20261208101230-1e92","level":"warn","event":"slot.quarantined","slot":"2026-12-08#4","reasons":["copie_source"]}
 {"ts":"2026-12-08T10:17:57.673Z","runId":"20261208101230-1e92","level":"warn","event":"slot.failed","slot":"2026-12-08#4","reason":"copie_source"}
+{"ts":"2026-12-08T10:42:30.916Z","runId":"20261208104230-6acd","level":"info","event":"cycle.start","date":"2026-12-08","due":["2026-12-08#3","2026-12-08#4"],"remainingToday":2,"dryRun":false}
+{"ts":"2026-12-08T10:42:31.558Z","runId":"20261208104230-6acd","level":"info","event":"collect.feed_ok","feed":"franceinfo-une","parsed":31,"kept":25}
+{"ts":"2026-12-08T10:42:31.558Z","runId":"20261208104230-6acd","level":"info","event":"collect.feed_ok","feed":"lemonde-une","parsed":16,"kept":16}
+{"ts":"2026-12-08T10:42:31.558Z","runId":"20261208104230-6acd","level":"info","event":"collect.feed_ok","feed":"liberation","parsed":20,"kept":20}
+{"ts":"2026-12-08T10:42:31.559Z","runId":"20261208104230-6acd","level":"info","event":"collect.feed_ok","feed":"france24","parsed":24,"kept":24}
+{"ts":"2026-12-08T10:42:31.559Z","runId":"20261208104230-6acd","level":"info","event":"collect.feed_ok","feed":"lemonde-politique","parsed":20,"kept":17}
+{"ts":"2026-12-08T10:42:31.559Z","runId":"20261208104230-6acd","level":"info","event":"collect.feed_ok","feed":"franceinfo-politique","parsed":20,"kept":20}
+{"ts":"2026-12-08T10:42:31.559Z","runId":"20261208104230-6acd","level":"info","event":"collect.feed_ok","feed":"lemonde-international","parsed":20,"kept":14}
+{"ts":"2026-12-08T10:42:31.559Z","runId":"20261208104230-6acd","level":"info","event":"collect.feed_ok","feed":"lemonde-eco","parsed":20,"kept":12}
+{"ts":"2026-12-08T10:42:31.559Z","runId":"20261208104230-6acd","level":"info","event":"collect.feed_ok","feed":"lemonde-pixels","parsed":20,"kept":11}
+{"ts":"2026-12-08T10:42:31.559Z","runId":"20261208104230-6acd","level":"info","event":"collect.feed_ok","feed":"lemonde-culture","parsed":20,"kept":12}
+{"ts":"2026-12-08T10:42:31.559Z","runId":"20261208104230-6acd","level":"info","event":"collect.feed_ok","feed":"lemonde-sport","parsed":20,"kept":3}
+{"ts":"2026-12-08T10:42:31.560Z","runId":"20261208104230-6acd","level":"info","event":"collect.feed_ok","feed":"lemonde-planete","parsed":20,"kept":6}
+{"ts":"2026-12-08T10:42:31.560Z","runId":"20261208104230-6acd","level":"info","event":"collect.done","items":180}
+{"ts":"2026-12-08T10:42:31.615Z","runId":"20261208104230-6acd","level":"info","event":"topic.selection","slot":"2026-12-08#3","target":"sport","candidates":180,"rejected":1,"chosen":"JO d’hiver 2030 : une feuille de route environnementale ambitieuse mais très incomplète","score":6.5}
+{"ts":"2026-12-08T10:43:03.964Z","runId":"20261208104230-6acd","level":"warn","event":"gemini.retry","purpose":"generate","status":503,"attempt":1,"delayMs":4961}
+{"ts":"2026-12-08T10:44:37.465Z","runId":"20261208104230-6acd","level":"warn","event":"gemini.fallback_model","from":"gemini-3.6-flash","to":"gemini-3.8-flash"}
+{"ts":"2026-12-08T10:46:05.534Z","runId":"20261208104230-6acd","level":"warn","event":"gemini.retry","purpose":"generate","status":504,"attempt":1,"delayMs":4849}
+{"ts":"2026-12-08T10:47:38.447Z","runId":"20261208104230-6acd","level":"error","event":"cycle.stopped","reason":"gemini_unavailable","error":"Gemini indisponible apres 2 tentatives (504): {\"error\":{\"code\":504,\"message\":\"Deadline expired before operation could complete.\",\"status\":\"DEADLINE_EXCEEDED\"}}"}
+{"ts":"2026-12-08T10:47:39.072Z","runId":"20261208104230-6acd","level":"info","event":"collect.feed_ok","feed":"franceinfo-une","parsed":31,"kept":25}
+{"ts":"2026-12-08T10:47:39.072Z","runId":"20261208104230-6acd","level":"info","event":"collect.feed_ok","feed":"lemonde-une","parsed":16,"kept":16}
+{"ts":"2026-12-08T10:47:39.072Z","runId":"20261208104230-6acd","level":"info","event":"collect.feed_ok","feed":"liberation","parsed":20,"kept":20}
+{"ts":"2026-12-08T10:47:39.072Z","runId":"20261208104230-6acd","level":"info","event":"collect.feed_ok","feed":"france24","parsed":24,"kept":24}
+{"ts":"2026-12-08T10:47:39.072Z","runId":"20261208104230-6acd","level":"info","event":"collect.feed_ok","feed":"lemonde-politique","parsed":20,"kept":17}
+{"ts":"2026-12-08T10:47:39.072Z","runId":"20261208104230-6acd","level":"info","event":"collect.feed_ok","feed":"franceinfo-politique","parsed":20,"kept":20}
+{"ts":"2026-12-08T10:47:39.073Z","runId":"20261208104230-6acd","level":"info","event":"collect.feed_ok","feed":"lemonde-international","parsed":20,"kept":13}
+{"ts":"2026-12-08T10:47:39.073Z","runId":"20261208104230-6acd","level":"info","event":"collect.feed_ok","feed":"lemonde-eco","parsed":20,"kept":12}
+{"ts":"2026-12-08T10:47:39.073Z","runId":"20261208104230-6acd","level":"info","event":"collect.feed_ok","feed":"lemonde-pixels","parsed":20,"kept":11}
+{"ts":"2026-12-08T10:47:39.073Z","runId":"20261208104230-6acd","level":"info","event":"collect.feed_ok","feed":"lemonde-culture","parsed":20,"kept":12}
+{"ts":"2026-12-08T10:47:39.073Z","runId":"20261208104230-6acd","level":"info","event":"collect.feed_ok","feed":"lemonde-sport","parsed":20,"kept":3}
+{"ts":"2026-12-08T10:47:39.073Z","runId":"20261208104230-6acd","level":"info","event":"collect.feed_ok","feed":"lemonde-planete","parsed":20,"kept":7}
+{"ts":"2026-12-08T10:47:53.427Z","runId":"20261208104230-6acd","level":"info","event":"gemini.call","purpose":"caricature","model":"gemini-3.6-flash","inputTokens":276,"outputTokens":1153,"costUsd":0.009062}
+{"ts":"2026-12-08T10:47:57.719Z","runId":"20261208104230-6acd","level":"info","event":"gemini.call","purpose":"image_judge","model":"gemini-3.5-flash-lite","inputTokens":1252,"outputTokens":78,"costUsd":0.000571}
+{"ts":"2026-12-08T10:47:57.720Z","runId":"20261208104230-6acd","level":"warn","event":"image.rejected","slot":"caricature#2026-12-08","problems":["Présence de texte visible dans l'image (signature)"],"flags":{"person":false,"text":true,"photo":false,"disturbing":false}}
