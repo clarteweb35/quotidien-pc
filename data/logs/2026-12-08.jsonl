@@ -18,3 +18,31 @@
 {"ts":"2026-12-08T08:12:44.673Z","runId":"20261208081233-b459","level":"warn","event":"gemini.fallback_model","from":"gemini-3.6-flash","to":"gemini-3.8-flash"}
 {"ts":"2026-12-08T08:12:47.878Z","runId":"20261208081233-b459","level":"warn","event":"gemini.retry","purpose":"generate","status":503,"attempt":1,"delayMs":4176}
 {"ts":"2026-12-08T08:12:54.671Z","runId":"20261208081233-b459","level":"error","event":"cycle.stopped","reason":"gemini_unavailable","error":"Gemini indisponible apres 2 tentatives (503): {\"error\":{\"code\":503,\"message\":\"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\"status\":\"UNAVAILABLE\"}}"}
+{"ts":"2026-12-08T08:42:46.356Z","runId":"20261208084245-3331","level":"info","event":"cycle.start","date":"2026-12-08","due":["2026-12-08#0","2026-12-08#1"],"remainingToday":5,"dryRun":false}
+{"ts":"2026-12-08T08:42:46.650Z","runId":"20261208084245-3331","level":"info","event":"collect.feed_ok","feed":"franceinfo-une","parsed":32,"kept":25}
+{"ts":"2026-12-08T08:42:46.651Z","runId":"20261208084245-3331","level":"info","event":"collect.feed_ok","feed":"lemonde-une","parsed":16,"kept":16}
+{"ts":"2026-12-08T08:42:46.651Z","runId":"20261208084245-3331","level":"info","event":"collect.feed_ok","feed":"liberation","parsed":20,"kept":20}
+{"ts":"2026-12-08T08:42:46.651Z","runId":"20261208084245-3331","level":"info","event":"collect.feed_ok","feed":"france24","parsed":24,"kept":24}
+{"ts":"2026-12-08T08:42:46.651Z","runId":"20261208084245-3331","level":"info","event":"collect.feed_ok","feed":"lemonde-politique","parsed":20,"kept":17}
+{"ts":"2026-12-08T08:42:46.651Z","runId":"20261208084245-3331","level":"info","event":"collect.feed_ok","feed":"franceinfo-politique","parsed":20,"kept":20}
+{"ts":"2026-12-08T08:42:46.651Z","runId":"20261208084245-3331","level":"info","event":"collect.feed_ok","feed":"lemonde-international","parsed":20,"kept":15}
+{"ts":"2026-12-08T08:42:46.651Z","runId":"20261208084245-3331","level":"info","event":"collect.feed_ok","feed":"lemonde-eco","parsed":20,"kept":13}
+{"ts":"2026-12-08T08:42:46.651Z","runId":"20261208084245-3331","level":"info","event":"collect.feed_ok","feed":"lemonde-pixels","parsed":20,"kept":6}
+{"ts":"2026-12-08T08:42:46.651Z","runId":"20261208084245-3331","level":"info","event":"collect.feed_ok","feed":"lemonde-culture","parsed":20,"kept":10}
+{"ts":"2026-12-08T08:42:46.651Z","runId":"20261208084245-3331","level":"info","event":"collect.feed_ok","feed":"lemonde-sport","parsed":20,"kept":3}
+{"ts":"2026-12-08T08:42:46.651Z","runId":"20261208084245-3331","level":"info","event":"collect.feed_ok","feed":"lemonde-planete","parsed":20,"kept":5}
+{"ts":"2026-12-08T08:42:46.651Z","runId":"20261208084245-3331","level":"info","event":"collect.done","items":174}
+{"ts":"2026-12-08T08:42:47.057Z","runId":"20261208084245-3331","level":"info","event":"topic.selection","slot":"2026-12-08#0","target":"editos","candidates":174,"rejected":1,"chosen":"Contaminants chimiques dans l’alimentation : une nouvelle étude confirme les risques pour la santé","score":8.5}
+{"ts":"2026-12-08T08:43:19.460Z","runId":"20261208084245-3331","level":"info","event":"gemini.call","purpose":"generate","model":"gemini-3.6-flash","inputTokens":4820,"outputTokens":3137,"costUsd":0.030758}
+{"ts":"2026-12-08T08:43:19.513Z","runId":"20261208084245-3331","level":"warn","event":"validate.deterministic_failed","slot":"2026-12-08#0","attempt":1,"issues":["signature_dans_le_texte"]}
+{"ts":"2026-12-08T08:43:56.833Z","runId":"20261208084245-3331","level":"info","event":"gemini.call","purpose":"generate","model":"gemini-3.6-flash","inputTokens":4882,"outputTokens":2948,"costUsd":0.029433}
+{"ts":"2026-12-08T08:43:57.739Z","runId":"20261208084245-3331","level":"info","event":"gemini.call","purpose":"judge","model":"gemini-3.5-flash-lite","inputTokens":814,"outputTokens":80,"costUsd":0.000444}
+{"ts":"2026-12-08T08:43:57.739Z","runId":"20261208084245-3331","level":"info","event":"judge.result","slot":"2026-12-08#0","attempt":2,"humor":8,"coherence":9,"risk":1,"issues":[]}
+{"ts":"2026-12-08T08:43:57.745Z","runId":"20261208084245-3331","level":"info","event":"publish.ok","slot":"2026-12-08#0","id":"3216c86780e1","slug":"edito-cessez-de-diaboliser-les-emballages-c-est-ce-qu-il-y","url":"/articles/edito-cessez-de-diaboliser-les-emballages-c-est-ce-qu-il-y/","attempt":2,"dryRun":false}
+{"ts":"2026-12-08T08:43:57.789Z","runId":"20261208084245-3331","level":"info","event":"topic.selection","slot":"2026-12-08#1","target":"environnement","candidates":174,"rejected":2,"chosen":"Canicule : Monique Barbut annonce que le gouvernement veut investir 50 milliards d’euros pour faire face à la montée des températures et aux incendies","score":5.5}
+{"ts":"2026-12-08T08:45:25.235Z","runId":"20261208084245-3331","level":"info","event":"gemini.call","purpose":"generate","model":"gemini-3.6-flash","inputTokens":4695,"outputTokens":3669,"costUsd":0.03456}
+{"ts":"2026-12-08T08:45:25.286Z","runId":"20261208084245-3331","level":"warn","event":"validate.deterministic_failed","slot":"2026-12-08#1","attempt":1,"issues":["titre_trop_long","chapo_trop_long"]}
+{"ts":"2026-12-08T08:45:58.593Z","runId":"20261208084245-3331","level":"info","event":"gemini.call","purpose":"generate","model":"gemini-3.6-flash","inputTokens":4762,"outputTokens":3199,"costUsd":0.031136}
+{"ts":"2026-12-08T08:45:58.642Z","runId":"20261208084245-3331","level":"warn","event":"validate.deterministic_failed","slot":"2026-12-08#1","attempt":2,"issues":["copie_source"]}
+{"ts":"2026-12-08T08:45:58.643Z","runId":"20261208084245-3331","level":"warn","event":"slot.quarantined","slot":"2026-12-08#1","reasons":["copie_source"]}
+{"ts":"2026-12-08T08:45:58.647Z","runId":"20261208084245-3331","level":"warn","event":"slot.failed","slot":"2026-12-08#1","reason":"copie_source"}

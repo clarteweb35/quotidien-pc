@@ -1,22 +1,35 @@
 {
   "date": "2026-12-08",
   "target": 5,
-  "publishedCount": 0,
-  "articles": [],
+  "publishedCount": 1,
+  "articles": [
+    {
+      "id": "3216c86780e1",
+      "ref": "261208-01",
+      "title": "Édito : Cessez de diaboliser les emballages, c'est ce qu'il y a de plus solide dans nos assiettes",
+      "category": "editos",
+      "slug": "edito-cessez-de-diaboliser-les-emballages-c-est-ce-qu-il-y"
+    }
+  ],
   "slots": [
     {
       "idx": 0,
       "hhmm": "09:10",
-      "attempts": 1,
-      "status": "failed",
-      "startedAt": "2026-12-08T08:12:34.682Z",
-      "lastError": "gemini_unavailable: Gemini indisponible apres 2 tentatives (503): {\"error\":{\"code\":503,\"message\":\"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\"status\":\"UNAVAILABLE\"}}"
+      "attempts": 2,
+      "status": "published",
+      "startedAt": "2026-12-08T08:42:46.652Z",
+      "lastError": null,
+      "articleId": "3216c86780e1",
+      "publishedAt": "2026-12-08T08:42:46.652Z",
+      "topicId": "5e42e9deec5c"
     },
     {
       "idx": 1,
       "hhmm": "09:40",
-      "status": "pending",
-      "attempts": 0
+      "attempts": 1,
+      "status": "failed",
+      "startedAt": "2026-12-08T08:43:57.745Z",
+      "lastError": "copie_source"
     },
     {
       "idx": 2,
@@ -37,22 +50,22 @@
       "attempts": 0
     }
   ],
-  "rejections": 0,
-  "quarantined": 16,
+  "rejections": 1,
+  "quarantined": 17,
   "api": {
-    "calls": 0,
-    "inputTokens": 0,
-    "outputTokens": 0,
-    "costUsd": 0,
+    "calls": 5,
+    "inputTokens": 19973,
+    "outputTokens": 13033,
+    "costUsd": 0.126331,
     "dailyCapUsd": 1,
-    "monthCostUsd": 1.617231,
+    "monthCostUsd": 1.743562,
     "monthlyCapUsd": 15
   },
   "paused": false,
   "lastRun": {
-    "at": "2026-12-08T08:12:33.729Z",
-    "runId": "20261208081233-b459",
-    "published": 0,
-    "stopped": "gemini_unavailable"
+    "at": "2026-12-08T08:42:45.993Z",
+    "runId": "20261208084245-3331",
+    "published": 1,
+    "stopped": null
   }
 }

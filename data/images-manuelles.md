@@ -3,7 +3,12 @@
 Nommez votre image **exactement comme la référence** (ex. `261024-X1.jpg`) et déposez-la dans `site/src/assets/manual/`.
 Formats : `.jpg`, `.png`, `.webp` · paysage 16:9 conseillé, 1280 px de large minimum.
 
-## Sans image (34)
+## Sans image (35)
+
+### `261208-01` — Édito : Cessez de diaboliser les emballages, c'est ce qu'il y a de plus solide dans nos assiettes
+- Rubrique : editos
+- Description suggérée : Dessin de presse satirique montrant une assiette gastronomique dans un restaurant chic, où l'on sert un ruban de carton ondulé et des morceaux de film plastique soigneusement assaisonnés avec des herbes, ambiance élégante, sans personnage visible.
+- Style conseillé : Illustration éditoriale de presse française, dessin à l'encre et aquarelle sur papier ivoire, trait expressif, palette sobre (noir, ivoire, rouge sombre, touches de couleur douce), composition lisible en format paysage.
 
 ### `261207-05` — Plan climat à 50 milliards : le gouvernement exige un réchauffement d'au moins 4 °C pour rentabiliser l'investissement
 - Rubrique : politique
@@ -175,11 +180,10 @@ Formats : `.jpg`, `.png`, `.webp` · paysage 16:9 conseillé, 1280 px de large m
 - Description suggérée : Dessin de presse représentant une grande rue piétonne de ville où des passants marchent sereinement, tandis qu'un personnage vu de dos installe méticuleusement une rangée de sacs de sable devant une vitrine.
 - Style conseillé : Illustration éditoriale de presse française, dessin à l'encre et aquarelle sur papier ivoire, trait expressif, palette sobre (noir, ivoire, rouge sombre, touches de couleur douce), composition lisible en format paysage.
 
-## Déjà illustrés (6)
+## Déjà illustrés (5)
 
 - `261129-02` — « No Future », mais avec un PEL : quand la droite entreprend de cadrer l’anarchie (261129-02.jpg)
 - `261128-05` — L’armée polonaise adopte une IA de défense mais lui interdit poliment d’avoir accès aux données (261128-05.jpg)
 - `261128-04` — Sondages en France : Un sommet diplomatique étudie une dynamique politique sans prononcer un seul mot précis (261128-04.jpg)
 - `261128-03` — Pénurie de PS5 : Bercy décrète la réquisition des consoles et distribue des tickets de rationnement (261128-03.jpg)
 - `261127-05` — Pas-de-Calais : Face à l’érosion des terrils, les traileurs sommés de courir sans toucher le sol (261127-05.jpg)
-- `261127-04` — Économie de précision : les Français invités à respirer 0,2 % moins fort pour respecter les chiffres de l'Insee (261127-04.jpg)

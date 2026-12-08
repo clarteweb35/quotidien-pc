@@ -7816,6 +7816,29 @@
       "category": "editos",
       "seenAt": "2026-12-08T08:12:34.682Z",
       "status": "in_progress"
+    },
+    "c02d6a1356d3": {
+      "title": "Affaire Saint-Genès : à son procès, l’ancien instituteur conteste les 18 viols sur mineurs dont il est accusé",
+      "url": "https://www.lemonde.fr/societe/article/2026/12/08/affaire-saint-genes-a-son-proces-l-ancien-instituteur-conteste-les-18-viols-sur-mineurs-dont-il-est-accuse_6819438_3224.html",
+      "category": "societe",
+      "seenAt": "2026-12-08T08:42:46.652Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "5e42e9deec5c": {
+      "title": "Contaminants chimiques dans l’alimentation : une nouvelle étude confirme les risques pour la santé",
+      "url": "https://www.lemonde.fr/planete/article/2026/12/08/contaminants-chimiques-dans-l-alimentation-une-nouvelle-etude-confirme-les-risques-pour-la-sante_6819324_3244.html",
+      "category": "editos",
+      "seenAt": "2026-12-08T08:42:46.652Z",
+      "status": "used",
+      "usedAt": "2026-12-08T08:42:46.652Z"
+    },
+    "b5c7945ce51e": {
+      "title": "Canicule : Monique Barbut annonce que le gouvernement veut investir 50 milliards d’euros pour faire face à la montée des températures et aux incendies",
+      "url": "https://www.lemonde.fr/planete/article/2026/12/07/canicule-monique-barbut-annonce-que-le-gouvernement-va-investir-50-milliards-d-euros-pour-faire-face-a-la-montee-des-temperatures-et-aux-incendies_6819083_3244.html",
+      "category": "environnement",
+      "seenAt": "2026-12-08T08:43:57.745Z",
+      "status": "rejected"
     }
   },
   "slots": {
@@ -9418,18 +9441,27 @@
     },
     "2026-12-08": {
       "0": {
+        "attempts": 2,
+        "status": "published",
+        "startedAt": "2026-12-08T08:42:46.652Z",
+        "lastError": null,
+        "articleId": "3216c86780e1",
+        "publishedAt": "2026-12-08T08:42:46.652Z",
+        "topicId": "5e42e9deec5c"
+      },
+      "1": {
         "attempts": 1,
         "status": "failed",
-        "startedAt": "2026-12-08T08:12:34.682Z",
-        "lastError": "gemini_unavailable: Gemini indisponible apres 2 tentatives (503): {\"error\":{\"code\":503,\"message\":\"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\"status\":\"UNAVAILABLE\"}}"
+        "startedAt": "2026-12-08T08:43:57.745Z",
+        "lastError": "copie_source"
       }
     }
   },
   "lastRun": {
-    "at": "2026-12-08T08:12:33.729Z",
-    "runId": "20261208081233-b459",
-    "published": 0,
-    "stopped": "gemini_unavailable"
+    "at": "2026-12-08T08:42:45.993Z",
+    "runId": "20261208084245-3331",
+    "published": 1,
+    "stopped": null
   },
   "caricatures": {
     "2026-10-27": {

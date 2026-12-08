@@ -1447,6 +1447,95 @@
       "judge": null,
       "status": "quarantined",
       "retries": 0
+    },
+    {
+      "id": "e2b9b79910a4",
+      "createdAt": "2026-12-08T08:43:57.745Z",
+      "slotKey": "2026-12-08#1",
+      "topic": {
+        "id": "b5c7945ce51e",
+        "title": "Canicule : Monique Barbut annonce que le gouvernement veut investir 50 milliards d’euros pour faire face à la montée des températures et aux incendies",
+        "summary": "Ecoles, hôpitaux, logements, transports, forêts : la ministre de la transition écologique esquisse dans « Le Parisien » les contours d’un plan sur cinq ans pour adapter la France à la montée des températures.",
+        "url": "https://www.lemonde.fr/planete/article/2026/12/07/canicule-monique-barbut-annonce-que-le-gouvernement-va-investir-50-milliards-d-euros-pour-faire-face-a-la-montee-des-temperatures-et-aux-incendies_6819083_3244.html",
+        "publishedAt": "2026-12-07T07:06:24.000Z",
+        "feedId": "lemonde-planete",
+        "sourceName": "Le Monde - Planète",
+        "category": "environnement",
+        "score": 5.5,
+        "kind": "news",
+        "forcedCategory": "environnement"
+      },
+      "article": {
+        "status": "ready_for_review",
+        "rejection_reason": "",
+        "title": "Plan canicule : un expert préconise de former les Français à la sudation de haute précision",
+        "chapo": "Face au plan d'adaptation climatique de 50 milliards d'euros, le climatologue fictif Barnabé Thermos recommande de transformer la transpiration nationale en compétence professionnelle et d'acclimater le corps aux températures d'un sauna urbain.",
+        "category": "environnement",
+        "tags": [
+          "canicule",
+          "adaptation",
+          "climat",
+          "environnement",
+          "france"
+        ],
+        "seo_description": "Face aux 50 milliards d'euros pour l'adaptation climatique, un expert fictif propose de transformer la sueur des Français en discipline d'excellence.",
+        "angle": "La chronique grave d'un expert fictif préconisant d'adapter le métabolisme humain plutôt que les infrastructures.",
+        "fictional_elements": [
+          "Le chercheur fictif Barnabé Thermos",
+          "L'Institut de Thermodynamique Humaine",
+          "La certification Sudation Haute Performance"
+        ],
+        "author": "Yves Verts",
+        "image_prompt": "Un homme d'affaires vu de dos, portant un costume et une serviette d'éponge sur l'épaule dans un bureau envahi par des plantes tropicales sous une lumière dorée et intense.",
+        "image_alt": "Un employé de bureau de dos portant une serviette autour du cou dans un environnement surchauffé.",
+        "quality_checks": {
+          "facts_verified": true,
+          "fiction_clearly_satirical": true,
+          "no_invented_quotes": true,
+          "no_personal_attack": true,
+          "original_angle": true,
+          "no_known_duplicate": true
+        },
+        "body": [
+          {
+            "kind": "p",
+            "text": "L'annonce d'un investissement de 50 milliards d'euros sur cinq ans pour adapter la France aux vagues de chaleur et aux incendies suscite de vifs débats au sein de la communauté scientifique autoproclamée. Pour le chercheur Barnabé Thermos, membre émérite de l'Institut de Thermodynamique Humaine, dépenser autant d'argent dans la rénovation des bâtiments et la protection des forêts relève d'une erreur de méthode évidente. Selon ce spécialiste du stress thermique, la solution ne consiste pas à rafraîchir les infrastructures, mais à habituer la population à vivre dans une étuve permanente."
+          },
+          {
+            "kind": "h2",
+            "text": "Une gymnastique des glandes sudoripares"
+          },
+          {
+            "kind": "p",
+            "text": "Vouloir maintenir une température intérieure de vingt-deux degrés est un caprice de la société moderne. Selon la théorie de la sudation stratégique portée par ce chercheur fictif, chaque citoyen devrait suivre un entraînement quotidien intensif pour optimiser son débit d'évaporation corporelle. L'expert préconise d'installer des bancs chauffants dans les transports en commun et de distribuer des combinaisons isothermes dès le mois de mai, afin de forcer le corps à réguler sa propre température de manière autonome."
+          },
+          {
+            "kind": "h2",
+            "text": "Une mention spéciale pour les bureaux"
+          },
+          {
+            "kind": "p",
+            "text": "L'adaptation des lieux de travail constituerait le cœur de ce programme d'acclimatation progressive. Plutôt que de financer la mise en isolation des écoles et des hôpitaux, le chercheur suggère de transformer les salles de réunion en caissons de sudation passive. Les salariés les plus performants obtiendraient une certification de résistance aux fortes chaleurs, leur permettant d'effectuer des présentations budgétaires sous quarante-cinq degrés sans tremper leur chemise."
+          },
+          {
+            "kind": "h2",
+            "text": "Vers une sobriété thermique intégrale"
+          },
+          {
+            "kind": "p",
+            "text": "Enfin, les partisans de cette approche estiment que la gestion des forêts et des incendies gagnerait à s'inspirer du concept de résilience métabolique. En apprenant aux arbres à retenir leur respiration lors des pics de canicule, la collectivité pourrait économiser plusieurs milliards d'euros de matériel d'extinction. Une vision prometteuse qui prouve qu'avec un peu de volonté et beaucoup de transpiration, l'adaptation climatique ne coûte rien de plus qu'un bon drap de bain."
+          }
+        ]
+      },
+      "issues": [
+        {
+          "code": "copie_source",
+          "msg": "Passage recopie de la source"
+        }
+      ],
+      "judge": null,
+      "status": "quarantined",
+      "retries": 0
     }
   ],
   "history": [
@@ -1652,6 +1741,18 @@
       "ts": "2026-12-07T09:42:32.269Z",
       "slot": "2026-12-07#3",
       "topic": "Présidentielle 2027 : à Avion, Fabien Roussel lance sa campagne en assurant qu’il ira jusqu’au bout",
+      "stage": "validation",
+      "reasons": [
+        "copie_source"
+      ],
+      "messages": [
+        "Passage recopie de la source"
+      ]
+    },
+    {
+      "ts": "2026-12-08T08:43:57.745Z",
+      "slot": "2026-12-08#1",
+      "topic": "Canicule : Monique Barbut annonce que le gouvernement veut investir 50 milliards d’euros pour faire face à la montée des températures et aux incendies",
       "stage": "validation",
       "reasons": [
         "copie_source"
