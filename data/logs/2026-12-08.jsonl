@@ -94,3 +94,33 @@
 {"ts":"2026-12-08T09:43:24.716Z","runId":"20261208094232-a90b","level":"info","event":"gemini.call","purpose":"generate","model":"gemini-3.6-flash","inputTokens":4746,"outputTokens":3553,"costUsd":0.033767}
 {"ts":"2026-12-08T09:43:29.476Z","runId":"20261208094232-a90b","level":"warn","event":"gemini.retry","purpose":"judge","status":503,"attempt":1,"delayMs":4081}
 {"ts":"2026-12-08T09:43:36.951Z","runId":"20261208094232-a90b","level":"error","event":"cycle.stopped","reason":"gemini_unavailable","error":"Gemini indisponible apres 2 tentatives (503): {\"error\":{\"code\":503,\"message\":\"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\"status\":\"UNAVAILABLE\"}}"}
+{"ts":"2026-12-08T10:12:30.620Z","runId":"20261208101230-1e92","level":"info","event":"cycle.start","date":"2026-12-08","due":["2026-12-08#3","2026-12-08#4"],"remainingToday":2,"dryRun":false}
+{"ts":"2026-12-08T10:12:31.244Z","runId":"20261208101230-1e92","level":"info","event":"collect.feed_ok","feed":"franceinfo-une","parsed":31,"kept":25}
+{"ts":"2026-12-08T10:12:31.244Z","runId":"20261208101230-1e92","level":"info","event":"collect.feed_ok","feed":"lemonde-une","parsed":16,"kept":16}
+{"ts":"2026-12-08T10:12:31.244Z","runId":"20261208101230-1e92","level":"info","event":"collect.feed_ok","feed":"liberation","parsed":20,"kept":20}
+{"ts":"2026-12-08T10:12:31.244Z","runId":"20261208101230-1e92","level":"info","event":"collect.feed_ok","feed":"france24","parsed":24,"kept":24}
+{"ts":"2026-12-08T10:12:31.244Z","runId":"20261208101230-1e92","level":"info","event":"collect.feed_ok","feed":"lemonde-politique","parsed":20,"kept":17}
+{"ts":"2026-12-08T10:12:31.244Z","runId":"20261208101230-1e92","level":"info","event":"collect.feed_ok","feed":"franceinfo-politique","parsed":20,"kept":20}
+{"ts":"2026-12-08T10:12:31.245Z","runId":"20261208101230-1e92","level":"info","event":"collect.feed_ok","feed":"lemonde-international","parsed":20,"kept":14}
+{"ts":"2026-12-08T10:12:31.245Z","runId":"20261208101230-1e92","level":"info","event":"collect.feed_ok","feed":"lemonde-eco","parsed":20,"kept":11}
+{"ts":"2026-12-08T10:12:31.245Z","runId":"20261208101230-1e92","level":"info","event":"collect.feed_ok","feed":"lemonde-pixels","parsed":20,"kept":8}
+{"ts":"2026-12-08T10:12:31.245Z","runId":"20261208101230-1e92","level":"info","event":"collect.feed_ok","feed":"lemonde-culture","parsed":20,"kept":12}
+{"ts":"2026-12-08T10:12:31.245Z","runId":"20261208101230-1e92","level":"info","event":"collect.feed_ok","feed":"lemonde-sport","parsed":20,"kept":3}
+{"ts":"2026-12-08T10:12:31.245Z","runId":"20261208101230-1e92","level":"info","event":"collect.feed_ok","feed":"lemonde-planete","parsed":20,"kept":5}
+{"ts":"2026-12-08T10:12:31.245Z","runId":"20261208101230-1e92","level":"info","event":"collect.done","items":175}
+{"ts":"2026-12-08T10:12:31.295Z","runId":"20261208101230-1e92","level":"info","event":"topic.selection","slot":"2026-12-08#3","target":"sport","candidates":175,"rejected":1,"chosen":"JO d’hiver 2030 : une feuille de route environnementale ambitieuse mais très incomplète","score":6.5}
+{"ts":"2026-12-08T10:12:52.920Z","runId":"20261208101230-1e92","level":"info","event":"gemini.call","purpose":"generate","model":"gemini-3.6-flash","inputTokens":4702,"outputTokens":3814,"costUsd":0.035658}
+{"ts":"2026-12-08T10:12:52.989Z","runId":"20261208101230-1e92","level":"warn","event":"validate.deterministic_failed","slot":"2026-12-08#3","attempt":1,"issues":["chapo_trop_long"]}
+{"ts":"2026-12-08T10:14:05.764Z","runId":"20261208101230-1e92","level":"info","event":"gemini.call","purpose":"generate","model":"gemini-3.6-flash","inputTokens":4752,"outputTokens":4042,"costUsd":0.037443}
+{"ts":"2026-12-08T10:14:05.817Z","runId":"20261208101230-1e92","level":"warn","event":"validate.deterministic_failed","slot":"2026-12-08#3","attempt":2,"issues":["copie_source"]}
+{"ts":"2026-12-08T10:14:05.817Z","runId":"20261208101230-1e92","level":"warn","event":"slot.quarantined","slot":"2026-12-08#3","reasons":["copie_source"]}
+{"ts":"2026-12-08T10:14:05.823Z","runId":"20261208101230-1e92","level":"warn","event":"slot.failed","slot":"2026-12-08#3","reason":"copie_source"}
+{"ts":"2026-12-08T10:14:05.862Z","runId":"20261208101230-1e92","level":"info","event":"topic.selection","slot":"2026-12-08#4","target":"sport","candidates":175,"rejected":1,"chosen":"JO d’hiver 2030 : une feuille de route environnementale ambitieuse mais très incomplète","score":6.5}
+{"ts":"2026-12-08T10:15:34.897Z","runId":"20261208101230-1e92","level":"warn","event":"gemini.retry","purpose":"generate","status":504,"attempt":1,"delayMs":4534}
+{"ts":"2026-12-08T10:15:52.117Z","runId":"20261208101230-1e92","level":"info","event":"gemini.call","purpose":"generate","model":"gemini-3.6-flash","inputTokens":4696,"outputTokens":2193,"costUsd":0.023492}
+{"ts":"2026-12-08T10:15:52.174Z","runId":"20261208101230-1e92","level":"warn","event":"validate.deterministic_failed","slot":"2026-12-08#4","attempt":1,"issues":["chapo_trop_long"]}
+{"ts":"2026-12-08T10:17:21.224Z","runId":"20261208101230-1e92","level":"warn","event":"gemini.retry","purpose":"generate","status":504,"attempt":1,"delayMs":4894}
+{"ts":"2026-12-08T10:17:57.615Z","runId":"20261208101230-1e92","level":"info","event":"gemini.call","purpose":"generate","model":"gemini-3.6-flash","inputTokens":4746,"outputTokens":2739,"costUsd":0.027662}
+{"ts":"2026-12-08T10:17:57.667Z","runId":"20261208101230-1e92","level":"warn","event":"validate.deterministic_failed","slot":"2026-12-08#4","attempt":2,"issues":["copie_source"]}
+{"ts":"2026-12-08T10:17:57.668Z","runId":"20261208101230-1e92","level":"warn","event":"slot.quarantined","slot":"2026-12-08#4","reasons":["copie_source"]}
+{"ts":"2026-12-08T10:17:57.673Z","runId":"20261208101230-1e92","level":"warn","event":"slot.failed","slot":"2026-12-08#4","reason":"copie_source"}

@@ -1536,6 +1536,194 @@
       "judge": null,
       "status": "quarantined",
       "retries": 0
+    },
+    {
+      "id": "ab54a47669be",
+      "createdAt": "2026-12-08T10:12:31.246Z",
+      "slotKey": "2026-12-08#3",
+      "topic": {
+        "id": "9d1221845777",
+        "title": "JO d’hiver 2030 : une feuille de route environnementale ambitieuse mais très incomplète",
+        "summary": "Le gouvernement et le comité d’organisation de la compétition ont annoncé, lundi 7 décembre, que le bilan carbone des Jeux olympiques et paralympiques d’hiver 2030 dans les Alpes françaises serait le plus bas jamais enregistré. Un plan prometteur qui peine à convaincre.",
+        "url": "https://www.lemonde.fr/planete/article/2026/12/07/jo-d-hiver-2030-une-feuille-de-route-environnementale-ambitieuse-mais-tres-incomplete_6819165_3244.html",
+        "publishedAt": "2026-12-07T18:46:14.000Z",
+        "feedId": "lemonde-sport",
+        "sourceName": "Le Monde - Sport",
+        "category": "sport",
+        "score": 6.5,
+        "kind": "news",
+        "forcedCategory": "sport"
+      },
+      "article": {
+        "status": "ready_for_review",
+        "rejection_reason": "",
+        "title": "JO d’hiver 2030 : Le bilan carbone record sera obtenu en supprimant la neige, les épreuves et les athlètes",
+        "chapo": "Pour garantir le bilan carbone le plus bas de l’histoire des Jeux d’hiver 2030, le comité d’organisation a présenté une feuille de route inédite : supprimer les épreuves sur neige, les déplacements d’athlètes et l'éclairage des pistes.",
+        "category": "sport",
+        "tags": [
+          "jo 2030",
+          "sports d'hiver",
+          "bilan carbone",
+          "alpes",
+          "ecologie"
+        ],
+        "seo_description": "Pour afficher le bilan carbone le plus bas de l'histoire, le comité des JO d'hiver 2030 envisage de supprimer la neige, les épreuves et la présence d'athlètes.",
+        "angle": "Pousser l'ambition écologique des JO d'hiver 2030 jusqu'à l'absurde en annulant les épreuves et les déplacements pour atteindre la neutralité carbone absolue.",
+        "fictional_elements": [
+          "Remplacement des épreuves de ski par des présentations PowerPoint",
+          "Épreuves disputées en visioconférence par les athlètes depuis leur domicile",
+          "Flamme olympique remplacée par un fichier GIF envoyé par courriel",
+          "Objectif de bilan carbone négatif par annulation pure et simple de l'événement"
+        ],
+        "author": "Pauline Roussel",
+        "image_prompt": "Un podium olympique vide posé sur une colline herbeuse sans aucune neige, entouré d'une ligne d'arrivée tracée à la craie blanche et de rares supporters tenant des pancartes vierges.",
+        "image_alt": "Un podium olympique vide installé sur une montagne verdoyante et herbeuse sans trace de neige.",
+        "quality_checks": {
+          "facts_verified": true,
+          "fiction_clearly_satirical": true,
+          "no_invented_quotes": true,
+          "no_personal_attack": true,
+          "original_angle": true,
+          "no_known_duplicate": true
+        },
+        "body": [
+          {
+            "kind": "h2",
+            "text": "Des épreuves disputées à huis clos et sur gazon synthétique"
+          },
+          {
+            "kind": "p",
+            "text": "C’est l’engagement phare présenté ce lundi par les organisateurs des Jeux d’hiver 2030 dans les Alpes françaises. Pour afficher l’empreinte carbone la plus faible jamais enregistrée dans l'histoire olympique, la commission stratégique a tranché : il convient de supprimer la majorité des compétitions tout en conservant scrupuleusement la cérémonie de remise des médailles."
+          },
+          {
+            "kind": "p",
+            "text": "Selon les simulations environnementales, le maintien de la descente masculine ou du slalom aurait généré des émissions de gaz à effet de serre incompatibles avec la sobriété affichée. L'épreuve reine du ski alpin sera donc avantageusement remplacée par une présentation numérique de dix-huit minutes décrivant l'aérodynamisme théorique des combinaisons."
+          },
+          {
+            "kind": "h2",
+            "text": "Une baisse drastique des émissions liées aux transports"
+          },
+          {
+            "kind": "p",
+            "text": "Le volet le plus spectaculaire de cette feuille de route réside dans la gestion des flux de visiteurs et de participants. Les délégations étrangères seront vivement encouragées à ne pas effectuer le voyage et à disputer leurs épreuves respectives en visioconférence depuis leur domicile."
+          },
+          {
+            "kind": "p",
+            "text": "Quant au symbole traditionnel de la flamme olympique, son acheminement pédestre a été jugé trop gourmand en calories humaines. Le relais sera remplacé par la diffusion d'un fichier GIF animé partagé par courriel à l'ensemble des résidents alpins, sous réserve que ces derniers ne consultent pas leur messagerie en mode haute définition."
+          },
+          {
+            "kind": "h2",
+            "text": "La médaille d'or de l'absence de neige"
+          },
+          {
+            "kind": "p",
+            "text": "Si certains observateurs émettent des réserves sur la viabilité d'un événement sportif dépourvu d'épreuves, les promoteurs de la feuille de route rassurent : l'absence prévisible de manteau neigeux constitue la clé de voûte du dispositif. L'économie réalisée sur la fabrication de neige artificielle permet à elle seule d'assainir le bilan mondial de la discipline."
+          },
+          {
+            "kind": "p",
+            "text": "En poussant la logique d’exemplarité jusqu'à son terme ultime, les organisateurs n'excluent pas d'annuler définitivement l'ouverture de la compétition en 2030, une initiative drastique qui permettrait d'afficher un bilan carbone négatif inédit dans les annales du sport international."
+          }
+        ]
+      },
+      "issues": [
+        {
+          "code": "copie_source",
+          "msg": "Passage recopie de la source"
+        }
+      ],
+      "judge": null,
+      "status": "quarantined",
+      "retries": 0
+    },
+    {
+      "id": "1fb80176307b",
+      "createdAt": "2026-12-08T10:14:05.823Z",
+      "slotKey": "2026-12-08#4",
+      "topic": {
+        "id": "9d1221845777",
+        "title": "JO d’hiver 2030 : une feuille de route environnementale ambitieuse mais très incomplète",
+        "summary": "Le gouvernement et le comité d’organisation de la compétition ont annoncé, lundi 7 décembre, que le bilan carbone des Jeux olympiques et paralympiques d’hiver 2030 dans les Alpes françaises serait le plus bas jamais enregistré. Un plan prometteur qui peine à convaincre.",
+        "url": "https://www.lemonde.fr/planete/article/2026/12/07/jo-d-hiver-2030-une-feuille-de-route-environnementale-ambitieuse-mais-tres-incomplete_6819165_3244.html",
+        "publishedAt": "2026-12-07T18:46:14.000Z",
+        "feedId": "lemonde-sport",
+        "sourceName": "Le Monde - Sport",
+        "category": "sport",
+        "score": 6.5,
+        "kind": "news",
+        "forcedCategory": "sport"
+      },
+      "article": {
+        "status": "ready_for_review",
+        "rejection_reason": "",
+        "title": "JO d’hiver 2030 : Pour garantir un bilan carbone imbattable, l’organisation envisage de se passer de neige",
+        "chapo": "Le comité d’organisation des Jeux de 2030 promet l’édition la plus propre de l’histoire. Un plan ambitieux qui repose sur une idée lumineuse : supprimer la neige et faire courir les athlètes sur de l'herbe sèche.",
+        "category": "sport",
+        "tags": [
+          "jo 2030",
+          "sports d'hiver",
+          "écologie",
+          "bilan carbone",
+          "alpes"
+        ],
+        "seo_description": "Le plan environnemental des JO d’hiver 2030 promet un bilan carbone record grâce à la suppression pure et simple de la neige et du froid.",
+        "angle": "Pour atteindre le bilan carbone le plus bas de l'histoire des Jeux d'hiver, l'organisation choisit d'éliminer la neige et de remplacer le ski par du mime.",
+        "fictional_elements": [
+          "l'organisation des épreuves de ski alpin sur moquette synthétique",
+          "l'invention du bobsleigh sur route départementale",
+          "la création de l'épreuve olympique d'imaginathlon",
+          "les bruitages de dérapage effectués à la bouche par les athlètes"
+        ],
+        "author": "Pauline Roussel",
+        "image_prompt": "Dessin de presse satirique montrant des skieurs sur une montagne d'herbe verte sans la moindre trace de neige, glissant avec des skis en bois sous un grand soleil, vus de dos.",
+        "image_alt": "Skieurs dévalant une pente d'herbe verte sans neige lors d'une compétition d'hiver.",
+        "quality_checks": {
+          "facts_verified": true,
+          "fiction_clearly_satirical": true,
+          "no_invented_quotes": true,
+          "no_personal_attack": true,
+          "original_angle": true,
+          "no_known_duplicate": true
+        },
+        "body": [
+          {
+            "kind": "p",
+            "text": "L'annonce d'une feuille de route environnementale pour les Jeux olympiques d'hiver 2030 dans les Alpes françaises promet le bilan carbone le plus bas jamais enregistré. Mais pour tenir cet engagement sans précédent, les concepteurs du projet ont dû s'attaquer à la source principale des émissions de gaz à effet de serre de la compétition : la présence incongrue de neige en altitude."
+          },
+          {
+            "kind": "h2",
+            "text": "La sobriété absolue par l'absence de glace"
+          },
+          {
+            "kind": "p",
+            "text": "Selon les experts de la sobriété sportive, le maintien d'un manteau neigeux artificiel ou naturel exige des dépenses d'énergie colossales. Entre le travail des dameuses, la consommation des canons à eau et le chauffage des combinaisons synthétiques, le constat comptable est irréfutable : la montagne enneigée coûte beaucoup trop cher à la planète."
+          },
+          {
+            "kind": "p",
+            "text": "Pour contourner ce piège environnemental, la stratégie consiste à adapter les disciplines aux réalités de la transition. Le slalom géant se déroulera ainsi sur des moquettes de réemploi étalées à même la terre battue. Les athlètes s'élanceront en chaussures de randonnée légère, tout en effectuant eux-mêmes à la bouche le sifflement caractéristique d'un dérapage sur poudreuse pour maintenir l'immersion du public."
+          },
+          {
+            "kind": "h2",
+            "text": "Une épreuve d'imaginathlon au programme"
+          },
+          {
+            "kind": "p",
+            "text": "Le bobsleigh connaîtra la même révolution écologique. Faute de pouvoir réfrigérer des couloirs de glace sur plusieurs kilomètres sans plomber le bilan carbone, les engins seront poussés sur le bitume sec des routes départementales. Afin de limiter l'usure des pneumatiques, les quatre coéquipiers devront courir à côté de la structure en mimant la vitesse."
+          },
+          {
+            "kind": "p",
+            "text": "Le dispositif sera parachevé par l'inauguration d'une nouvelle discipline phare : l'imaginathlon. Dans cette épreuve sans aucun impact environnemental, chaque skieur décrira sa descente de tête face à un jury, qui attribuera les médailles en fonction du réalisme de l'effort simulé. Grâce à cette approche zéro émission, la France compte bien inscrire les Jeux de 2030 dans l'histoire, quitte à organiser les premiers Jeux d'hiver intégralement disputés en manches courtes."
+          }
+        ]
+      },
+      "issues": [
+        {
+          "code": "copie_source",
+          "msg": "Passage recopie de la source"
+        }
+      ],
+      "judge": null,
+      "status": "quarantined",
+      "retries": 0
     }
   ],
   "history": [
@@ -1753,6 +1941,30 @@
       "ts": "2026-12-08T08:43:57.745Z",
       "slot": "2026-12-08#1",
       "topic": "Canicule : Monique Barbut annonce que le gouvernement veut investir 50 milliards d’euros pour faire face à la montée des températures et aux incendies",
+      "stage": "validation",
+      "reasons": [
+        "copie_source"
+      ],
+      "messages": [
+        "Passage recopie de la source"
+      ]
+    },
+    {
+      "ts": "2026-12-08T10:12:31.246Z",
+      "slot": "2026-12-08#3",
+      "topic": "JO d’hiver 2030 : une feuille de route environnementale ambitieuse mais très incomplète",
+      "stage": "validation",
+      "reasons": [
+        "copie_source"
+      ],
+      "messages": [
+        "Passage recopie de la source"
+      ]
+    },
+    {
+      "ts": "2026-12-08T10:14:05.823Z",
+      "slot": "2026-12-08#4",
+      "topic": "JO d’hiver 2030 : une feuille de route environnementale ambitieuse mais très incomplète",
       "stage": "validation",
       "reasons": [
         "copie_source"
