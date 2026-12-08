@@ -1,8 +1,22 @@
 {
   "date": "2026-12-08",
   "target": 5,
-  "publishedCount": 1,
+  "publishedCount": 3,
   "articles": [
+    {
+      "id": "473ea4bc2ae5",
+      "ref": "261208-02",
+      "title": "Adaptation climat : le plan à 50 milliards financé par les promesses de 2035",
+      "category": "environnement",
+      "slug": "adaptation-climat-le-plan-a-50-milliards-finance-par-les"
+    },
+    {
+      "id": "be4494508b0a",
+      "ref": "261208-03",
+      "title": "Échéances politiques : la France érige l’annonce de la date de décision au rang de passion nationale",
+      "category": "societe",
+      "slug": "echeances-politiques-la-france-erige-l-annonce-de-la-date"
+    },
     {
       "id": "3216c86780e1",
       "ref": "261208-01",
@@ -26,16 +40,24 @@
     {
       "idx": 1,
       "hhmm": "09:40",
-      "attempts": 1,
-      "status": "failed",
-      "startedAt": "2026-12-08T08:43:57.745Z",
-      "lastError": "copie_source"
+      "attempts": 2,
+      "status": "published",
+      "startedAt": "2026-12-08T09:12:34.456Z",
+      "lastError": null,
+      "articleId": "473ea4bc2ae5",
+      "publishedAt": "2026-12-08T09:12:34.456Z",
+      "topicId": "35459d8a84bc"
     },
     {
       "idx": 2,
       "hhmm": "10:10",
-      "status": "pending",
-      "attempts": 0
+      "attempts": 1,
+      "status": "published",
+      "startedAt": "2026-12-08T09:13:45.435Z",
+      "articleId": "be4494508b0a",
+      "publishedAt": "2026-12-08T09:13:45.435Z",
+      "topicId": "8ce0723e2eab",
+      "lastError": null
     },
     {
       "idx": 3,
@@ -53,19 +75,19 @@
   "rejections": 1,
   "quarantined": 17,
   "api": {
-    "calls": 5,
-    "inputTokens": 19973,
-    "outputTokens": 13033,
-    "costUsd": 0.126331,
+    "calls": 12,
+    "inputTokens": 37193,
+    "outputTokens": 21429,
+    "costUsd": 0.210116,
     "dailyCapUsd": 1,
-    "monthCostUsd": 1.743562,
+    "monthCostUsd": 1.827347,
     "monthlyCapUsd": 15
   },
   "paused": false,
   "lastRun": {
-    "at": "2026-12-08T08:42:45.993Z",
-    "runId": "20261208084245-3331",
-    "published": 1,
+    "at": "2026-12-08T09:12:33.579Z",
+    "runId": "20261208091233-a2ba",
+    "published": 2,
     "stopped": null
   }
 }

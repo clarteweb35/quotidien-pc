@@ -46,3 +46,31 @@
 {"ts":"2026-12-08T08:45:58.642Z","runId":"20261208084245-3331","level":"warn","event":"validate.deterministic_failed","slot":"2026-12-08#1","attempt":2,"issues":["copie_source"]}
 {"ts":"2026-12-08T08:45:58.643Z","runId":"20261208084245-3331","level":"warn","event":"slot.quarantined","slot":"2026-12-08#1","reasons":["copie_source"]}
 {"ts":"2026-12-08T08:45:58.647Z","runId":"20261208084245-3331","level":"warn","event":"slot.failed","slot":"2026-12-08#1","reason":"copie_source"}
+{"ts":"2026-12-08T09:12:33.825Z","runId":"20261208091233-a2ba","level":"info","event":"cycle.start","date":"2026-12-08","due":["2026-12-08#1","2026-12-08#2"],"remainingToday":4,"dryRun":false}
+{"ts":"2026-12-08T09:12:34.454Z","runId":"20261208091233-a2ba","level":"info","event":"collect.feed_ok","feed":"franceinfo-une","parsed":31,"kept":25}
+{"ts":"2026-12-08T09:12:34.454Z","runId":"20261208091233-a2ba","level":"info","event":"collect.feed_ok","feed":"lemonde-une","parsed":16,"kept":16}
+{"ts":"2026-12-08T09:12:34.454Z","runId":"20261208091233-a2ba","level":"info","event":"collect.feed_ok","feed":"liberation","parsed":20,"kept":20}
+{"ts":"2026-12-08T09:12:34.454Z","runId":"20261208091233-a2ba","level":"info","event":"collect.feed_ok","feed":"france24","parsed":24,"kept":24}
+{"ts":"2026-12-08T09:12:34.454Z","runId":"20261208091233-a2ba","level":"info","event":"collect.feed_ok","feed":"lemonde-politique","parsed":20,"kept":18}
+{"ts":"2026-12-08T09:12:34.455Z","runId":"20261208091233-a2ba","level":"info","event":"collect.feed_ok","feed":"franceinfo-politique","parsed":20,"kept":20}
+{"ts":"2026-12-08T09:12:34.455Z","runId":"20261208091233-a2ba","level":"info","event":"collect.feed_ok","feed":"lemonde-international","parsed":20,"kept":13}
+{"ts":"2026-12-08T09:12:34.455Z","runId":"20261208091233-a2ba","level":"info","event":"collect.feed_ok","feed":"lemonde-eco","parsed":20,"kept":13}
+{"ts":"2026-12-08T09:12:34.455Z","runId":"20261208091233-a2ba","level":"info","event":"collect.feed_ok","feed":"lemonde-pixels","parsed":20,"kept":6}
+{"ts":"2026-12-08T09:12:34.455Z","runId":"20261208091233-a2ba","level":"info","event":"collect.feed_ok","feed":"lemonde-culture","parsed":20,"kept":11}
+{"ts":"2026-12-08T09:12:34.455Z","runId":"20261208091233-a2ba","level":"info","event":"collect.feed_ok","feed":"lemonde-sport","parsed":20,"kept":3}
+{"ts":"2026-12-08T09:12:34.455Z","runId":"20261208091233-a2ba","level":"info","event":"collect.feed_ok","feed":"lemonde-planete","parsed":20,"kept":5}
+{"ts":"2026-12-08T09:12:34.456Z","runId":"20261208091233-a2ba","level":"info","event":"collect.done","items":174}
+{"ts":"2026-12-08T09:12:34.531Z","runId":"20261208091233-a2ba","level":"info","event":"topic.selection","slot":"2026-12-08#1","target":"environnement","candidates":174,"rejected":2,"chosen":"Adaptation au changement climatique : le tour de passe-passe du gouvernement pour afficher un plan à 50 milliards d’euros","score":5.5}
+{"ts":"2026-12-08T09:13:11.597Z","runId":"20261208091233-a2ba","level":"info","event":"gemini.call","purpose":"generate","model":"gemini-3.6-flash","inputTokens":4695,"outputTokens":3030,"costUsd":0.029768}
+{"ts":"2026-12-08T09:13:11.684Z","runId":"20261208091233-a2ba","level":"warn","event":"validate.deterministic_failed","slot":"2026-12-08#1","attempt":1,"issues":["titre_trop_long"]}
+{"ts":"2026-12-08T09:13:37.441Z","runId":"20261208091233-a2ba","level":"info","event":"gemini.call","purpose":"generate","model":"gemini-3.6-flash","inputTokens":4745,"outputTokens":2685,"costUsd":0.027255}
+{"ts":"2026-12-08T09:13:38.490Z","runId":"20261208091233-a2ba","level":"info","event":"gemini.call","purpose":"judge","model":"gemini-3.5-flash-lite","inputTokens":939,"outputTokens":94,"costUsd":0.000517}
+{"ts":"2026-12-08T09:13:38.490Z","runId":"20261208091233-a2ba","level":"info","event":"judge.result","slot":"2026-12-08#1","attempt":2,"humor":7,"coherence":9,"risk":1,"issues":[]}
+{"ts":"2026-12-08T09:13:45.428Z","runId":"20261208091233-a2ba","level":"info","event":"gemini.call","purpose":"image_judge","model":"gemini-3.5-flash-lite","inputTokens":1237,"outputTokens":81,"costUsd":0.000574}
+{"ts":"2026-12-08T09:13:45.428Z","runId":"20261208091233-a2ba","level":"warn","event":"image.rejected","slot":"2026-12-08#1","problems":["Présence de texte lisible sur le chèque et signature factice."],"flags":{"person":false,"text":true,"photo":false,"disturbing":false}}
+{"ts":"2026-12-08T09:13:45.435Z","runId":"20261208091233-a2ba","level":"info","event":"publish.ok","slot":"2026-12-08#1","id":"473ea4bc2ae5","slug":"adaptation-climat-le-plan-a-50-milliards-finance-par-les","url":"/articles/adaptation-climat-le-plan-a-50-milliards-finance-par-les/","attempt":2,"dryRun":false}
+{"ts":"2026-12-08T09:13:45.784Z","runId":"20261208091233-a2ba","level":"info","event":"topic.selection","slot":"2026-12-08#2","target":"societe","candidates":174,"rejected":5,"chosen":"Présidentielle 2027 : pour Edouard Philippe, c'est \"à la fin du mois de février\" qu'il faudra décider \"qui doit être\" sur la ligne de départ","score":7.5}
+{"ts":"2026-12-08T09:14:17.013Z","runId":"20261208091233-a2ba","level":"info","event":"gemini.call","purpose":"generate","model":"gemini-3.6-flash","inputTokens":4695,"outputTokens":2418,"costUsd":0.025178}
+{"ts":"2026-12-08T09:14:18.622Z","runId":"20261208091233-a2ba","level":"info","event":"gemini.call","purpose":"judge","model":"gemini-3.5-flash-lite","inputTokens":909,"outputTokens":88,"costUsd":0.000493}
+{"ts":"2026-12-08T09:14:18.622Z","runId":"20261208091233-a2ba","level":"info","event":"judge.result","slot":"2026-12-08#2","attempt":1,"humor":7,"coherence":9,"risk":1,"issues":[]}
+{"ts":"2026-12-08T09:14:18.629Z","runId":"20261208091233-a2ba","level":"info","event":"publish.ok","slot":"2026-12-08#2","id":"be4494508b0a","slug":"echeances-politiques-la-france-erige-l-annonce-de-la-date","url":"/articles/echeances-politiques-la-france-erige-l-annonce-de-la-date/","attempt":1,"dryRun":false}

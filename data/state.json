@@ -7839,6 +7839,62 @@
       "category": "environnement",
       "seenAt": "2026-12-08T08:43:57.745Z",
       "status": "rejected"
+    },
+    "35459d8a84bc": {
+      "title": "Adaptation au changement climatique : le tour de passe-passe du gouvernement pour afficher un plan à 50 milliards d’euros",
+      "url": "https://www.lemonde.fr/planete/article/2026/12/07/adaptation-au-changement-climatique-le-tour-de-passe-passe-du-gouvernement-pour-afficher-un-plan-a-50-milliards-d-euros_6819170_3244.html",
+      "category": "environnement",
+      "seenAt": "2026-12-08T09:12:34.456Z",
+      "status": "used",
+      "usedAt": "2026-12-08T09:12:34.456Z"
+    },
+    "6edb1506e518": {
+      "title": "IA et pédocriminalité : \"Les concepteurs, dès la création de leurs outils, doivent se poser la question de la protection des mineurs\", appelle la Fondation pour l'Enfance",
+      "url": "https://www.franceinfo.fr/societe/pedocriminalite/video-ia-et-pedocriminalite-les-concepteurs-des-la-creation-de-leurs-outils-doivent-se-poser-la-question-de-la-protection-des-mineurs-appelle-la-fondation-pour-l-enfance_8319582.html#xtor=RSS-3-[lestitres]",
+      "category": "societe",
+      "seenAt": "2026-12-08T09:13:45.435Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "39e95b7cf522": {
+      "title": "\"Je vais mourir\" : une femme de 28 ans décède d'une embolie pulmonaire après plus d'une heure d'attente au téléphone avec le Samu de l'Isère",
+      "url": "https://www.franceinfo.fr/france/auvergne-rhone-alpes/isere/je-vais-mourir-une-femme-de-28-ans-decede-d-une-embolie-pulmonaire-apres-plus-d-une-heure-d-attente-au-telephone-avec-le-samu-de-l-isere_8318898.html#xtor=RSS-3-[lestitres]",
+      "category": "societe",
+      "seenAt": "2026-12-08T09:13:45.435Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "bb62b74d9b58": {
+      "title": "EN DIRECT, guerre en Ukraine : Volodymyr Zelensky en visite en Finlande ; Londres confirme une nouvelle livraison de missiles Storm Shadow",
+      "url": "https://www.lemonde.fr/international/live/2026/12/08/en-direct-guerre-en-ukraine-volodymyr-zelensky-en-visite-en-finlande-londres-confirme-une-nouvelle-livraison-de-missiles-storm-shadow_6818765_3210.html",
+      "category": "societe",
+      "seenAt": "2026-12-08T09:13:45.435Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "ce9106ee044c": {
+      "title": "« L’Amérique fait le deuil de Warren Buffett comme la France célébrerait le père Grandet, le personnage de Balzac »",
+      "url": "https://www.lemonde.fr/idees/article/2026/12/08/l-amerique-fait-le-deuil-de-warren-buffett-comme-la-france-celebrerait-le-pere-grandet-le-personnage-de-balzac_6819443_3232.html",
+      "category": "societe",
+      "seenAt": "2026-12-08T09:13:45.435Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "634fbb0f3511": {
+      "title": "«Les boulets, je m’en débarrasse» : au Mans, le procès d’un couple accusé d’avoir séquestré leurs parents avant de les tuer",
+      "url": "https://www.liberation.fr/societe/police-justice/les-boulets-je-men-debarrasse-au-mans-le-proces-dun-couple-accuse-davoir-sequestre-leurs-parents-avant-de-les-tuer-20261208_H5UWIPKI25D57HS6KIQQYQRMWM/",
+      "category": "societe",
+      "seenAt": "2026-12-08T09:13:45.435Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "8ce0723e2eab": {
+      "title": "Présidentielle 2027 : pour Edouard Philippe, c'est \"à la fin du mois de février\" qu'il faudra décider \"qui doit être\" sur la ligne de départ",
+      "url": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-il-faut-un-seul-candidat-de-la-droite-et-du-centre-plaide-de-nouveau-bruno-retailleau_8319501.html#xtor=RSS-3-[lestitres]",
+      "category": "societe",
+      "seenAt": "2026-12-08T09:13:45.435Z",
+      "status": "used",
+      "usedAt": "2026-12-08T09:13:45.435Z"
     }
   },
   "slots": {
@@ -9450,17 +9506,29 @@
         "topicId": "5e42e9deec5c"
       },
       "1": {
+        "attempts": 2,
+        "status": "published",
+        "startedAt": "2026-12-08T09:12:34.456Z",
+        "lastError": null,
+        "articleId": "473ea4bc2ae5",
+        "publishedAt": "2026-12-08T09:12:34.456Z",
+        "topicId": "35459d8a84bc"
+      },
+      "2": {
         "attempts": 1,
-        "status": "failed",
-        "startedAt": "2026-12-08T08:43:57.745Z",
-        "lastError": "copie_source"
+        "status": "published",
+        "startedAt": "2026-12-08T09:13:45.435Z",
+        "articleId": "be4494508b0a",
+        "publishedAt": "2026-12-08T09:13:45.435Z",
+        "topicId": "8ce0723e2eab",
+        "lastError": null
       }
     }
   },
   "lastRun": {
-    "at": "2026-12-08T08:42:45.993Z",
-    "runId": "20261208084245-3331",
-    "published": 1,
+    "at": "2026-12-08T09:12:33.579Z",
+    "runId": "20261208091233-a2ba",
+    "published": 2,
     "stopped": null
   },
   "caricatures": {
