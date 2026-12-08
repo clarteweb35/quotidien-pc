@@ -7900,7 +7900,7 @@
       "title": "JO d’hiver 2030 : une feuille de route environnementale ambitieuse mais très incomplète",
       "url": "https://www.lemonde.fr/planete/article/2026/12/07/jo-d-hiver-2030-une-feuille-de-route-environnementale-ambitieuse-mais-tres-incomplete_6819165_3244.html",
       "category": "sport",
-      "seenAt": "2026-12-08T10:42:31.560Z",
+      "seenAt": "2026-12-08T11:12:35.040Z",
       "status": "in_progress"
     },
     "a16802849caf": {
@@ -9561,16 +9561,16 @@
         "lastError": "gemini_unavailable: Gemini indisponible apres 2 tentatives (504): {\"error\":{\"code\":504,\"message\":\"Deadline expired before operation could complete.\",\"status\":\"DEADLINE_EXCEEDED\"}}"
       },
       "4": {
-        "attempts": 1,
+        "attempts": 2,
         "status": "failed",
-        "startedAt": "2026-12-08T10:14:05.823Z",
-        "lastError": "copie_source"
+        "startedAt": "2026-12-08T11:12:35.040Z",
+        "lastError": "gemini_unavailable: Gemini indisponible apres 2 tentatives (503): {\"error\":{\"code\":503,\"message\":\"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\"status\":\"UNAVAILABLE\"}}"
       }
     }
   },
   "lastRun": {
-    "at": "2026-12-08T10:42:30.892Z",
-    "runId": "20261208104230-6acd",
+    "at": "2026-12-08T11:12:33.764Z",
+    "runId": "20261208111233-7813",
     "published": 0,
     "stopped": "gemini_unavailable"
   },
@@ -9782,7 +9782,7 @@
     },
     "2026-12-08": {
       "status": "failed",
-      "attempts": 1,
+      "attempts": 2,
       "lastError": "image_indisponible"
     }
   }
