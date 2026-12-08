@@ -7633,6 +7633,189 @@
       "seenAt": "2026-12-07T11:13:17.449Z",
       "status": "used",
       "usedAt": "2026-12-07T11:13:17.449Z"
+    },
+    "45ec64ec14ed": {
+      "title": "Mort de Morgane à Grenoble : ses parents appellent à \"une réforme de la régulation médicale\"",
+      "url": "https://www.franceinfo.fr/faits-divers/mort-de-morgane-a-grenoble-ses-parents-appellent-a-une-reforme-de-la-regulation-medicale_8319564.html#xtor=RSS-3-[lestitres]",
+      "category": "societe",
+      "seenAt": "2026-12-08T08:12:34.682Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "4a64b8ad3ac4": {
+      "title": "\"Tous les parents peuvent s'imaginer ce qu'on vit\", témoigne le père de Valentin, tué à l'arme blanche à Nîmes",
+      "url": "https://www.franceinfo.fr/faits-divers/meurtres/tous-les-parents-peuvent-s-imaginer-ce-qu-on-vit-temoigne-le-pere-de-valentin-tue-a-l-arme-blanche-a-nimes_8319537.html#xtor=RSS-3-[lestitres]",
+      "category": "societe",
+      "seenAt": "2026-12-08T08:12:34.682Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "e613af8ddc43": {
+      "title": "La Fondation pour l'enfance alerte sur l'explosion des contenus pédocriminels générés par IA",
+      "url": "https://www.franceinfo.fr/societe/pedocriminalite/info-franceinfo-la-fondation-pour-l-enfance-alerte-sur-l-explosion-des-contenus-pedocriminels-generes-par-ia_8318883.html#xtor=RSS-3-[lestitres]",
+      "category": "societe",
+      "seenAt": "2026-12-08T08:12:34.682Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "958235528d72": {
+      "title": "L'épidémie d'Ebola est \"hors de tout contrôle\" en République démocratique du Congo à cause de la guerre, alerte l'Organisation mondiale de la santé",
+      "url": "https://www.franceinfo.fr/replay-radio/d-un-monde-a-l-autre/l-epidemie-d-ebola-est-hors-de-tout-controle-en-republique-democratique-du-congo-a-cause-de-la-guerre-alerte-l-organisation-mondiale-de-la-sante_8296929.html#xtor=RSS-3-[lestitres]",
+      "category": "societe",
+      "seenAt": "2026-12-08T08:12:34.682Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "12df1e5064b8": {
+      "title": "\"Elle avait les mêmes vêtements, la même corpulence\" : comment une détenue belge a-t-elle pu s'évader en se faisant passer pour sa fille ?",
+      "url": "https://www.franceinfo.fr/faits-divers/elle-avait-les-memes-vetements-la-meme-corpulence-comment-une-detenue-belge-a-t-elle-pu-s-evader-en-se-faisant-passer-pour-sa-fille_8319021.html#xtor=RSS-3-[lestitres]",
+      "category": "societe",
+      "seenAt": "2026-12-08T08:12:34.682Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "19994382916d": {
+      "title": "\"La justice n'a pas fait son travail\" : après la mort de Francis Heaulme, le meurtre de Jean-Joseph Clément restera sans réponse pénale, regrette sa fille",
+      "url": "https://www.franceinfo.fr/societe/justice/francis-heaulme/la-justice-n-a-pas-fait-son-travail-apres-la-mort-de-francis-heaulme-le-meurtre-de-jean-joseph-clement-restera-sans-reponse-penale_8318430.html#xtor=RSS-3-[lestitres]",
+      "category": "societe",
+      "seenAt": "2026-12-08T08:12:34.682Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "5bc0566a1c57": {
+      "title": "EN DIRECT, guerre en Ukraine : l’administration Trump menace de suspendre l’aide américaine en cas de shutdown",
+      "url": "https://www.lemonde.fr/international/live/2026/12/08/en-direct-guerre-en-ukraine-l-administration-trump-menace-de-suspendre-l-aide-americaine-en-cas-de-shutdown_6818765_3210.html",
+      "category": "societe",
+      "seenAt": "2026-12-08T08:12:34.682Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "e27a73e47e14": {
+      "title": "Théâtre pour enfants : pourquoi il a (vraiment) tout d’un grand",
+      "url": "https://www.liberation.fr/culture/scenes/theatre-pour-enfants-pourquoi-il-a-vraiment-tout-dun-grand-20261208_HLITFNVTD5BVZB5ICVYDHSYTEU/",
+      "category": "societe",
+      "seenAt": "2026-12-08T08:12:34.682Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "231369ff1ccb": {
+      "title": "Danse, théâtre, musique, cirque… Des spectacles jeunesse à voir pendant les fêtes",
+      "url": "https://www.liberation.fr/culture/scenes/danse-theatre-musique-cirque-des-spectacles-jeunesse-a-voir-pendant-les-fetes-20261207_JRY2ECI47BBEHCL77743QBO6PE/",
+      "category": "societe",
+      "seenAt": "2026-12-08T08:12:34.682Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "7debb7e025d8": {
+      "title": "Mère solo par choix : «Je pars avec ma petite voiture, je mets Waze direction Gérone, en Espagne»",
+      "url": "https://www.liberation.fr/lifestyle/parentalites/mere-solo-par-choix-je-pars-avec-ma-petite-voiture-je-mets-waze-direction-gerone-en-espagne-20261208_QNTRLLQF55DMTMDMSWXFIYFVHQ/",
+      "category": "societe",
+      "seenAt": "2026-12-08T08:12:34.682Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "7bd97a6ce9b1": {
+      "title": "Amnesty International récompense des voix dénonçant un \"génocide\" à Gaza",
+      "url": "https://www.france24.com/fr/moyen-orient/20261208-amnesty-international-r%C3%A9compense-voix-d%C3%A9non%C3%A7ant-g%C3%A9nocide-gaza-israel",
+      "category": "monde",
+      "seenAt": "2026-12-08T08:12:34.682Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "375aba3ae027": {
+      "title": "Syrie : deux ans après la chute d'Assad, qu'est-ce qui a vraiment changé ?",
+      "url": "https://www.france24.com/fr/%C3%A9missions/les-cl%C3%A9s-de-l-info/20261207-syrie-2-ans-apr%C3%A8s-assad-qu-est-ce-qui-a-vraiment-chang%C3%A9",
+      "category": "monde",
+      "seenAt": "2026-12-08T08:12:34.682Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "1d418b7a6389": {
+      "title": "Documents déclassifiés, nouveau rapport : quelles révélations sur l’assassinat de JFK ?",
+      "url": "https://www.france24.com/fr/%C3%A9missions/info-ou-intox/20261207-documents-d%C3%A9classifi%C3%A9s-nouveau-rapport-quelles-r%C3%A9v%C3%A9lations-sur-l-assassinat-de-jfk",
+      "category": "monde",
+      "seenAt": "2026-12-08T08:12:34.682Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "8dd69f4945df": {
+      "title": "\"Chinese Lives Matter\" : vif émoi après le tabassage à mort d’un immigré chinois à New York",
+      "url": "https://www.france24.com/fr/am%C3%A9riques/20261207-chinese-lives-matter-vif-%C3%A9moi-apr%C3%A8s-le-tabassage-%C3%A0-mort-d-un-immigr%C3%A9-chinois-%C3%A0-new-york",
+      "category": "monde",
+      "seenAt": "2026-12-08T08:12:34.682Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "c4c49229925d": {
+      "title": "\"Il y a des bébés ici\" : en Haïti, les inquiétudes d’un hôpital de Cité Soleil face à l’intervention salvadorienne",
+      "url": "https://www.france24.com/fr/am%C3%A9riques/20261207-haiti-bebes-inquietudes-hopital-cite-soleil-fontaine-intervention-salvador",
+      "category": "monde",
+      "seenAt": "2026-12-08T08:12:34.682Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "624026c2b2da": {
+      "title": "Le pic d'El Niño est atteint : quelles conséquences pour le climat ?",
+      "url": "https://www.france24.com/fr/%C3%A9missions/%C3%A9l%C3%A9ment-terre-la-quotidienne/20261207-le-pic-d-el-ni%C3%B1o-est-atteint-quelles-cons%C3%A9quences-pour-le-climat",
+      "category": "monde",
+      "seenAt": "2026-12-08T08:12:34.682Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "a22d24033f8d": {
+      "title": "Affaire Nvidia : Alice Huang au pays des disparus",
+      "url": "https://www.france24.com/fr/asie-pacifique/20261207-affaire-nvidia-alice-huang-disparition-chine-%C3%A9tats-unis-justice-espionnage",
+      "category": "monde",
+      "seenAt": "2026-12-08T08:12:34.682Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "b77584795219": {
+      "title": "Le meurtre d’un chef chinois à New York ravive les inquiétudes sur les violences anti-asiatiques",
+      "url": "https://www.france24.com/fr/vid%C3%A9o/20261207-le-meurtre-d-un-chef-chinois-%C3%A0-new-york-ravive-les-inqui%C3%A9tudes-sur-les-violences-anti-asiatiques",
+      "category": "monde",
+      "seenAt": "2026-12-08T08:12:34.682Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "ba29e1f81fa3": {
+      "title": "Le couple Maduro accusé par une ONG d’avoir détourné 36 milliards de dollars",
+      "url": "https://www.lemonde.fr/international/article/2026/12/07/l-antenne-venezuelienne-de-transparency-international-accuse-le-couple-maduro-d-avoir-detourne-36-milliards-de-dollars_6819169_3210.html",
+      "category": "monde",
+      "seenAt": "2026-12-08T08:12:34.682Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "8c02f322eb44": {
+      "title": "En Ethiopie, l’échec de l’offensive rebelle renforce le pouvoir du premier ministre Abiy Ahmed",
+      "url": "https://www.lemonde.fr/afrique/article/2026/12/07/en-ethiopie-l-echec-de-l-offensive-rebelle-renforce-le-pouvoir-du-premier-ministre-abiy-ahmed_6819141_3212.html",
+      "category": "monde",
+      "seenAt": "2026-12-08T08:12:34.682Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "26ac2b8ff2c2": {
+      "title": "Dans « Mes mains, pleines de sang », Claude Askolovitch raconte son déchirement intime face aux exactions d’Israël en Palestine",
+      "url": "https://www.lemonde.fr/idees/article/2026/12/07/dans-mes-mains-pleines-de-sang-claude-askolovitch-raconte-son-dechirement-intime-face-aux-exactions-d-israel-en-palestine_6819128_3232.html",
+      "category": "monde",
+      "seenAt": "2026-12-08T08:12:34.682Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "1c982d32afd3": {
+      "title": "« Bloqué dans le noir, tu ne sais jamais ce qu’il y a en face de toi » : en Ukraine, dans la région de Kharkiv, la bataille souterraine",
+      "url": "https://www.lemonde.fr/international/article/2026/12/07/bloque-dans-le-noir-tu-ne-sais-jamais-ce-qu-il-y-a-en-face-de-toi-en-ukraine-dans-la-region-de-kharkiv-la-bataille-souterraine_6819126_3210.html",
+      "category": "monde",
+      "seenAt": "2026-12-08T08:12:34.682Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "b8b746442e3b": {
+      "title": "Le budget de la Sécurité sociale à nouveau étudié à l'Assemblée, avec la menace d'un recours au 49.3",
+      "url": "https://www.franceinfo.fr/economie/budget/le-budget-de-la-securite-sociale-a-nouveau-etudie-a-l-assemblee-avec-la-menace-d-un-recours-au-49-3_8319426.html#xtor=RSS-3-[lestitres]",
+      "category": "editos",
+      "seenAt": "2026-12-08T08:12:34.682Z",
+      "status": "in_progress"
     }
   },
   "slots": {
@@ -9232,13 +9415,21 @@
         "topicId": "85b8681dcf4c",
         "lastError": null
       }
+    },
+    "2026-12-08": {
+      "0": {
+        "attempts": 1,
+        "status": "failed",
+        "startedAt": "2026-12-08T08:12:34.682Z",
+        "lastError": "gemini_unavailable: Gemini indisponible apres 2 tentatives (503): {\"error\":{\"code\":503,\"message\":\"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\"status\":\"UNAVAILABLE\"}}"
+      }
     }
   },
   "lastRun": {
-    "at": "2026-12-07T11:12:36.698Z",
-    "runId": "20261207111236-0bf2",
-    "published": 1,
-    "stopped": null
+    "at": "2026-12-08T08:12:33.729Z",
+    "runId": "20261208081233-b459",
+    "published": 0,
+    "stopped": "gemini_unavailable"
   },
   "caricatures": {
     "2026-10-27": {
