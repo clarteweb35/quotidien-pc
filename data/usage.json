@@ -5879,6 +5879,36 @@
       "inputTokens": 909,
       "outputTokens": 88,
       "costUsd": 0.000493
+    },
+    {
+      "ts": "2026-12-08T09:43:06.949Z",
+      "date": "2026-12-08",
+      "month": "2026-12",
+      "runId": "20261208094232-a90b",
+      "purpose": "generate",
+      "model": "gemini-3.6-flash",
+      "params": {
+        "temperature": 1,
+        "maxOutputTokens": 4096
+      },
+      "inputTokens": 4696,
+      "outputTokens": 2899,
+      "costUsd": 0.028787
+    },
+    {
+      "ts": "2026-12-08T09:43:24.715Z",
+      "date": "2026-12-08",
+      "month": "2026-12",
+      "runId": "20261208094232-a90b",
+      "purpose": "generate",
+      "model": "gemini-3.6-flash",
+      "params": {
+        "temperature": 1,
+        "maxOutputTokens": 4096
+      },
+      "inputTokens": 4746,
+      "outputTokens": 3553,
+      "costUsd": 0.033767
     }
   ],
   "monthly": {
@@ -5895,10 +5925,10 @@
       "calls": 188
     },
     "2026-12": {
-      "costUsd": 1.827347,
-      "inputTokens": 333081,
-      "outputTokens": 186800,
-      "calls": 132
+      "costUsd": 1.889901,
+      "inputTokens": 342523,
+      "outputTokens": 193252,
+      "calls": 134
     }
   }
 }

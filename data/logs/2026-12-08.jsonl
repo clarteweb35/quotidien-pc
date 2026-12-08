@@ -74,3 +74,23 @@
 {"ts":"2026-12-08T09:14:18.622Z","runId":"20261208091233-a2ba","level":"info","event":"gemini.call","purpose":"judge","model":"gemini-3.5-flash-lite","inputTokens":909,"outputTokens":88,"costUsd":0.000493}
 {"ts":"2026-12-08T09:14:18.622Z","runId":"20261208091233-a2ba","level":"info","event":"judge.result","slot":"2026-12-08#2","attempt":1,"humor":7,"coherence":9,"risk":1,"issues":[]}
 {"ts":"2026-12-08T09:14:18.629Z","runId":"20261208091233-a2ba","level":"info","event":"publish.ok","slot":"2026-12-08#2","id":"be4494508b0a","slug":"echeances-politiques-la-france-erige-l-annonce-de-la-date","url":"/articles/echeances-politiques-la-france-erige-l-annonce-de-la-date/","attempt":1,"dryRun":false}
+{"ts":"2026-12-08T09:42:32.468Z","runId":"20261208094232-a90b","level":"info","event":"cycle.start","date":"2026-12-08","due":["2026-12-08#3"],"remainingToday":2,"dryRun":false}
+{"ts":"2026-12-08T09:42:33.156Z","runId":"20261208094232-a90b","level":"info","event":"collect.feed_ok","feed":"franceinfo-une","parsed":31,"kept":25}
+{"ts":"2026-12-08T09:42:33.156Z","runId":"20261208094232-a90b","level":"info","event":"collect.feed_ok","feed":"lemonde-une","parsed":16,"kept":16}
+{"ts":"2026-12-08T09:42:33.156Z","runId":"20261208094232-a90b","level":"info","event":"collect.feed_ok","feed":"liberation","parsed":20,"kept":20}
+{"ts":"2026-12-08T09:42:33.156Z","runId":"20261208094232-a90b","level":"info","event":"collect.feed_ok","feed":"france24","parsed":24,"kept":24}
+{"ts":"2026-12-08T09:42:33.156Z","runId":"20261208094232-a90b","level":"info","event":"collect.feed_ok","feed":"lemonde-politique","parsed":20,"kept":18}
+{"ts":"2026-12-08T09:42:33.157Z","runId":"20261208094232-a90b","level":"info","event":"collect.feed_ok","feed":"franceinfo-politique","parsed":20,"kept":20}
+{"ts":"2026-12-08T09:42:33.157Z","runId":"20261208094232-a90b","level":"info","event":"collect.feed_ok","feed":"lemonde-international","parsed":20,"kept":12}
+{"ts":"2026-12-08T09:42:33.157Z","runId":"20261208094232-a90b","level":"info","event":"collect.feed_ok","feed":"lemonde-eco","parsed":20,"kept":13}
+{"ts":"2026-12-08T09:42:33.157Z","runId":"20261208094232-a90b","level":"info","event":"collect.feed_ok","feed":"lemonde-pixels","parsed":20,"kept":6}
+{"ts":"2026-12-08T09:42:33.157Z","runId":"20261208094232-a90b","level":"info","event":"collect.feed_ok","feed":"lemonde-culture","parsed":20,"kept":11}
+{"ts":"2026-12-08T09:42:33.157Z","runId":"20261208094232-a90b","level":"info","event":"collect.feed_ok","feed":"lemonde-sport","parsed":20,"kept":3}
+{"ts":"2026-12-08T09:42:33.157Z","runId":"20261208094232-a90b","level":"info","event":"collect.feed_ok","feed":"lemonde-planete","parsed":20,"kept":6}
+{"ts":"2026-12-08T09:42:33.157Z","runId":"20261208094232-a90b","level":"info","event":"collect.done","items":174}
+{"ts":"2026-12-08T09:42:33.192Z","runId":"20261208094232-a90b","level":"info","event":"topic.selection","slot":"2026-12-08#3","target":"sport","candidates":174,"rejected":1,"chosen":"JO d’hiver 2030 : une feuille de route environnementale ambitieuse mais très incomplète","score":6.5}
+{"ts":"2026-12-08T09:43:06.950Z","runId":"20261208094232-a90b","level":"info","event":"gemini.call","purpose":"generate","model":"gemini-3.6-flash","inputTokens":4696,"outputTokens":2899,"costUsd":0.028787}
+{"ts":"2026-12-08T09:43:06.999Z","runId":"20261208094232-a90b","level":"warn","event":"validate.deterministic_failed","slot":"2026-12-08#3","attempt":1,"issues":["chapo_trop_long"]}
+{"ts":"2026-12-08T09:43:24.716Z","runId":"20261208094232-a90b","level":"info","event":"gemini.call","purpose":"generate","model":"gemini-3.6-flash","inputTokens":4746,"outputTokens":3553,"costUsd":0.033767}
+{"ts":"2026-12-08T09:43:29.476Z","runId":"20261208094232-a90b","level":"warn","event":"gemini.retry","purpose":"judge","status":503,"attempt":1,"delayMs":4081}
+{"ts":"2026-12-08T09:43:36.951Z","runId":"20261208094232-a90b","level":"error","event":"cycle.stopped","reason":"gemini_unavailable","error":"Gemini indisponible apres 2 tentatives (503): {\"error\":{\"code\":503,\"message\":\"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\"status\":\"UNAVAILABLE\"}}"}
