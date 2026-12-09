@@ -7926,6 +7926,14 @@
       "seenAt": "2026-12-09T10:12:31.107Z",
       "status": "used",
       "usedAt": "2026-12-09T10:12:31.107Z"
+    },
+    "68f9088553da": {
+      "title": "Intelligence artificielle : la grande peur des banques",
+      "url": "https://www.france24.com/fr/%C3%A9missions/info-%C3%A9co/20261209-intelligence-artificielle-la-grande-peur-des-banques",
+      "category": "monde",
+      "seenAt": "2026-12-09T10:42:35.419Z",
+      "status": "used",
+      "usedAt": "2026-12-09T10:42:35.419Z"
     }
   },
   "slots": {
@@ -9831,6 +9839,11 @@
       "status": "failed",
       "attempts": 3,
       "lastError": "image_indisponible"
+    },
+    "2026-12-09": {
+      "status": "published",
+      "attempts": 1,
+      "lastError": null
     }
   }
 }

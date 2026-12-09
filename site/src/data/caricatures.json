@@ -1,5 +1,19 @@
 [
   {
+    "date": "2026-12-09",
+    "titre": "Fort Knox du Futur",
+    "legende": "Face à la menace des superordinateurs, les banques mondiales misent tout sur le double nœud et les cadenas à deux chiffres.",
+    "alt": "Un banquier paniqué accroche des dizaines de cadenas sur un coffre-fort géant sous le regard curieux d'un petit robot.",
+    "image": "images/caricatures/2026-12-09.webp",
+    "credit": "Dessin généré par IA · Le Quotidien Presque Certain",
+    "publishedAt": "2026-12-09T10:42:35.419Z",
+    "source": {
+      "name": "France 24",
+      "title": "Intelligence artificielle : la grande peur des banques",
+      "url": "https://www.france24.com/fr/%C3%A9missions/info-%C3%A9co/20261209-intelligence-artificielle-la-grande-peur-des-banques"
+    }
+  },
+  {
     "date": "2026-12-07",
     "titre": "Équilibre de haute précision",
     "legende": "Il suffit de trouver deux chewing-gums et un pigeon de bonne volonté pour faire tenir l'édifice au moins jusqu'à mardi.",

@@ -104,3 +104,20 @@
 {"ts":"2026-12-09T10:12:53.938Z","runId":"20261209101230-73cc","level":"info","event":"gemini.call","purpose":"judge","model":"gemini-3.5-flash-lite","inputTokens":910,"outputTokens":88,"costUsd":0.000493}
 {"ts":"2026-12-09T10:12:53.939Z","runId":"20261209101230-73cc","level":"info","event":"judge.result","slot":"2026-12-09#4","attempt":1,"humor":7,"coherence":9,"risk":1,"issues":[]}
 {"ts":"2026-12-09T10:12:54.016Z","runId":"20261209101230-73cc","level":"info","event":"publish.ok","slot":"2026-12-09#4","id":"b27d47a4947a","slug":"diplomatie-un-rapport-chiffre-classe-les-rumeurs-mondiales","url":"/articles/diplomatie-un-rapport-chiffre-classe-les-rumeurs-mondiales/","attempt":1,"dryRun":false}
+{"ts":"2026-12-09T10:42:35.418Z","runId":"20261209104235-f71a","level":"info","event":"cycle.start","date":"2026-12-09","due":[],"remainingToday":0,"dryRun":false}
+{"ts":"2026-12-09T10:42:36.514Z","runId":"20261209104235-f71a","level":"info","event":"collect.feed_ok","feed":"franceinfo-une","parsed":30,"kept":25}
+{"ts":"2026-12-09T10:42:36.514Z","runId":"20261209104235-f71a","level":"info","event":"collect.feed_ok","feed":"lemonde-une","parsed":16,"kept":16}
+{"ts":"2026-12-09T10:42:36.514Z","runId":"20261209104235-f71a","level":"info","event":"collect.feed_ok","feed":"liberation","parsed":20,"kept":20}
+{"ts":"2026-12-09T10:42:36.514Z","runId":"20261209104235-f71a","level":"info","event":"collect.feed_ok","feed":"france24","parsed":24,"kept":22}
+{"ts":"2026-12-09T10:42:36.514Z","runId":"20261209104235-f71a","level":"info","event":"collect.feed_ok","feed":"lemonde-politique","parsed":20,"kept":18}
+{"ts":"2026-12-09T10:42:36.514Z","runId":"20261209104235-f71a","level":"info","event":"collect.feed_ok","feed":"franceinfo-politique","parsed":20,"kept":20}
+{"ts":"2026-12-09T10:42:36.514Z","runId":"20261209104235-f71a","level":"info","event":"collect.feed_ok","feed":"lemonde-international","parsed":20,"kept":13}
+{"ts":"2026-12-09T10:42:36.514Z","runId":"20261209104235-f71a","level":"info","event":"collect.feed_ok","feed":"lemonde-eco","parsed":20,"kept":17}
+{"ts":"2026-12-09T10:42:36.515Z","runId":"20261209104235-f71a","level":"info","event":"collect.feed_ok","feed":"lemonde-pixels","parsed":20,"kept":15}
+{"ts":"2026-12-09T10:42:36.515Z","runId":"20261209104235-f71a","level":"info","event":"collect.feed_ok","feed":"lemonde-culture","parsed":20,"kept":14}
+{"ts":"2026-12-09T10:42:36.515Z","runId":"20261209104235-f71a","level":"info","event":"collect.feed_ok","feed":"lemonde-sport","parsed":20,"kept":8}
+{"ts":"2026-12-09T10:42:36.515Z","runId":"20261209104235-f71a","level":"info","event":"collect.feed_ok","feed":"lemonde-planete","parsed":20,"kept":12}
+{"ts":"2026-12-09T10:42:43.660Z","runId":"20261209104235-f71a","level":"info","event":"gemini.call","purpose":"caricature","model":"gemini-3.6-flash","inputTokens":265,"outputTokens":1375,"costUsd":0.01071}
+{"ts":"2026-12-09T10:42:46.972Z","runId":"20261209104235-f71a","level":"info","event":"gemini.call","purpose":"image_judge","model":"gemini-3.5-flash-lite","inputTokens":1272,"outputTokens":60,"costUsd":0.000532}
+{"ts":"2026-12-09T10:42:46.972Z","runId":"20261209104235-f71a","level":"info","event":"image.ok","slot":"caricature#2026-12-09","bytes":100298,"costUsd":0}
+{"ts":"2026-12-09T10:42:46.978Z","runId":"20261209104235-f71a","level":"info","event":"caricature.ok","date":"2026-12-09","titre":"Fort Knox du Futur"}
