@@ -7638,6 +7638,222 @@
       "seenAt": "2026-12-08T11:46:20.670Z",
       "status": "excluded",
       "reason": "sensitive"
+    },
+    "cdd29661cc7c": {
+      "title": "\"Je n'ai jamais connu cette pression et cette fatigue\" : les assistants de régulation médicale face à la saturation du 15",
+      "url": "https://www.franceinfo.fr/sante/reportage-je-n-ai-jamais-connu-cette-pression-et-cette-fatigue-les-assistants-de-regulation-medicale-face-a-la-saturation-du-15_8321049.html#xtor=RSS-3-[lestitres]",
+      "category": "societe",
+      "seenAt": "2026-12-09T08:12:32.154Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "9721878a5025": {
+      "title": "\"Une arme ou un cri de guerre\" : à Gaza, en Ukraine ou en France, comment l'eau s'est infiltrée dans les conflits",
+      "url": "https://www.franceinfo.fr/monde/onu/une-arme-ou-un-cri-de-guerre-a-gaza-en-ukraine-ou-en-france-comment-l-eau-s-est-infiltree-dans-les-conflits_8318337.html#xtor=RSS-3-[lestitres]",
+      "category": "societe",
+      "seenAt": "2026-12-09T08:12:32.154Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "8f72d18cb75e": {
+      "title": "OpenAI est accusée d'avoir laissé ChatGPT aider la suspecte d'une tuerie au Canada",
+      "url": "https://www.franceinfo.fr/internet/intelligence-artificielle/openai-est-accusee-d-avoir-laisse-chatgpt-aider-la-suspecte-d-une-tuerie-au-canada_8321169.html#xtor=RSS-3-[lestitres]",
+      "category": "societe",
+      "seenAt": "2026-12-09T08:12:32.154Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "f6215d2290f7": {
+      "title": "Une tour emblématique de Riyad en Arabie saoudite touchée par une frappe houthie, treize blessés",
+      "url": "https://www.franceinfo.fr/monde/iran/guerre-entre-les-etats-unis-israel-et-l-iran/une-tour-emblematique-de-riyad-touchee-apres-une-frappe-houthie_8320983.html#xtor=RSS-3-[lestitres]",
+      "category": "societe",
+      "seenAt": "2026-12-09T08:12:32.154Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "c6e7c871e204": {
+      "title": "\"Rentrez vos couteaux, prenez les mots\" : l'appel du père de Valentin, mort poignardé à 22 ans dans les rues de Nîmes",
+      "url": "https://www.franceinfo.fr/faits-divers/rentrez-vos-couteaux-prenez-les-mots-l-appel-du-pere-de-valentin-mort-poignarde-a-22-ans-dans-les-rues-de-nimes_8320860.html#xtor=RSS-3-[lestitres]",
+      "category": "societe",
+      "seenAt": "2026-12-09T08:12:32.154Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "a42c64c88156": {
+      "title": "\"La machine redémarre et me prend le crâne\" : enquête sur les accidents du travail mortels chez Paprec, le géant du recyclage",
+      "url": "https://www.franceinfo.fr/enquetes-franceinfo/la-machine-redemarre-et-me-prend-le-crane-enquete-sur-les-accidents-du-travail-mortels-chez-paprec-le-geant-du-recyclage_8320755.html#xtor=RSS-3-[lestitres]",
+      "category": "societe",
+      "seenAt": "2026-12-09T08:12:32.154Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "56b96f99bf4e": {
+      "title": "Mort de Quentin Deranque : les révélations de l’enquête accentuent la pression sur le député Raphaël Arnault, toujours soutenu par LFI",
+      "url": "https://www.lemonde.fr/politique/article/2026/12/08/mort-de-quentin-deranque-les-revelations-de-l-enquete-accentuent-la-pression-sur-le-depute-raphael-arnault-toujours-soutenu-par-lfi_6819554_823448.html",
+      "category": "societe",
+      "seenAt": "2026-12-09T08:12:32.154Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "c2982016e587": {
+      "title": "EN DIRECT, guerre en Ukraine : la Suède a déployé pour la première fois son système de défense aérienne Patriot en Pologne",
+      "url": "https://www.lemonde.fr/international/live/2026/12/09/en-direct-guerre-en-ukraine-la-suede-a-deploye-pour-la-premiere-fois-son-systeme-de-defense-aerienne-patriot-en-pologne_6818765_3210.html",
+      "category": "societe",
+      "seenAt": "2026-12-09T08:12:32.154Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "7d25e9565712": {
+      "title": "Avec 35 journalistes tués dans le monde en 2026, Reporters sans frontières souligne une « baisse en trompe-l’œil »",
+      "url": "https://www.lemonde.fr/economie/article/2026/12/09/avec-35-journalistes-tues-dans-le-monde-en-2026-reporters-sans-frontieres-souligne-une-baisse-en-trompe-l-il_6819727_3234.html",
+      "category": "societe",
+      "seenAt": "2026-12-09T08:12:32.154Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "d7921995d9c0": {
+      "title": "Le maire de New York, Zohran Mamdani, veut taxer les habitants les plus riches pour financer ses programmes sociaux",
+      "url": "https://www.lemonde.fr/international/article/2026/12/09/le-maire-de-new-york-zohran-mamdani-veut-taxer-les-habitants-les-plus-riches-pour-financer-ses-programmes-sociaux_6819619_3210.html",
+      "category": "societe",
+      "seenAt": "2026-12-09T08:12:32.154Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "92e93d950e03": {
+      "title": "Succession : que devient le logement au décès de son propriétaire ?",
+      "url": "https://www.lemonde.fr/argent/article/2026/12/09/succession-que-devient-le-logement-au-deces-de-son-proprietaire_6819731_1657007.html",
+      "category": "societe",
+      "seenAt": "2026-12-09T08:12:32.154Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "ad16689face7": {
+      "title": "«Comme si elle avait fait ses armes sur nous» : au procès des assassinats de deux retraités au Mans, une accusée enfoncée par ses proches",
+      "url": "https://www.liberation.fr/societe/police-justice/comme-si-elle-avait-fait-ses-armes-sur-nous-au-proces-des-assassinats-de-deux-retraites-au-mans-une-accusee-enfoncee-par-ses-proches-20261209_JSWGZASHIRHL5ODMRY5ZROAE6M/",
+      "category": "societe",
+      "seenAt": "2026-12-09T08:12:32.154Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "7eaf95be65d2": {
+      "title": "«Où vont aller les enfants cet été ?» : dans le Pas-de-Calais, la mairie RN de Lillers expulse le centre social de ses locaux",
+      "url": "https://www.liberation.fr/societe/ou-vont-aller-les-enfants-cet-ete-dans-le-pas-de-calais-la-mairie-rn-de-lillers-expulse-le-centre-social-de-ses-locaux-20261209_MI2EG3KRVRBR5BNSFRPG3E6NZE/",
+      "category": "societe",
+      "seenAt": "2026-12-09T08:12:32.154Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "089ceee65740": {
+      "title": "Frank Miller, dessinateur et auteur de «Batman : Dark Knight» et «Sin City», est mort",
+      "url": "https://www.liberation.fr/culture/bd/frank-miller-dessinateur-et-auteur-de-batman-dark-knight-et-sin-city-est-mort-20261208_EQJPI3DINBE6FA3USFNZYPQDJU/",
+      "category": "societe",
+      "seenAt": "2026-12-09T08:12:32.154Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "a381eb538c72": {
+      "title": "L'écrivain Kamel Daoud face à la justice, accusé d'avoir \"pillé la vie privée\" d'une Algérienne",
+      "url": "https://www.france24.com/fr/france/20261209-%C3%A9crivain-kamel-daoud-face-justice-pour-avoir-pill%C3%A9-vie-priv%C3%A9e-alg%C3%A9rienne",
+      "category": "monde",
+      "seenAt": "2026-12-09T08:12:32.154Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "fdef03e241aa": {
+      "title": "Moins de journalistes tués en 2026, la France épinglée pour les violences contre la presse",
+      "url": "https://www.france24.com/fr/europe/20261209-moins-de-journalistes-tu%C3%A9s-en-2026-france-%C3%A9pingl%C3%A9e-pour-violences-contre-presse-rsf-rapport",
+      "category": "monde",
+      "seenAt": "2026-12-09T08:12:32.154Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "075161dcd388": {
+      "title": "L'AfD aux commandes de la Saxe-Anhalt: \"Qui a trahi?\"",
+      "url": "https://www.france24.com/fr/%C3%A9missions/dans-la-presse/20261209-l-afd-aux-commandes-de-la-saxe-anhalt-qui-a-trahi",
+      "category": "monde",
+      "seenAt": "2026-12-09T08:12:32.154Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "37a02df059fe": {
+      "title": "Explosion des contenus pédocriminels générés par IA : les enquêteurs submergés en France",
+      "url": "https://www.france24.com/fr/france/20261209-contenus-p%C3%A9docriminels-g%C3%A9n%C3%A9r%C3%A9s-par-ia-ces-images-ne-sont-pas-inoffensives-parce-que-synth%C3%A9tiques",
+      "category": "monde",
+      "seenAt": "2026-12-09T08:12:32.154Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "d3babdf2cd5d": {
+      "title": "L'Afghanistan dit avoir lancé des frappes de représailles sur le Pakistan",
+      "url": "https://www.france24.com/fr/asie-pacifique/20261208-afghanistan-lance-frappes-aeriennes-sur-pakistan-defense-represailles-renseignements",
+      "category": "monde",
+      "seenAt": "2026-12-09T08:12:32.154Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "bf746bce885c": {
+      "title": "Moyen-Orient en direct : les principales routes de Beyrouth bloquées par le Hezbollah",
+      "url": "https://www.france24.com/fr/moyen-orient/20261208-moyen-orient-en-direct-colere-hezbollah-rue-liban-paralysie-greve-generale-arabie-saoudite-yemen-houthis-iran-israel",
+      "category": "monde",
+      "seenAt": "2026-12-09T08:12:32.154Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "62b173add9b5": {
+      "title": "De l’intox russe à l’incident diplomatique, comment un faux verbatim d’Emmanuel Macron a circulé",
+      "url": "https://www.france24.com/fr/france/20261208-de-l-intox-russe-%C3%A0-l-incident-diplomatique-comment-un-faux-verbatim-d-emmanuel-macron-a-circul%C3%A9",
+      "category": "monde",
+      "seenAt": "2026-12-09T08:12:32.154Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "1ed23fa80b67": {
+      "title": "Le géant de la BD américaine Frank Miller, père de \"Sin City\", est mort à 69 ans",
+      "url": "https://www.france24.com/fr/am%C3%A9riques/20261208-mort-du-g%C3%A9ant-de-la-bd-am%C3%A9ricaine-frank-miller-p%C3%A8re-de-sin-city",
+      "category": "monde",
+      "seenAt": "2026-12-09T08:12:32.154Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "bb728a946a08": {
+      "title": "Guerre en Ukraine : Volodymyr Zelensky s’émeut de ne pas être invité au G20 de Miami et demande « qui est le patron ? Trump ou Poutine ? »",
+      "url": "https://www.lemonde.fr/international/article/2026/12/09/guerre-en-ukraine-volodymyr-zelensky-s-emeut-de-ne-pas-etre-invite-au-g20-de-miami-et-demande-qui-est-le-patron-trump-ou-poutine_6819733_3210.html",
+      "category": "monde",
+      "seenAt": "2026-12-09T08:12:32.154Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "65492c1d3ecc": {
+      "title": "« Je ne réalisais pas que j’étais en train de tuer des gens » : dans l’Est congolais, milices, djihadistes et rebelles enrôlent de force des enfants",
+      "url": "https://www.lemonde.fr/afrique/article/2026/12/09/je-ne-realisais-pas-que-j-etais-en-train-de-tuer-des-gens-dans-l-est-congolais-milices-djihadistes-et-rebelles-enrolent-de-force-des-enfants_6819729_3212.html",
+      "category": "monde",
+      "seenAt": "2026-12-09T08:12:32.154Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "695658674b4d": {
+      "title": "Les houthistes ciblent la tour Kingdom Centre, au cœur de Riyad, en réaction à des frappes saoudiennes meurtrières au Yémen",
+      "url": "https://www.lemonde.fr/international/article/2026/12/09/les-houthistes-ciblent-la-tour-kingdom-center-au-c-ur-de-riyad-apres-des-frappes-saoudiennes-meurtrieres-au-yemen_6819652_3210.html",
+      "category": "monde",
+      "seenAt": "2026-12-09T08:12:32.154Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "c6c194232ed7": {
+      "title": "L’Afghanistan annonce avoir mené des frappes de représailles « meurtrières » au Pakistan",
+      "url": "https://www.lemonde.fr/international/article/2026/12/09/l-afghanistan-annonce-avoir-mene-des-frappes-de-represailles-meurtrieres-au-pakistan_6819561_3210.html",
+      "category": "monde",
+      "seenAt": "2026-12-09T08:12:32.154Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "2c13ac9b8a4b": {
+      "title": "Baisse du prix du baril malgré le maintien du blocus d’Ormuz : le paradoxe du marché du pétrole",
+      "url": "https://www.liberation.fr/international/baisse-du-prix-du-baril-malgre-le-maintien-du-blocus-dormuz-le-paradoxe-du-marche-du-petrole-20261209_6SAZARLLNRET5J2A4Q5FC7LGHE/",
+      "category": "editos",
+      "seenAt": "2026-12-09T08:12:32.154Z",
+      "status": "used",
+      "usedAt": "2026-12-09T08:12:32.154Z"
     }
   },
   "slots": {
@@ -9278,13 +9494,24 @@
         "startedAt": "2026-12-08T11:42:40.266Z",
         "lastError": "gemini_unavailable: Gemini indisponible apres 2 tentatives (504): {\"error\":{\"code\":504,\"message\":\"Deadline expired before operation could complete.\",\"status\":\"DEADLINE_EXCEEDED\"}}"
       }
+    },
+    "2026-12-09": {
+      "0": {
+        "attempts": 1,
+        "status": "published",
+        "startedAt": "2026-12-09T08:12:32.154Z",
+        "articleId": "e73299bdcf20",
+        "publishedAt": "2026-12-09T08:12:32.154Z",
+        "topicId": "2c13ac9b8a4b",
+        "lastError": null
+      }
     }
   },
   "lastRun": {
-    "at": "2026-12-08T11:42:39.478Z",
-    "runId": "20261208114239-503d",
-    "published": 0,
-    "stopped": "gemini_unavailable"
+    "at": "2026-12-09T08:12:31.669Z",
+    "runId": "20261209081231-df1b",
+    "published": 1,
+    "stopped": null
   },
   "caricatures": {
     "2026-10-27": {

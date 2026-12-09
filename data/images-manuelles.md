@@ -5,6 +5,11 @@ Formats : `.jpg`, `.png`, `.webp` · paysage 16:9 conseillé, 1280 px de large m
 
 ## Sans image (36)
 
+### `261209-01` — Édito : Si le pétrole baisse pendant une crise au Moyen-Orient, où va le respect des traditions ?
+- Rubrique : editos
+- Description suggérée : Un automobiliste de dos en costume élégant perplexe devant un totem de station-service dont les prix baissent de manière inattendue, style dessin de presse.
+- Style conseillé : Illustration éditoriale de presse française, dessin à l'encre et aquarelle sur papier ivoire, trait expressif, palette sobre (noir, ivoire, rouge sombre, touches de couleur douce), composition lisible en format paysage.
+
 ### `261208-03` — Échéances politiques : la France érige l’annonce de la date de décision au rang de passion nationale
 - Rubrique : societe
 - Description suggérée : Un grand tableau noir au milieu d'une salle municipale vide, sur lequel est inscrite à la craie une date entourée de plusieurs cercles, tandis que des badauds en manteaux d'hiver contemplent l'ardoise dans un silence solennel.
@@ -178,11 +183,6 @@ Formats : `.jpg`, `.png`, `.webp` · paysage 16:9 conseillé, 1280 px de large m
 ### `261129-01` — Hausse des prix alimentaires : et si payer sa salade plus cher était une chance ?
 - Rubrique : editos
 - Description suggérée : Un petit poireau solitaire posé délicatement sur un coussin de velours rouge à l'intérieur d'une vitrine de bijouterie de luxe, sous une lumière d'exposition.
-- Style conseillé : Illustration éditoriale de presse française, dessin à l'encre et aquarelle sur papier ivoire, trait expressif, palette sobre (noir, ivoire, rouge sombre, touches de couleur douce), composition lisible en format paysage.
-
-### `261128-02` — Culture : le gouvernement crée une Fédération nationale pour bureaucratiser les concours loufoques du terroir
-- Rubrique : culture
-- Description suggérée : Un bureaucrate en costume strict mesurant avec un ruban métrique une grande pierre posée sur une pelouse sous un chapiteau de fête villageoise, style dessin de presse.
 - Style conseillé : Illustration éditoriale de presse française, dessin à l'encre et aquarelle sur papier ivoire, trait expressif, palette sobre (noir, ivoire, rouge sombre, touches de couleur douce), composition lisible en format paysage.
 
 ## Déjà illustrés (4)

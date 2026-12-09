@@ -1,14 +1,27 @@
 {
   "date": "2026-12-09",
   "target": 5,
-  "publishedCount": 0,
-  "articles": [],
+  "publishedCount": 1,
+  "articles": [
+    {
+      "id": "e73299bdcf20",
+      "ref": "261209-01",
+      "title": "Édito : Si le pétrole baisse pendant une crise au Moyen-Orient, où va le respect des traditions ?",
+      "category": "editos",
+      "slug": "edito-si-le-petrole-baisse-pendant-une-crise-au-moyen"
+    }
+  ],
   "slots": [
     {
       "idx": 0,
       "hhmm": "09:10",
-      "status": "pending",
-      "attempts": 0
+      "attempts": 1,
+      "status": "published",
+      "startedAt": "2026-12-09T08:12:32.154Z",
+      "articleId": "e73299bdcf20",
+      "publishedAt": "2026-12-09T08:12:32.154Z",
+      "topicId": "2c13ac9b8a4b",
+      "lastError": null
     },
     {
       "idx": 1,
@@ -38,19 +51,19 @@
   "rejections": 0,
   "quarantined": 19,
   "api": {
-    "calls": 0,
-    "inputTokens": 0,
-    "outputTokens": 0,
-    "costUsd": 0,
+    "calls": 3,
+    "inputTokens": 10683,
+    "outputTokens": 5852,
+    "costUsd": 0.058367,
     "dailyCapUsd": 1,
-    "monthCostUsd": 2.121898,
+    "monthCostUsd": 2.180265,
     "monthlyCapUsd": 15
   },
   "paused": false,
   "lastRun": {
-    "at": "2026-12-08T11:42:39.478Z",
-    "runId": "20261208114239-503d",
-    "published": 0,
-    "stopped": "gemini_unavailable"
+    "at": "2026-12-09T08:12:31.669Z",
+    "runId": "20261209081231-df1b",
+    "published": 1,
+    "stopped": null
   }
 }
