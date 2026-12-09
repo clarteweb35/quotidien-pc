@@ -63,3 +63,25 @@
 {"ts":"2026-12-09T09:12:54.903Z","runId":"20261209091230-4429","level":"info","event":"gemini.call","purpose":"judge","model":"gemini-3.5-flash-lite","inputTokens":861,"outputTokens":56,"costUsd":0.000398}
 {"ts":"2026-12-09T09:12:54.903Z","runId":"20261209091230-4429","level":"info","event":"judge.result","slot":"2026-12-09#2","attempt":1,"humor":7,"coherence":9,"risk":0,"issues":[]}
 {"ts":"2026-12-09T09:12:54.909Z","runId":"20261209091230-4429","level":"info","event":"publish.ok","slot":"2026-12-09#2","id":"c3fa6419eeca","slug":"cinema-d-auteur-face-aux-films-impressionnistes-un","url":"/articles/cinema-d-auteur-face-aux-films-impressionnistes-un/","attempt":1,"dryRun":false}
+{"ts":"2026-12-09T09:42:34.775Z","runId":"20261209094234-7e86","level":"info","event":"cycle.start","date":"2026-12-09","due":["2026-12-09#3"],"remainingToday":2,"dryRun":false}
+{"ts":"2026-12-09T09:42:35.587Z","runId":"20261209094234-7e86","level":"info","event":"collect.feed_ok","feed":"franceinfo-une","parsed":30,"kept":25}
+{"ts":"2026-12-09T09:42:35.587Z","runId":"20261209094234-7e86","level":"info","event":"collect.feed_ok","feed":"lemonde-une","parsed":16,"kept":16}
+{"ts":"2026-12-09T09:42:35.588Z","runId":"20261209094234-7e86","level":"info","event":"collect.feed_ok","feed":"liberation","parsed":20,"kept":20}
+{"ts":"2026-12-09T09:42:35.588Z","runId":"20261209094234-7e86","level":"info","event":"collect.feed_ok","feed":"france24","parsed":24,"kept":23}
+{"ts":"2026-12-09T09:42:35.588Z","runId":"20261209094234-7e86","level":"info","event":"collect.feed_ok","feed":"lemonde-politique","parsed":20,"kept":17}
+{"ts":"2026-12-09T09:42:35.588Z","runId":"20261209094234-7e86","level":"info","event":"collect.feed_ok","feed":"franceinfo-politique","parsed":20,"kept":20}
+{"ts":"2026-12-09T09:42:35.588Z","runId":"20261209094234-7e86","level":"info","event":"collect.feed_ok","feed":"lemonde-international","parsed":20,"kept":15}
+{"ts":"2026-12-09T09:42:35.588Z","runId":"20261209094234-7e86","level":"info","event":"collect.feed_ok","feed":"lemonde-eco","parsed":20,"kept":14}
+{"ts":"2026-12-09T09:42:35.588Z","runId":"20261209094234-7e86","level":"info","event":"collect.feed_ok","feed":"lemonde-pixels","parsed":20,"kept":15}
+{"ts":"2026-12-09T09:42:35.589Z","runId":"20261209094234-7e86","level":"info","event":"collect.feed_ok","feed":"lemonde-culture","parsed":20,"kept":16}
+{"ts":"2026-12-09T09:42:35.589Z","runId":"20261209094234-7e86","level":"info","event":"collect.feed_ok","feed":"lemonde-sport","parsed":20,"kept":7}
+{"ts":"2026-12-09T09:42:35.589Z","runId":"20261209094234-7e86","level":"info","event":"collect.feed_ok","feed":"lemonde-planete","parsed":20,"kept":11}
+{"ts":"2026-12-09T09:42:35.589Z","runId":"20261209094234-7e86","level":"info","event":"collect.done","items":199}
+{"ts":"2026-12-09T09:42:35.786Z","runId":"20261209094234-7e86","level":"info","event":"topic.selection","slot":"2026-12-09#3","target":"economie","candidates":199,"rejected":3,"chosen":"Après le « boom » de l’IA vient la « bulle » : retour sur une métaphore financière qui annonce le pire","score":7}
+{"ts":"2026-12-09T09:43:32.105Z","runId":"20261209094234-7e86","level":"info","event":"gemini.call","purpose":"generate","model":"gemini-3.6-flash","inputTokens":4692,"outputTokens":2766,"costUsd":0.027783}
+{"ts":"2026-12-09T09:43:32.181Z","runId":"20261209094234-7e86","level":"warn","event":"validate.deterministic_failed","slot":"2026-12-09#3","attempt":1,"issues":["chapo_trop_long"]}
+{"ts":"2026-12-09T09:43:49.509Z","runId":"20261209094234-7e86","level":"info","event":"gemini.call","purpose":"generate","model":"gemini-3.6-flash","inputTokens":4742,"outputTokens":2931,"costUsd":0.029096}
+{"ts":"2026-12-09T09:43:50.072Z","runId":"20261209094234-7e86","level":"warn","event":"gemini.retry","purpose":"judge","status":503,"attempt":1,"delayMs":4205}
+{"ts":"2026-12-09T09:43:55.008Z","runId":"20261209094234-7e86","level":"info","event":"gemini.call","purpose":"judge","model":"gemini-3.5-flash-lite","inputTokens":795,"outputTokens":56,"costUsd":0.000379}
+{"ts":"2026-12-09T09:43:55.009Z","runId":"20261209094234-7e86","level":"info","event":"judge.result","slot":"2026-12-09#3","attempt":2,"humor":8,"coherence":9,"risk":0,"issues":[]}
+{"ts":"2026-12-09T09:43:55.016Z","runId":"20261209094234-7e86","level":"info","event":"publish.ok","slot":"2026-12-09#3","id":"ae84609353c9","slug":"bulle-de-l-ia-bercy-deploie-un-protocole-de-protection","url":"/articles/bulle-de-l-ia-bercy-deploie-un-protocole-de-protection/","attempt":2,"dryRun":false}

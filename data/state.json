@@ -7902,6 +7902,22 @@
       "seenAt": "2026-12-09T09:12:30.986Z",
       "status": "used",
       "usedAt": "2026-12-09T09:12:30.986Z"
+    },
+    "ee8c0487a482": {
+      "title": "Au procès en diffamation d’une ex-déléguée CGT d’Europlasma : « Nous sommes assignés par la fine fleur de la délinquance financière, qui ne fait que piller les fonds publics et terroriser avec des procédures-bâillons »",
+      "url": "https://www.lemonde.fr/economie/article/2026/12/08/au-proces-en-diffamation-d-une-ex-deleguee-cgt-d-europlasma-elle-est-assignee-par-la-fine-fleur-de-la-delinquance-financiere-qui-ne-fait-que-piller-les-fonds-publics-et-terroriser-avec-des-procedures-baillon_6819484_3234.html",
+      "category": "economie",
+      "seenAt": "2026-12-09T09:42:35.590Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "b7acb842fce6": {
+      "title": "Après le « boom » de l’IA vient la « bulle » : retour sur une métaphore financière qui annonce le pire",
+      "url": "https://www.lemonde.fr/idees/article/2026/12/09/apres-le-boom-de-l-ia-vient-la-bulle-retour-sur-une-metaphore-financiere-qui-annonce-le-pire_6819759_3232.html",
+      "category": "economie",
+      "seenAt": "2026-12-09T09:42:35.590Z",
+      "status": "used",
+      "usedAt": "2026-12-09T09:42:35.590Z"
     }
   },
   "slots": {
@@ -9570,12 +9586,21 @@
         "publishedAt": "2026-12-09T09:12:30.986Z",
         "topicId": "e88e634f807c",
         "lastError": null
+      },
+      "3": {
+        "attempts": 1,
+        "status": "published",
+        "startedAt": "2026-12-09T09:42:35.590Z",
+        "articleId": "ae84609353c9",
+        "publishedAt": "2026-12-09T09:42:35.590Z",
+        "topicId": "b7acb842fce6",
+        "lastError": null
       }
     }
   },
   "lastRun": {
-    "at": "2026-12-09T09:12:30.440Z",
-    "runId": "20261209091230-4429",
+    "at": "2026-12-09T09:42:34.758Z",
+    "runId": "20261209094234-7e86",
     "published": 1,
     "stopped": null
   },

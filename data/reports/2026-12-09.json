@@ -1,7 +1,7 @@
 {
   "date": "2026-12-09",
   "target": 5,
-  "publishedCount": 3,
+  "publishedCount": 4,
   "articles": [
     {
       "id": "ff8a14f153e9",
@@ -9,6 +9,13 @@
       "title": "Badminton : la Fédération instaure la conférence de presse en « langue de bois synchronisée » avant les finales",
       "category": "sport",
       "slug": "badminton-la-federation-instaure-la-conference-de-presse-en"
+    },
+    {
+      "id": "ae84609353c9",
+      "ref": "261209-04",
+      "title": "Bulle de l’IA : Bercy déploie un protocole de protection contre les projections en cas d’éclatement",
+      "category": "economie",
+      "slug": "bulle-de-l-ia-bercy-deploie-un-protocole-de-protection"
     },
     {
       "id": "c3fa6419eeca",
@@ -62,8 +69,13 @@
     {
       "idx": 3,
       "hhmm": "10:40",
-      "status": "pending",
-      "attempts": 0
+      "attempts": 1,
+      "status": "published",
+      "startedAt": "2026-12-09T09:42:35.590Z",
+      "articleId": "ae84609353c9",
+      "publishedAt": "2026-12-09T09:42:35.590Z",
+      "topicId": "b7acb842fce6",
+      "lastError": null
     },
     {
       "idx": 4,
@@ -75,18 +87,18 @@
   "rejections": 0,
   "quarantined": 19,
   "api": {
-    "calls": 10,
-    "inputTokens": 27731,
-    "outputTokens": 15076,
-    "costUsd": 0.148504,
+    "calls": 13,
+    "inputTokens": 37960,
+    "outputTokens": 20829,
+    "costUsd": 0.205762,
     "dailyCapUsd": 1,
-    "monthCostUsd": 2.270402,
+    "monthCostUsd": 2.32766,
     "monthlyCapUsd": 15
   },
   "paused": false,
   "lastRun": {
-    "at": "2026-12-09T09:12:30.440Z",
-    "runId": "20261209091230-4429",
+    "at": "2026-12-09T09:42:34.758Z",
+    "runId": "20261209094234-7e86",
     "published": 1,
     "stopped": null
   }

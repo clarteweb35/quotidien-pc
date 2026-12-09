@@ -3,7 +3,12 @@
 Nommez votre image **exactement comme la référence** (ex. `261024-X1.jpg`) et déposez-la dans `site/src/assets/manual/`.
 Formats : `.jpg`, `.png`, `.webp` · paysage 16:9 conseillé, 1280 px de large minimum.
 
-## Sans image (38)
+## Sans image (39)
+
+### `261209-04` — Bulle de l’IA : Bercy déploie un protocole de protection contre les projections en cas d’éclatement
+- Rubrique : economie
+- Description suggérée : Des ordinateurs de bourse alignés dans un bureau moderne avec d'immenses bulles de savon transparentes qui flottent entre les écrans, style dessin de presse.
+- Style conseillé : Illustration éditoriale de presse française, dessin à l'encre et aquarelle sur papier ivoire, trait expressif, palette sobre (noir, ivoire, rouge sombre, touches de couleur douce), composition lisible en format paysage.
 
 ### `261209-03` — Cinéma d’auteur : Face aux films impressionnistes, un collectif exige des panneaux pour repérer les « deux mondes »
 - Rubrique : culture
@@ -195,7 +200,6 @@ Formats : `.jpg`, `.png`, `.webp` · paysage 16:9 conseillé, 1280 px de large m
 - Description suggérée : Un petit poireau solitaire posé délicatement sur un coussin de velours rouge à l'intérieur d'une vitrine de bijouterie de luxe, sous une lumière d'exposition.
 - Style conseillé : Illustration éditoriale de presse française, dessin à l'encre et aquarelle sur papier ivoire, trait expressif, palette sobre (noir, ivoire, rouge sombre, touches de couleur douce), composition lisible en format paysage.
 
-## Déjà illustrés (2)
+## Déjà illustrés (1)
 
 - `261129-02` — « No Future », mais avec un PEL : quand la droite entreprend de cadrer l’anarchie (261129-02.jpg)
-- `261128-05` — L’armée polonaise adopte une IA de défense mais lui interdit poliment d’avoir accès aux données (261128-05.jpg)
