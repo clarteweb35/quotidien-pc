@@ -1,7 +1,7 @@
 {
   "date": "2026-12-09",
   "target": 5,
-  "publishedCount": 4,
+  "publishedCount": 5,
   "articles": [
     {
       "id": "ff8a14f153e9",
@@ -23,6 +23,13 @@
       "title": "Cinéma d’auteur : Face aux films impressionnistes, un collectif exige des panneaux pour repérer les « deux mondes »",
       "category": "culture",
       "slug": "cinema-d-auteur-face-aux-films-impressionnistes-un"
+    },
+    {
+      "id": "b27d47a4947a",
+      "ref": "261209-05",
+      "title": "Diplomatie : Un rapport chiffré classe les rumeurs mondiales selon leur temps de clarification",
+      "category": "monde",
+      "slug": "diplomatie-un-rapport-chiffre-classe-les-rumeurs-mondiales"
     },
     {
       "id": "e73299bdcf20",
@@ -80,25 +87,30 @@
     {
       "idx": 4,
       "hhmm": "11:10",
-      "status": "pending",
-      "attempts": 0
+      "attempts": 1,
+      "status": "published",
+      "startedAt": "2026-12-09T10:12:31.107Z",
+      "articleId": "b27d47a4947a",
+      "publishedAt": "2026-12-09T10:12:31.107Z",
+      "topicId": "9002b8957516",
+      "lastError": null
     }
   ],
   "rejections": 0,
   "quarantined": 19,
   "api": {
-    "calls": 13,
-    "inputTokens": 37960,
-    "outputTokens": 20829,
-    "costUsd": 0.205762,
+    "calls": 15,
+    "inputTokens": 43568,
+    "outputTokens": 23410,
+    "costUsd": 0.232,
     "dailyCapUsd": 1,
-    "monthCostUsd": 2.32766,
+    "monthCostUsd": 2.353898,
     "monthlyCapUsd": 15
   },
   "paused": false,
   "lastRun": {
-    "at": "2026-12-09T09:42:34.758Z",
-    "runId": "20261209094234-7e86",
+    "at": "2026-12-09T10:12:30.581Z",
+    "runId": "20261209101230-73cc",
     "published": 1,
     "stopped": null
   }

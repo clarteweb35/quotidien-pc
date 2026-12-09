@@ -7918,6 +7918,14 @@
       "seenAt": "2026-12-09T09:42:35.590Z",
       "status": "used",
       "usedAt": "2026-12-09T09:42:35.590Z"
+    },
+    "9002b8957516": {
+      "title": "Les Taliban ont-ils interdit l'utilisation du prénom des femmes dans les hôpitaux ?",
+      "url": "https://www.france24.com/fr/%C3%A9missions/info-ou-intox/20261208-les-talibans-ont-ils-interdit-l-utilisation-du-pr%C3%A9nom-des-femmes-dans-les-h%C3%B4pitaux",
+      "category": "monde",
+      "seenAt": "2026-12-09T10:12:31.107Z",
+      "status": "used",
+      "usedAt": "2026-12-09T10:12:31.107Z"
     }
   },
   "slots": {
@@ -9595,12 +9603,21 @@
         "publishedAt": "2026-12-09T09:42:35.590Z",
         "topicId": "b7acb842fce6",
         "lastError": null
+      },
+      "4": {
+        "attempts": 1,
+        "status": "published",
+        "startedAt": "2026-12-09T10:12:31.107Z",
+        "articleId": "b27d47a4947a",
+        "publishedAt": "2026-12-09T10:12:31.107Z",
+        "topicId": "9002b8957516",
+        "lastError": null
       }
     }
   },
   "lastRun": {
-    "at": "2026-12-09T09:42:34.758Z",
-    "runId": "20261209094234-7e86",
+    "at": "2026-12-09T10:12:30.581Z",
+    "runId": "20261209101230-73cc",
     "published": 1,
     "stopped": null
   },

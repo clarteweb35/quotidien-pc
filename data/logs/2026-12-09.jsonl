@@ -85,3 +85,22 @@
 {"ts":"2026-12-09T09:43:55.008Z","runId":"20261209094234-7e86","level":"info","event":"gemini.call","purpose":"judge","model":"gemini-3.5-flash-lite","inputTokens":795,"outputTokens":56,"costUsd":0.000379}
 {"ts":"2026-12-09T09:43:55.009Z","runId":"20261209094234-7e86","level":"info","event":"judge.result","slot":"2026-12-09#3","attempt":2,"humor":8,"coherence":9,"risk":0,"issues":[]}
 {"ts":"2026-12-09T09:43:55.016Z","runId":"20261209094234-7e86","level":"info","event":"publish.ok","slot":"2026-12-09#3","id":"ae84609353c9","slug":"bulle-de-l-ia-bercy-deploie-un-protocole-de-protection","url":"/articles/bulle-de-l-ia-bercy-deploie-un-protocole-de-protection/","attempt":2,"dryRun":false}
+{"ts":"2026-12-09T10:12:30.609Z","runId":"20261209101230-73cc","level":"info","event":"cycle.start","date":"2026-12-09","due":["2026-12-09#4"],"remainingToday":1,"dryRun":false}
+{"ts":"2026-12-09T10:12:31.106Z","runId":"20261209101230-73cc","level":"info","event":"collect.feed_ok","feed":"franceinfo-une","parsed":30,"kept":25}
+{"ts":"2026-12-09T10:12:31.106Z","runId":"20261209101230-73cc","level":"info","event":"collect.feed_ok","feed":"lemonde-une","parsed":16,"kept":16}
+{"ts":"2026-12-09T10:12:31.106Z","runId":"20261209101230-73cc","level":"info","event":"collect.feed_ok","feed":"liberation","parsed":20,"kept":20}
+{"ts":"2026-12-09T10:12:31.106Z","runId":"20261209101230-73cc","level":"info","event":"collect.feed_ok","feed":"france24","parsed":24,"kept":23}
+{"ts":"2026-12-09T10:12:31.106Z","runId":"20261209101230-73cc","level":"info","event":"collect.feed_ok","feed":"lemonde-politique","parsed":20,"kept":18}
+{"ts":"2026-12-09T10:12:31.106Z","runId":"20261209101230-73cc","level":"info","event":"collect.feed_ok","feed":"franceinfo-politique","parsed":20,"kept":20}
+{"ts":"2026-12-09T10:12:31.106Z","runId":"20261209101230-73cc","level":"info","event":"collect.feed_ok","feed":"lemonde-international","parsed":20,"kept":13}
+{"ts":"2026-12-09T10:12:31.106Z","runId":"20261209101230-73cc","level":"info","event":"collect.feed_ok","feed":"lemonde-eco","parsed":20,"kept":16}
+{"ts":"2026-12-09T10:12:31.106Z","runId":"20261209101230-73cc","level":"info","event":"collect.feed_ok","feed":"lemonde-pixels","parsed":20,"kept":15}
+{"ts":"2026-12-09T10:12:31.106Z","runId":"20261209101230-73cc","level":"info","event":"collect.feed_ok","feed":"lemonde-culture","parsed":20,"kept":14}
+{"ts":"2026-12-09T10:12:31.106Z","runId":"20261209101230-73cc","level":"info","event":"collect.feed_ok","feed":"lemonde-sport","parsed":20,"kept":8}
+{"ts":"2026-12-09T10:12:31.107Z","runId":"20261209101230-73cc","level":"info","event":"collect.feed_ok","feed":"lemonde-planete","parsed":20,"kept":11}
+{"ts":"2026-12-09T10:12:31.107Z","runId":"20261209101230-73cc","level":"info","event":"collect.done","items":199}
+{"ts":"2026-12-09T10:12:31.244Z","runId":"20261209101230-73cc","level":"info","event":"topic.selection","slot":"2026-12-09#4","target":"monde","candidates":199,"rejected":0,"chosen":"Les Taliban ont-ils interdit l'utilisation du prénom des femmes dans les hôpitaux ?","score":5.5}
+{"ts":"2026-12-09T10:12:52.938Z","runId":"20261209101230-73cc","level":"info","event":"gemini.call","purpose":"generate","model":"gemini-3.6-flash","inputTokens":4698,"outputTokens":2493,"costUsd":0.025745}
+{"ts":"2026-12-09T10:12:53.938Z","runId":"20261209101230-73cc","level":"info","event":"gemini.call","purpose":"judge","model":"gemini-3.5-flash-lite","inputTokens":910,"outputTokens":88,"costUsd":0.000493}
+{"ts":"2026-12-09T10:12:53.939Z","runId":"20261209101230-73cc","level":"info","event":"judge.result","slot":"2026-12-09#4","attempt":1,"humor":7,"coherence":9,"risk":1,"issues":[]}
+{"ts":"2026-12-09T10:12:54.016Z","runId":"20261209101230-73cc","level":"info","event":"publish.ok","slot":"2026-12-09#4","id":"b27d47a4947a","slug":"diplomatie-un-rapport-chiffre-classe-les-rumeurs-mondiales","url":"/articles/diplomatie-un-rapport-chiffre-classe-les-rumeurs-mondiales/","attempt":1,"dryRun":false}

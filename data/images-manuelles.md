@@ -5,6 +5,11 @@ Formats : `.jpg`, `.png`, `.webp` · paysage 16:9 conseillé, 1280 px de large m
 
 ## Sans image (39)
 
+### `261209-05` — Diplomatie : Un rapport chiffré classe les rumeurs mondiales selon leur temps de clarification
+- Rubrique : monde
+- Description suggérée : Un bureaucrate de dos devant un immense tableau noir couvert de pourcentages et de flèches entremêlées, au milieu d'une salle de conférence internationale vide.
+- Style conseillé : Illustration éditoriale de presse française, dessin à l'encre et aquarelle sur papier ivoire, trait expressif, palette sobre (noir, ivoire, rouge sombre, touches de couleur douce), composition lisible en format paysage.
+
 ### `261209-04` — Bulle de l’IA : Bercy déploie un protocole de protection contre les projections en cas d’éclatement
 - Rubrique : economie
 - Description suggérée : Des ordinateurs de bourse alignés dans un bureau moderne avec d'immenses bulles de savon transparentes qui flottent entre les écrans, style dessin de presse.
@@ -193,11 +198,6 @@ Formats : `.jpg`, `.png`, `.webp` · paysage 16:9 conseillé, 1280 px de large m
 ### `261129-03` — Pétrole aux îles Malouines : le droit maritime valide enfin le pompage en milieu polaire
 - Rubrique : environnement
 - Description suggérée : Dessin de presse humoristique montrant une plateforme pétrolière imposante dans un océan glacial austral, entourée de manchots de dos vêtus de petits costumes d'avocats tenant des dossiers administratifs.
-- Style conseillé : Illustration éditoriale de presse française, dessin à l'encre et aquarelle sur papier ivoire, trait expressif, palette sobre (noir, ivoire, rouge sombre, touches de couleur douce), composition lisible en format paysage.
-
-### `261129-01` — Hausse des prix alimentaires : et si payer sa salade plus cher était une chance ?
-- Rubrique : editos
-- Description suggérée : Un petit poireau solitaire posé délicatement sur un coussin de velours rouge à l'intérieur d'une vitrine de bijouterie de luxe, sous une lumière d'exposition.
 - Style conseillé : Illustration éditoriale de presse française, dessin à l'encre et aquarelle sur papier ivoire, trait expressif, palette sobre (noir, ivoire, rouge sombre, touches de couleur douce), composition lisible en format paysage.
 
 ## Déjà illustrés (1)
