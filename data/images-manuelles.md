@@ -3,7 +3,12 @@
 Nommez votre image **exactement comme la référence** (ex. `261024-X1.jpg`) et déposez-la dans `site/src/assets/manual/`.
 Formats : `.jpg`, `.png`, `.webp` · paysage 16:9 conseillé, 1280 px de large minimum.
 
-## Sans image (37)
+## Sans image (38)
+
+### `261209-03` — Cinéma d’auteur : Face aux films impressionnistes, un collectif exige des panneaux pour repérer les « deux mondes »
+- Rubrique : culture
+- Description suggérée : Dessin de presse montrant des spectateurs perplexes vus de dos dans une salle de cinéma sombre, observant un écran géant où apparaissent deux grandes portes mystérieuses entourées d'un feu de circulation clignotant.
+- Style conseillé : Illustration éditoriale de presse française, dessin à l'encre et aquarelle sur papier ivoire, trait expressif, palette sobre (noir, ivoire, rouge sombre, touches de couleur douce), composition lisible en format paysage.
 
 ### `261209-02` — Badminton : la Fédération instaure la conférence de presse en « langue de bois synchronisée » avant les finales
 - Rubrique : sport
@@ -190,8 +195,7 @@ Formats : `.jpg`, `.png`, `.webp` · paysage 16:9 conseillé, 1280 px de large m
 - Description suggérée : Un petit poireau solitaire posé délicatement sur un coussin de velours rouge à l'intérieur d'une vitrine de bijouterie de luxe, sous une lumière d'exposition.
 - Style conseillé : Illustration éditoriale de presse française, dessin à l'encre et aquarelle sur papier ivoire, trait expressif, palette sobre (noir, ivoire, rouge sombre, touches de couleur douce), composition lisible en format paysage.
 
-## Déjà illustrés (3)
+## Déjà illustrés (2)
 
 - `261129-02` — « No Future », mais avec un PEL : quand la droite entreprend de cadrer l’anarchie (261129-02.jpg)
 - `261128-05` — L’armée polonaise adopte une IA de défense mais lui interdit poliment d’avoir accès aux données (261128-05.jpg)
-- `261128-04` — Sondages en France : Un sommet diplomatique étudie une dynamique politique sans prononcer un seul mot précis (261128-04.jpg)

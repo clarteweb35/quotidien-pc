@@ -7870,6 +7870,38 @@
       "seenAt": "2026-12-09T08:42:33.374Z",
       "status": "used",
       "usedAt": "2026-12-09T08:42:33.374Z"
+    },
+    "721589526c48": {
+      "title": "Frank Miller, auteur culte des comics « Batman » et « Sin City », est mort à l’âge de 69 ans",
+      "url": "https://www.lemonde.fr/disparitions/article/2026/12/08/frank-miller-auteur-culte-des-comics-batman-et-sin-city-est-mort-a-l-age-de-69-ans_6819523_3382.html",
+      "category": "culture",
+      "seenAt": "2026-12-09T09:12:30.986Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "6246d7409416": {
+      "title": "« Ad Vitam », sur France 4 : Alex Vizorek ne prend pas la mort au sérieux",
+      "url": "https://www.lemonde.fr/culture/article/2026/12/08/ad-vitam-sur-france-4-alex-vizorek-ne-prend-pas-la-mort-au-serieux_6819517_3246.html",
+      "category": "culture",
+      "seenAt": "2026-12-09T09:12:30.986Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "973c0a8d49d4": {
+      "title": "« Everybody Digs Bill Evans » : une parenthèse douloureuse dans la vie du célèbre musicien",
+      "url": "https://www.lemonde.fr/culture/article/2026/12/08/everybody-digs-bill-evans-une-parenthese-douloureuse-dans-la-vie-du-celebre-musicien_6819514_3246.html",
+      "category": "culture",
+      "seenAt": "2026-12-09T09:12:30.986Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "e88e634f807c": {
+      "title": "« Nina Roza » : un voyage entre deux mondes et deux identités",
+      "url": "https://www.lemonde.fr/culture/article/2026/12/08/nina-roza-un-voyage-entre-deux-mondes-et-deux-identites_6819502_3246.html",
+      "category": "culture",
+      "seenAt": "2026-12-09T09:12:30.986Z",
+      "status": "used",
+      "usedAt": "2026-12-09T09:12:30.986Z"
     }
   },
   "slots": {
@@ -9529,12 +9561,21 @@
         "publishedAt": "2026-12-09T08:42:33.374Z",
         "topicId": "4552408357c3",
         "lastError": null
+      },
+      "2": {
+        "attempts": 1,
+        "status": "published",
+        "startedAt": "2026-12-09T09:12:30.986Z",
+        "articleId": "c3fa6419eeca",
+        "publishedAt": "2026-12-09T09:12:30.986Z",
+        "topicId": "e88e634f807c",
+        "lastError": null
       }
     }
   },
   "lastRun": {
-    "at": "2026-12-09T08:42:32.663Z",
-    "runId": "20261209084232-0056",
+    "at": "2026-12-09T09:12:30.440Z",
+    "runId": "20261209091230-4429",
     "published": 1,
     "stopped": null
   },

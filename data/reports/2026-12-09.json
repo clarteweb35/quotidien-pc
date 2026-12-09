@@ -1,7 +1,7 @@
 {
   "date": "2026-12-09",
   "target": 5,
-  "publishedCount": 2,
+  "publishedCount": 3,
   "articles": [
     {
       "id": "ff8a14f153e9",
@@ -9,6 +9,13 @@
       "title": "Badminton : la Fédération instaure la conférence de presse en « langue de bois synchronisée » avant les finales",
       "category": "sport",
       "slug": "badminton-la-federation-instaure-la-conference-de-presse-en"
+    },
+    {
+      "id": "c3fa6419eeca",
+      "ref": "261209-03",
+      "title": "Cinéma d’auteur : Face aux films impressionnistes, un collectif exige des panneaux pour repérer les « deux mondes »",
+      "category": "culture",
+      "slug": "cinema-d-auteur-face-aux-films-impressionnistes-un"
     },
     {
       "id": "e73299bdcf20",
@@ -44,8 +51,13 @@
     {
       "idx": 2,
       "hhmm": "10:10",
-      "status": "pending",
-      "attempts": 0
+      "attempts": 1,
+      "status": "published",
+      "startedAt": "2026-12-09T09:12:30.986Z",
+      "articleId": "c3fa6419eeca",
+      "publishedAt": "2026-12-09T09:12:30.986Z",
+      "topicId": "e88e634f807c",
+      "lastError": null
     },
     {
       "idx": 3,
@@ -63,18 +75,18 @@
   "rejections": 0,
   "quarantined": 19,
   "api": {
-    "calls": 8,
-    "inputTokens": 22189,
-    "outputTokens": 11993,
-    "costUsd": 0.118382,
+    "calls": 10,
+    "inputTokens": 27731,
+    "outputTokens": 15076,
+    "costUsd": 0.148504,
     "dailyCapUsd": 1,
-    "monthCostUsd": 2.24028,
+    "monthCostUsd": 2.270402,
     "monthlyCapUsd": 15
   },
   "paused": false,
   "lastRun": {
-    "at": "2026-12-09T08:42:32.663Z",
-    "runId": "20261209084232-0056",
+    "at": "2026-12-09T09:12:30.440Z",
+    "runId": "20261209091230-4429",
     "published": 1,
     "stopped": null
   }
