@@ -121,3 +121,4 @@
 {"ts":"2026-12-09T10:42:46.972Z","runId":"20261209104235-f71a","level":"info","event":"gemini.call","purpose":"image_judge","model":"gemini-3.5-flash-lite","inputTokens":1272,"outputTokens":60,"costUsd":0.000532}
 {"ts":"2026-12-09T10:42:46.972Z","runId":"20261209104235-f71a","level":"info","event":"image.ok","slot":"caricature#2026-12-09","bytes":100298,"costUsd":0}
 {"ts":"2026-12-09T10:42:46.978Z","runId":"20261209104235-f71a","level":"info","event":"caricature.ok","date":"2026-12-09","titre":"Fort Knox du Futur"}
+{"ts":"2026-12-09T11:12:31.647Z","runId":"20261209111231-27a2","level":"info","event":"cycle.start","date":"2026-12-09","due":[],"remainingToday":0,"dryRun":false}
