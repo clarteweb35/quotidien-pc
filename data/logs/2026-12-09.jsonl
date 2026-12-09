@@ -20,3 +20,27 @@
 {"ts":"2026-12-09T08:13:57.987Z","runId":"20261209081231-df1b","level":"info","event":"gemini.call","purpose":"judge","model":"gemini-3.5-flash-lite","inputTokens":949,"outputTokens":82,"costUsd":0.00049}
 {"ts":"2026-12-09T08:13:57.987Z","runId":"20261209081231-df1b","level":"info","event":"judge.result","slot":"2026-12-09#0","attempt":2,"humor":8,"coherence":9,"risk":1,"issues":[]}
 {"ts":"2026-12-09T08:13:57.995Z","runId":"20261209081231-df1b","level":"info","event":"publish.ok","slot":"2026-12-09#0","id":"e73299bdcf20","slug":"edito-si-le-petrole-baisse-pendant-une-crise-au-moyen","url":"/articles/edito-si-le-petrole-baisse-pendant-une-crise-au-moyen/","attempt":2,"dryRun":false}
+{"ts":"2026-12-09T08:42:32.719Z","runId":"20261209084232-0056","level":"info","event":"cycle.start","date":"2026-12-09","due":["2026-12-09#1"],"remainingToday":4,"dryRun":false}
+{"ts":"2026-12-09T08:42:33.373Z","runId":"20261209084232-0056","level":"info","event":"collect.feed_ok","feed":"franceinfo-une","parsed":32,"kept":25}
+{"ts":"2026-12-09T08:42:33.373Z","runId":"20261209084232-0056","level":"info","event":"collect.feed_ok","feed":"lemonde-une","parsed":16,"kept":16}
+{"ts":"2026-12-09T08:42:33.373Z","runId":"20261209084232-0056","level":"info","event":"collect.feed_ok","feed":"liberation","parsed":20,"kept":20}
+{"ts":"2026-12-09T08:42:33.373Z","runId":"20261209084232-0056","level":"info","event":"collect.feed_ok","feed":"france24","parsed":24,"kept":24}
+{"ts":"2026-12-09T08:42:33.373Z","runId":"20261209084232-0056","level":"info","event":"collect.feed_ok","feed":"lemonde-politique","parsed":20,"kept":18}
+{"ts":"2026-12-09T08:42:33.373Z","runId":"20261209084232-0056","level":"info","event":"collect.feed_ok","feed":"franceinfo-politique","parsed":20,"kept":20}
+{"ts":"2026-12-09T08:42:33.373Z","runId":"20261209084232-0056","level":"info","event":"collect.feed_ok","feed":"lemonde-international","parsed":20,"kept":15}
+{"ts":"2026-12-09T08:42:33.373Z","runId":"20261209084232-0056","level":"info","event":"collect.feed_ok","feed":"lemonde-eco","parsed":20,"kept":12}
+{"ts":"2026-12-09T08:42:33.374Z","runId":"20261209084232-0056","level":"info","event":"collect.feed_ok","feed":"lemonde-pixels","parsed":20,"kept":16}
+{"ts":"2026-12-09T08:42:33.374Z","runId":"20261209084232-0056","level":"info","event":"collect.feed_ok","feed":"lemonde-culture","parsed":20,"kept":16}
+{"ts":"2026-12-09T08:42:33.374Z","runId":"20261209084232-0056","level":"info","event":"collect.feed_ok","feed":"lemonde-sport","parsed":20,"kept":7}
+{"ts":"2026-12-09T08:42:33.374Z","runId":"20261209084232-0056","level":"info","event":"collect.feed_ok","feed":"lemonde-planete","parsed":20,"kept":10}
+{"ts":"2026-12-09T08:42:33.374Z","runId":"20261209084232-0056","level":"info","event":"collect.done","items":199}
+{"ts":"2026-12-09T08:42:33.444Z","runId":"20261209084232-0056","level":"info","event":"topic.selection","slot":"2026-12-09#1","target":"sport","candidates":199,"rejected":1,"chosen":"Badminton : le badiste Christo Popov retrouve les finales du BWF World Tour, un an après s’y être révélé au plus haut niveau","score":5}
+{"ts":"2026-12-09T08:43:13.844Z","runId":"20261209084232-0056","level":"info","event":"gemini.call","purpose":"generate","model":"gemini-3.6-flash","inputTokens":4692,"outputTokens":3278,"costUsd":0.031623}
+{"ts":"2026-12-09T08:43:13.902Z","runId":"20261209084232-0056","level":"warn","event":"validate.deterministic_failed","slot":"2026-12-09#1","attempt":1,"issues":["chapo_trop_long"]}
+{"ts":"2026-12-09T08:43:28.047Z","runId":"20261209084232-0056","level":"info","event":"gemini.call","purpose":"generate","model":"gemini-3.6-flash","inputTokens":4742,"outputTokens":2700,"costUsd":0.027363}
+{"ts":"2026-12-09T08:43:29.067Z","runId":"20261209084232-0056","level":"info","event":"gemini.call","purpose":"judge","model":"gemini-3.5-flash-lite","inputTokens":823,"outputTokens":103,"costUsd":0.000504}
+{"ts":"2026-12-09T08:43:29.067Z","runId":"20261209084232-0056","level":"info","event":"judge.result","slot":"2026-12-09#1","attempt":2,"humor":7,"coherence":9,"risk":1,"issues":[]}
+{"ts":"2026-12-09T08:43:32.898Z","runId":"20261209084232-0056","level":"warn","event":"gemini.retry","purpose":"image_judge","status":503,"attempt":1,"delayMs":4589}
+{"ts":"2026-12-09T08:43:40.494Z","runId":"20261209084232-0056","level":"info","event":"gemini.call","purpose":"image_judge","model":"gemini-3.5-flash-lite","inputTokens":1249,"outputTokens":60,"costUsd":0.000525}
+{"ts":"2026-12-09T08:43:40.495Z","runId":"20261209084232-0056","level":"info","event":"image.ok","slot":"2026-12-09#1","bytes":64888,"costUsd":0}
+{"ts":"2026-12-09T08:43:40.501Z","runId":"20261209084232-0056","level":"info","event":"publish.ok","slot":"2026-12-09#1","id":"ff8a14f153e9","slug":"badminton-la-federation-instaure-la-conference-de-presse-en","url":"/articles/badminton-la-federation-instaure-la-conference-de-presse-en/","attempt":2,"dryRun":false}

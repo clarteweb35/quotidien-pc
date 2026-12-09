@@ -1,8 +1,15 @@
 {
   "date": "2026-12-09",
   "target": 5,
-  "publishedCount": 1,
+  "publishedCount": 2,
   "articles": [
+    {
+      "id": "ff8a14f153e9",
+      "ref": "261209-02",
+      "title": "Badminton : la Fédération instaure la conférence de presse en « langue de bois synchronisée » avant les finales",
+      "category": "sport",
+      "slug": "badminton-la-federation-instaure-la-conference-de-presse-en"
+    },
     {
       "id": "e73299bdcf20",
       "ref": "261209-01",
@@ -26,8 +33,13 @@
     {
       "idx": 1,
       "hhmm": "09:40",
-      "status": "pending",
-      "attempts": 0
+      "attempts": 1,
+      "status": "published",
+      "startedAt": "2026-12-09T08:42:33.374Z",
+      "articleId": "ff8a14f153e9",
+      "publishedAt": "2026-12-09T08:42:33.374Z",
+      "topicId": "4552408357c3",
+      "lastError": null
     },
     {
       "idx": 2,
@@ -51,18 +63,18 @@
   "rejections": 0,
   "quarantined": 19,
   "api": {
-    "calls": 3,
-    "inputTokens": 10683,
-    "outputTokens": 5852,
-    "costUsd": 0.058367,
+    "calls": 8,
+    "inputTokens": 22189,
+    "outputTokens": 11993,
+    "costUsd": 0.118382,
     "dailyCapUsd": 1,
-    "monthCostUsd": 2.180265,
+    "monthCostUsd": 2.24028,
     "monthlyCapUsd": 15
   },
   "paused": false,
   "lastRun": {
-    "at": "2026-12-09T08:12:31.669Z",
-    "runId": "20261209081231-df1b",
+    "at": "2026-12-09T08:42:32.663Z",
+    "runId": "20261209084232-0056",
     "published": 1,
     "stopped": null
   }
