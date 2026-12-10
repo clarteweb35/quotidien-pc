@@ -1,7 +1,7 @@
 {
   "date": "2026-12-10",
   "target": 5,
-  "publishedCount": 1,
+  "publishedCount": 3,
   "articles": [
     {
       "id": "6195acdd140c",
@@ -9,6 +9,20 @@
       "title": "Édito : Surcharger le Samu par intelligence artificielle est la moindre des politesses technologiques",
       "category": "editos",
       "slug": "edito-surcharger-le-samu-par-intelligence-artificielle-est"
+    },
+    {
+      "id": "76127faa19f8",
+      "ref": "261210-02",
+      "title": "Plan national de cybersécurité : 500 entreprises réunies pour valider le principe du mot de passe complexe",
+      "category": "tech",
+      "slug": "plan-national-de-cybersecurite-500-entreprises-reunies-pour"
+    },
+    {
+      "id": "1d35910bb752",
+      "ref": "261210-03",
+      "title": "Présidentielle 2027 : les partis contraints de nommer leurs propres peluches officielles pour riposter à l'IA",
+      "category": "politique",
+      "slug": "presidentielle-2027-les-partis-contraints-de-nommer-leurs"
     }
   ],
   "slots": [
@@ -26,16 +40,24 @@
     {
       "idx": 1,
       "hhmm": "09:40",
-      "attempts": 1,
-      "status": "failed",
-      "startedAt": "2026-12-10T08:42:32.194Z",
-      "lastError": "copie_source"
+      "attempts": 2,
+      "status": "published",
+      "startedAt": "2026-12-10T09:12:33.259Z",
+      "lastError": null,
+      "articleId": "76127faa19f8",
+      "publishedAt": "2026-12-10T09:12:33.259Z",
+      "topicId": "148b746bf6e8"
     },
     {
       "idx": 2,
       "hhmm": "10:10",
-      "status": "pending",
-      "attempts": 0
+      "attempts": 1,
+      "status": "published",
+      "startedAt": "2026-12-10T09:12:52.783Z",
+      "articleId": "1d35910bb752",
+      "publishedAt": "2026-12-10T09:12:52.783Z",
+      "topicId": "d11f39ead197",
+      "lastError": null
     },
     {
       "idx": 3,
@@ -53,19 +75,19 @@
   "rejections": 1,
   "quarantined": 20,
   "api": {
-    "calls": 4,
-    "inputTokens": 15087,
-    "outputTokens": 7923,
-    "costUsd": 0.080526,
+    "calls": 11,
+    "inputTokens": 32390,
+    "outputTokens": 17921,
+    "costUsd": 0.176698,
     "dailyCapUsd": 1,
-    "monthCostUsd": 2.445666,
+    "monthCostUsd": 2.541838,
     "monthlyCapUsd": 15
   },
   "paused": false,
   "lastRun": {
-    "at": "2026-12-10T08:42:31.457Z",
-    "runId": "20261210084231-ffc3",
-    "published": 0,
+    "at": "2026-12-10T09:12:32.409Z",
+    "runId": "20261210091232-54da",
+    "published": 2,
     "stopped": null
   }
 }

@@ -7964,8 +7964,41 @@
       "title": "Le Royaume-Uni lance un plan national de cybersécurité face à la menace iranienne et à la montée des cyberattaques",
       "url": "https://www.lemonde.fr/pixels/article/2026/12/09/le-royaume-uni-lance-un-plan-national-de-cybersecurite-face-a-la-menace-iranienne-et-a-la-montee-des-cyberattaques_6819837_4408996.html",
       "category": "tech",
-      "seenAt": "2026-12-10T08:42:32.194Z",
-      "status": "rejected"
+      "seenAt": "2026-12-10T09:12:33.259Z",
+      "status": "used",
+      "usedAt": "2026-12-10T09:12:33.259Z"
+    },
+    "4e086264db35": {
+      "title": "L’Assemblée nationale adopte le projet de loi de protection des enfants, dont l’imprescriptibilité des crimes sexuels commis sur des mineurs",
+      "url": "https://www.lemonde.fr/politique/article/2026/12/09/l-assemblee-nationale-adopte-le-projet-de-loi-de-protection-des-enfants-dont-l-imprescriptibilite-des-crimes-sexuels-commis-sur-des-mineurs_6819832_823448.html",
+      "category": "politique",
+      "seenAt": "2026-12-10T09:12:52.783Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "3a904acf9cb7": {
+      "title": "Amine Kessaci, à la tête de Marseille Habitat, concrétise son projet de relogement de familles victimes du narcotrafic",
+      "url": "https://www.lemonde.fr/societe/article/2026/12/09/amine-kessaci-a-la-tete-de-marseille-habitat-concretise-son-projet-de-relogement-de-familles-victimes-du-narcotrafic_6819803_3224.html",
+      "category": "politique",
+      "seenAt": "2026-12-10T09:12:52.783Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "b172e3b3f2c6": {
+      "title": "\"Un jour historique\", salue le mouvement Be Brave France après le vote de l'imprescriptibilité des crimes sexuels sur mineurs",
+      "url": "https://www.franceinfo.fr/societe/enfance-et-adolescence/un-jour-historique-salue-le-mouvement-be-brave-france-apres-le-vote-de-l-imprescriptibilite-des-crimes-sexuels-sur-mineurs_8322147.html#xtor=RSS-3-%5Bpolitique%5D",
+      "category": "politique",
+      "seenAt": "2026-12-10T09:12:52.783Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "d11f39ead197": {
+      "title": "Présidentielle 2027 : qui se cache derrière Grogneur, l'ours en peluche généré par IA fan de David Lisnard sur les réseaux sociaux ?",
+      "url": "https://www.franceinfo.fr/internet/reseaux-sociaux/presidentielle-2027-qui-se-cache-derriere-grogneur-l-ours-en-peluche-genere-par-ia-fan-de-david-lisnard-sur-les-reseaux-sociaux_8322327.html#xtor=RSS-3-%5Bpolitique%5D",
+      "category": "politique",
+      "seenAt": "2026-12-10T09:12:52.783Z",
+      "status": "used",
+      "usedAt": "2026-12-10T09:12:52.783Z"
     }
   },
   "slots": {
@@ -9665,17 +9698,29 @@
         "lastError": null
       },
       "1": {
+        "attempts": 2,
+        "status": "published",
+        "startedAt": "2026-12-10T09:12:33.259Z",
+        "lastError": null,
+        "articleId": "76127faa19f8",
+        "publishedAt": "2026-12-10T09:12:33.259Z",
+        "topicId": "148b746bf6e8"
+      },
+      "2": {
         "attempts": 1,
-        "status": "failed",
-        "startedAt": "2026-12-10T08:42:32.194Z",
-        "lastError": "copie_source"
+        "status": "published",
+        "startedAt": "2026-12-10T09:12:52.783Z",
+        "articleId": "1d35910bb752",
+        "publishedAt": "2026-12-10T09:12:52.783Z",
+        "topicId": "d11f39ead197",
+        "lastError": null
       }
     }
   },
   "lastRun": {
-    "at": "2026-12-10T08:42:31.457Z",
-    "runId": "20261210084231-ffc3",
-    "published": 0,
+    "at": "2026-12-10T09:12:32.409Z",
+    "runId": "20261210091232-54da",
+    "published": 2,
     "stopped": null
   },
   "caricatures": {

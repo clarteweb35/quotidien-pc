@@ -39,3 +39,31 @@
 {"ts":"2026-12-10T08:43:05.193Z","runId":"20261210084231-ffc3","level":"warn","event":"validate.deterministic_failed","slot":"2026-12-10#1","attempt":2,"issues":["copie_source"]}
 {"ts":"2026-12-10T08:43:05.193Z","runId":"20261210084231-ffc3","level":"warn","event":"slot.quarantined","slot":"2026-12-10#1","reasons":["copie_source"]}
 {"ts":"2026-12-10T08:43:05.198Z","runId":"20261210084231-ffc3","level":"warn","event":"slot.failed","slot":"2026-12-10#1","reason":"copie_source"}
+{"ts":"2026-12-10T09:12:32.441Z","runId":"20261210091232-54da","level":"info","event":"cycle.start","date":"2026-12-10","due":["2026-12-10#1","2026-12-10#2"],"remainingToday":4,"dryRun":false}
+{"ts":"2026-12-10T09:12:33.257Z","runId":"20261210091232-54da","level":"info","event":"collect.feed_ok","feed":"franceinfo-une","parsed":30,"kept":25}
+{"ts":"2026-12-10T09:12:33.258Z","runId":"20261210091232-54da","level":"info","event":"collect.feed_ok","feed":"lemonde-une","parsed":16,"kept":16}
+{"ts":"2026-12-10T09:12:33.258Z","runId":"20261210091232-54da","level":"info","event":"collect.feed_ok","feed":"liberation","parsed":20,"kept":20}
+{"ts":"2026-12-10T09:12:33.258Z","runId":"20261210091232-54da","level":"info","event":"collect.feed_ok","feed":"france24","parsed":24,"kept":23}
+{"ts":"2026-12-10T09:12:33.258Z","runId":"20261210091232-54da","level":"info","event":"collect.feed_ok","feed":"lemonde-politique","parsed":20,"kept":17}
+{"ts":"2026-12-10T09:12:33.258Z","runId":"20261210091232-54da","level":"info","event":"collect.feed_ok","feed":"franceinfo-politique","parsed":20,"kept":20}
+{"ts":"2026-12-10T09:12:33.258Z","runId":"20261210091232-54da","level":"info","event":"collect.feed_ok","feed":"lemonde-international","parsed":20,"kept":15}
+{"ts":"2026-12-10T09:12:33.258Z","runId":"20261210091232-54da","level":"info","event":"collect.feed_ok","feed":"lemonde-eco","parsed":20,"kept":11}
+{"ts":"2026-12-10T09:12:33.258Z","runId":"20261210091232-54da","level":"info","event":"collect.feed_ok","feed":"lemonde-pixels","parsed":20,"kept":11}
+{"ts":"2026-12-10T09:12:33.259Z","runId":"20261210091232-54da","level":"info","event":"collect.feed_ok","feed":"lemonde-culture","parsed":20,"kept":14}
+{"ts":"2026-12-10T09:12:33.259Z","runId":"20261210091232-54da","level":"info","event":"collect.feed_ok","feed":"lemonde-sport","parsed":20,"kept":9}
+{"ts":"2026-12-10T09:12:33.259Z","runId":"20261210091232-54da","level":"info","event":"collect.feed_ok","feed":"lemonde-planete","parsed":20,"kept":10}
+{"ts":"2026-12-10T09:12:33.259Z","runId":"20261210091232-54da","level":"info","event":"collect.done","items":191}
+{"ts":"2026-12-10T09:12:33.366Z","runId":"20261210091232-54da","level":"info","event":"topic.selection","slot":"2026-12-10#1","target":"tech","candidates":191,"rejected":0,"chosen":"Le Royaume-Uni lance un plan national de cybersécurité face à la menace iranienne et à la montée des cyberattaques","score":7}
+{"ts":"2026-12-10T09:12:46.023Z","runId":"20261210091232-54da","level":"info","event":"gemini.call","purpose":"generate","model":"gemini-3.6-flash","inputTokens":4662,"outputTokens":2571,"costUsd":0.026276}
+{"ts":"2026-12-10T09:12:46.911Z","runId":"20261210091232-54da","level":"info","event":"gemini.call","purpose":"judge","model":"gemini-3.5-flash-lite","inputTokens":924,"outputTokens":56,"costUsd":0.000417}
+{"ts":"2026-12-10T09:12:46.912Z","runId":"20261210091232-54da","level":"info","event":"judge.result","slot":"2026-12-10#1","attempt":1,"humor":8,"coherence":9,"risk":0,"issues":[]}
+{"ts":"2026-12-10T09:12:52.775Z","runId":"20261210091232-54da","level":"info","event":"gemini.call","purpose":"image_judge","model":"gemini-3.5-flash-lite","inputTokens":1243,"outputTokens":60,"costUsd":0.000523}
+{"ts":"2026-12-10T09:12:52.775Z","runId":"20261210091232-54da","level":"info","event":"image.ok","slot":"2026-12-10#1","bytes":66130,"costUsd":0}
+{"ts":"2026-12-10T09:12:52.783Z","runId":"20261210091232-54da","level":"info","event":"publish.ok","slot":"2026-12-10#1","id":"76127faa19f8","slug":"plan-national-de-cybersecurite-500-entreprises-reunies-pour","url":"/articles/plan-national-de-cybersecurite-500-entreprises-reunies-pour/","attempt":1,"dryRun":false}
+{"ts":"2026-12-10T09:12:53.059Z","runId":"20261210091232-54da","level":"info","event":"topic.selection","slot":"2026-12-10#2","target":"politique","candidates":191,"rejected":3,"chosen":"Présidentielle 2027 : qui se cache derrière Grogneur, l'ours en peluche généré par IA fan de David Lisnard sur les réseaux sociaux ?","score":8.5}
+{"ts":"2026-12-10T09:13:19.547Z","runId":"20261210091232-54da","level":"info","event":"gemini.call","purpose":"generate","model":"gemini-3.6-flash","inputTokens":4721,"outputTokens":3866,"costUsd":0.036077}
+{"ts":"2026-12-10T09:13:19.630Z","runId":"20261210091232-54da","level":"warn","event":"validate.deterministic_failed","slot":"2026-12-10#2","attempt":1,"issues":["chapo_trop_long"]}
+{"ts":"2026-12-10T09:14:02.866Z","runId":"20261210091232-54da","level":"info","event":"gemini.call","purpose":"generate","model":"gemini-3.6-flash","inputTokens":4771,"outputTokens":3363,"costUsd":0.032379}
+{"ts":"2026-12-10T09:14:03.683Z","runId":"20261210091232-54da","level":"info","event":"gemini.call","purpose":"judge","model":"gemini-3.5-flash-lite","inputTokens":982,"outputTokens":82,"costUsd":0.0005}
+{"ts":"2026-12-10T09:14:03.683Z","runId":"20261210091232-54da","level":"info","event":"judge.result","slot":"2026-12-10#2","attempt":2,"humor":7,"coherence":8,"risk":1,"issues":[]}
+{"ts":"2026-12-10T09:14:03.690Z","runId":"20261210091232-54da","level":"info","event":"publish.ok","slot":"2026-12-10#2","id":"1d35910bb752","slug":"presidentielle-2027-les-partis-contraints-de-nommer-leurs","url":"/articles/presidentielle-2027-les-partis-contraints-de-nommer-leurs/","attempt":2,"dryRun":false}

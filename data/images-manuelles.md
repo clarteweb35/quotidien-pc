@@ -5,6 +5,16 @@ Formats : `.jpg`, `.png`, `.webp` · paysage 16:9 conseillé, 1280 px de large m
 
 ## Sans image (40)
 
+### `261210-03` — Présidentielle 2027 : les partis contraints de nommer leurs propres peluches officielles pour riposter à l'IA
+- Rubrique : politique
+- Description suggérée : Un bureau de campagne électorale solennel avec une peluche assise au bout d'une grande table de réunion en bois verni devant des micros de presse, style dessin de presse satirique.
+- Style conseillé : Illustration éditoriale de presse française, dessin à l'encre et aquarelle sur papier ivoire, trait expressif, palette sobre (noir, ivoire, rouge sombre, touches de couleur douce), composition lisible en format paysage.
+
+### `261210-02` — Plan national de cybersécurité : 500 entreprises réunies pour valider le principe du mot de passe complexe
+- Rubrique : tech
+- Description suggérée : Un bureau d'entreprise sombre avec un écran d'ordinateur géant affichant un bouclier numérique, entièrement recouvert de post-it jaunes annotés. Style dessin de presse satirique.
+- Style conseillé : Illustration éditoriale de presse française, dessin à l'encre et aquarelle sur papier ivoire, trait expressif, palette sobre (noir, ivoire, rouge sombre, touches de couleur douce), composition lisible en format paysage.
+
 ### `261210-01` — Édito : Surcharger le Samu par intelligence artificielle est la moindre des politesses technologiques
 - Rubrique : editos
 - Description suggérée : Un smartphone pose sur une table de bureau composant de lui-meme un numero sur un ecran lumineux, style dessin de presse satirique.
@@ -193,16 +203,6 @@ Formats : `.jpg`, `.png`, `.webp` · paysage 16:9 conseillé, 1280 px de large m
 ### `261129-05` — Euro de handball : Les Bleues célèbrent le match nul comme le sommet absolu de la neutralité sportive
 - Rubrique : sport
 - Description suggérée : Dessin de presse montrant deux joueuses de handball de dos, maillots tricolore et blanc, regardant fixement un panneau d'affichage géant indiquant exactement 34 à 34 avec des étincelles de perfection mathématique autour du score.
-- Style conseillé : Illustration éditoriale de presse française, dessin à l'encre et aquarelle sur papier ivoire, trait expressif, palette sobre (noir, ivoire, rouge sombre, touches de couleur douce), composition lisible en format paysage.
-
-### `261129-04` — Négociations salariales : six heures de réunion pour s'accorder sur la couleur du compte-rendu
-- Rubrique : societe
-- Description suggérée : Une grande table de réunion encombrée de tasses à café et de chemises cartonnées, entourée de personnes en costume vues de dos observant avec attention un tableau blanc sur lequel est tracée une simple virgule.
-- Style conseillé : Illustration éditoriale de presse française, dessin à l'encre et aquarelle sur papier ivoire, trait expressif, palette sobre (noir, ivoire, rouge sombre, touches de couleur douce), composition lisible en format paysage.
-
-### `261129-03` — Pétrole aux îles Malouines : le droit maritime valide enfin le pompage en milieu polaire
-- Rubrique : environnement
-- Description suggérée : Dessin de presse humoristique montrant une plateforme pétrolière imposante dans un océan glacial austral, entourée de manchots de dos vêtus de petits costumes d'avocats tenant des dossiers administratifs.
 - Style conseillé : Illustration éditoriale de presse française, dessin à l'encre et aquarelle sur papier ivoire, trait expressif, palette sobre (noir, ivoire, rouge sombre, touches de couleur douce), composition lisible en format paysage.
 
 ## Déjà illustrés (0)
