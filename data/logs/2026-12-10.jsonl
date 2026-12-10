@@ -67,3 +67,24 @@
 {"ts":"2026-12-10T09:14:03.683Z","runId":"20261210091232-54da","level":"info","event":"gemini.call","purpose":"judge","model":"gemini-3.5-flash-lite","inputTokens":982,"outputTokens":82,"costUsd":0.0005}
 {"ts":"2026-12-10T09:14:03.683Z","runId":"20261210091232-54da","level":"info","event":"judge.result","slot":"2026-12-10#2","attempt":2,"humor":7,"coherence":8,"risk":1,"issues":[]}
 {"ts":"2026-12-10T09:14:03.690Z","runId":"20261210091232-54da","level":"info","event":"publish.ok","slot":"2026-12-10#2","id":"1d35910bb752","slug":"presidentielle-2027-les-partis-contraints-de-nommer-leurs","url":"/articles/presidentielle-2027-les-partis-contraints-de-nommer-leurs/","attempt":2,"dryRun":false}
+{"ts":"2026-12-10T09:42:32.899Z","runId":"20261210094232-8af3","level":"info","event":"cycle.start","date":"2026-12-10","due":["2026-12-10#3"],"remainingToday":2,"dryRun":false}
+{"ts":"2026-12-10T09:42:34.356Z","runId":"20261210094232-8af3","level":"info","event":"collect.feed_ok","feed":"franceinfo-une","parsed":31,"kept":25}
+{"ts":"2026-12-10T09:42:34.357Z","runId":"20261210094232-8af3","level":"info","event":"collect.feed_ok","feed":"lemonde-une","parsed":16,"kept":16}
+{"ts":"2026-12-10T09:42:34.357Z","runId":"20261210094232-8af3","level":"info","event":"collect.feed_ok","feed":"liberation","parsed":20,"kept":20}
+{"ts":"2026-12-10T09:42:34.357Z","runId":"20261210094232-8af3","level":"info","event":"collect.feed_ok","feed":"france24","parsed":24,"kept":23}
+{"ts":"2026-12-10T09:42:34.357Z","runId":"20261210094232-8af3","level":"info","event":"collect.feed_ok","feed":"lemonde-politique","parsed":20,"kept":17}
+{"ts":"2026-12-10T09:42:34.357Z","runId":"20261210094232-8af3","level":"info","event":"collect.feed_ok","feed":"franceinfo-politique","parsed":20,"kept":20}
+{"ts":"2026-12-10T09:42:34.357Z","runId":"20261210094232-8af3","level":"info","event":"collect.feed_ok","feed":"lemonde-international","parsed":20,"kept":16}
+{"ts":"2026-12-10T09:42:34.357Z","runId":"20261210094232-8af3","level":"info","event":"collect.feed_ok","feed":"lemonde-eco","parsed":20,"kept":9}
+{"ts":"2026-12-10T09:42:34.358Z","runId":"20261210094232-8af3","level":"info","event":"collect.feed_ok","feed":"lemonde-pixels","parsed":20,"kept":12}
+{"ts":"2026-12-10T09:42:34.358Z","runId":"20261210094232-8af3","level":"info","event":"collect.feed_ok","feed":"lemonde-culture","parsed":20,"kept":14}
+{"ts":"2026-12-10T09:42:34.358Z","runId":"20261210094232-8af3","level":"info","event":"collect.feed_ok","feed":"lemonde-sport","parsed":20,"kept":8}
+{"ts":"2026-12-10T09:42:34.358Z","runId":"20261210094232-8af3","level":"info","event":"collect.feed_ok","feed":"lemonde-planete","parsed":20,"kept":11}
+{"ts":"2026-12-10T09:42:34.358Z","runId":"20261210094232-8af3","level":"info","event":"collect.done","items":191}
+{"ts":"2026-12-10T09:42:34.498Z","runId":"20261210094232-8af3","level":"info","event":"topic.selection","slot":"2026-12-10#3","target":"environnement","candidates":191,"rejected":4,"chosen":"MaPrimeRénov’ n’aidera plus les petits travaux d’économie d’énergie, annonce le ministre du logement","score":4.5}
+{"ts":"2026-12-10T09:42:50.051Z","runId":"20261210094232-8af3","level":"info","event":"gemini.call","purpose":"generate","model":"gemini-3.6-flash","inputTokens":4675,"outputTokens":3021,"costUsd":0.02967}
+{"ts":"2026-12-10T09:42:50.139Z","runId":"20261210094232-8af3","level":"warn","event":"validate.deterministic_failed","slot":"2026-12-10#3","attempt":1,"issues":["chapo_trop_long"]}
+{"ts":"2026-12-10T09:43:08.181Z","runId":"20261210094232-8af3","level":"info","event":"gemini.call","purpose":"generate","model":"gemini-3.6-flash","inputTokens":4725,"outputTokens":2972,"costUsd":0.029378}
+{"ts":"2026-12-10T09:43:08.934Z","runId":"20261210094232-8af3","level":"info","event":"gemini.call","purpose":"judge","model":"gemini-3.5-flash-lite","inputTokens":1005,"outputTokens":88,"costUsd":0.000522}
+{"ts":"2026-12-10T09:43:08.934Z","runId":"20261210094232-8af3","level":"info","event":"judge.result","slot":"2026-12-10#3","attempt":2,"humor":8,"coherence":9,"risk":1,"issues":[]}
+{"ts":"2026-12-10T09:43:08.941Z","runId":"20261210094232-8af3","level":"info","event":"publish.ok","slot":"2026-12-10#3","id":"db8fd7bdf404","slug":"renovation-energetique-le-gouvernement-supprime-les-petits","url":"/articles/renovation-energetique-le-gouvernement-supprime-les-petits/","attempt":2,"dryRun":false}

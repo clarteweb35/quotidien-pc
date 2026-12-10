@@ -5,6 +5,11 @@ Formats : `.jpg`, `.png`, `.webp` · paysage 16:9 conseillé, 1280 px de large m
 
 ## Sans image (40)
 
+### `261210-04` — Rénovation énergétique : le gouvernement supprime les petits travaux pour se concentrer sur l'isolation des cathédrales
+- Rubrique : environnement
+- Description suggérée : Un pavillon de banlieue français recouvert d'un immense cadenas géant et entièrement emballé dans du papier plastique sous vide, avec une petite pancarte plantée dans le jardin.
+- Style conseillé : Illustration éditoriale de presse française, dessin à l'encre et aquarelle sur papier ivoire, trait expressif, palette sobre (noir, ivoire, rouge sombre, touches de couleur douce), composition lisible en format paysage.
+
 ### `261210-03` — Présidentielle 2027 : les partis contraints de nommer leurs propres peluches officielles pour riposter à l'IA
 - Rubrique : politique
 - Description suggérée : Un bureau de campagne électorale solennel avec une peluche assise au bout d'une grande table de réunion en bois verni devant des micros de presse, style dessin de presse satirique.
@@ -198,11 +203,6 @@ Formats : `.jpg`, `.png`, `.webp` · paysage 16:9 conseillé, 1280 px de large m
 ### `261130-01` — Édito : Pourquoi le 1er décembre est le chef-d’œuvre de la neutralité financière absolue
 - Rubrique : editos
 - Description suggérée : Dessin de presse montrant une balance de marchand au centre d'un bureau administratif. D'un côté du plateau se trouve un petit sac d'euros et de l'autre une facture de gaz, maintenant l'ensemble dans un équilibre parfait.
-- Style conseillé : Illustration éditoriale de presse française, dessin à l'encre et aquarelle sur papier ivoire, trait expressif, palette sobre (noir, ivoire, rouge sombre, touches de couleur douce), composition lisible en format paysage.
-
-### `261129-05` — Euro de handball : Les Bleues célèbrent le match nul comme le sommet absolu de la neutralité sportive
-- Rubrique : sport
-- Description suggérée : Dessin de presse montrant deux joueuses de handball de dos, maillots tricolore et blanc, regardant fixement un panneau d'affichage géant indiquant exactement 34 à 34 avec des étincelles de perfection mathématique autour du score.
 - Style conseillé : Illustration éditoriale de presse française, dessin à l'encre et aquarelle sur papier ivoire, trait expressif, palette sobre (noir, ivoire, rouge sombre, touches de couleur douce), composition lisible en format paysage.
 
 ## Déjà illustrés (0)

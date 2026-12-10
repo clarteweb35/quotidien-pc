@@ -1,7 +1,7 @@
 {
   "date": "2026-12-10",
   "target": 5,
-  "publishedCount": 3,
+  "publishedCount": 4,
   "articles": [
     {
       "id": "6195acdd140c",
@@ -23,6 +23,13 @@
       "title": "Présidentielle 2027 : les partis contraints de nommer leurs propres peluches officielles pour riposter à l'IA",
       "category": "politique",
       "slug": "presidentielle-2027-les-partis-contraints-de-nommer-leurs"
+    },
+    {
+      "id": "db8fd7bdf404",
+      "ref": "261210-04",
+      "title": "Rénovation énergétique : le gouvernement supprime les petits travaux pour se concentrer sur l'isolation des cathédrales",
+      "category": "environnement",
+      "slug": "renovation-energetique-le-gouvernement-supprime-les-petits"
     }
   ],
   "slots": [
@@ -62,8 +69,13 @@
     {
       "idx": 3,
       "hhmm": "10:40",
-      "status": "pending",
-      "attempts": 0
+      "attempts": 1,
+      "status": "published",
+      "startedAt": "2026-12-10T09:42:34.360Z",
+      "articleId": "db8fd7bdf404",
+      "publishedAt": "2026-12-10T09:42:34.360Z",
+      "topicId": "29febdccd88c",
+      "lastError": null
     },
     {
       "idx": 4,
@@ -75,19 +87,19 @@
   "rejections": 1,
   "quarantined": 20,
   "api": {
-    "calls": 11,
-    "inputTokens": 32390,
-    "outputTokens": 17921,
-    "costUsd": 0.176698,
+    "calls": 14,
+    "inputTokens": 42795,
+    "outputTokens": 24002,
+    "costUsd": 0.236268,
     "dailyCapUsd": 1,
-    "monthCostUsd": 2.541838,
+    "monthCostUsd": 2.601408,
     "monthlyCapUsd": 15
   },
   "paused": false,
   "lastRun": {
-    "at": "2026-12-10T09:12:32.409Z",
-    "runId": "20261210091232-54da",
-    "published": 2,
+    "at": "2026-12-10T09:42:32.870Z",
+    "runId": "20261210094232-8af3",
+    "published": 1,
     "stopped": null
   }
 }

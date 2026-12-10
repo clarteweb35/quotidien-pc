@@ -7999,6 +7999,14 @@
       "seenAt": "2026-12-10T09:12:52.783Z",
       "status": "used",
       "usedAt": "2026-12-10T09:12:52.783Z"
+    },
+    "29febdccd88c": {
+      "title": "MaPrimeRénov’ n’aidera plus les petits travaux d’économie d’énergie, annonce le ministre du logement",
+      "url": "https://www.lemonde.fr/societe/article/2026/12/09/maprimerenov-n-aidera-plus-les-petits-travaux-d-economie-d-energie-annonce-le-ministre-du-logement_6819827_3224.html",
+      "category": "environnement",
+      "seenAt": "2026-12-10T09:42:34.360Z",
+      "status": "used",
+      "usedAt": "2026-12-10T09:42:34.360Z"
     }
   },
   "slots": {
@@ -9714,13 +9722,22 @@
         "publishedAt": "2026-12-10T09:12:52.783Z",
         "topicId": "d11f39ead197",
         "lastError": null
+      },
+      "3": {
+        "attempts": 1,
+        "status": "published",
+        "startedAt": "2026-12-10T09:42:34.360Z",
+        "articleId": "db8fd7bdf404",
+        "publishedAt": "2026-12-10T09:42:34.360Z",
+        "topicId": "29febdccd88c",
+        "lastError": null
       }
     }
   },
   "lastRun": {
-    "at": "2026-12-10T09:12:32.409Z",
-    "runId": "20261210091232-54da",
-    "published": 2,
+    "at": "2026-12-10T09:42:32.870Z",
+    "runId": "20261210094232-8af3",
+    "published": 1,
     "stopped": null
   },
   "caricatures": {
