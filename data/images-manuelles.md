@@ -3,7 +3,12 @@
 Nommez votre image **exactement comme la référence** (ex. `261024-X1.jpg`) et déposez-la dans `site/src/assets/manual/`.
 Formats : `.jpg`, `.png`, `.webp` · paysage 16:9 conseillé, 1280 px de large minimum.
 
-## Sans image (39)
+## Sans image (40)
+
+### `261210-01` — Édito : Surcharger le Samu par intelligence artificielle est la moindre des politesses technologiques
+- Rubrique : editos
+- Description suggérée : Un smartphone pose sur une table de bureau composant de lui-meme un numero sur un ecran lumineux, style dessin de presse satirique.
+- Style conseillé : Illustration éditoriale de presse française, dessin à l'encre et aquarelle sur papier ivoire, trait expressif, palette sobre (noir, ivoire, rouge sombre, touches de couleur douce), composition lisible en format paysage.
 
 ### `261209-05` — Diplomatie : Un rapport chiffré classe les rumeurs mondiales selon leur temps de clarification
 - Rubrique : monde
@@ -200,6 +205,5 @@ Formats : `.jpg`, `.png`, `.webp` · paysage 16:9 conseillé, 1280 px de large m
 - Description suggérée : Dessin de presse humoristique montrant une plateforme pétrolière imposante dans un océan glacial austral, entourée de manchots de dos vêtus de petits costumes d'avocats tenant des dossiers administratifs.
 - Style conseillé : Illustration éditoriale de presse française, dessin à l'encre et aquarelle sur papier ivoire, trait expressif, palette sobre (noir, ivoire, rouge sombre, touches de couleur douce), composition lisible en format paysage.
 
-## Déjà illustrés (1)
+## Déjà illustrés (0)
 
-- `261129-02` — « No Future », mais avec un PEL : quand la droite entreprend de cadrer l’anarchie (261129-02.jpg)

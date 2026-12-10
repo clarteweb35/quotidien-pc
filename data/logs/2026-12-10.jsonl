@@ -1,0 +1,19 @@
+{"ts":"2026-12-10T08:11:53.046Z","runId":"20261210081152-40e6","level":"info","event":"cycle.start","date":"2026-12-10","due":["2026-12-10#0"],"remainingToday":5,"dryRun":false}
+{"ts":"2026-12-10T08:11:53.862Z","runId":"20261210081152-40e6","level":"info","event":"collect.feed_ok","feed":"franceinfo-une","parsed":31,"kept":25}
+{"ts":"2026-12-10T08:11:53.862Z","runId":"20261210081152-40e6","level":"info","event":"collect.feed_ok","feed":"lemonde-une","parsed":16,"kept":16}
+{"ts":"2026-12-10T08:11:53.862Z","runId":"20261210081152-40e6","level":"info","event":"collect.feed_ok","feed":"liberation","parsed":20,"kept":20}
+{"ts":"2026-12-10T08:11:53.862Z","runId":"20261210081152-40e6","level":"info","event":"collect.feed_ok","feed":"france24","parsed":24,"kept":23}
+{"ts":"2026-12-10T08:11:53.862Z","runId":"20261210081152-40e6","level":"info","event":"collect.feed_ok","feed":"lemonde-politique","parsed":20,"kept":17}
+{"ts":"2026-12-10T08:11:53.862Z","runId":"20261210081152-40e6","level":"info","event":"collect.feed_ok","feed":"franceinfo-politique","parsed":20,"kept":20}
+{"ts":"2026-12-10T08:11:53.862Z","runId":"20261210081152-40e6","level":"info","event":"collect.feed_ok","feed":"lemonde-international","parsed":20,"kept":15}
+{"ts":"2026-12-10T08:11:53.863Z","runId":"20261210081152-40e6","level":"info","event":"collect.feed_ok","feed":"lemonde-eco","parsed":20,"kept":10}
+{"ts":"2026-12-10T08:11:53.863Z","runId":"20261210081152-40e6","level":"info","event":"collect.feed_ok","feed":"lemonde-pixels","parsed":20,"kept":11}
+{"ts":"2026-12-10T08:11:53.863Z","runId":"20261210081152-40e6","level":"info","event":"collect.feed_ok","feed":"lemonde-culture","parsed":20,"kept":13}
+{"ts":"2026-12-10T08:11:53.863Z","runId":"20261210081152-40e6","level":"info","event":"collect.feed_ok","feed":"lemonde-sport","parsed":20,"kept":9}
+{"ts":"2026-12-10T08:11:53.863Z","runId":"20261210081152-40e6","level":"info","event":"collect.feed_ok","feed":"lemonde-planete","parsed":20,"kept":10}
+{"ts":"2026-12-10T08:11:53.863Z","runId":"20261210081152-40e6","level":"info","event":"collect.done","items":189}
+{"ts":"2026-12-10T08:11:54.188Z","runId":"20261210081152-40e6","level":"info","event":"topic.selection","slot":"2026-12-10#0","target":"editos","candidates":189,"rejected":28,"chosen":"L'IA de Google suspectée de surcharger les centres de régulation du Samu, les appels en forte hausse sur un an","score":8.5}
+{"ts":"2026-12-10T08:12:06.486Z","runId":"20261210081152-40e6","level":"info","event":"gemini.call","purpose":"generate","model":"gemini-3.6-flash","inputTokens":4823,"outputTokens":2448,"costUsd":0.025595}
+{"ts":"2026-12-10T08:12:08.306Z","runId":"20261210081152-40e6","level":"info","event":"gemini.call","purpose":"judge","model":"gemini-3.5-flash-lite","inputTokens":882,"outputTokens":94,"costUsd":0.0005}
+{"ts":"2026-12-10T08:12:08.306Z","runId":"20261210081152-40e6","level":"info","event":"judge.result","slot":"2026-12-10#0","attempt":1,"humor":7,"coherence":9,"risk":1,"issues":[]}
+{"ts":"2026-12-10T08:12:08.311Z","runId":"20261210081152-40e6","level":"info","event":"publish.ok","slot":"2026-12-10#0","id":"6195acdd140c","slug":"edito-surcharger-le-samu-par-intelligence-artificielle-est","url":"/articles/edito-surcharger-le-samu-par-intelligence-artificielle-est/","attempt":1,"dryRun":false}
