@@ -26,8 +26,10 @@
     {
       "idx": 1,
       "hhmm": "09:40",
-      "status": "pending",
-      "attempts": 0
+      "attempts": 1,
+      "status": "failed",
+      "startedAt": "2026-12-10T08:42:32.194Z",
+      "lastError": "copie_source"
     },
     {
       "idx": 2,
@@ -48,22 +50,22 @@
       "attempts": 0
     }
   ],
-  "rejections": 0,
-  "quarantined": 19,
+  "rejections": 1,
+  "quarantined": 20,
   "api": {
-    "calls": 2,
-    "inputTokens": 5705,
-    "outputTokens": 2542,
-    "costUsd": 0.026095,
+    "calls": 4,
+    "inputTokens": 15087,
+    "outputTokens": 7923,
+    "costUsd": 0.080526,
     "dailyCapUsd": 1,
-    "monthCostUsd": 2.391235,
+    "monthCostUsd": 2.445666,
     "monthlyCapUsd": 15
   },
   "paused": false,
   "lastRun": {
-    "at": "2026-12-10T08:11:52.830Z",
-    "runId": "20261210081152-40e6",
-    "published": 1,
+    "at": "2026-12-10T08:42:31.457Z",
+    "runId": "20261210084231-ffc3",
+    "published": 0,
     "stopped": null
   }
 }

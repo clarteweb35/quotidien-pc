@@ -1724,6 +1724,107 @@
       "judge": null,
       "status": "quarantined",
       "retries": 0
+    },
+    {
+      "id": "76127faa19f8",
+      "createdAt": "2026-12-10T08:42:32.194Z",
+      "slotKey": "2026-12-10#1",
+      "topic": {
+        "id": "148b746bf6e8",
+        "title": "Le Royaume-Uni lance un plan national de cybersécurité face à la menace iranienne et à la montée des cyberattaques",
+        "summary": "Elaboré avec les services de renseignement, les forces de l’ordre et plus de 500 entreprises, le plan présenté, mercredi, réunit une quarantaine de mesures, pour certaines déjà connues.",
+        "url": "https://www.lemonde.fr/pixels/article/2026/12/09/le-royaume-uni-lance-un-plan-national-de-cybersecurite-face-a-la-menace-iranienne-et-a-la-montee-des-cyberattaques_6819837_4408996.html",
+        "publishedAt": "2026-12-09T18:56:33.000Z",
+        "feedId": "lemonde-pixels",
+        "sourceName": "Le Monde - Pixels",
+        "category": "tech",
+        "score": 7,
+        "kind": "news",
+        "forcedCategory": "tech"
+      },
+      "article": {
+        "status": "ready_for_review",
+        "rejection_reason": "",
+        "title": "Cybersécurité : Le Royaume-Uni présente un plan de 40 mesures fondé sur le débranchement de la prise",
+        "chapo": "Face à la hausse des cyberattaques, Londres a dévoilé une stratégie nationale élaborée avec 500 entreprises. Selon les premières données, éteindre le routeur toutes les deux heures réduirait les intrusions de 99,8 %.",
+        "category": "tech",
+        "tags": [
+          "cybersécurité",
+          "royaume-uni",
+          "piratage",
+          "technologie",
+          "bureaucratie"
+        ],
+        "seo_description": "Le Royaume-Uni dévoile son plan de cybersécurité en 40 mesures. Selon les simulations, la déconnexion des routeurs garantit 99,8 % de protection.",
+        "angle": "Un plan national de cybersécurité britannique affiche une efficacité statistique record reposant essentiellement sur la déconnexion totale des équipements.",
+        "fictional_elements": [
+          "L'Office Britannique du Câble Débranché",
+          "La mesure 14 exigeant de changer de mot de passe toutes les 12 minutes",
+          "Le ratio d'inviolabilité par extinction de routeur"
+        ],
+        "author": "Rémi Zéro",
+        "image_prompt": "Un bureau administratif britannique vintage avec une rangée de routeurs internet recouverts de cadenas géants en métal et de grandes prises électriques débranchées, style dessin de presse humoristique.",
+        "image_alt": "Des routeurs internet fermés avec de gros cadenas sur des bureaux dans un style dessin de presse.",
+        "quality_checks": {
+          "facts_verified": true,
+          "fiction_clearly_satirical": true,
+          "no_invented_quotes": true,
+          "no_personal_attack": true,
+          "original_angle": true,
+          "no_known_duplicate": true
+        },
+        "body": [
+          {
+            "kind": "p",
+            "text": "Face aux menaces informatiques grandissantes et à la sophistication des pirates internationaux, les autorités britanniques ont choisi de frapper un grand coup. Un plan national de cybersécurité regroupant une quarantaine de directives stratégiques a été présenté à la presse. Conçu après des mois de concertation avec les services de renseignement, les forces de l'ordre et plus de cinq cents entreprises du secteur privé, le document affiche une ambition claire : rendre les réseaux nationaux parfaitement imperméables aux attaques extérieures."
+          },
+          {
+            "kind": "h2",
+            "text": "Une métrologie rigoureuse de l'extinction"
+          },
+          {
+            "kind": "p",
+            "text": "Pour justifier la pertinence du dispositif, un bilan chiffré particulièrement détaillé accompagne le lancement. Il ressort des modèles statistiques que 100 % des cyberattaques enregistrées au cours de la dernière décennie ont eu lieu alors que les ordinateurs ciblés étaient allumés et reliés à un réseau télécoms. Fort de ce constat d'une clarté limpide, le plan préconise une approche préventive reposant sur la coupure systématique de l'alimentation électrique dès qu'un courriel suspect franchit le filtre anti-spam."
+          },
+          {
+            "kind": "p",
+            "text": "Selon les projections avancées dans le rapport, l'application stricte de la mesure phare – l'interruption du signal Wi-Fi durant la pause de l'après-midi – permettrait de réduire l'exposition aux logiciels malveillants de près de 99,8 %. Mieux encore, la déconnexion complète des serveurs pendant les week-ends et les jours fériés ramènerait le risque d'intrusion à un niveau strictement égal à zéro."
+          },
+          {
+            "kind": "h2",
+            "text": "Des protocoles d'une grande sobriété numérique"
+          },
+          {
+            "kind": "p",
+            "text": "Outre la gestion des prises murales, la quarantaine de recommandations comprend un volet consacré à la gestion des identifiants. La mesure numéro 14 suggère ainsi d'imposer le renouvellement des mots de passe toutes les douze minutes, en combinant obligatoirement des symboles rares et le nom d'un plat traditionnel britannique. La mesure numéro 27 invite quant à elle les agents administratifs à consigner leurs données confidentielles sur des bloc-notes en papier soigneusement dissimulés sous leur sous-main."
+          },
+          {
+            "kind": "p",
+            "text": "Les analystes soulignent la grande cohérence de l'ensemble. En limitant la consultation des boîtes de réception au strict minimum et en proscrivant l'usage des navigateurs web entre 9 heures et 17 heures, les entreprises britanniques devraient s'assurer une tranquillité numérique inédite."
+          },
+          {
+            "kind": "h2",
+            "text": "Vers un réseau national entièrement hors ligne"
+          },
+          {
+            "kind": "p",
+            "text": "La dernière phase de cette doctrine prévoit d'étendre la méthode aux infrastructures critiques. À terme, la transmission des documents confidentiels au sein de l'administration pourrait de nouveau s'effectuer par courrier recommandé ou par pigeon voyageur bagué, des supports notoirement connus pour leur étanchéité face aux tentatives de hameçonnage."
+          },
+          {
+            "kind": "p",
+            "text": "En démontrant qu'un système d'information inutilisable est aussi un système d'information inviolable, cette stratégie pose les bases d'une cybersécurité moderne, durable et résolument tournée vers le Moyen Âge."
+          }
+        ]
+      },
+      "issues": [
+        {
+          "code": "copie_source",
+          "msg": "Passage recopie de la source"
+        }
+      ],
+      "judge": null,
+      "status": "quarantined",
+      "retries": 0
     }
   ],
   "history": [
@@ -1965,6 +2066,18 @@
       "ts": "2026-12-08T10:14:05.823Z",
       "slot": "2026-12-08#4",
       "topic": "JO d’hiver 2030 : une feuille de route environnementale ambitieuse mais très incomplète",
+      "stage": "validation",
+      "reasons": [
+        "copie_source"
+      ],
+      "messages": [
+        "Passage recopie de la source"
+      ]
+    },
+    {
+      "ts": "2026-12-10T08:42:32.194Z",
+      "slot": "2026-12-10#1",
+      "topic": "Le Royaume-Uni lance un plan national de cybersécurité face à la menace iranienne et à la montée des cyberattaques",
       "stage": "validation",
       "reasons": [
         "copie_source"

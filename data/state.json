@@ -7951,6 +7951,21 @@
       "seenAt": "2026-12-10T08:11:53.863Z",
       "status": "used",
       "usedAt": "2026-12-10T08:11:53.863Z"
+    },
+    "440363c41808": {
+      "title": "Mort de Frank Miller : « Daredevil », « Batman », « Sin City »… les 5 comics à lire pour comprendre l’œuvre du dessinateur",
+      "url": "https://www.lemonde.fr/culture/article/2026/12/09/frank-miller-en-cinq-bd-de-daredevil-a-300_6819722_3246.html",
+      "category": "tech",
+      "seenAt": "2026-12-10T08:42:32.194Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "148b746bf6e8": {
+      "title": "Le Royaume-Uni lance un plan national de cybersécurité face à la menace iranienne et à la montée des cyberattaques",
+      "url": "https://www.lemonde.fr/pixels/article/2026/12/09/le-royaume-uni-lance-un-plan-national-de-cybersecurite-face-a-la-menace-iranienne-et-a-la-montee-des-cyberattaques_6819837_4408996.html",
+      "category": "tech",
+      "seenAt": "2026-12-10T08:42:32.194Z",
+      "status": "rejected"
     }
   },
   "slots": {
@@ -9648,13 +9663,19 @@
         "publishedAt": "2026-12-10T08:11:53.863Z",
         "topicId": "bf4eb8f87614",
         "lastError": null
+      },
+      "1": {
+        "attempts": 1,
+        "status": "failed",
+        "startedAt": "2026-12-10T08:42:32.194Z",
+        "lastError": "copie_source"
       }
     }
   },
   "lastRun": {
-    "at": "2026-12-10T08:11:52.830Z",
-    "runId": "20261210081152-40e6",
-    "published": 1,
+    "at": "2026-12-10T08:42:31.457Z",
+    "runId": "20261210084231-ffc3",
+    "published": 0,
     "stopped": null
   },
   "caricatures": {
