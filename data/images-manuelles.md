@@ -5,6 +5,11 @@ Formats : `.jpg`, `.png`, `.webp` · paysage 16:9 conseillé, 1280 px de large m
 
 ## Sans image (40)
 
+### `261210-05` — Chauffage : Le Conseil de famille s’accorde sur une hausse de 3,9 % des pulls sans toucher au thermostat
+- Rubrique : societe
+- Description suggérée : Des membres d'une famille vus de dos autour d'un radiateur en fonte dans un salon, portant chacun plusieurs pulls et des couvertures sur les épaules, style dessin de presse.
+- Style conseillé : Illustration éditoriale de presse française, dessin à l'encre et aquarelle sur papier ivoire, trait expressif, palette sobre (noir, ivoire, rouge sombre, touches de couleur douce), composition lisible en format paysage.
+
 ### `261210-04` — Rénovation énergétique : le gouvernement supprime les petits travaux pour se concentrer sur l'isolation des cathédrales
 - Rubrique : environnement
 - Description suggérée : Un pavillon de banlieue français recouvert d'un immense cadenas géant et entièrement emballé dans du papier plastique sous vide, avec une petite pancarte plantée dans le jardin.
@@ -198,11 +203,6 @@ Formats : `.jpg`, `.png`, `.webp` · paysage 16:9 conseillé, 1280 px de large m
 ### `261130-02` — Musée Carnavalet : la Culture dresse le bilan chiffré des 842 mètres carrés d’affiches légalement arrachées
 - Rubrique : culture
 - Description suggérée : Un mur d'exposition dans un musée élégant où sont accrochées de grandes affiches colorées en partie déchirées et superposées. Au centre, deux personnes vues de dos en costume tenant un presse-papiers et une règle graduée en train de mesurer une déchirure de papier.
-- Style conseillé : Illustration éditoriale de presse française, dessin à l'encre et aquarelle sur papier ivoire, trait expressif, palette sobre (noir, ivoire, rouge sombre, touches de couleur douce), composition lisible en format paysage.
-
-### `261130-01` — Édito : Pourquoi le 1er décembre est le chef-d’œuvre de la neutralité financière absolue
-- Rubrique : editos
-- Description suggérée : Dessin de presse montrant une balance de marchand au centre d'un bureau administratif. D'un côté du plateau se trouve un petit sac d'euros et de l'autre une facture de gaz, maintenant l'ensemble dans un équilibre parfait.
 - Style conseillé : Illustration éditoriale de presse française, dessin à l'encre et aquarelle sur papier ivoire, trait expressif, palette sobre (noir, ivoire, rouge sombre, touches de couleur douce), composition lisible en format paysage.
 
 ## Déjà illustrés (0)

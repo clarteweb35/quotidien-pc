@@ -8007,6 +8007,46 @@
       "seenAt": "2026-12-10T09:42:34.360Z",
       "status": "used",
       "usedAt": "2026-12-10T09:42:34.360Z"
+    },
+    "11a0f7ca0aa2": {
+      "title": "Discours d'Emmanuel Macron sur la Défense : après le nucléaire, l'IA ouvre un \"nouvel âge\" de la guerre, affirme le chef de l'Etat",
+      "url": "https://www.franceinfo.fr/societe/armee-securite-defense/direct-discours-d-emmanuel-macron-sur-la-defense-le-chef-de-l-etat-va-evoquer-sa-vision-strategique-a-l-heure-de-l-ia-et-des-drones_8323206.html#xtor=RSS-3-[lestitres]",
+      "category": "societe",
+      "seenAt": "2026-12-10T10:12:39.678Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "5c1218659ec7": {
+      "title": "Vente aux enchères : un \"Penseur\" inédit du sculpteur Auguste Rodin vendu 7,2 millions d'euros à Genève",
+      "url": "https://www.franceinfo.fr/culture/arts-expos/sculpture/vente-aux-encheres-un-penseur-inedit-du-sculpteur-auguste-rodin-vendu-7-2-millions-d-euros-a-geneve_8323152.html#xtor=RSS-3-[lestitres]",
+      "category": "societe",
+      "seenAt": "2026-12-10T10:12:39.678Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "e16baad9b73e": {
+      "title": "EN DIRECT, guerre en Ukraine | Vladimir Poutine réaffirme : « Nous ne planifions pas une attaque en Europe » et dit vouloir « défendre Kaliningrad »",
+      "url": "https://www.lemonde.fr/international/live/2026/12/10/en-direct-guerre-en-ukraine-vladimir-poutine-tient-jeudi-sa-traditionnelle-grande-conference-de-fin-d-annee-suivez-les-dernieres-informations_6818765_3210.html",
+      "category": "societe",
+      "seenAt": "2026-12-10T10:12:39.678Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "1cdc9ba8146c": {
+      "title": "«Ça ne le dérangeait pas de me traiter de tous les noms» : au procès des assassinats de deux retraités au Mans, un accusé mis face à ses violences",
+      "url": "https://www.liberation.fr/societe/police-justice/ca-ne-le-derangeait-pas-de-me-traiter-de-tous-les-noms-au-proces-des-assassinats-de-deux-retraites-au-mans-un-accuse-mis-face-a-ses-violences-20261210_2TPADSLHZFDZVHOQ77GHYIPDUM/",
+      "category": "societe",
+      "seenAt": "2026-12-10T10:12:39.678Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "bc1822e2a89b": {
+      "title": "Le prix de référence du gaz augmentera de 3,9% en janvier, une hausse de plus de 56% sur un an",
+      "url": "https://www.franceinfo.fr/economie/le-prix-de-reference-du-gaz-augmentera-de-3-9-en-janvier-une-hausse-de-plus-de-56-sur-un-an_8323161.html#xtor=RSS-3-[lestitres]",
+      "category": "societe",
+      "seenAt": "2026-12-10T10:12:39.678Z",
+      "status": "used",
+      "usedAt": "2026-12-10T10:12:39.678Z"
     }
   },
   "slots": {
@@ -9731,12 +9771,21 @@
         "publishedAt": "2026-12-10T09:42:34.360Z",
         "topicId": "29febdccd88c",
         "lastError": null
+      },
+      "4": {
+        "attempts": 1,
+        "status": "published",
+        "startedAt": "2026-12-10T10:12:39.678Z",
+        "articleId": "bdfe17444269",
+        "publishedAt": "2026-12-10T10:12:39.678Z",
+        "topicId": "bc1822e2a89b",
+        "lastError": null
       }
     }
   },
   "lastRun": {
-    "at": "2026-12-10T09:42:32.870Z",
-    "runId": "20261210094232-8af3",
+    "at": "2026-12-10T10:12:39.320Z",
+    "runId": "20261210101239-2f26",
     "published": 1,
     "stopped": null
   },

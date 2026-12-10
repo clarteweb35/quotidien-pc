@@ -88,3 +88,22 @@
 {"ts":"2026-12-10T09:43:08.934Z","runId":"20261210094232-8af3","level":"info","event":"gemini.call","purpose":"judge","model":"gemini-3.5-flash-lite","inputTokens":1005,"outputTokens":88,"costUsd":0.000522}
 {"ts":"2026-12-10T09:43:08.934Z","runId":"20261210094232-8af3","level":"info","event":"judge.result","slot":"2026-12-10#3","attempt":2,"humor":8,"coherence":9,"risk":1,"issues":[]}
 {"ts":"2026-12-10T09:43:08.941Z","runId":"20261210094232-8af3","level":"info","event":"publish.ok","slot":"2026-12-10#3","id":"db8fd7bdf404","slug":"renovation-energetique-le-gouvernement-supprime-les-petits","url":"/articles/renovation-energetique-le-gouvernement-supprime-les-petits/","attempt":2,"dryRun":false}
+{"ts":"2026-12-10T10:12:39.331Z","runId":"20261210101239-2f26","level":"info","event":"cycle.start","date":"2026-12-10","due":["2026-12-10#4"],"remainingToday":1,"dryRun":false}
+{"ts":"2026-12-10T10:12:39.677Z","runId":"20261210101239-2f26","level":"info","event":"collect.feed_ok","feed":"franceinfo-une","parsed":30,"kept":25}
+{"ts":"2026-12-10T10:12:39.677Z","runId":"20261210101239-2f26","level":"info","event":"collect.feed_ok","feed":"lemonde-une","parsed":16,"kept":16}
+{"ts":"2026-12-10T10:12:39.677Z","runId":"20261210101239-2f26","level":"info","event":"collect.feed_ok","feed":"liberation","parsed":20,"kept":20}
+{"ts":"2026-12-10T10:12:39.677Z","runId":"20261210101239-2f26","level":"info","event":"collect.feed_ok","feed":"france24","parsed":24,"kept":23}
+{"ts":"2026-12-10T10:12:39.677Z","runId":"20261210101239-2f26","level":"info","event":"collect.feed_ok","feed":"lemonde-politique","parsed":20,"kept":18}
+{"ts":"2026-12-10T10:12:39.677Z","runId":"20261210101239-2f26","level":"info","event":"collect.feed_ok","feed":"franceinfo-politique","parsed":20,"kept":20}
+{"ts":"2026-12-10T10:12:39.677Z","runId":"20261210101239-2f26","level":"info","event":"collect.feed_ok","feed":"lemonde-international","parsed":20,"kept":16}
+{"ts":"2026-12-10T10:12:39.677Z","runId":"20261210101239-2f26","level":"info","event":"collect.feed_ok","feed":"lemonde-eco","parsed":20,"kept":8}
+{"ts":"2026-12-10T10:12:39.678Z","runId":"20261210101239-2f26","level":"info","event":"collect.feed_ok","feed":"lemonde-pixels","parsed":20,"kept":12}
+{"ts":"2026-12-10T10:12:39.678Z","runId":"20261210101239-2f26","level":"info","event":"collect.feed_ok","feed":"lemonde-culture","parsed":20,"kept":13}
+{"ts":"2026-12-10T10:12:39.678Z","runId":"20261210101239-2f26","level":"info","event":"collect.feed_ok","feed":"lemonde-sport","parsed":20,"kept":8}
+{"ts":"2026-12-10T10:12:39.678Z","runId":"20261210101239-2f26","level":"info","event":"collect.feed_ok","feed":"lemonde-planete","parsed":20,"kept":12}
+{"ts":"2026-12-10T10:12:39.678Z","runId":"20261210101239-2f26","level":"info","event":"collect.done","items":191}
+{"ts":"2026-12-10T10:12:39.999Z","runId":"20261210101239-2f26","level":"info","event":"topic.selection","slot":"2026-12-10#4","target":"societe","candidates":191,"rejected":4,"chosen":"Le prix de référence du gaz augmentera de 3,9% en janvier, une hausse de plus de 56% sur un an","score":7.5}
+{"ts":"2026-12-10T10:13:13.330Z","runId":"20261210101239-2f26","level":"info","event":"gemini.call","purpose":"generate","model":"gemini-3.6-flash","inputTokens":4659,"outputTokens":3276,"costUsd":0.031559}
+{"ts":"2026-12-10T10:13:14.464Z","runId":"20261210101239-2f26","level":"info","event":"gemini.call","purpose":"judge","model":"gemini-3.5-flash-lite","inputTokens":989,"outputTokens":56,"costUsd":0.000437}
+{"ts":"2026-12-10T10:13:14.464Z","runId":"20261210101239-2f26","level":"info","event":"judge.result","slot":"2026-12-10#4","attempt":1,"humor":8,"coherence":9,"risk":0,"issues":[]}
+{"ts":"2026-12-10T10:13:14.470Z","runId":"20261210101239-2f26","level":"info","event":"publish.ok","slot":"2026-12-10#4","id":"bdfe17444269","slug":"chauffage-le-conseil-de-famille-s-accorde-sur-une-hausse-de","url":"/articles/chauffage-le-conseil-de-famille-s-accorde-sur-une-hausse-de/","attempt":1,"dryRun":false}

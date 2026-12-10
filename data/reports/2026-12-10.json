@@ -1,8 +1,15 @@
 {
   "date": "2026-12-10",
   "target": 5,
-  "publishedCount": 4,
+  "publishedCount": 5,
   "articles": [
+    {
+      "id": "bdfe17444269",
+      "ref": "261210-05",
+      "title": "Chauffage : Le Conseil de famille s’accorde sur une hausse de 3,9 % des pulls sans toucher au thermostat",
+      "category": "societe",
+      "slug": "chauffage-le-conseil-de-famille-s-accorde-sur-une-hausse-de"
+    },
     {
       "id": "6195acdd140c",
       "ref": "261210-01",
@@ -80,25 +87,30 @@
     {
       "idx": 4,
       "hhmm": "11:10",
-      "status": "pending",
-      "attempts": 0
+      "attempts": 1,
+      "status": "published",
+      "startedAt": "2026-12-10T10:12:39.678Z",
+      "articleId": "bdfe17444269",
+      "publishedAt": "2026-12-10T10:12:39.678Z",
+      "topicId": "bc1822e2a89b",
+      "lastError": null
     }
   ],
   "rejections": 1,
   "quarantined": 20,
   "api": {
-    "calls": 14,
-    "inputTokens": 42795,
-    "outputTokens": 24002,
-    "costUsd": 0.236268,
+    "calls": 16,
+    "inputTokens": 48443,
+    "outputTokens": 27334,
+    "costUsd": 0.268264,
     "dailyCapUsd": 1,
-    "monthCostUsd": 2.601408,
+    "monthCostUsd": 2.633404,
     "monthlyCapUsd": 15
   },
   "paused": false,
   "lastRun": {
-    "at": "2026-12-10T09:42:32.870Z",
-    "runId": "20261210094232-8af3",
+    "at": "2026-12-10T10:12:39.320Z",
+    "runId": "20261210101239-2f26",
     "published": 1,
     "stopped": null
   }
