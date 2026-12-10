@@ -107,3 +107,20 @@
 {"ts":"2026-12-10T10:13:14.464Z","runId":"20261210101239-2f26","level":"info","event":"gemini.call","purpose":"judge","model":"gemini-3.5-flash-lite","inputTokens":989,"outputTokens":56,"costUsd":0.000437}
 {"ts":"2026-12-10T10:13:14.464Z","runId":"20261210101239-2f26","level":"info","event":"judge.result","slot":"2026-12-10#4","attempt":1,"humor":8,"coherence":9,"risk":0,"issues":[]}
 {"ts":"2026-12-10T10:13:14.470Z","runId":"20261210101239-2f26","level":"info","event":"publish.ok","slot":"2026-12-10#4","id":"bdfe17444269","slug":"chauffage-le-conseil-de-famille-s-accorde-sur-une-hausse-de","url":"/articles/chauffage-le-conseil-de-famille-s-accorde-sur-une-hausse-de/","attempt":1,"dryRun":false}
+{"ts":"2026-12-10T10:42:28.904Z","runId":"20261210104228-02f3","level":"info","event":"cycle.start","date":"2026-12-10","due":[],"remainingToday":0,"dryRun":false}
+{"ts":"2026-12-10T10:42:29.559Z","runId":"20261210104228-02f3","level":"info","event":"collect.feed_ok","feed":"franceinfo-une","parsed":32,"kept":25}
+{"ts":"2026-12-10T10:42:29.560Z","runId":"20261210104228-02f3","level":"info","event":"collect.feed_ok","feed":"lemonde-une","parsed":16,"kept":16}
+{"ts":"2026-12-10T10:42:29.560Z","runId":"20261210104228-02f3","level":"info","event":"collect.feed_ok","feed":"liberation","parsed":20,"kept":20}
+{"ts":"2026-12-10T10:42:29.561Z","runId":"20261210104228-02f3","level":"info","event":"collect.feed_ok","feed":"france24","parsed":24,"kept":24}
+{"ts":"2026-12-10T10:42:29.561Z","runId":"20261210104228-02f3","level":"info","event":"collect.feed_ok","feed":"lemonde-politique","parsed":20,"kept":18}
+{"ts":"2026-12-10T10:42:29.561Z","runId":"20261210104228-02f3","level":"info","event":"collect.feed_ok","feed":"franceinfo-politique","parsed":20,"kept":20}
+{"ts":"2026-12-10T10:42:29.561Z","runId":"20261210104228-02f3","level":"info","event":"collect.feed_ok","feed":"lemonde-international","parsed":20,"kept":15}
+{"ts":"2026-12-10T10:42:29.561Z","runId":"20261210104228-02f3","level":"info","event":"collect.feed_ok","feed":"lemonde-eco","parsed":20,"kept":8}
+{"ts":"2026-12-10T10:42:29.561Z","runId":"20261210104228-02f3","level":"info","event":"collect.feed_ok","feed":"lemonde-pixels","parsed":20,"kept":12}
+{"ts":"2026-12-10T10:42:29.562Z","runId":"20261210104228-02f3","level":"info","event":"collect.feed_ok","feed":"lemonde-culture","parsed":20,"kept":14}
+{"ts":"2026-12-10T10:42:29.562Z","runId":"20261210104228-02f3","level":"info","event":"collect.feed_ok","feed":"lemonde-sport","parsed":20,"kept":7}
+{"ts":"2026-12-10T10:42:29.562Z","runId":"20261210104228-02f3","level":"info","event":"collect.feed_ok","feed":"lemonde-planete","parsed":20,"kept":13}
+{"ts":"2026-12-10T10:42:45.179Z","runId":"20261210104228-02f3","level":"info","event":"gemini.call","purpose":"caricature","model":"gemini-3.6-flash","inputTokens":310,"outputTokens":1283,"costUsd":0.010088}
+{"ts":"2026-12-10T10:42:56.745Z","runId":"20261210104228-02f3","level":"info","event":"gemini.call","purpose":"image_judge","model":"gemini-3.5-flash-lite","inputTokens":1263,"outputTokens":60,"costUsd":0.000529}
+{"ts":"2026-12-10T10:42:56.745Z","runId":"20261210104228-02f3","level":"info","event":"image.ok","slot":"caricature#2026-12-10","bytes":77062,"costUsd":0}
+{"ts":"2026-12-10T10:42:56.803Z","runId":"20261210104228-02f3","level":"info","event":"caricature.ok","date":"2026-12-10","titre":"L'Aiguille et la montagne"}

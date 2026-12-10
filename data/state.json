@@ -8047,6 +8047,54 @@
       "seenAt": "2026-12-10T10:12:39.678Z",
       "status": "used",
       "usedAt": "2026-12-10T10:12:39.678Z"
+    },
+    "b110713fd37e": {
+      "title": "Gaza : les intempéries submergent les camps de déplacés",
+      "url": "https://www.france24.com/fr/vid%C3%A9o/20261210-gaza-les-intemp%C3%A9ries-submergent-les-camps-de-d%C3%A9plac%C3%A9s",
+      "category": "monde",
+      "seenAt": "2026-12-10T10:42:28.905Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "2c3c976d19e5": {
+      "title": "Vladimir Poutine : un grand show télévisé sur fond de lassitude face à la guerre",
+      "url": "https://www.france24.com/fr/vid%C3%A9o/20261210-vladimir-poutine-un-grand-show-t%C3%A9l%C3%A9vis%C3%A9-sur-fond-de-lassitude-face-%C3%A0-la-guerre",
+      "category": "monde",
+      "seenAt": "2026-12-10T10:42:28.905Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "1dfadaa46810": {
+      "title": "Après le nucléaire, l'IA ouvre un \"nouvel âge\" de la guerre, affirme Emmanuel Macron",
+      "url": "https://www.france24.com/fr/france/20261210-direct-emmanuel-macron-%C3%A9cole-guerre-discours-probablement-annonces-arm%C3%A9e-francaise-d%C3%A9fense",
+      "category": "monde",
+      "seenAt": "2026-12-10T10:42:28.905Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "bebb15898e93": {
+      "title": "L'administration Trump reconnaît que le directeur du FBI Kash Patel s'est rendu à Moscou",
+      "url": "https://www.france24.com/fr/am%C3%A9riques/20261210-administration-trump-reconna%C3%AEt-directeur-fbi-kash-patel-s-est-rendu-moscou",
+      "category": "monde",
+      "seenAt": "2026-12-10T10:42:28.905Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "4d40c7543f1b": {
+      "title": "Prix Nobel de la paix : la Sud-Africaine Navi Pillay honorée à Oslo en l'absence d'Israël",
+      "url": "https://www.france24.com/fr/moyen-orient/20261210-isra%C3%ABl-pr%C3%A9voit-de-bouder-la-c%C3%A9r%C3%A9monie-du-nobel-de-la-paix-d%C3%A9cern%C3%A9-%C3%A0-navi-pillay",
+      "category": "monde",
+      "seenAt": "2026-12-10T10:42:28.905Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "415b6b76c66e": {
+      "title": "L’UE veut mieux contrôler la conformité des « petits colis » importés et propose une nouvelle taxe",
+      "url": "https://www.lemonde.fr/international/article/2026/12/10/l-ue-veut-mieux-controler-la-conformite-des-petits-colis-importes-et-propose-une-nouvelle-taxe_6820308_3210.html",
+      "category": "monde",
+      "seenAt": "2026-12-10T10:42:28.905Z",
+      "status": "used",
+      "usedAt": "2026-12-10T10:42:28.905Z"
     }
   },
   "slots": {
@@ -10001,6 +10049,11 @@
       "lastError": "image_indisponible"
     },
     "2026-12-09": {
+      "status": "published",
+      "attempts": 1,
+      "lastError": null
+    },
+    "2026-12-10": {
       "status": "published",
       "attempts": 1,
       "lastError": null

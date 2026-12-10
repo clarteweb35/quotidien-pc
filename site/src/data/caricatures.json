@@ -1,5 +1,19 @@
 [
   {
+    "date": "2026-12-10",
+    "titre": "L'Aiguille et la montagne",
+    "legende": "Pour financer l'inspection d'un colis sur un million, rien de tel qu'une nouvelle taxe sur tous ceux qui passent à travers.",
+    "alt": "Un douanier examine un seul jouet au sommet d'une montagne gigantesque de paquets, à côté d'un bureaucrate avec une tirelire.",
+    "image": "images/caricatures/2026-12-10.webp",
+    "credit": "Dessin généré par IA · Le Quotidien Presque Certain",
+    "publishedAt": "2026-12-10T10:42:28.905Z",
+    "source": {
+      "name": "Le Monde - International",
+      "title": "L’UE veut mieux contrôler la conformité des « petits colis » importés et propose une nouvelle taxe",
+      "url": "https://www.lemonde.fr/international/article/2026/12/10/l-ue-veut-mieux-controler-la-conformite-des-petits-colis-importes-et-propose-une-nouvelle-taxe_6820308_3210.html"
+    }
+  },
+  {
     "date": "2026-12-09",
     "titre": "Fort Knox du Futur",
     "legende": "Face à la menace des superordinateurs, les banques mondiales misent tout sur le double nœud et les cadenas à deux chiffres.",
