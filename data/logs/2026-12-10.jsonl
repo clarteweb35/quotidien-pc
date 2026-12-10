@@ -125,3 +125,4 @@
 {"ts":"2026-12-10T10:42:56.745Z","runId":"20261210104228-02f3","level":"info","event":"image.ok","slot":"caricature#2026-12-10","bytes":77062,"costUsd":0}
 {"ts":"2026-12-10T10:42:56.803Z","runId":"20261210104228-02f3","level":"info","event":"caricature.ok","date":"2026-12-10","titre":"L'Aiguille et la montagne"}
 {"ts":"2026-12-10T11:12:38.426Z","runId":"20261210111237-2193","level":"info","event":"cycle.start","date":"2026-12-10","due":[],"remainingToday":0,"dryRun":false}
+{"ts":"2026-12-10T11:42:30.900Z","runId":"20261210114230-0bc7","level":"info","event":"cycle.start","date":"2026-12-10","due":[],"remainingToday":0,"dryRun":false}
