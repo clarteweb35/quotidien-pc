@@ -64,3 +64,28 @@
 {"ts":"2026-12-11T09:13:08.916Z","runId":"20261211091232-a52b","level":"warn","event":"validate.deterministic_failed","slot":"2026-12-11#2","attempt":2,"issues":["citation_personne_reelle"]}
 {"ts":"2026-12-11T09:13:08.917Z","runId":"20261211091232-a52b","level":"warn","event":"slot.quarantined","slot":"2026-12-11#2","reasons":["citation_personne_reelle"]}
 {"ts":"2026-12-11T09:13:08.922Z","runId":"20261211091232-a52b","level":"warn","event":"slot.failed","slot":"2026-12-11#2","reason":"citation_personne_reelle"}
+{"ts":"2026-12-11T09:42:37.128Z","runId":"20261211094236-30ee","level":"info","event":"cycle.start","date":"2026-12-11","due":["2026-12-11#2","2026-12-11#3"],"remainingToday":3,"dryRun":false}
+{"ts":"2026-12-11T09:42:37.349Z","runId":"20261211094236-30ee","level":"info","event":"collect.feed_ok","feed":"franceinfo-une","parsed":31,"kept":25}
+{"ts":"2026-12-11T09:42:37.349Z","runId":"20261211094236-30ee","level":"info","event":"collect.feed_ok","feed":"lemonde-une","parsed":16,"kept":16}
+{"ts":"2026-12-11T09:42:37.349Z","runId":"20261211094236-30ee","level":"info","event":"collect.feed_ok","feed":"liberation","parsed":20,"kept":20}
+{"ts":"2026-12-11T09:42:37.349Z","runId":"20261211094236-30ee","level":"info","event":"collect.feed_ok","feed":"france24","parsed":24,"kept":24}
+{"ts":"2026-12-11T09:42:37.349Z","runId":"20261211094236-30ee","level":"info","event":"collect.feed_ok","feed":"lemonde-politique","parsed":20,"kept":14}
+{"ts":"2026-12-11T09:42:37.349Z","runId":"20261211094236-30ee","level":"info","event":"collect.feed_ok","feed":"franceinfo-politique","parsed":20,"kept":20}
+{"ts":"2026-12-11T09:42:37.349Z","runId":"20261211094236-30ee","level":"info","event":"collect.feed_ok","feed":"lemonde-international","parsed":20,"kept":15}
+{"ts":"2026-12-11T09:42:37.350Z","runId":"20261211094236-30ee","level":"info","event":"collect.feed_ok","feed":"lemonde-eco","parsed":20,"kept":13}
+{"ts":"2026-12-11T09:42:37.350Z","runId":"20261211094236-30ee","level":"info","event":"collect.feed_ok","feed":"lemonde-pixels","parsed":20,"kept":12}
+{"ts":"2026-12-11T09:42:37.350Z","runId":"20261211094236-30ee","level":"info","event":"collect.feed_ok","feed":"lemonde-culture","parsed":20,"kept":15}
+{"ts":"2026-12-11T09:42:37.350Z","runId":"20261211094236-30ee","level":"info","event":"collect.feed_ok","feed":"lemonde-sport","parsed":20,"kept":7}
+{"ts":"2026-12-11T09:42:37.350Z","runId":"20261211094236-30ee","level":"info","event":"collect.feed_ok","feed":"lemonde-planete","parsed":20,"kept":6}
+{"ts":"2026-12-11T09:42:37.350Z","runId":"20261211094236-30ee","level":"info","event":"collect.done","items":187}
+{"ts":"2026-12-11T09:42:37.453Z","runId":"20261211094236-30ee","level":"info","event":"topic.selection","slot":"2026-12-11#2","target":"culture","candidates":187,"rejected":5,"chosen":"Le cabaret La Sirène à barbe prend le large, de Dieppe à Paris","score":5}
+{"ts":"2026-12-11T09:42:58.434Z","runId":"20261211094236-30ee","level":"info","event":"gemini.call","purpose":"generate","model":"gemini-3.6-flash","inputTokens":4649,"outputTokens":2394,"costUsd":0.024929}
+{"ts":"2026-12-11T09:42:59.148Z","runId":"20261211094236-30ee","level":"info","event":"gemini.call","purpose":"judge","model":"gemini-3.5-flash-lite","inputTokens":993,"outputTokens":56,"costUsd":0.000438}
+{"ts":"2026-12-11T09:42:59.149Z","runId":"20261211094236-30ee","level":"info","event":"judge.result","slot":"2026-12-11#2","attempt":1,"humor":7,"coherence":9,"risk":0,"issues":[]}
+{"ts":"2026-12-11T09:42:59.154Z","runId":"20261211094236-30ee","level":"info","event":"publish.ok","slot":"2026-12-11#2","id":"2326ad66bbab","slug":"de-dieppe-a-paris-le-bilan-chiffre-tres-rigoureux-de-la","url":"/articles/de-dieppe-a-paris-le-bilan-chiffre-tres-rigoureux-de-la/","attempt":1,"dryRun":false}
+{"ts":"2026-12-11T09:42:59.237Z","runId":"20261211094236-30ee","level":"info","event":"topic.selection","slot":"2026-12-11#3","target":"economie","candidates":187,"rejected":1,"chosen":"Nucléaire : EDF donne son accord financier pour la construction des six premiers réacteurs EPR2","score":5.5}
+{"ts":"2026-12-11T09:43:26.173Z","runId":"20261211094236-30ee","level":"info","event":"gemini.call","purpose":"generate","model":"gemini-3.6-flash","inputTokens":4642,"outputTokens":2101,"costUsd":0.022721}
+{"ts":"2026-12-11T09:43:31.446Z","runId":"20261211094236-30ee","level":"warn","event":"gemini.retry","purpose":"judge","status":503,"attempt":1,"delayMs":4327}
+{"ts":"2026-12-11T09:43:36.482Z","runId":"20261211094236-30ee","level":"info","event":"gemini.call","purpose":"judge","model":"gemini-3.5-flash-lite","inputTokens":873,"outputTokens":56,"costUsd":0.000402}
+{"ts":"2026-12-11T09:43:36.483Z","runId":"20261211094236-30ee","level":"info","event":"judge.result","slot":"2026-12-11#3","attempt":1,"humor":8,"coherence":9,"risk":1,"issues":[]}
+{"ts":"2026-12-11T09:43:36.488Z","runId":"20261211094236-30ee","level":"info","event":"publish.ok","slot":"2026-12-11#3","id":"da83afbd11ac","slug":"edf-valide-le-financement-de-six-reacteurs-epr2-et-lance","url":"/articles/edf-valide-le-financement-de-six-reacteurs-epr2-et-lance/","attempt":1,"dryRun":false}

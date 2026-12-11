@@ -5,6 +5,16 @@ Formats : `.jpg`, `.png`, `.webp` · paysage 16:9 conseillé, 1280 px de large m
 
 ## Sans image (40)
 
+### `261211-04` — EDF valide le financement de six réacteurs EPR2 et lance des études pour en étudier dix-sept autres d'ici mardi
+- Rubrique : economie
+- Description suggérée : Un immense bureau administratif baigné par une lumière grise, rempli de tours de classeurs empilés jusqu'au plafond avec une petite maquette plastique de centrale nucléaire posée au sommet.
+- Style conseillé : Illustration éditoriale de presse française, dessin à l'encre et aquarelle sur papier ivoire, trait expressif, palette sobre (noir, ivoire, rouge sombre, touches de couleur douce), composition lisible en format paysage.
+
+### `261211-03` — De Dieppe à Paris, le bilan chiffré très rigoureux de la tournée d'un cabaret travesti
+- Rubrique : culture
+- Description suggérée : Un camion de tournée garé devant un grand bâtiment parisien en verre et acier, avec des malles de costumes entrouvertes d'où dépassent des plumes colorées et des guirlandes brillantes, dessin de presse.
+- Style conseillé : Illustration éditoriale de presse française, dessin à l'encre et aquarelle sur papier ivoire, trait expressif, palette sobre (noir, ivoire, rouge sombre, touches de couleur douce), composition lisible en format paysage.
+
 ### `261211-02` — Avenir du football français : les dirigeants adoptent la stratégie de l'espoir très fort
 - Rubrique : sport
 - Description suggérée : Une grande table de réunion ovale entourée de fauteuils en cuir vides avec des micros posés sur un tapis vert synthétique imitant un terrain de football.
@@ -193,16 +203,6 @@ Formats : `.jpg`, `.png`, `.webp` · paysage 16:9 conseillé, 1280 px de large m
 ### `261201-03` — Sécurité technologique : Anthropic entre en phase historique d’inactivité contrôlée jusqu’en 2027
 - Rubrique : tech
 - Description suggérée : Un ingénieur vu de dos assis devant un écran d'ordinateur totalement noir dans un bureau épuré, style dessin de presse satirique.
-- Style conseillé : Illustration éditoriale de presse française, dessin à l'encre et aquarelle sur papier ivoire, trait expressif, palette sobre (noir, ivoire, rouge sombre, touches de couleur douce), composition lisible en format paysage.
-
-### `261201-02` — Bruxelles : Un rapport préconise d'accélérer la fin des usines pour laisser l'IA fabriquer du vide
-- Rubrique : monde
-- Description suggérée : Un immense hangar d'usine automobile désert et d'une propreté clinique, au centre duquel se trouve uniquement une petite prise de courant murale, dessin de presse satirique.
-- Style conseillé : Illustration éditoriale de presse française, dessin à l'encre et aquarelle sur papier ivoire, trait expressif, palette sobre (noir, ivoire, rouge sombre, touches de couleur douce), composition lisible en format paysage.
-
-### `261201-01` — Édito : Cessez de râler, des courses plus chères sont une marque de respect pour nos étiquettes
-- Rubrique : editos
-- Description suggérée : Un homme élégant en costume contemple avec ferveur un ticket de caisse géant et une boîte de conserve posée sur un socle de musée, ambiance galerie d'art, style dessin de presse
 - Style conseillé : Illustration éditoriale de presse française, dessin à l'encre et aquarelle sur papier ivoire, trait expressif, palette sobre (noir, ivoire, rouge sombre, touches de couleur douce), composition lisible en format paysage.
 
 ## Déjà illustrés (0)
