@@ -1,8 +1,15 @@
 {
   "date": "2026-12-11",
   "target": 5,
-  "publishedCount": 1,
+  "publishedCount": 2,
   "articles": [
+    {
+      "id": "5d77317b97af",
+      "ref": "261211-02",
+      "title": "Avenir du football français : les dirigeants adoptent la stratégie de l'espoir très fort",
+      "category": "sport",
+      "slug": "avenir-du-football-francais-les-dirigeants-adoptent-la"
+    },
     {
       "id": "2a5fc1b53f94",
       "ref": "261211-01",
@@ -26,8 +33,13 @@
     {
       "idx": 1,
       "hhmm": "09:40",
-      "status": "pending",
-      "attempts": 0
+      "attempts": 1,
+      "status": "published",
+      "startedAt": "2026-12-11T08:42:35.383Z",
+      "articleId": "5d77317b97af",
+      "publishedAt": "2026-12-11T08:42:35.383Z",
+      "topicId": "54304c574a1b",
+      "lastError": null
     },
     {
       "idx": 2,
@@ -51,18 +63,18 @@
   "rejections": 0,
   "quarantined": 20,
   "api": {
-    "calls": 3,
-    "inputTokens": 10616,
-    "outputTokens": 7327,
-    "costUsd": 0.069277,
+    "calls": 8,
+    "inputTokens": 22110,
+    "outputTokens": 12184,
+    "costUsd": 0.119794,
     "dailyCapUsd": 1,
-    "monthCostUsd": 2.713298,
+    "monthCostUsd": 2.763815,
     "monthlyCapUsd": 15
   },
   "paused": false,
   "lastRun": {
-    "at": "2026-12-11T08:12:36.390Z",
-    "runId": "20261211081236-ebc2",
+    "at": "2026-12-11T08:42:34.521Z",
+    "runId": "20261211084234-88f8",
     "published": 1,
     "stopped": null
   }

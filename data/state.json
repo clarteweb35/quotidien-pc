@@ -7919,6 +7919,22 @@
       "seenAt": "2026-12-11T08:12:37.435Z",
       "status": "used",
       "usedAt": "2026-12-11T08:12:37.435Z"
+    },
+    "5608dd96c1f2": {
+      "title": "En montagne, le défi d’apprendre aux jeunes à faire demi-tour, à l’heure d’une course aux exploits parfois mortelle",
+      "url": "https://www.lemonde.fr/sport/article/2026/12/11/en-montagne-le-defi-d-apprendre-aux-jeunes-a-faire-demi-tour-a-l-heure-d-une-course-aux-exploits-parfois-mortelle_6820654_3242.html",
+      "category": "sport",
+      "seenAt": "2026-12-11T08:42:35.383Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "54304c574a1b": {
+      "title": "Droits TV de la Ligue 1 : « Il faut espérer que les 300 millions d’euros obtenus permettront au football professionnel français de sortir la tête de l’eau »",
+      "url": "https://www.lemonde.fr/idees/article/2026/12/11/droits-tv-de-la-ligue-1-il-faut-esperer-que-les-300-millions-d-euros-obtenus-permettront-au-football-professionnel-francais-de-sortir-la-tete-de-l-eau_6820661_3232.html",
+      "category": "sport",
+      "seenAt": "2026-12-11T08:42:35.383Z",
+      "status": "used",
+      "usedAt": "2026-12-11T08:42:35.383Z"
     }
   },
   "slots": {
@@ -9663,12 +9679,21 @@
         "publishedAt": "2026-12-11T08:12:37.435Z",
         "topicId": "1a2819ed12e9",
         "lastError": null
+      },
+      "1": {
+        "attempts": 1,
+        "status": "published",
+        "startedAt": "2026-12-11T08:42:35.383Z",
+        "articleId": "5d77317b97af",
+        "publishedAt": "2026-12-11T08:42:35.383Z",
+        "topicId": "54304c574a1b",
+        "lastError": null
       }
     }
   },
   "lastRun": {
-    "at": "2026-12-11T08:12:36.390Z",
-    "runId": "20261211081236-ebc2",
+    "at": "2026-12-11T08:42:34.521Z",
+    "runId": "20261211084234-88f8",
     "published": 1,
     "stopped": null
   },

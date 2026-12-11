@@ -5,6 +5,11 @@ Formats : `.jpg`, `.png`, `.webp` · paysage 16:9 conseillé, 1280 px de large m
 
 ## Sans image (40)
 
+### `261211-02` — Avenir du football français : les dirigeants adoptent la stratégie de l'espoir très fort
+- Rubrique : sport
+- Description suggérée : Une grande table de réunion ovale entourée de fauteuils en cuir vides avec des micros posés sur un tapis vert synthétique imitant un terrain de football.
+- Style conseillé : Illustration éditoriale de presse française, dessin à l'encre et aquarelle sur papier ivoire, trait expressif, palette sobre (noir, ivoire, rouge sombre, touches de couleur douce), composition lisible en format paysage.
+
 ### `261211-01` — Édito : N’abîmons pas la magie de Noël avec des considérations d’épuisement ou de pouvoir d’achat
 - Rubrique : editos
 - Description suggérée : Dessin satirique d'une silhouette vue de dos croulant sous une pile monumentale de paquets cadeaux illuminés, au pied d'un sapin garni d'étiquettes de prix géantes, ambiance festive et absurde.
@@ -198,11 +203,6 @@ Formats : `.jpg`, `.png`, `.webp` · paysage 16:9 conseillé, 1280 px de large m
 ### `261201-01` — Édito : Cessez de râler, des courses plus chères sont une marque de respect pour nos étiquettes
 - Rubrique : editos
 - Description suggérée : Un homme élégant en costume contemple avec ferveur un ticket de caisse géant et une boîte de conserve posée sur un socle de musée, ambiance galerie d'art, style dessin de presse
-- Style conseillé : Illustration éditoriale de presse française, dessin à l'encre et aquarelle sur papier ivoire, trait expressif, palette sobre (noir, ivoire, rouge sombre, touches de couleur douce), composition lisible en format paysage.
-
-### `261130-03` — Secteur minier : Pour éviter tout risque, les géants du secteur décident de ne plus creuser
-- Rubrique : economie
-- Description suggérée : Une illustration dans le style dessin de presse montrant des cadres en costume assis autour d'une grande table de conseil d'administration, observant solennellement un unique petit caillou posé au centre sous une loupe. Des casques de chantier neufs sont posés à côté de leurs serviettes en cuir.
 - Style conseillé : Illustration éditoriale de presse française, dessin à l'encre et aquarelle sur papier ivoire, trait expressif, palette sobre (noir, ivoire, rouge sombre, touches de couleur douce), composition lisible en format paysage.
 
 ## Déjà illustrés (0)
