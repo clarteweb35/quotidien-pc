@@ -1,5 +1,19 @@
 [
   {
+    "date": "2026-12-11",
+    "titre": "Le grand ménage de printemps",
+    "legende": "Le changement de gouvernement s'annonce historique puisque la couleur des chemises des ministres va enfin varier.",
+    "alt": "Un homme en costume déplace légèrement un dossier sur un bureau surchargé devant une foule impatiente.",
+    "image": "images/caricatures/2026-12-11.webp",
+    "credit": "Dessin généré par IA · Le Quotidien Presque Certain",
+    "publishedAt": "2026-12-11T11:12:35.965Z",
+    "source": {
+      "name": "France 24",
+      "title": "Gadi Eisenkot devient Premier ministre, Israël tourne la page Netanyahu",
+      "url": "https://www.france24.com/fr/vid%C3%A9o/20261211-gadi-eisenkot-devient-premier-ministre-isra%C3%ABl-tourne-la-page-netanyahu"
+    }
+  },
+  {
     "date": "2026-12-10",
     "titre": "L'Aiguille et la montagne",
     "legende": "Pour financer l'inspection d'un colis sur un million, rien de tel qu'une nouvelle taxe sur tous ceux qui passent à travers.",

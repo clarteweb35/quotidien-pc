@@ -8015,6 +8015,22 @@
       "seenAt": "2026-12-11T10:42:33.093Z",
       "status": "excluded",
       "reason": "sensitive"
+    },
+    "efc9e04da63d": {
+      "title": "L’agresseur de Salman Rushdie condamné à dix années supplémentaires de prison",
+      "url": "https://www.france24.com/fr/vid%C3%A9o/20261211-l-agresseur-de-salman-rushdie-condamn%C3%A9-%C3%A0-dix-ann%C3%A9es-suppl%C3%A9mentaires-de-prison",
+      "category": "monde",
+      "seenAt": "2026-12-11T11:12:35.965Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "ea8ab8fcc4eb": {
+      "title": "Gadi Eisenkot devient Premier ministre, Israël tourne la page Netanyahu",
+      "url": "https://www.france24.com/fr/vid%C3%A9o/20261211-gadi-eisenkot-devient-premier-ministre-isra%C3%ABl-tourne-la-page-netanyahu",
+      "category": "monde",
+      "seenAt": "2026-12-11T11:12:35.965Z",
+      "status": "used",
+      "usedAt": "2026-12-11T11:12:35.965Z"
     }
   },
   "slots": {
@@ -10026,9 +10042,9 @@
       "lastError": null
     },
     "2026-12-11": {
-      "status": "failed",
-      "attempts": 1,
-      "lastError": "image_indisponible"
+      "status": "published",
+      "attempts": 2,
+      "lastError": null
     }
   }
 }

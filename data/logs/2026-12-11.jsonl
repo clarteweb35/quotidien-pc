@@ -124,3 +124,20 @@
 {"ts":"2026-12-11T10:42:38.880Z","runId":"20261211104232-a2dc","level":"info","event":"gemini.call","purpose":"caricature","model":"gemini-3.6-flash","inputTokens":294,"outputTokens":934,"costUsd":0.007446}
 {"ts":"2026-12-11T10:42:42.899Z","runId":"20261211104232-a2dc","level":"info","event":"gemini.call","purpose":"image_judge","model":"gemini-3.5-flash-lite","inputTokens":1263,"outputTokens":82,"costUsd":0.000584}
 {"ts":"2026-12-11T10:42:42.899Z","runId":"20261211104232-a2dc","level":"warn","event":"image.rejected","slot":"caricature#2026-12-11","problems":["Présence de texte lisible sur l'image (panneau et signature)"],"flags":{"person":false,"text":true,"photo":false,"disturbing":false}}
+{"ts":"2026-12-11T11:12:35.963Z","runId":"20261211111235-7f9d","level":"info","event":"cycle.start","date":"2026-12-11","due":[],"remainingToday":0,"dryRun":false}
+{"ts":"2026-12-11T11:12:36.855Z","runId":"20261211111235-7f9d","level":"info","event":"collect.feed_ok","feed":"franceinfo-une","parsed":31,"kept":25}
+{"ts":"2026-12-11T11:12:36.856Z","runId":"20261211111235-7f9d","level":"info","event":"collect.feed_ok","feed":"lemonde-une","parsed":16,"kept":16}
+{"ts":"2026-12-11T11:12:36.856Z","runId":"20261211111235-7f9d","level":"info","event":"collect.feed_ok","feed":"liberation","parsed":20,"kept":20}
+{"ts":"2026-12-11T11:12:36.856Z","runId":"20261211111235-7f9d","level":"info","event":"collect.feed_ok","feed":"france24","parsed":24,"kept":23}
+{"ts":"2026-12-11T11:12:36.856Z","runId":"20261211111235-7f9d","level":"info","event":"collect.feed_ok","feed":"lemonde-politique","parsed":20,"kept":13}
+{"ts":"2026-12-11T11:12:36.856Z","runId":"20261211111235-7f9d","level":"info","event":"collect.feed_ok","feed":"franceinfo-politique","parsed":20,"kept":20}
+{"ts":"2026-12-11T11:12:36.856Z","runId":"20261211111235-7f9d","level":"info","event":"collect.feed_ok","feed":"lemonde-international","parsed":20,"kept":14}
+{"ts":"2026-12-11T11:12:36.856Z","runId":"20261211111235-7f9d","level":"info","event":"collect.feed_ok","feed":"lemonde-eco","parsed":20,"kept":14}
+{"ts":"2026-12-11T11:12:36.857Z","runId":"20261211111235-7f9d","level":"info","event":"collect.feed_ok","feed":"lemonde-pixels","parsed":20,"kept":12}
+{"ts":"2026-12-11T11:12:36.857Z","runId":"20261211111235-7f9d","level":"info","event":"collect.feed_ok","feed":"lemonde-culture","parsed":20,"kept":16}
+{"ts":"2026-12-11T11:12:36.857Z","runId":"20261211111235-7f9d","level":"info","event":"collect.feed_ok","feed":"lemonde-sport","parsed":20,"kept":5}
+{"ts":"2026-12-11T11:12:36.857Z","runId":"20261211111235-7f9d","level":"info","event":"collect.feed_ok","feed":"lemonde-planete","parsed":20,"kept":7}
+{"ts":"2026-12-11T11:12:58.662Z","runId":"20261211111235-7f9d","level":"info","event":"gemini.call","purpose":"caricature","model":"gemini-3.6-flash","inputTokens":296,"outputTokens":1026,"costUsd":0.008139}
+{"ts":"2026-12-11T11:13:01.597Z","runId":"20261211111235-7f9d","level":"info","event":"gemini.call","purpose":"image_judge","model":"gemini-3.5-flash-lite","inputTokens":1247,"outputTokens":60,"costUsd":0.000524}
+{"ts":"2026-12-11T11:13:01.597Z","runId":"20261211111235-7f9d","level":"info","event":"image.ok","slot":"caricature#2026-12-11","bytes":129574,"costUsd":0}
+{"ts":"2026-12-11T11:13:01.606Z","runId":"20261211111235-7f9d","level":"info","event":"caricature.ok","date":"2026-12-11","titre":"Le grand ménage de printemps"}
