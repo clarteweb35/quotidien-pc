@@ -89,3 +89,22 @@
 {"ts":"2026-12-11T09:43:36.482Z","runId":"20261211094236-30ee","level":"info","event":"gemini.call","purpose":"judge","model":"gemini-3.5-flash-lite","inputTokens":873,"outputTokens":56,"costUsd":0.000402}
 {"ts":"2026-12-11T09:43:36.483Z","runId":"20261211094236-30ee","level":"info","event":"judge.result","slot":"2026-12-11#3","attempt":1,"humor":8,"coherence":9,"risk":1,"issues":[]}
 {"ts":"2026-12-11T09:43:36.488Z","runId":"20261211094236-30ee","level":"info","event":"publish.ok","slot":"2026-12-11#3","id":"da83afbd11ac","slug":"edf-valide-le-financement-de-six-reacteurs-epr2-et-lance","url":"/articles/edf-valide-le-financement-de-six-reacteurs-epr2-et-lance/","attempt":1,"dryRun":false}
+{"ts":"2026-12-11T10:12:40.210Z","runId":"20261211101239-10bf","level":"info","event":"cycle.start","date":"2026-12-11","due":["2026-12-11#4"],"remainingToday":1,"dryRun":false}
+{"ts":"2026-12-11T10:12:41.086Z","runId":"20261211101239-10bf","level":"warn","event":"collect.feed_failed","feed":"franceinfo-une","error":"HTTP 403"}
+{"ts":"2026-12-11T10:12:41.086Z","runId":"20261211101239-10bf","level":"info","event":"collect.feed_ok","feed":"lemonde-une","parsed":16,"kept":16}
+{"ts":"2026-12-11T10:12:41.086Z","runId":"20261211101239-10bf","level":"info","event":"collect.feed_ok","feed":"liberation","parsed":20,"kept":20}
+{"ts":"2026-12-11T10:12:41.086Z","runId":"20261211101239-10bf","level":"info","event":"collect.feed_ok","feed":"france24","parsed":24,"kept":24}
+{"ts":"2026-12-11T10:12:41.086Z","runId":"20261211101239-10bf","level":"info","event":"collect.feed_ok","feed":"lemonde-politique","parsed":20,"kept":14}
+{"ts":"2026-12-11T10:12:41.086Z","runId":"20261211101239-10bf","level":"warn","event":"collect.feed_failed","feed":"franceinfo-politique","error":"HTTP 403"}
+{"ts":"2026-12-11T10:12:41.086Z","runId":"20261211101239-10bf","level":"info","event":"collect.feed_ok","feed":"lemonde-international","parsed":20,"kept":14}
+{"ts":"2026-12-11T10:12:41.086Z","runId":"20261211101239-10bf","level":"info","event":"collect.feed_ok","feed":"lemonde-eco","parsed":20,"kept":14}
+{"ts":"2026-12-11T10:12:41.087Z","runId":"20261211101239-10bf","level":"info","event":"collect.feed_ok","feed":"lemonde-pixels","parsed":20,"kept":12}
+{"ts":"2026-12-11T10:12:41.087Z","runId":"20261211101239-10bf","level":"info","event":"collect.feed_ok","feed":"lemonde-culture","parsed":20,"kept":15}
+{"ts":"2026-12-11T10:12:41.087Z","runId":"20261211101239-10bf","level":"info","event":"collect.feed_ok","feed":"lemonde-sport","parsed":20,"kept":7}
+{"ts":"2026-12-11T10:12:41.087Z","runId":"20261211101239-10bf","level":"info","event":"collect.feed_ok","feed":"lemonde-planete","parsed":20,"kept":6}
+{"ts":"2026-12-11T10:12:41.087Z","runId":"20261211101239-10bf","level":"info","event":"collect.done","items":142}
+{"ts":"2026-12-11T10:12:41.263Z","runId":"20261211101239-10bf","level":"info","event":"topic.selection","slot":"2026-12-11#4","target":"monde","candidates":142,"rejected":2,"chosen":"Les marchés boursiers chutent à Wall Street après l’annonce de l’augmentation des taux directeurs par la Fed","score":6.5}
+{"ts":"2026-12-11T10:13:02.661Z","runId":"20261211101239-10bf","level":"info","event":"gemini.call","purpose":"generate","model":"gemini-3.6-flash","inputTokens":4610,"outputTokens":2985,"costUsd":0.029303}
+{"ts":"2026-12-11T10:13:03.807Z","runId":"20261211101239-10bf","level":"info","event":"gemini.call","purpose":"judge","model":"gemini-3.5-flash-lite","inputTokens":931,"outputTokens":56,"costUsd":0.000419}
+{"ts":"2026-12-11T10:13:03.808Z","runId":"20261211101239-10bf","level":"info","event":"judge.result","slot":"2026-12-11#4","attempt":1,"humor":7,"coherence":9,"risk":0,"issues":[]}
+{"ts":"2026-12-11T10:13:03.813Z","runId":"20261211101239-10bf","level":"info","event":"publish.ok","slot":"2026-12-11#4","id":"93de3e7470f6","slug":"bourse-de-new-york-les-casques-bleus-deployes-a-wall-street","url":"/articles/bourse-de-new-york-les-casques-bleus-deployes-a-wall-street/","attempt":1,"dryRun":false}

@@ -1,7 +1,7 @@
 {
   "date": "2026-12-11",
   "target": 5,
-  "publishedCount": 4,
+  "publishedCount": 5,
   "articles": [
     {
       "id": "5d77317b97af",
@@ -9,6 +9,13 @@
       "title": "Avenir du football français : les dirigeants adoptent la stratégie de l'espoir très fort",
       "category": "sport",
       "slug": "avenir-du-football-francais-les-dirigeants-adoptent-la"
+    },
+    {
+      "id": "93de3e7470f6",
+      "ref": "261211-05",
+      "title": "Bourse de New York : Les casques bleus déployés à Wall Street après une baisse traumatisante de 1,2 % du Dow Jones",
+      "category": "monde",
+      "slug": "bourse-de-new-york-les-casques-bleus-deployes-a-wall-street"
     },
     {
       "id": "2326ad66bbab",
@@ -80,26 +87,31 @@
     {
       "idx": 4,
       "hhmm": "11:10",
-      "status": "pending",
-      "attempts": 0
+      "attempts": 1,
+      "status": "published",
+      "startedAt": "2026-12-11T10:12:41.087Z",
+      "articleId": "93de3e7470f6",
+      "publishedAt": "2026-12-11T10:12:41.087Z",
+      "topicId": "607e7e0cb357",
+      "lastError": null
     }
   ],
   "rejections": 1,
   "quarantined": 21,
   "api": {
-    "calls": 14,
-    "inputTokens": 42615,
-    "outputTokens": 23292,
-    "costUsd": 0.231064,
+    "calls": 16,
+    "inputTokens": 48156,
+    "outputTokens": 26333,
+    "costUsd": 0.260786,
     "dailyCapUsd": 1,
-    "monthCostUsd": 2.875085,
+    "monthCostUsd": 2.904807,
     "monthlyCapUsd": 15
   },
   "paused": false,
   "lastRun": {
-    "at": "2026-12-11T09:42:36.784Z",
-    "runId": "20261211094236-30ee",
-    "published": 2,
+    "at": "2026-12-11T10:12:39.924Z",
+    "runId": "20261211101239-10bf",
+    "published": 1,
     "stopped": null
   }
 }

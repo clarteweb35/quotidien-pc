@@ -7975,6 +7975,30 @@
       "seenAt": "2026-12-11T09:42:59.154Z",
       "status": "used",
       "usedAt": "2026-12-11T09:42:59.154Z"
+    },
+    "6e4b414bd25b": {
+      "title": "Emmanuel Macron annonce un hommage national pour Ginette Kolinka, infatigable passeuse de mémoire",
+      "url": "https://www.france24.com/fr/france/20261211-emmanuel-macron-hommage-national-ginette-kolinka-infatigable-passeuse-m%C3%A9moire",
+      "category": "monde",
+      "seenAt": "2026-12-11T10:12:41.087Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "f76aeffcc39e": {
+      "title": "Punch, le macaque abandonné à la naissance et devenu star d’Internet, est mort dans son zoo au Japon",
+      "url": "https://www.lemonde.fr/planete/article/2026/12/11/punch-le-macaque-abandonne-a-la-naissance-et-devenu-star-d-internet-est-mort-dans-son-zoo-au-japon_6820688_3244.html",
+      "category": "monde",
+      "seenAt": "2026-12-11T10:12:41.087Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "607e7e0cb357": {
+      "title": "Les marchés boursiers chutent à Wall Street après l’annonce de l’augmentation des taux directeurs par la Fed",
+      "url": "https://www.lemonde.fr/economie/article/2026/12/11/les-marches-chutent-a-wall-street-apres-l-annonce-de-l-augmentation-des-taux-directeurs-par-la-fed_6820478_3234.html",
+      "category": "monde",
+      "seenAt": "2026-12-11T10:12:41.087Z",
+      "status": "used",
+      "usedAt": "2026-12-11T10:12:41.087Z"
     }
   },
   "slots": {
@@ -9746,13 +9770,22 @@
         "publishedAt": "2026-12-11T09:42:59.154Z",
         "topicId": "beff09ea7cc5",
         "lastError": null
+      },
+      "4": {
+        "attempts": 1,
+        "status": "published",
+        "startedAt": "2026-12-11T10:12:41.087Z",
+        "articleId": "93de3e7470f6",
+        "publishedAt": "2026-12-11T10:12:41.087Z",
+        "topicId": "607e7e0cb357",
+        "lastError": null
       }
     }
   },
   "lastRun": {
-    "at": "2026-12-11T09:42:36.784Z",
-    "runId": "20261211094236-30ee",
-    "published": 2,
+    "at": "2026-12-11T10:12:39.924Z",
+    "runId": "20261211101239-10bf",
+    "published": 1,
     "stopped": null
   },
   "caricatures": {
