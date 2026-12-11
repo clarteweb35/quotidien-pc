@@ -7695,6 +7695,230 @@
       "seenAt": "2026-12-10T10:42:28.905Z",
       "status": "used",
       "usedAt": "2026-12-10T10:42:28.905Z"
+    },
+    "bb9e85a2cdd5": {
+      "title": "Emmanuel Macron va présider une cérémonie d'hommage national à Ginette Kolinka, rescapée d'Auschwitz devenue passeuse de la mémoire de la Shoah",
+      "url": "https://www.franceinfo.fr/politique/emmanuel-macron-va-presider-une-ceremonie-d-hommage-national-a-ginette-kolinka-rescapee-d-auschwitz-devenue-passeuse-de-la-memoire-de-la-shoah_8324679.html#xtor=RSS-3-[lestitres]",
+      "category": "societe",
+      "seenAt": "2026-12-11T08:12:37.435Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "0942d9d892d8": {
+      "title": "Comment la France a livré à l'Azerbaïdjan un repenti des services de renseignement du pays",
+      "url": "https://www.franceinfo.fr/monde/comment-la-france-a-livre-a-l-azerbaidjan-un-repenti-des-services-de-renseignement-du-pays_8324532.html#xtor=RSS-3-[lestitres]",
+      "category": "societe",
+      "seenAt": "2026-12-11T08:12:37.435Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "3104f9d9b7e0": {
+      "title": "Au moins quatre morts dans des frappes russes sur plusieurs villes ukrainiennes, Volodymyr Zelensky estime que \"la Russie ne s'intéresse qu'à la poursuite des tueries\"",
+      "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/au-moins-quatre-morts-dans-des-frappes-russes-sur-plusieurs-villes-ukrainiennes-volodymyr-zelensky-estime-que-la-russie-ne-s-interesse-qu-a-la-poursuite-des-tueries_8324655.html#xtor=RSS-3-[lestitres]",
+      "category": "societe",
+      "seenAt": "2026-12-11T08:12:37.435Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "9c52bf7283c9": {
+      "title": "A Kiev, la peur quotidienne des familles qui vivent sous la menace des frappes",
+      "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/a-kiev-la-peur-quotidienne-des-familles-qui-vivent-au-rythme-des-frappes_8324175.html#xtor=RSS-3-[lestitres]",
+      "category": "societe",
+      "seenAt": "2026-12-11T08:12:37.435Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "b8c2adb6a21c": {
+      "title": "\"Une femme SDF, au bout de 8 heures, elle est violée\" : Anne Lorient, ancienne sans-abri raconte le quotidien des sans domicile dans la rue",
+      "url": "https://www.franceinfo.fr/economie/immobilier/immobilier-indigne/temoignage-une-femme-sdf-au-bout-de-8-heures-elle-est-violee-anne-lorient-ancienne-sans-abri-raconte-le-quotidien-des-sans-domicile-dans-la-rue_8323983.html#xtor=RSS-3-[lestitres]",
+      "category": "societe",
+      "seenAt": "2026-12-11T08:12:37.435Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "c695c64f2207": {
+      "title": "Don McLean, le chanteur du tube \"American Pie\", est mort à l'âge de 81 ans",
+      "url": "https://www.franceinfo.fr/culture/musique/don-mclean-le-chanteur-du-tube-american-pie-est-mort-a-l-age-de-81-ans_8324553.html#xtor=RSS-3-[lestitres]",
+      "category": "societe",
+      "seenAt": "2026-12-11T08:12:37.435Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "fa813e2ed1d3": {
+      "title": "\"C'est une manière de parler de la Shoah qui disparaît\" : quel héritage laisse la rescapée Ginette Kolinka ?",
+      "url": "https://www.franceinfo.fr/societe/seconde-guerre-mondiale/c-est-une-maniere-de-parler-de-la-shoah-qui-disparait-quel-heritage-laisse-la-rescapee-ginette-kolinka_8324259.html#xtor=RSS-3-[lestitres]",
+      "category": "societe",
+      "seenAt": "2026-12-11T08:12:37.435Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "fc83ead6b023": {
+      "title": "« Nous ne pouvons pas changer le passé, ni effacer la douleur de la guerre. Mais nous pouvons écrire l’avenir » : la mission réparation de Gadi Eisenkot, quinzième premier ministre d’Israël",
+      "url": "https://www.lemonde.fr/international/article/2026/12/11/nous-ne-pouvons-pas-changer-le-passe-ni-effacer-la-douleur-de-la-guerre-mais-nous-pouvons-ecrire-l-avenir-la-mission-reparation-de-gadi-eisenkot-quinzieme-premier-ministre-d-israel_6820444_3210.html",
+      "category": "societe",
+      "seenAt": "2026-12-11T08:12:37.435Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "198998c20a80": {
+      "title": "EN DIRECT, guerre en Ukraine : quatre morts dans des frappes russes sur plusieurs villes ukrainiennes",
+      "url": "https://www.lemonde.fr/international/live/2026/12/11/en-direct-guerre-en-ukraine-a-pekin-jean-noel-barrot-appelle-la-chine-a-aider-a-eviter-une-escalade_6818765_3210.html",
+      "category": "societe",
+      "seenAt": "2026-12-11T08:12:37.435Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "2edf0ad1ccd2": {
+      "title": "En Colombie, quatre personnes arrêtées après l’attaque au drone visant le président Abelardo de la Espriella",
+      "url": "https://www.lemonde.fr/international/article/2026/12/11/en-colombie-quatre-personnes-arretees-apres-l-attaque-au-drone-visant-le-president-abelardo-de-la-espriella_6820576_3210.html",
+      "category": "societe",
+      "seenAt": "2026-12-11T08:12:37.435Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "30e23f82955b": {
+      "title": "Mort de Ginette Kolinka : Emmanuel Macron va présider une cérémonie d’hommage national la semaine prochaine",
+      "url": "https://www.lemonde.fr/politique/article/2026/12/11/mort-de-ginette-kolinka-emmanuel-macron-va-presider-une-ceremonie-d-hommage-national_6820672_823448.html",
+      "category": "societe",
+      "seenAt": "2026-12-11T08:12:37.435Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "1810ad665fa3": {
+      "title": "Affaire Saint-Genès : pourquoi l’ex-instituteur a été condamné à vingt ans de prison",
+      "url": "https://www.lemonde.fr/societe/article/2026/12/10/affaire-saint-genes-pourquoi-l-ex-instituteur-a-ete-condamne-a-vingt-ans-de-prison_6820393_3224.html",
+      "category": "societe",
+      "seenAt": "2026-12-11T08:12:37.435Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "5f4ad4565e73": {
+      "title": "«Nous sommes passés à ça du crime parfait» : aux assises de la Sarthe, l’erreur presque fatale du médecin qui a signé le certificat de décès de Monique Calippe",
+      "url": "https://www.liberation.fr/societe/police-justice/nous-sommes-passes-a-ca-du-crime-parfait-aux-assises-de-la-sarthe-lerreur-presque-fatale-du-medecin-qui-a-signe-le-certificat-de-deces-de-monique-calippe-20261211_SBSWY2Q35JBD5LA6Q5C4NSHYMQ/",
+      "category": "societe",
+      "seenAt": "2026-12-11T08:12:37.435Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "3ec8905cd1ec": {
+      "title": "Mort de Ginette Kolinka, survivante d’Auschwitz : l’Elysée annonce une cérémonie d’hommage national présidée par Macron",
+      "url": "https://www.liberation.fr/sciences/histoire/mort-de-ginette-kolinka-survivante-dauschwitz-lelysee-annonce-une-ceremonie-dhommage-national-presidee-par-macron-20261211_HFBIT3PX35AK3IAGIG6GK7LGSY/",
+      "category": "societe",
+      "seenAt": "2026-12-11T08:12:37.435Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "5708f96ecc16": {
+      "title": "«On parle de l’avenir de nos enfants, c’est irresponsable» : sur la qualité de l’air, le gouvernement Lecornu fuit ses responsabilités",
+      "url": "https://www.liberation.fr/societe/sante/on-parle-de-lavenir-de-nos-enfants-cest-irresponsable-sur-la-qualite-de-lair-le-gouvernement-lecornu-fuit-ses-responsabilites-20261211_OMATGW2ICVDAVHTTDJVP4MNYVM/",
+      "category": "societe",
+      "seenAt": "2026-12-11T08:12:37.435Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "65fb6757b6bc": {
+      "title": "Au côté des victimes de Gilles Delignac, condamné pour viols : «On imagine un monstre mais il ne m’a pas fait peur»",
+      "url": "https://www.liberation.fr/societe/police-justice/au-cote-des-victimes-de-gilles-delignac-condamne-pour-viols-on-imagine-un-monstre-mais-il-ne-ma-pas-fait-peur-20261210_4B52MMKANZBPJF7UTC7XX3M6YQ/",
+      "category": "societe",
+      "seenAt": "2026-12-11T08:12:37.435Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "8ced2c5fea9e": {
+      "title": "Tal Bruttmann, historien : «Ginette Kolinka ne cherchait pas à plaire à son auditoire, elle était extrêmement rigoureuse»",
+      "url": "https://www.liberation.fr/societe/tal-bruttmann-historien-ginette-kolinka-ne-cherchait-pas-a-plaire-a-son-auditoire-elle-etait-extremement-rigoureuse-20261210_ZENVXD7FLJD7VDWKGXJ7RB5FVA/",
+      "category": "societe",
+      "seenAt": "2026-12-11T08:12:37.435Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "04e302784ada": {
+      "title": "Ukraine en direct : le chef de la diplomatie française appelle Pékin à aider à éviter une \"escalade\"",
+      "url": "https://www.france24.com/fr/europe/20261211-en-direct-ukraine-russie-frappes-zelensky-poutine-chine",
+      "category": "monde",
+      "seenAt": "2026-12-11T08:12:37.435Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "ab5fcde197ab": {
+      "title": "Après 19 ans cumulés de règne en Israël, Benjamin Netanyahu quitte le pouvoir",
+      "url": "https://www.france24.com/fr/moyen-orient/20261210-israel-apres-19-ans-cumules-regne-benjamin-netanyahu-contraint-au-retrait-gadi-eisenkot",
+      "category": "monde",
+      "seenAt": "2026-12-11T08:12:37.435Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "47fa69fd3c8e": {
+      "title": "Ginette Kolinka, survivante d'Auschwitz, témoigne",
+      "url": "https://www.france24.com/fr/vid%C3%A9o/20261210-ginnette-kolinka-survivante-d-auschwitz-t%C3%A9moigne",
+      "category": "monde",
+      "seenAt": "2026-12-11T08:12:37.435Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "ef2c29f178a0": {
+      "title": "Cinq ans de guerre en Ukraine : quel cap pour Poutine ?",
+      "url": "https://www.france24.com/fr/%C3%A9missions/questions-directes/20261210-5-ans-de-guerre-quel-cap-pour-poutine",
+      "category": "monde",
+      "seenAt": "2026-12-11T08:12:37.435Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "c40facb6890f": {
+      "title": "Cinq ans de guerre en Ukraine : quel cap pour Poutine ?",
+      "url": "https://www.france24.com/fr/vid%C3%A9o/20261210-5-ans-de-guerre-quel-cap-pour-poutine",
+      "category": "monde",
+      "seenAt": "2026-12-11T08:12:37.435Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "91395b7e29b8": {
+      "title": "\"Sale juif, sale Arabe\" : Sabyl Ghoussoub dénonce la montée du racisme en France",
+      "url": "https://www.france24.com/fr/vid%C3%A9o/20261210-sale-juif-sale-arabe-sabyl-ghoussoub-d%C3%A9nonce-la-mont%C3%A9e-du-racisme-en-france",
+      "category": "monde",
+      "seenAt": "2026-12-11T08:12:37.435Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "006ca6082dec": {
+      "title": "Aux Maldives, un cyclone touche terre, une première depuis 1878",
+      "url": "https://www.lemonde.fr/international/article/2026/12/11/aux-maldives-un-cyclone-touche-terre-une-premiere-depuis-1878_6820666_3210.html",
+      "category": "monde",
+      "seenAt": "2026-12-11T08:12:37.435Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "f66b271719e2": {
+      "title": "Inculpé en Californie, le père de Meghan Markle plaide non coupable de détention d’images pédocriminelles",
+      "url": "https://www.lemonde.fr/international/article/2026/12/11/inculpe-en-californie-le-pere-de-meghan-markle-plaide-non-coupable-de-detention-d-images-pedocriminelles_6820543_3210.html",
+      "category": "monde",
+      "seenAt": "2026-12-11T08:12:37.435Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "644efcbffac4": {
+      "title": "L’assaillant de Salman Rushdie condamné à dix ans de prison supplémentaires pour terrorisme aux Etats-Unis",
+      "url": "https://www.lemonde.fr/international/article/2026/12/11/l-assaillant-de-salman-rushdie-condamne-a-dix-ans-de-prison-supplementaires-pour-terrorisme-aux-etats-unis_6820411_3210.html",
+      "category": "monde",
+      "seenAt": "2026-12-11T08:12:37.435Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "31814a157700": {
+      "title": "Le déraillement, sans victimes, d’une rame d’essai d’un train Oxygène, près de Montauban, menace le lancement de ces nouveaux Intercités",
+      "url": "https://www.lemonde.fr/economie/article/2026/12/10/le-deraillement-sans-victimes-d-une-rame-d-essai-d-un-train-oxygene-pres-de-montauban-menace-le-lancement-de-ces-nouveaux-intercites_6820387_3234.html",
+      "category": "monde",
+      "seenAt": "2026-12-11T08:12:37.435Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "1a2819ed12e9": {
+      "title": "\"J'ai envie que ça reste magique malgré la hausse des prix\" : Noël, double charge mentale pour les femmes dans un contexte de pouvoir d'achat restreint",
+      "url": "https://www.franceinfo.fr/economie/pouvoir-achat/reportage-j-ai-envie-que-ca-reste-magique-malgre-la-hausse-des-prix-noel-double-charge-mentale-pour-les-femmes-dans-un-contexte-de-pouvoir-d-achat-restreint_8324565.html#xtor=RSS-3-[lestitres]",
+      "category": "editos",
+      "seenAt": "2026-12-11T08:12:37.435Z",
+      "status": "used",
+      "usedAt": "2026-12-11T08:12:37.435Z"
     }
   },
   "slots": {
@@ -9429,11 +9653,22 @@
         "topicId": "bc1822e2a89b",
         "lastError": null
       }
+    },
+    "2026-12-11": {
+      "0": {
+        "attempts": 1,
+        "status": "published",
+        "startedAt": "2026-12-11T08:12:37.435Z",
+        "articleId": "2a5fc1b53f94",
+        "publishedAt": "2026-12-11T08:12:37.435Z",
+        "topicId": "1a2819ed12e9",
+        "lastError": null
+      }
     }
   },
   "lastRun": {
-    "at": "2026-12-10T10:12:39.320Z",
-    "runId": "20261210101239-2f26",
+    "at": "2026-12-11T08:12:36.390Z",
+    "runId": "20261211081236-ebc2",
     "published": 1,
     "stopped": null
   },

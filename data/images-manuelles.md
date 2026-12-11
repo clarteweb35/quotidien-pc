@@ -5,6 +5,11 @@ Formats : `.jpg`, `.png`, `.webp` · paysage 16:9 conseillé, 1280 px de large m
 
 ## Sans image (40)
 
+### `261211-01` — Édito : N’abîmons pas la magie de Noël avec des considérations d’épuisement ou de pouvoir d’achat
+- Rubrique : editos
+- Description suggérée : Dessin satirique d'une silhouette vue de dos croulant sous une pile monumentale de paquets cadeaux illuminés, au pied d'un sapin garni d'étiquettes de prix géantes, ambiance festive et absurde.
+- Style conseillé : Illustration éditoriale de presse française, dessin à l'encre et aquarelle sur papier ivoire, trait expressif, palette sobre (noir, ivoire, rouge sombre, touches de couleur douce), composition lisible en format paysage.
+
 ### `261210-05` — Chauffage : Le Conseil de famille s’accorde sur une hausse de 3,9 % des pulls sans toucher au thermostat
 - Rubrique : societe
 - Description suggérée : Des membres d'une famille vus de dos autour d'un radiateur en fonte dans un salon, portant chacun plusieurs pulls et des couvertures sur les épaules, style dessin de presse.
@@ -198,11 +203,6 @@ Formats : `.jpg`, `.png`, `.webp` · paysage 16:9 conseillé, 1280 px de large m
 ### `261130-03` — Secteur minier : Pour éviter tout risque, les géants du secteur décident de ne plus creuser
 - Rubrique : economie
 - Description suggérée : Une illustration dans le style dessin de presse montrant des cadres en costume assis autour d'une grande table de conseil d'administration, observant solennellement un unique petit caillou posé au centre sous une loupe. Des casques de chantier neufs sont posés à côté de leurs serviettes en cuir.
-- Style conseillé : Illustration éditoriale de presse française, dessin à l'encre et aquarelle sur papier ivoire, trait expressif, palette sobre (noir, ivoire, rouge sombre, touches de couleur douce), composition lisible en format paysage.
-
-### `261130-02` — Musée Carnavalet : la Culture dresse le bilan chiffré des 842 mètres carrés d’affiches légalement arrachées
-- Rubrique : culture
-- Description suggérée : Un mur d'exposition dans un musée élégant où sont accrochées de grandes affiches colorées en partie déchirées et superposées. Au centre, deux personnes vues de dos en costume tenant un presse-papiers et une règle graduée en train de mesurer une déchirure de papier.
 - Style conseillé : Illustration éditoriale de presse française, dessin à l'encre et aquarelle sur papier ivoire, trait expressif, palette sobre (noir, ivoire, rouge sombre, touches de couleur douce), composition lisible en format paysage.
 
 ## Déjà illustrés (0)

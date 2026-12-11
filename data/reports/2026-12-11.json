@@ -1,14 +1,27 @@
 {
   "date": "2026-12-11",
   "target": 5,
-  "publishedCount": 0,
-  "articles": [],
+  "publishedCount": 1,
+  "articles": [
+    {
+      "id": "2a5fc1b53f94",
+      "ref": "261211-01",
+      "title": "Édito : N’abîmons pas la magie de Noël avec des considérations d’épuisement ou de pouvoir d’achat",
+      "category": "editos",
+      "slug": "edito-n-abimons-pas-la-magie-de-noel-avec-des"
+    }
+  ],
   "slots": [
     {
       "idx": 0,
       "hhmm": "09:10",
-      "status": "pending",
-      "attempts": 0
+      "attempts": 1,
+      "status": "published",
+      "startedAt": "2026-12-11T08:12:37.435Z",
+      "articleId": "2a5fc1b53f94",
+      "publishedAt": "2026-12-11T08:12:37.435Z",
+      "topicId": "1a2819ed12e9",
+      "lastError": null
     },
     {
       "idx": 1,
@@ -38,18 +51,18 @@
   "rejections": 0,
   "quarantined": 20,
   "api": {
-    "calls": 0,
-    "inputTokens": 0,
-    "outputTokens": 0,
-    "costUsd": 0,
+    "calls": 3,
+    "inputTokens": 10616,
+    "outputTokens": 7327,
+    "costUsd": 0.069277,
     "dailyCapUsd": 1,
-    "monthCostUsd": 2.644021,
+    "monthCostUsd": 2.713298,
     "monthlyCapUsd": 15
   },
   "paused": false,
   "lastRun": {
-    "at": "2026-12-10T10:12:39.320Z",
-    "runId": "20261210101239-2f26",
+    "at": "2026-12-11T08:12:36.390Z",
+    "runId": "20261211081236-ebc2",
     "published": 1,
     "stopped": null
   }

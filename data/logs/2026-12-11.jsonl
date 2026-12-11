@@ -1,1 +1,22 @@
 {"ts":"2026-12-11T01:55:52.631Z","runId":"20261211015552-7b63","level":"info","event":"cycle.start","date":"2026-12-11","due":[],"remainingToday":5,"dryRun":false}
+{"ts":"2026-12-11T08:12:36.402Z","runId":"20261211081236-ebc2","level":"info","event":"cycle.start","date":"2026-12-11","due":["2026-12-11#0"],"remainingToday":5,"dryRun":false}
+{"ts":"2026-12-11T08:12:37.433Z","runId":"20261211081236-ebc2","level":"info","event":"collect.feed_ok","feed":"franceinfo-une","parsed":31,"kept":25}
+{"ts":"2026-12-11T08:12:37.433Z","runId":"20261211081236-ebc2","level":"info","event":"collect.feed_ok","feed":"lemonde-une","parsed":16,"kept":16}
+{"ts":"2026-12-11T08:12:37.433Z","runId":"20261211081236-ebc2","level":"info","event":"collect.feed_ok","feed":"liberation","parsed":20,"kept":20}
+{"ts":"2026-12-11T08:12:37.433Z","runId":"20261211081236-ebc2","level":"info","event":"collect.feed_ok","feed":"france24","parsed":24,"kept":24}
+{"ts":"2026-12-11T08:12:37.433Z","runId":"20261211081236-ebc2","level":"info","event":"collect.feed_ok","feed":"lemonde-politique","parsed":20,"kept":15}
+{"ts":"2026-12-11T08:12:37.433Z","runId":"20261211081236-ebc2","level":"info","event":"collect.feed_ok","feed":"franceinfo-politique","parsed":20,"kept":20}
+{"ts":"2026-12-11T08:12:37.434Z","runId":"20261211081236-ebc2","level":"info","event":"collect.feed_ok","feed":"lemonde-international","parsed":20,"kept":15}
+{"ts":"2026-12-11T08:12:37.434Z","runId":"20261211081236-ebc2","level":"info","event":"collect.feed_ok","feed":"lemonde-eco","parsed":20,"kept":12}
+{"ts":"2026-12-11T08:12:37.434Z","runId":"20261211081236-ebc2","level":"info","event":"collect.feed_ok","feed":"lemonde-pixels","parsed":20,"kept":10}
+{"ts":"2026-12-11T08:12:37.434Z","runId":"20261211081236-ebc2","level":"info","event":"collect.feed_ok","feed":"lemonde-culture","parsed":20,"kept":13}
+{"ts":"2026-12-11T08:12:37.434Z","runId":"20261211081236-ebc2","level":"info","event":"collect.feed_ok","feed":"lemonde-sport","parsed":20,"kept":6}
+{"ts":"2026-12-11T08:12:37.434Z","runId":"20261211081236-ebc2","level":"info","event":"collect.feed_ok","feed":"lemonde-planete","parsed":20,"kept":9}
+{"ts":"2026-12-11T08:12:37.434Z","runId":"20261211081236-ebc2","level":"info","event":"collect.done","items":185}
+{"ts":"2026-12-11T08:12:37.894Z","runId":"20261211081236-ebc2","level":"info","event":"topic.selection","slot":"2026-12-11#0","target":"editos","candidates":185,"rejected":27,"chosen":"\"J'ai envie que ça reste magique malgré la hausse des prix\" : Noël, double charge mentale pour les femmes dans un contexte de pouvoir d'achat restreint","score":8.5}
+{"ts":"2026-12-11T08:12:58.764Z","runId":"20261211081236-ebc2","level":"info","event":"gemini.call","purpose":"generate","model":"gemini-3.6-flash","inputTokens":4812,"outputTokens":3650,"costUsd":0.034593}
+{"ts":"2026-12-11T08:12:58.827Z","runId":"20261211081236-ebc2","level":"warn","event":"validate.deterministic_failed","slot":"2026-12-11#0","attempt":1,"issues":["chapo_trop_long"]}
+{"ts":"2026-12-11T08:13:20.014Z","runId":"20261211081236-ebc2","level":"info","event":"gemini.call","purpose":"generate","model":"gemini-3.6-flash","inputTokens":4862,"outputTokens":3583,"costUsd":0.034166}
+{"ts":"2026-12-11T08:13:21.104Z","runId":"20261211081236-ebc2","level":"info","event":"gemini.call","purpose":"judge","model":"gemini-3.5-flash-lite","inputTokens":942,"outputTokens":94,"costUsd":0.000518}
+{"ts":"2026-12-11T08:13:21.105Z","runId":"20261211081236-ebc2","level":"info","event":"judge.result","slot":"2026-12-11#0","attempt":2,"humor":8,"coherence":9,"risk":1,"issues":[]}
+{"ts":"2026-12-11T08:13:21.110Z","runId":"20261211081236-ebc2","level":"info","event":"publish.ok","slot":"2026-12-11#0","id":"2a5fc1b53f94","slug":"edito-n-abimons-pas-la-magie-de-noel-avec-des","url":"/articles/edito-n-abimons-pas-la-magie-de-noel-avec-des/","attempt":2,"dryRun":false}
