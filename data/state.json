@@ -7999,6 +7999,22 @@
       "seenAt": "2026-12-11T10:12:41.087Z",
       "status": "used",
       "usedAt": "2026-12-11T10:12:41.087Z"
+    },
+    "7b481f060fd2": {
+      "title": "Israël : changer de premier ministre ne suffit pas",
+      "url": "https://www.lemonde.fr/idees/article/2026/12/11/israel-changer-de-premier-ministre-ne-suffit-pas_6820693_3232.html",
+      "category": "monde",
+      "seenAt": "2026-12-11T10:42:33.093Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "3bce21d56cdd": {
+      "title": "En RDC, l’épidémie de maladie à virus Ebola dépasse les 13 000 cas confirmés",
+      "url": "https://www.lemonde.fr/afrique/article/2026/12/11/en-rdc-l-epidemie-de-maladie-a-virus-ebola-depasse-les-13-000-cas-confirmes_6820684_3212.html",
+      "category": "monde",
+      "seenAt": "2026-12-11T10:42:33.093Z",
+      "status": "excluded",
+      "reason": "sensitive"
     }
   },
   "slots": {
@@ -10008,6 +10024,11 @@
       "status": "published",
       "attempts": 1,
       "lastError": null
+    },
+    "2026-12-11": {
+      "status": "failed",
+      "attempts": 1,
+      "lastError": "image_indisponible"
     }
   }
 }
