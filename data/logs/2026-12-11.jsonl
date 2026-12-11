@@ -142,3 +142,4 @@
 {"ts":"2026-12-11T11:13:01.597Z","runId":"20261211111235-7f9d","level":"info","event":"image.ok","slot":"caricature#2026-12-11","bytes":129574,"costUsd":0}
 {"ts":"2026-12-11T11:13:01.606Z","runId":"20261211111235-7f9d","level":"info","event":"caricature.ok","date":"2026-12-11","titre":"Le grand ménage de printemps"}
 {"ts":"2026-12-11T11:42:40.051Z","runId":"20261211114239-632e","level":"info","event":"cycle.start","date":"2026-12-11","due":[],"remainingToday":0,"dryRun":false}
+{"ts":"2026-12-11T21:52:59.332Z","runId":"20261211215259-1526","level":"info","event":"cycle.start","date":"2026-12-11","due":[],"remainingToday":0,"dryRun":false}
