@@ -43,3 +43,24 @@
 {"ts":"2026-12-11T08:43:07.143Z","runId":"20261211084234-88f8","level":"info","event":"gemini.call","purpose":"image_judge","model":"gemini-3.5-flash-lite","inputTokens":1229,"outputTokens":60,"costUsd":0.000519}
 {"ts":"2026-12-11T08:43:07.144Z","runId":"20261211084234-88f8","level":"info","event":"image.ok","slot":"2026-12-11#1","bytes":58078,"costUsd":0}
 {"ts":"2026-12-11T08:43:07.151Z","runId":"20261211084234-88f8","level":"info","event":"publish.ok","slot":"2026-12-11#1","id":"5d77317b97af","slug":"avenir-du-football-francais-les-dirigeants-adoptent-la","url":"/articles/avenir-du-football-francais-les-dirigeants-adoptent-la/","attempt":2,"dryRun":false}
+{"ts":"2026-12-11T09:12:32.264Z","runId":"20261211091232-a52b","level":"info","event":"cycle.start","date":"2026-12-11","due":["2026-12-11#2"],"remainingToday":3,"dryRun":false}
+{"ts":"2026-12-11T09:12:32.612Z","runId":"20261211091232-a52b","level":"info","event":"collect.feed_ok","feed":"franceinfo-une","parsed":31,"kept":25}
+{"ts":"2026-12-11T09:12:32.613Z","runId":"20261211091232-a52b","level":"info","event":"collect.feed_ok","feed":"lemonde-une","parsed":16,"kept":16}
+{"ts":"2026-12-11T09:12:32.613Z","runId":"20261211091232-a52b","level":"info","event":"collect.feed_ok","feed":"liberation","parsed":20,"kept":20}
+{"ts":"2026-12-11T09:12:32.613Z","runId":"20261211091232-a52b","level":"info","event":"collect.feed_ok","feed":"france24","parsed":24,"kept":24}
+{"ts":"2026-12-11T09:12:32.613Z","runId":"20261211091232-a52b","level":"info","event":"collect.feed_ok","feed":"lemonde-politique","parsed":20,"kept":15}
+{"ts":"2026-12-11T09:12:32.613Z","runId":"20261211091232-a52b","level":"info","event":"collect.feed_ok","feed":"franceinfo-politique","parsed":20,"kept":20}
+{"ts":"2026-12-11T09:12:32.613Z","runId":"20261211091232-a52b","level":"info","event":"collect.feed_ok","feed":"lemonde-international","parsed":20,"kept":15}
+{"ts":"2026-12-11T09:12:32.613Z","runId":"20261211091232-a52b","level":"info","event":"collect.feed_ok","feed":"lemonde-eco","parsed":20,"kept":12}
+{"ts":"2026-12-11T09:12:32.613Z","runId":"20261211091232-a52b","level":"info","event":"collect.feed_ok","feed":"lemonde-pixels","parsed":20,"kept":11}
+{"ts":"2026-12-11T09:12:32.613Z","runId":"20261211091232-a52b","level":"info","event":"collect.feed_ok","feed":"lemonde-culture","parsed":20,"kept":15}
+{"ts":"2026-12-11T09:12:32.613Z","runId":"20261211091232-a52b","level":"info","event":"collect.feed_ok","feed":"lemonde-sport","parsed":20,"kept":6}
+{"ts":"2026-12-11T09:12:32.613Z","runId":"20261211091232-a52b","level":"info","event":"collect.feed_ok","feed":"lemonde-planete","parsed":20,"kept":7}
+{"ts":"2026-12-11T09:12:32.613Z","runId":"20261211091232-a52b","level":"info","event":"collect.done","items":186}
+{"ts":"2026-12-11T09:12:32.751Z","runId":"20261211091232-a52b","level":"info","event":"topic.selection","slot":"2026-12-11#2","target":"culture","candidates":186,"rejected":8,"chosen":"Le cabaret La Sirène à barbe prend le large, de Dieppe à Paris","score":5}
+{"ts":"2026-12-11T09:12:51.015Z","runId":"20261211091232-a52b","level":"info","event":"gemini.call","purpose":"generate","model":"gemini-3.6-flash","inputTokens":4649,"outputTokens":3079,"costUsd":0.030066}
+{"ts":"2026-12-11T09:12:51.074Z","runId":"20261211091232-a52b","level":"warn","event":"validate.deterministic_failed","slot":"2026-12-11#2","attempt":1,"issues":["chapo_trop_long"]}
+{"ts":"2026-12-11T09:13:08.860Z","runId":"20261211091232-a52b","level":"info","event":"gemini.call","purpose":"generate","model":"gemini-3.6-flash","inputTokens":4699,"outputTokens":3422,"costUsd":0.032714}
+{"ts":"2026-12-11T09:13:08.916Z","runId":"20261211091232-a52b","level":"warn","event":"validate.deterministic_failed","slot":"2026-12-11#2","attempt":2,"issues":["citation_personne_reelle"]}
+{"ts":"2026-12-11T09:13:08.917Z","runId":"20261211091232-a52b","level":"warn","event":"slot.quarantined","slot":"2026-12-11#2","reasons":["citation_personne_reelle"]}
+{"ts":"2026-12-11T09:13:08.922Z","runId":"20261211091232-a52b","level":"warn","event":"slot.failed","slot":"2026-12-11#2","reason":"citation_personne_reelle"}

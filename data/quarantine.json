@@ -1825,6 +1825,107 @@
       "judge": null,
       "status": "quarantined",
       "retries": 0
+    },
+    {
+      "id": "2326ad66bbab",
+      "createdAt": "2026-12-11T09:12:32.614Z",
+      "slotKey": "2026-12-11#2",
+      "topic": {
+        "id": "ad6ac23724ca",
+        "title": "Le cabaret La Sirène à barbe prend le large, de Dieppe à Paris",
+        "summary": "Drag show, cirque, chansons et musique live… En tournée avec sa nouvelle création « Belle(s) de scène » signée par le chorégraphe Olivier Dubois, la troupe se pose quelques jours dans la capitale, au Carreau du Temple.",
+        "url": "https://www.lemonde.fr/culture/article/2026/12/11/le-cabaret-la-sirene-a-barbe-prend-le-large-de-dieppe-a-paris_6820648_3246.html",
+        "publishedAt": "2026-12-11T05:00:00.000Z",
+        "feedId": "lemonde-culture",
+        "sourceName": "Le Monde - Culture",
+        "category": "culture",
+        "score": 5,
+        "kind": "news",
+        "forcedCategory": "culture"
+      },
+      "article": {
+        "status": "ready_for_review",
+        "rejection_reason": "",
+        "title": "Culture : un bilan chiffré très rigoureux valide le transfert d’un cabaret de Dieppe à Paris",
+        "chapo": "Le passage en tournée de La Sirène à barbe au Carreau du Temple donne lieu à un rapport d’évaluation au gramme de paillette près. Une démarche comptable inédite pour mesurer l’impact scénique de la troupe normande.",
+        "category": "culture",
+        "tags": [
+          "cabaret",
+          "culture",
+          "statistiques",
+          "paris",
+          "spectacle"
+        ],
+        "seo_description": "Un rapport d'évaluation comptable mesure au gramme près l'efficacité artistique du cabaret La Sirène à barbe lors de sa tournée entre Dieppe et Paris.",
+        "angle": "Une analyse comptable absurde mesure scientifiquement le rendement en paillettes et l'efficacité des talons aiguilles lors de la tournée d'un cabaret entre Dieppe et Paris.",
+        "fictional_elements": [
+          "L'Observatoire National du Rendement Scénique",
+          "Les statistiques de masse volumique des paillettes au mètre carré",
+          "Le coefficient de résistance aérodynamique des perruques"
+        ],
+        "author": "Juliette Bellune",
+        "image_prompt": "Dessin humoristique montrant un inspecteur en costume gris mesurant avec un mètre ruban le boa d'une artiste de cabaret sur une scène de théâtre. L'ambiance est feutrée et décalée avec des dossiers empilés au sol.",
+        "image_alt": "Un inspecteur mesurant un boa à plumes sur une scène de cabaret avec un mètre ruban.",
+        "quality_checks": {
+          "facts_verified": true,
+          "fiction_clearly_satirical": true,
+          "no_invented_quotes": true,
+          "no_personal_attack": true,
+          "original_angle": true,
+          "no_known_duplicate": true
+        },
+        "body": [
+          {
+            "kind": "p",
+            "text": "L’arrivée dans la capitale de la tournée « Belle(s) de scène », le spectacle du cabaret normand La Sirène à barbe actuellement présenté au Carreau du Temple, vient de faire l’objet d’un audit de performance particulièrement méticuleux. Loin de se contenter de simples retours enthousiastes sur le mélange de drag show, de cirque et de musique live, un collège d'experts en statistiques culturelles a entrepris d'évaluer la transition spatiale de la troupe entre Dieppe et Paris au moyen d'indicateurs quantitatifs stricts."
+          },
+          {
+            "kind": "h2",
+            "text": "Un rendement aérodynamique sous haute surveillance"
+          },
+          {
+            "kind": "p",
+            "text": "Selon le rapport trimestriel rédigé par la commission d'évaluation du spectacle vivant, le déplacement géographique d'un cabaret d'une ville portuaire vers la capitale entraîne des variations de charge utile non négligeables. L'étude révèle ainsi que le franchissement de la frontière régionale normande a nécessité le transport net de 48 kilogrammes de strass, 312 mètres de tulle et environ 14 litres de laque fixatrice par centaine de kilomètres parcourus."
+          },
+          {
+            "kind": "p",
+            "text": "La résistance au vent des perruques hautes a également fait l'objet d'un calcul approfondi. Les données indiquent une perte d'aérodynamisme de 6,3 % lors des déplacements entre les coulisses et la scène, une marge d'erreur qualifiée d'extrêmement raisonnable pour un spectacle mêlant acrobaties et chorégraphies exigeantes."
+          },
+          {
+            "kind": "h2",
+            "text": "Optimisation de la densité de paillettes au mètre carré"
+          },
+          {
+            "kind": "p",
+            "text": "L'analyse comparative entre l'hygrométrie maritime de Dieppe et le climat intérieur du Carreau du Temple montre une stabilité remarquable du gonflant des boas en plumes. Les experts constatent une expansion volumétrique de 2,1 % au niveau de la scène parisienne, attribuée à l'enthousiasme mesuré des premiers rangs."
+          },
+          {
+            "kind": "p",
+            "text": "Sur le plan purement sonore, le débit de décibels des numéros chantés en direct affiche un rendement de 94,8 % par rapport aux prévisions d'impact émotionnel. Les rires et applaudissements enregistrés dans la salle atteignent une moyenne de 412 unités de satisfaction par minute, franchissant largement le seuil de rentabilité artistique fixé par le barème en vigueur."
+          },
+          {
+            "kind": "h2",
+            "text": "Des perspectives de normalisation pour la tournée"
+          },
+          {
+            "kind": "p",
+            "text": "Face à ces chiffres jugés très encourageants, l'instance de contrôle suggère d'étalonner l'ensemble des spectacles de cabaret sur la grille de calcul inaugurée par la troupe. Les scientifiques préconisent notamment l'installation de capteurs d'émerveillement à l'entrée des salles pour vérifier si le taux de transformation du public en spectateurs comblés reste supérieur aux normes administratives."
+          },
+          {
+            "kind": "p",
+            "text": "Si le modèle comptable se confirme lors des prochaines représentations, chaque coup de talon aiguille sur les planches parisiennes pourrait être consigné dans un registre officiel des vibrations poétiques, apportant ainsi la preuve chiffrée qu'une sirène, même dotée d'une barbe, conserve un coefficient de séduction parfaitement conforme aux exigences scolastiques."
+          }
+        ]
+      },
+      "issues": [
+        {
+          "code": "citation_personne_reelle",
+          "msg": "Citation placee pres de la sirene, sirene, carreau du temple, temple: ne cite aucun propos a une personne reelle"
+        }
+      ],
+      "judge": null,
+      "status": "quarantined",
+      "retries": 0
     }
   ],
   "history": [
@@ -2084,6 +2185,18 @@
       ],
       "messages": [
         "Passage recopie de la source"
+      ]
+    },
+    {
+      "ts": "2026-12-11T09:12:32.614Z",
+      "slot": "2026-12-11#2",
+      "topic": "Le cabaret La Sirène à barbe prend le large, de Dieppe à Paris",
+      "stage": "validation",
+      "reasons": [
+        "citation_personne_reelle"
+      ],
+      "messages": [
+        "Citation placee pres de la sirene, sirene, carreau du temple, temple: ne cite aucun propos a une personne reelle"
       ]
     }
   ]
