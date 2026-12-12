@@ -8197,8 +8197,105 @@
       "title": "A Abou Dhabi, la Conférence des Nations unies sur l’eau s’achève sur quelques notes d’espoir : « On sent que ça se structure »",
       "url": "https://www.lemonde.fr/planete/article/2026/12/11/a-abou-dhabi-la-conference-des-nations-unies-sur-l-eau-s-acheve-sur-quelques-notes-d-espoir-on-sent-que-ca-se-structure_6820758_3244.html",
       "category": "environnement",
-      "seenAt": "2026-12-12T10:15:04.820Z",
-      "status": "rejected"
+      "seenAt": "2026-12-12T10:42:30.027Z",
+      "status": "used",
+      "usedAt": "2026-12-12T10:42:30.027Z"
+    },
+    "2e97860d2d83": {
+      "title": "Explosions dans une usine en Serbie : \"Nous n'excluons pas la possibilité d'un sabotage\", assure le ministre de la Défense sortant",
+      "url": "https://www.franceinfo.fr/monde/direct-explosions-dans-une-usine-en-serbie-l-union-europeenne-est-prete-a-apporter-toute-l-aide-necessaire-promet-ursula-von-der-leyen_8326452.html#xtor=RSS-3-[lestitres]",
+      "category": "societe",
+      "seenAt": "2026-12-12T10:43:22.702Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "21a4ed2faf2d": {
+      "title": "L'hommage national à Ginette Kolinka, rescapée d'Auschwitz, aura lieu jeudi 17 décembre aux Invalides",
+      "url": "https://www.franceinfo.fr/politique/l-hommage-national-a-ginette-kolinka-rescapee-d-auschwitz-aura-lieu-jeudi-17-decembre-aux-invalides_8326428.html#xtor=RSS-3-[lestitres]",
+      "category": "societe",
+      "seenAt": "2026-12-12T10:43:22.702Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "d80c1ca6cb51": {
+      "title": "À Gaza, peu d'espoir que les choses s'améliorent malgré le remplacement de Benyamin Nétanyahou par Gadi Eisenkot en Israël",
+      "url": "https://www.franceinfo.fr/monde/palestine/gaza/reportage-a-gaza-peu-d-espoir-que-les-choses-s-ameliorent-malgre-le-remplacement-de-benyamin-netanyahou-par-gadi-eisenkot-en-israel_8326356.html#xtor=RSS-3-[lestitres]",
+      "category": "societe",
+      "seenAt": "2026-12-12T10:43:22.702Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "7cd7b172ec7e": {
+      "title": "Quatre personnes mises en examen et incarcérées, un an après une fusillade mortelle à Toulouse",
+      "url": "https://france3-regions.franceinfo.fr/occitanie/haute-garonne/toulouse/quatre-personnes-mises-en-examen-et-incarcerees-elles-sont-soupconnees-d-avoir-participe-a-une-fusillade-mortelle-a-toulouse-3465059.html#xtor=RSS-3-[lestitres]",
+      "category": "societe",
+      "seenAt": "2026-12-12T10:43:22.702Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "231b411d8d62": {
+      "title": "Pourquoi la Ville de Paris n’en finit pas avec le scandale des violences sexuelles dans le périscolaire",
+      "url": "https://www.lemonde.fr/societe/article/2026/12/12/pourquoi-la-ville-de-paris-n-en-finit-pas-avec-le-scandale-des-violences-dans-le-periscolaire_6821114_3224.html",
+      "category": "societe",
+      "seenAt": "2026-12-12T10:43:22.702Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "ebf0fa58fb06": {
+      "title": "Sur 100 euros dépensés en supermarché, reste-t-il vraiment \"deux euros\" de marge pour la grande distribution ?",
+      "url": "https://www.franceinfo.fr/vrai-ou-fake/vrai-ou-faux-sur-100-euros-depenses-en-supermarche-reste-t-il-vraiment-deux-euros-de-marge-pour-la-grande-distribution_8321922.html#xtor=RSS-3-[lestitres]",
+      "category": "societe",
+      "seenAt": "2026-12-12T10:43:22.702Z",
+      "status": "used",
+      "usedAt": "2026-12-12T10:43:22.702Z"
+    },
+    "c86e5fcac890": {
+      "title": "Guerre en Ukraine : trêves de Noël en discussion",
+      "url": "https://www.france24.com/fr/vid%C3%A9o/20261212-guerre-en-ukraine-tr%C3%AAves-de-no%C3%ABl-en-discussion",
+      "category": "monde",
+      "seenAt": "2026-12-12T10:43:43.811Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "565ec0867e50": {
+      "title": "Ukraine : une attaque à la voiture piégée tue 4 militaires ukrainiens",
+      "url": "https://www.france24.com/fr/vid%C3%A9o/20261212-ukraine-une-attaque-%C3%A0-la-voiture-pi%C3%A9g%C3%A9e-tue-4-militaires-ukrainiens",
+      "category": "monde",
+      "seenAt": "2026-12-12T10:43:43.811Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "b3be98e46f0c": {
+      "title": "États-Unis : un tireur de 19 ans fait un mort et un blessé devant une mosquée à Milwaukee",
+      "url": "https://www.france24.com/fr/vid%C3%A9o/20261212-%C3%A9tats-unis-un-tireur-de-19-ans-fait-un-mort-et-un-bless%C3%A9-devant-une-mosqu%C3%A9e-%C3%A0-milwaukee",
+      "category": "monde",
+      "seenAt": "2026-12-12T10:43:43.811Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "e1f586b0dc5a": {
+      "title": "Serbie : des morts et 700 blessés après une déflagration dans une usine d'explosifs",
+      "url": "https://www.france24.com/fr/vid%C3%A9o/20261212-serbie-des-morts-et-700-bless%C3%A9s-apr%C3%A8s-une-d%C3%A9flagration-dans-une-usine-d-explosifs",
+      "category": "monde",
+      "seenAt": "2026-12-12T10:43:43.811Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "e8d70fb9a2b2": {
+      "title": "Serbie : des morts et des centaines de blessés après une déflagration dans une usine d'explosifs",
+      "url": "https://www.france24.com/fr/vid%C3%A9o/20261212-serbie-des-morts-et-des-centaines-de-bless%C3%A9s-apr%C3%A8s-une-d%C3%A9flagration-dans-une-usine-d-explosifs",
+      "category": "monde",
+      "seenAt": "2026-12-12T10:43:43.811Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "f7de7cbc8657": {
+      "title": "EN DIRECT, guerre en Ukraine : à Zaporijia, le bilan s’alourdit avec 27 personnes tuées, dont un enfant, après le bombardement d’un car et d’un minibus",
+      "url": "https://www.lemonde.fr/international/live/2026/12/12/en-direct-guerre-en-ukraine-a-zaporijia-le-bilan-s-alourdit-avec-27-personnes-tuees-dont-un-enfant-apres-le-bombardement-d-un-car-et-d-un-minibus_6818765_3210.html",
+      "category": "monde",
+      "seenAt": "2026-12-12T10:43:43.811Z",
+      "status": "excluded",
+      "reason": "sensitive"
     }
   },
   "slots": {
@@ -10010,23 +10107,29 @@
         "lastError": null
       },
       "3": {
-        "attempts": 2,
-        "status": "failed",
-        "startedAt": "2026-12-12T10:12:34.845Z",
-        "lastError": "chapo_trop_long"
+        "attempts": 3,
+        "status": "published",
+        "startedAt": "2026-12-12T10:42:30.027Z",
+        "lastError": null,
+        "articleId": "177df0fdaebb",
+        "publishedAt": "2026-12-12T10:42:30.027Z",
+        "topicId": "591e9b914b05"
       },
       "4": {
-        "attempts": 1,
-        "status": "failed",
-        "startedAt": "2026-12-12T10:15:04.820Z",
-        "lastError": "citation_personne_reelle"
+        "attempts": 2,
+        "status": "published",
+        "startedAt": "2026-12-12T10:43:22.702Z",
+        "lastError": null,
+        "articleId": "9f8d7ddf201a",
+        "publishedAt": "2026-12-12T10:43:22.702Z",
+        "topicId": "ebf0fa58fb06"
       }
     }
   },
   "lastRun": {
-    "at": "2026-12-12T10:12:33.628Z",
-    "runId": "20261212101233-03e7",
-    "published": 0,
+    "at": "2026-12-12T10:42:29.118Z",
+    "runId": "20261212104229-0f02",
+    "published": 2,
     "stopped": null
   },
   "caricatures": {
@@ -10254,6 +10357,11 @@
       "status": "published",
       "attempts": 2,
       "lastError": null
+    },
+    "2026-12-12": {
+      "status": "failed",
+      "attempts": 1,
+      "lastError": "image_indisponible"
     }
   }
 }

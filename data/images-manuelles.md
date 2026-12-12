@@ -5,6 +5,16 @@ Formats : `.jpg`, `.png`, `.webp` · paysage 16:9 conseillé, 1280 px de large m
 
 ## Sans image (40)
 
+### `261212-05` — Néons, sonos et roues de caddie : la rigoureuse décomposition d'un billet de 100 euros en supermarché
+- Rubrique : societe
+- Description suggérée : Un gigantesque ticket de caisse annoté se déroulant le long de l'allée d'un supermarché vide, avec des lignes de compte absurdes, style dessin de presse, sans visage visible.
+- Style conseillé : Illustration éditoriale de presse française, dessin à l'encre et aquarelle sur papier ivoire, trait expressif, palette sobre (noir, ivoire, rouge sombre, touches de couleur douce), composition lisible en format paysage.
+
+### `261212-04` — Gestion de l’eau : le sommet d’Abou Dhabi valide l'idée d'organiser une réunion de cadrage
+- Rubrique : environnement
+- Description suggérée : Un grand salon de conférence diplomatique vide avec une immense table en verre, au centre de laquelle repose un unique verre vide posé sur un volumineux classeur fermé, style dessin de presse satirique.
+- Style conseillé : Illustration éditoriale de presse française, dessin à l'encre et aquarelle sur papier ivoire, trait expressif, palette sobre (noir, ivoire, rouge sombre, touches de couleur douce), composition lisible en format paysage.
+
 ### `261212-03` — Budget 2027 : l’Assemblée nationale invente le concept d’« opposition d’abstention passionnée »
 - Rubrique : politique
 - Description suggérée : Un hémicycle parlementaire désert vu de haut, où une seule silhouette de député vue de dos pose son menton dans sa main sur un pupitre vide, dans un style dessin de presse satirique.
@@ -193,16 +203,6 @@ Formats : `.jpg`, `.png`, `.webp` · paysage 16:9 conseillé, 1280 px de large m
 ### `261204-01` — Édito : Si l’algorithme m’a trouvé un « jumeau musical », qu’il commence par régler la moitié de mon abonnement
 - Rubrique : editos
 - Description suggérée : Un bureau d'éditorialiste classique avec deux enceintes acoustiques identiques posées de façon parfaitement symétrique, ambiance feutrée et sobre, style dessin de presse satirique.
-- Style conseillé : Illustration éditoriale de presse française, dessin à l'encre et aquarelle sur papier ivoire, trait expressif, palette sobre (noir, ivoire, rouge sombre, touches de couleur douce), composition lisible en format paysage.
-
-### `261202-05` — Natation : après son record, Léon Marchand sommé de ralentir pour ne pas vider le petit bassin
-- Rubrique : sport
-- Description suggérée : Un nageur vu de dos créant une vague géante dans une petite piscine municipale, sous le regard médusé de juges officiels en costume tenant un radar.
-- Style conseillé : Illustration éditoriale de presse française, dessin à l'encre et aquarelle sur papier ivoire, trait expressif, palette sobre (noir, ivoire, rouge sombre, touches de couleur douce), composition lisible en format paysage.
-
-### `261202-03` — Sécurité web : pour devancer l’IA, des experts préconisent de chiffrer les codes en écriture cursive
-- Rubrique : societe
-- Description suggérée : Une vue rapprochée d'une main d'adulte écrivant un mot de passe complexe au stylo plume sur un petit morceau de papier jaune collant, avec un vieux classeur en arrière-plan. Style dessin de presse.
 - Style conseillé : Illustration éditoriale de presse française, dessin à l'encre et aquarelle sur papier ivoire, trait expressif, palette sobre (noir, ivoire, rouge sombre, touches de couleur douce), composition lisible en format paysage.
 
 ## Déjà illustrés (0)

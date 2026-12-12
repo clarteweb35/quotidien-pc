@@ -113,3 +113,44 @@
 {"ts":"2026-12-12T10:15:59.849Z","runId":"20261212101233-03e7","level":"warn","event":"validate.deterministic_failed","slot":"2026-12-12#4","attempt":2,"issues":["citation_personne_reelle"]}
 {"ts":"2026-12-12T10:15:59.850Z","runId":"20261212101233-03e7","level":"warn","event":"slot.quarantined","slot":"2026-12-12#4","reasons":["citation_personne_reelle"]}
 {"ts":"2026-12-12T10:15:59.855Z","runId":"20261212101233-03e7","level":"warn","event":"slot.failed","slot":"2026-12-12#4","reason":"citation_personne_reelle"}
+{"ts":"2026-12-12T10:42:29.330Z","runId":"20261212104229-0f02","level":"info","event":"cycle.start","date":"2026-12-12","due":["2026-12-12#3","2026-12-12#4"],"remainingToday":2,"dryRun":false}
+{"ts":"2026-12-12T10:42:30.026Z","runId":"20261212104229-0f02","level":"info","event":"collect.feed_ok","feed":"franceinfo-une","parsed":30,"kept":25}
+{"ts":"2026-12-12T10:42:30.026Z","runId":"20261212104229-0f02","level":"info","event":"collect.feed_ok","feed":"lemonde-une","parsed":16,"kept":16}
+{"ts":"2026-12-12T10:42:30.026Z","runId":"20261212104229-0f02","level":"info","event":"collect.feed_ok","feed":"liberation","parsed":20,"kept":20}
+{"ts":"2026-12-12T10:42:30.026Z","runId":"20261212104229-0f02","level":"info","event":"collect.feed_ok","feed":"france24","parsed":24,"kept":23}
+{"ts":"2026-12-12T10:42:30.026Z","runId":"20261212104229-0f02","level":"info","event":"collect.feed_ok","feed":"lemonde-politique","parsed":20,"kept":15}
+{"ts":"2026-12-12T10:42:30.026Z","runId":"20261212104229-0f02","level":"info","event":"collect.feed_ok","feed":"franceinfo-politique","parsed":19,"kept":19}
+{"ts":"2026-12-12T10:42:30.026Z","runId":"20261212104229-0f02","level":"info","event":"collect.feed_ok","feed":"lemonde-international","parsed":20,"kept":13}
+{"ts":"2026-12-12T10:42:30.026Z","runId":"20261212104229-0f02","level":"info","event":"collect.feed_ok","feed":"lemonde-eco","parsed":20,"kept":11}
+{"ts":"2026-12-12T10:42:30.027Z","runId":"20261212104229-0f02","level":"info","event":"collect.feed_ok","feed":"lemonde-pixels","parsed":20,"kept":12}
+{"ts":"2026-12-12T10:42:30.027Z","runId":"20261212104229-0f02","level":"info","event":"collect.feed_ok","feed":"lemonde-culture","parsed":20,"kept":17}
+{"ts":"2026-12-12T10:42:30.027Z","runId":"20261212104229-0f02","level":"info","event":"collect.feed_ok","feed":"lemonde-sport","parsed":20,"kept":7}
+{"ts":"2026-12-12T10:42:30.027Z","runId":"20261212104229-0f02","level":"info","event":"collect.feed_ok","feed":"lemonde-planete","parsed":20,"kept":6}
+{"ts":"2026-12-12T10:42:30.027Z","runId":"20261212104229-0f02","level":"info","event":"collect.done","items":184}
+{"ts":"2026-12-12T10:42:30.144Z","runId":"20261212104229-0f02","level":"info","event":"topic.selection","slot":"2026-12-12#3","target":"environnement","candidates":184,"rejected":2,"chosen":"A Abou Dhabi, la Conférence des Nations unies sur l’eau s’achève sur quelques notes d’espoir : « On sent que ça se structure »","score":4.5}
+{"ts":"2026-12-12T10:43:03.032Z","runId":"20261212104229-0f02","level":"info","event":"gemini.call","purpose":"generate","model":"gemini-3.6-flash","inputTokens":4666,"outputTokens":3349,"costUsd":0.032117}
+{"ts":"2026-12-12T10:43:03.112Z","runId":"20261212104229-0f02","level":"warn","event":"validate.deterministic_failed","slot":"2026-12-12#3","attempt":1,"issues":["titre_trop_long"]}
+{"ts":"2026-12-12T10:43:21.943Z","runId":"20261212104229-0f02","level":"info","event":"gemini.call","purpose":"generate","model":"gemini-3.6-flash","inputTokens":4716,"outputTokens":2096,"costUsd":0.022794}
+{"ts":"2026-12-12T10:43:22.694Z","runId":"20261212104229-0f02","level":"info","event":"gemini.call","purpose":"judge","model":"gemini-3.5-flash-lite","inputTokens":865,"outputTokens":56,"costUsd":0.0004}
+{"ts":"2026-12-12T10:43:22.695Z","runId":"20261212104229-0f02","level":"info","event":"judge.result","slot":"2026-12-12#3","attempt":2,"humor":8,"coherence":9,"risk":0,"issues":[]}
+{"ts":"2026-12-12T10:43:22.701Z","runId":"20261212104229-0f02","level":"info","event":"publish.ok","slot":"2026-12-12#3","id":"177df0fdaebb","slug":"gestion-de-l-eau-le-sommet-d-abou-dhabi-valide-l-idee-d","url":"/articles/gestion-de-l-eau-le-sommet-d-abou-dhabi-valide-l-idee-d/","attempt":2,"dryRun":false}
+{"ts":"2026-12-12T10:43:22.993Z","runId":"20261212104229-0f02","level":"info","event":"topic.selection","slot":"2026-12-12#4","target":"societe","candidates":184,"rejected":5,"chosen":"Sur 100 euros dépensés en supermarché, reste-t-il vraiment \"deux euros\" de marge pour la grande distribution ?","score":7.5}
+{"ts":"2026-12-12T10:43:42.884Z","runId":"20261212104229-0f02","level":"info","event":"gemini.call","purpose":"generate","model":"gemini-3.6-flash","inputTokens":4657,"outputTokens":3112,"costUsd":0.030326}
+{"ts":"2026-12-12T10:43:43.798Z","runId":"20261212104229-0f02","level":"info","event":"gemini.call","purpose":"judge","model":"gemini-3.5-flash-lite","inputTokens":1034,"outputTokens":57,"costUsd":0.000453}
+{"ts":"2026-12-12T10:43:43.799Z","runId":"20261212104229-0f02","level":"info","event":"judge.result","slot":"2026-12-12#4","attempt":1,"humor":9,"coherence":10,"risk":0,"issues":[]}
+{"ts":"2026-12-12T10:43:43.806Z","runId":"20261212104229-0f02","level":"info","event":"publish.ok","slot":"2026-12-12#4","id":"9f8d7ddf201a","slug":"neons-sonos-et-roues-de-caddie-la-rigoureuse-decomposition","url":"/articles/neons-sonos-et-roues-de-caddie-la-rigoureuse-decomposition/","attempt":1,"dryRun":false}
+{"ts":"2026-12-12T10:43:44.274Z","runId":"20261212104229-0f02","level":"info","event":"collect.feed_ok","feed":"franceinfo-une","parsed":30,"kept":25}
+{"ts":"2026-12-12T10:43:44.274Z","runId":"20261212104229-0f02","level":"info","event":"collect.feed_ok","feed":"lemonde-une","parsed":16,"kept":16}
+{"ts":"2026-12-12T10:43:44.274Z","runId":"20261212104229-0f02","level":"info","event":"collect.feed_ok","feed":"liberation","parsed":20,"kept":20}
+{"ts":"2026-12-12T10:43:44.274Z","runId":"20261212104229-0f02","level":"info","event":"collect.feed_ok","feed":"france24","parsed":24,"kept":23}
+{"ts":"2026-12-12T10:43:44.274Z","runId":"20261212104229-0f02","level":"info","event":"collect.feed_ok","feed":"lemonde-politique","parsed":20,"kept":15}
+{"ts":"2026-12-12T10:43:44.274Z","runId":"20261212104229-0f02","level":"info","event":"collect.feed_ok","feed":"franceinfo-politique","parsed":19,"kept":19}
+{"ts":"2026-12-12T10:43:44.274Z","runId":"20261212104229-0f02","level":"info","event":"collect.feed_ok","feed":"lemonde-international","parsed":20,"kept":13}
+{"ts":"2026-12-12T10:43:44.274Z","runId":"20261212104229-0f02","level":"info","event":"collect.feed_ok","feed":"lemonde-eco","parsed":20,"kept":11}
+{"ts":"2026-12-12T10:43:44.275Z","runId":"20261212104229-0f02","level":"info","event":"collect.feed_ok","feed":"lemonde-pixels","parsed":20,"kept":12}
+{"ts":"2026-12-12T10:43:44.275Z","runId":"20261212104229-0f02","level":"info","event":"collect.feed_ok","feed":"lemonde-culture","parsed":20,"kept":17}
+{"ts":"2026-12-12T10:43:44.275Z","runId":"20261212104229-0f02","level":"info","event":"collect.feed_ok","feed":"lemonde-sport","parsed":20,"kept":7}
+{"ts":"2026-12-12T10:43:44.275Z","runId":"20261212104229-0f02","level":"info","event":"collect.feed_ok","feed":"lemonde-planete","parsed":20,"kept":6}
+{"ts":"2026-12-12T10:44:40.157Z","runId":"20261212104229-0f02","level":"info","event":"gemini.call","purpose":"caricature","model":"gemini-3.6-flash","inputTokens":256,"outputTokens":969,"costUsd":0.007652}
+{"ts":"2026-12-12T10:44:44.013Z","runId":"20261212104229-0f02","level":"info","event":"gemini.call","purpose":"image_judge","model":"gemini-3.5-flash-lite","inputTokens":1258,"outputTokens":100,"costUsd":0.000627}
+{"ts":"2026-12-12T10:44:44.013Z","runId":"20261212104229-0f02","level":"warn","event":"image.rejected","slot":"caricature#2026-12-12","problems":["Le visage du bureaucrate evoque fortement une personne reelle identifiable (caricature politique)","Presence de signatures ou textes lisibles dans l'image"],"flags":{"person":true,"text":true,"photo":false,"disturbing":false}}
