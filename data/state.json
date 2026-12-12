@@ -8192,6 +8192,13 @@
       "seenAt": "2026-12-12T09:12:26.269Z",
       "status": "used",
       "usedAt": "2026-12-12T09:12:26.269Z"
+    },
+    "591e9b914b05": {
+      "title": "A Abou Dhabi, la Conférence des Nations unies sur l’eau s’achève sur quelques notes d’espoir : « On sent que ça se structure »",
+      "url": "https://www.lemonde.fr/planete/article/2026/12/11/a-abou-dhabi-la-conference-des-nations-unies-sur-l-eau-s-acheve-sur-quelques-notes-d-espoir-on-sent-que-ca-se-structure_6820758_3244.html",
+      "category": "environnement",
+      "seenAt": "2026-12-12T09:42:33.030Z",
+      "status": "rejected"
     }
   },
   "slots": {
@@ -10001,13 +10008,19 @@
         "publishedAt": "2026-12-12T09:12:26.269Z",
         "topicId": "cebf1cbf4918",
         "lastError": null
+      },
+      "3": {
+        "attempts": 1,
+        "status": "failed",
+        "startedAt": "2026-12-12T09:42:33.030Z",
+        "lastError": "titre_trop_long"
       }
     }
   },
   "lastRun": {
-    "at": "2026-12-12T09:12:25.855Z",
-    "runId": "20261212091225-9f24",
-    "published": 1,
+    "at": "2026-12-12T09:42:31.182Z",
+    "runId": "20261212094231-7f26",
+    "published": 0,
     "stopped": null
   },
   "caricatures": {

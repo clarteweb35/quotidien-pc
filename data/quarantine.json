@@ -1926,6 +1926,103 @@
       "judge": null,
       "status": "quarantined",
       "retries": 0
+    },
+    {
+      "id": "177df0fdaebb",
+      "createdAt": "2026-12-12T09:42:33.030Z",
+      "slotKey": "2026-12-12#3",
+      "topic": {
+        "id": "591e9b914b05",
+        "title": "A Abou Dhabi, la Conférence des Nations unies sur l’eau s’achève sur quelques notes d’espoir : « On sent que ça se structure »",
+        "summary": "Troisième du genre depuis 1977, un sommet de l’ONU sur l’eau s’est tenu aux Emirats arabes unis du 8 au 10 décembre. Il a enregistré des progrès sur la définition d’un cadre international de négociations autour des enjeux liés à la gestion de l’eau.",
+        "url": "https://www.lemonde.fr/planete/article/2026/12/11/a-abou-dhabi-la-conference-des-nations-unies-sur-l-eau-s-acheve-sur-quelques-notes-d-espoir-on-sent-que-ca-se-structure_6820758_3244.html",
+        "publishedAt": "2026-12-11T18:00:20.000Z",
+        "feedId": "lemonde-planete",
+        "sourceName": "Le Monde - Planète",
+        "category": "environnement",
+        "score": 4.5,
+        "kind": "news",
+        "forcedCategory": "environnement"
+      },
+      "article": {
+        "status": "ready_for_review",
+        "rejection_reason": "",
+        "title": "Gestion de l’eau : les Nations unies saluent un sommet historique ayant permis de valider le principe d’un futur cadre de discussion",
+        "chapo": "Réunis à Abou Dhabi, les délégués mondiaux ont clôturé le sommet sur l’eau par une avancée majeure : l'accord unanime sur la nécessité de créer une commission chargée de définir ce qu'est une table de négociation.",
+        "category": "environnement",
+        "tags": [
+          "eau",
+          "environnement",
+          "onu",
+          "diplomatie",
+          "abou dhabi"
+        ],
+        "seo_description": "Le sommet de l'ONU sur l'eau s'achève à Abou Dhabi sur un succès diplomatique majeur : la création d'un cadre pour discuter d'un futur agenda.",
+        "angle": "Présenter le simple accord sur la méthode d'organisation de futures réunions comme un triomphe diplomatique majeur pour la planète.",
+        "fictional_elements": [
+          "La querelle diplomatique sur la typographie Arial 11 de l'annexe C",
+          "Le calendrier de modélisation de la structure d'ici la fin du siècle",
+          "L'engagement international à se maintenir par courriel d'ici 2028"
+        ],
+        "author": "Jeanne Rivard",
+        "image_prompt": "Une immense salle de conférence diplomatique internationale moderniste et déserte, avec une minuscule bouteille en verre posée au centre d'une table circulaire géante, style dessin de presse satirique.",
+        "image_alt": "Une grande table de réunion diplomatique circulaire avec une minuscule bouteille posée au centre.",
+        "quality_checks": {
+          "facts_verified": true,
+          "fiction_clearly_satirical": true,
+          "no_invented_quotes": true,
+          "no_personal_attack": true,
+          "original_angle": true,
+          "no_known_duplicate": true
+        },
+        "body": [
+          {
+            "kind": "h2",
+            "text": "Une avancée méthodologique sans précédent depuis 1977"
+          },
+          {
+            "kind": "p",
+            "text": "Il aura fallu trois jours de débats intenses et plusieurs centaines de carafes consommées en tribune pour parvenir à ce résultat salué par l'ensemble des délégations. La Conférence des Nations unies sur l'eau s'est achevée à Abou Dhabi dans un climat d'enthousiasme mesuré mais réel : pour la première fois en près de cinquante ans, les pays membres ont formellement reconnu que le sujet méritait l'élaboration d'un schéma directeur préalable."
+          },
+          {
+            "kind": "p",
+            "text": "Dans les couloirs du centre de conférences, la satisfaction était palpable chez les négociateurs. Selon plusieurs observateurs sur place, le simple fait d'avoir pu s'accorder sur le nom du document final constitue une victoire d'étape majeure, ouvrant la voie à de futures sessions de travail consacrées au choix de la police de caractère des rapports à venir."
+          },
+          {
+            "kind": "h2",
+            "text": "Négocier les conditions de la future concertation"
+          },
+          {
+            "kind": "p",
+            "text": "Le texte adopté à l'issue du sommet ne tranche aucune question de fond sur l'accès aux ressources ou la sécheresse, mais il fixe les modalités selon lesquelles ces thèmes pourraient être abordés lors de la prochaine décennie. La création d'un sous-comité de suivi chargé d'évaluer la pertinence d'un futur groupe de réflexion a été votée à une large majorité."
+          },
+          {
+            "kind": "p",
+            "text": "Les discussions ont failli échouer au cours de la deuxième journée en raison d'un désaccord technique sur le format des sous-titres de l'annexe méthodologique. Un compromis de dernière minute a heureusement permis de valider le principe d'une numérotation romaine, débloquant ainsi l'ensemble du processus diplomatique."
+          },
+          {
+            "kind": "h2",
+            "text": "Un calendrier ambitieux pour les vingt prochaines années"
+          },
+          {
+            "kind": "p",
+            "text": "Forts de cet élan, les représentants des États membres sont repartis avec la ferme intention de maintenir le contact par échange de courriels d'ici la fin du quinquennat. Une réunion intermédiaire pourrait être convoquée d'ici quelques années afin de vérifier si les conditions d'un dialogue constructif sont toujours réunies."
+          },
+          {
+            "kind": "p",
+            "text": "Face aux inquiétudes grandissantes concernant les réserves mondiales, la diplomatie internationale apporte ainsi la preuve de sa réactivité : tant qu'il restera des salles de séminaire climatisées et du papier pour imprimer les ordres du jour, la concertation sur l'eau continuera de se structurer avec sérénité."
+          }
+        ]
+      },
+      "issues": [
+        {
+          "code": "titre_trop_long",
+          "msg": "Titre: 132 caracteres (maximum 120)"
+        }
+      ],
+      "judge": null,
+      "status": "quarantined",
+      "retries": 0
     }
   ],
   "history": [
@@ -2197,6 +2294,18 @@
       ],
       "messages": [
         "Citation placee pres de la sirene, sirene, carreau du temple, temple: ne cite aucun propos a une personne reelle"
+      ]
+    },
+    {
+      "ts": "2026-12-12T09:42:33.030Z",
+      "slot": "2026-12-12#3",
+      "topic": "A Abou Dhabi, la Conférence des Nations unies sur l’eau s’achève sur quelques notes d’espoir : « On sent que ça se structure »",
+      "stage": "validation",
+      "reasons": [
+        "titre_trop_long"
+      ],
+      "messages": [
+        "Titre: 132 caracteres (maximum 120)"
       ]
     }
   ]

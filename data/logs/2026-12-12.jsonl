@@ -63,3 +63,24 @@
 {"ts":"2026-12-12T09:16:26.338Z","runId":"20261212091225-9f24","level":"info","event":"gemini.call","purpose":"judge","model":"gemini-3.5-flash-lite","inputTokens":867,"outputTokens":103,"costUsd":0.000518}
 {"ts":"2026-12-12T09:16:26.338Z","runId":"20261212091225-9f24","level":"info","event":"judge.result","slot":"2026-12-12#2","attempt":2,"humor":7,"coherence":9,"risk":1,"issues":[]}
 {"ts":"2026-12-12T09:16:26.348Z","runId":"20261212091225-9f24","level":"info","event":"publish.ok","slot":"2026-12-12#2","id":"257e0d76957f","slug":"budget-2027-l-assemblee-nationale-invente-le-concept-d","url":"/articles/budget-2027-l-assemblee-nationale-invente-le-concept-d/","attempt":2,"dryRun":false}
+{"ts":"2026-12-12T09:42:31.836Z","runId":"20261212094231-7f26","level":"info","event":"cycle.start","date":"2026-12-12","due":["2026-12-12#3"],"remainingToday":2,"dryRun":false}
+{"ts":"2026-12-12T09:42:33.028Z","runId":"20261212094231-7f26","level":"info","event":"collect.feed_ok","feed":"franceinfo-une","parsed":29,"kept":25}
+{"ts":"2026-12-12T09:42:33.028Z","runId":"20261212094231-7f26","level":"info","event":"collect.feed_ok","feed":"lemonde-une","parsed":16,"kept":16}
+{"ts":"2026-12-12T09:42:33.028Z","runId":"20261212094231-7f26","level":"info","event":"collect.feed_ok","feed":"liberation","parsed":20,"kept":20}
+{"ts":"2026-12-12T09:42:33.028Z","runId":"20261212094231-7f26","level":"info","event":"collect.feed_ok","feed":"france24","parsed":24,"kept":22}
+{"ts":"2026-12-12T09:42:33.028Z","runId":"20261212094231-7f26","level":"info","event":"collect.feed_ok","feed":"lemonde-politique","parsed":20,"kept":15}
+{"ts":"2026-12-12T09:42:33.028Z","runId":"20261212094231-7f26","level":"info","event":"collect.feed_ok","feed":"franceinfo-politique","parsed":19,"kept":19}
+{"ts":"2026-12-12T09:42:33.028Z","runId":"20261212094231-7f26","level":"info","event":"collect.feed_ok","feed":"lemonde-international","parsed":20,"kept":12}
+{"ts":"2026-12-12T09:42:33.029Z","runId":"20261212094231-7f26","level":"info","event":"collect.feed_ok","feed":"lemonde-eco","parsed":20,"kept":10}
+{"ts":"2026-12-12T09:42:33.029Z","runId":"20261212094231-7f26","level":"info","event":"collect.feed_ok","feed":"lemonde-pixels","parsed":20,"kept":12}
+{"ts":"2026-12-12T09:42:33.029Z","runId":"20261212094231-7f26","level":"info","event":"collect.feed_ok","feed":"lemonde-culture","parsed":20,"kept":17}
+{"ts":"2026-12-12T09:42:33.029Z","runId":"20261212094231-7f26","level":"info","event":"collect.feed_ok","feed":"lemonde-sport","parsed":20,"kept":5}
+{"ts":"2026-12-12T09:42:33.029Z","runId":"20261212094231-7f26","level":"info","event":"collect.feed_ok","feed":"lemonde-planete","parsed":20,"kept":6}
+{"ts":"2026-12-12T09:42:33.029Z","runId":"20261212094231-7f26","level":"info","event":"collect.done","items":179}
+{"ts":"2026-12-12T09:42:33.097Z","runId":"20261212094231-7f26","level":"info","event":"topic.selection","slot":"2026-12-12#3","target":"environnement","candidates":179,"rejected":2,"chosen":"A Abou Dhabi, la Conférence des Nations unies sur l’eau s’achève sur quelques notes d’espoir : « On sent que ça se structure »","score":4.5}
+{"ts":"2026-12-12T09:43:00.026Z","runId":"20261212094231-7f26","level":"info","event":"gemini.call","purpose":"generate","model":"gemini-3.6-flash","inputTokens":4666,"outputTokens":3340,"costUsd":0.032049}
+{"ts":"2026-12-12T09:43:00.104Z","runId":"20261212094231-7f26","level":"warn","event":"validate.deterministic_failed","slot":"2026-12-12#3","attempt":1,"issues":["chapo_trop_long"]}
+{"ts":"2026-12-12T09:43:28.051Z","runId":"20261212094231-7f26","level":"info","event":"gemini.call","purpose":"generate","model":"gemini-3.6-flash","inputTokens":4716,"outputTokens":2893,"costUsd":0.028772}
+{"ts":"2026-12-12T09:43:28.114Z","runId":"20261212094231-7f26","level":"warn","event":"validate.deterministic_failed","slot":"2026-12-12#3","attempt":2,"issues":["titre_trop_long"]}
+{"ts":"2026-12-12T09:43:28.115Z","runId":"20261212094231-7f26","level":"warn","event":"slot.quarantined","slot":"2026-12-12#3","reasons":["titre_trop_long"]}
+{"ts":"2026-12-12T09:43:28.121Z","runId":"20261212094231-7f26","level":"warn","event":"slot.failed","slot":"2026-12-12#3","reason":"titre_trop_long"}
