@@ -187,3 +187,4 @@
 {"ts":"2026-12-12T11:42:55.921Z","runId":"20261212114229-67c7","level":"info","event":"gemini.call","purpose":"image_judge","model":"gemini-3.5-flash-lite","inputTokens":1246,"outputTokens":60,"costUsd":0.000524}
 {"ts":"2026-12-12T11:42:55.921Z","runId":"20261212114229-67c7","level":"info","event":"image.ok","slot":"caricature#2026-12-12","bytes":127782,"costUsd":0}
 {"ts":"2026-12-12T11:42:55.930Z","runId":"20261212114229-67c7","level":"info","event":"caricature.ok","date":"2026-12-12","titre":"Haute sécurité"}
+{"ts":"2026-12-12T20:35:57.402Z","runId":"20261212203557-db26","level":"info","event":"cycle.start","date":"2026-12-12","due":[],"remainingToday":0,"dryRun":false}
