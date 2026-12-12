@@ -170,3 +170,20 @@
 {"ts":"2026-12-12T11:13:32.024Z","runId":"20261212111238-6e98","level":"info","event":"gemini.call","purpose":"caricature","model":"gemini-3.6-flash","inputTokens":256,"outputTokens":1067,"costUsd":0.008387}
 {"ts":"2026-12-12T11:13:36.637Z","runId":"20261212111238-6e98","level":"info","event":"gemini.call","purpose":"image_judge","model":"gemini-3.5-flash-lite","inputTokens":1256,"outputTokens":87,"costUsd":0.000594}
 {"ts":"2026-12-12T11:13:36.638Z","runId":"20261212111238-6e98","level":"warn","event":"image.rejected","slot":"caricature#2026-12-12","problems":["Présence de texte ou signature visible sur l'image (Riret, Aichai, AO)"],"flags":{"person":false,"text":true,"photo":false,"disturbing":false}}
+{"ts":"2026-12-12T11:42:29.602Z","runId":"20261212114229-67c7","level":"info","event":"cycle.start","date":"2026-12-12","due":[],"remainingToday":0,"dryRun":false}
+{"ts":"2026-12-12T11:42:30.396Z","runId":"20261212114229-67c7","level":"info","event":"collect.feed_ok","feed":"franceinfo-une","parsed":30,"kept":25}
+{"ts":"2026-12-12T11:42:30.397Z","runId":"20261212114229-67c7","level":"info","event":"collect.feed_ok","feed":"lemonde-une","parsed":16,"kept":16}
+{"ts":"2026-12-12T11:42:30.397Z","runId":"20261212114229-67c7","level":"info","event":"collect.feed_ok","feed":"liberation","parsed":20,"kept":20}
+{"ts":"2026-12-12T11:42:30.397Z","runId":"20261212114229-67c7","level":"info","event":"collect.feed_ok","feed":"france24","parsed":24,"kept":23}
+{"ts":"2026-12-12T11:42:30.397Z","runId":"20261212114229-67c7","level":"info","event":"collect.feed_ok","feed":"lemonde-politique","parsed":20,"kept":15}
+{"ts":"2026-12-12T11:42:30.397Z","runId":"20261212114229-67c7","level":"info","event":"collect.feed_ok","feed":"franceinfo-politique","parsed":19,"kept":19}
+{"ts":"2026-12-12T11:42:30.397Z","runId":"20261212114229-67c7","level":"info","event":"collect.feed_ok","feed":"lemonde-international","parsed":20,"kept":14}
+{"ts":"2026-12-12T11:42:30.398Z","runId":"20261212114229-67c7","level":"info","event":"collect.feed_ok","feed":"lemonde-eco","parsed":20,"kept":12}
+{"ts":"2026-12-12T11:42:30.398Z","runId":"20261212114229-67c7","level":"info","event":"collect.feed_ok","feed":"lemonde-pixels","parsed":20,"kept":11}
+{"ts":"2026-12-12T11:42:30.398Z","runId":"20261212114229-67c7","level":"info","event":"collect.feed_ok","feed":"lemonde-culture","parsed":20,"kept":18}
+{"ts":"2026-12-12T11:42:30.398Z","runId":"20261212114229-67c7","level":"info","event":"collect.feed_ok","feed":"lemonde-sport","parsed":20,"kept":7}
+{"ts":"2026-12-12T11:42:30.398Z","runId":"20261212114229-67c7","level":"info","event":"collect.feed_ok","feed":"lemonde-planete","parsed":20,"kept":6}
+{"ts":"2026-12-12T11:42:50.057Z","runId":"20261212114229-67c7","level":"info","event":"gemini.call","purpose":"caricature","model":"gemini-3.6-flash","inputTokens":256,"outputTokens":1156,"costUsd":0.009054}
+{"ts":"2026-12-12T11:42:55.921Z","runId":"20261212114229-67c7","level":"info","event":"gemini.call","purpose":"image_judge","model":"gemini-3.5-flash-lite","inputTokens":1246,"outputTokens":60,"costUsd":0.000524}
+{"ts":"2026-12-12T11:42:55.921Z","runId":"20261212114229-67c7","level":"info","event":"image.ok","slot":"caricature#2026-12-12","bytes":127782,"costUsd":0}
+{"ts":"2026-12-12T11:42:55.930Z","runId":"20261212114229-67c7","level":"info","event":"caricature.ok","date":"2026-12-12","titre":"Haute sécurité"}

@@ -8296,6 +8296,14 @@
       "seenAt": "2026-12-12T10:43:43.811Z",
       "status": "excluded",
       "reason": "sensitive"
+    },
+    "349e2c70b574": {
+      "title": "Cyberattaques et IA : Donald Trump ordonne un audit des risques sur les systèmes fédéraux américains",
+      "url": "https://www.lemonde.fr/international/article/2026/12/12/cyberattaques-et-ia-donald-trump-ordonne-un-audit-des-risques-sur-les-systemes-federaux-americains_6821005_3210.html",
+      "category": "monde",
+      "seenAt": "2026-12-12T11:42:29.604Z",
+      "status": "used",
+      "usedAt": "2026-12-12T11:42:29.604Z"
     }
   },
   "slots": {
@@ -10359,9 +10367,9 @@
       "lastError": null
     },
     "2026-12-12": {
-      "status": "failed",
-      "attempts": 2,
-      "lastError": "image_indisponible"
+      "status": "published",
+      "attempts": 3,
+      "lastError": null
     }
   }
 }
