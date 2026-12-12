@@ -2023,6 +2023,196 @@
       "judge": null,
       "status": "quarantined",
       "retries": 0
+    },
+    {
+      "id": "177df0fdaebb",
+      "createdAt": "2026-12-12T10:12:34.845Z",
+      "slotKey": "2026-12-12#3",
+      "topic": {
+        "id": "591e9b914b05",
+        "title": "A Abou Dhabi, la Conférence des Nations unies sur l’eau s’achève sur quelques notes d’espoir : « On sent que ça se structure »",
+        "summary": "Troisième du genre depuis 1977, un sommet de l’ONU sur l’eau s’est tenu aux Emirats arabes unis du 8 au 10 décembre. Il a enregistré des progrès sur la définition d’un cadre international de négociations autour des enjeux liés à la gestion de l’eau.",
+        "url": "https://www.lemonde.fr/planete/article/2026/12/11/a-abou-dhabi-la-conference-des-nations-unies-sur-l-eau-s-acheve-sur-quelques-notes-d-espoir-on-sent-que-ca-se-structure_6820758_3244.html",
+        "publishedAt": "2026-12-11T18:00:20.000Z",
+        "feedId": "lemonde-planete",
+        "sourceName": "Le Monde - Planète",
+        "category": "environnement",
+        "score": 4.5,
+        "kind": "news",
+        "forcedCategory": "environnement"
+      },
+      "article": {
+        "status": "ready_for_review",
+        "rejection_reason": "",
+        "title": "ONU : le sommet sur l’eau s’achève sur la promesse historique de structurer le calendrier des futures réunions",
+        "chapo": "Réunis pendant trois jours aux Émirats arabes unis pour la Conférence sur l'eau, les représentants de la communauté internationale ont salué des avancées historiques. Ils sont désormais d'accord sur le fait qu'il faudra bientôt commencer à réfléchir à une méthode de négociation.",
+        "category": "environnement",
+        "tags": [
+          "onu",
+          "eau",
+          "environnement",
+          "diplomatie",
+          "abou dhabi"
+        ],
+        "seo_description": "Le sommet de l'ONU sur l'eau s'achève à Abou Dhabi sur un enthousiasme prudent après la création d'un cadre destiné à organiser les prochaines discussions.",
+        "angle": "Transformer le concept de 'cadre qui se structure' en une succession absurde de réunions préparatoires visant uniquement à organiser d'autres réunions.",
+        "fictional_elements": [
+          "Le Haut-Comité à l'Établissement du Sommaire des Débats",
+          "Le professeur Jean-René Brouillard, expert en pré-négociations",
+          "L'accord-cadre sur le choix de la police de caractère des rapports de synthèse"
+        ],
+        "author": "Jeanne Rivard",
+        "image_prompt": "Une gigantesque table de conférence diplomatique entièrement vide, sur laquelle est posée une unique petite bouteille d'eau tiède au centre sous un projecteur, style dessin de presse.",
+        "image_alt": "Une grande table de conférence circulaire vide avec une unique bouteille d'eau posée au centre.",
+        "quality_checks": {
+          "facts_verified": true,
+          "fiction_clearly_satirical": true,
+          "no_invented_quotes": true,
+          "no_personal_attack": true,
+          "original_angle": true,
+          "no_known_duplicate": true
+        },
+        "body": [
+          {
+            "kind": "p",
+            "text": "L’enthousiasme était presque palpable dans les couloirs du centre de conférences d’Abou Dhabi. Après trois jours d’échanges intenses entre délégués du monde entier, le sommet des Nations unies consacré à l’eau s’est conclu sur une note d’optimisme généralisé. Si aucune décision concrète n’a été prise sur la ressource elle-même, la diplomatie mondiale a réussi l’exploit de définir les contours du cadre qui permettra, dans un avenir proche, d’envisager l’élaboration d’un calendrier de discussion."
+          },
+          {
+            "kind": "h2",
+            "text": "Une structuration méthodique de la méthode"
+          },
+          {
+            "kind": "p",
+            "text": "Jusqu’à présent, les sommets sur l’eau souffraient d’un manque cruel de formalisme dans la manière d'aborder les sujets. Grâce aux travaux menés cette semaine aux Émirats arabes unis, ce vide méthodologique appartient désormais au passé. Les délégations ont en effet validé le principe d’un processus d’alignement des vocabulaire, garantissant que chaque participant utilisera le même dictionnaire lors des rencontres prévues au cours de la prochaine décennie."
+          },
+          {
+            "kind": "p",
+            "text": "Dans les allées de la convention, la satisfaction résidait avant tout dans cette impression nette que les choses commençaient enfin à s’agencer. Avoir une structure pour discuter de la façon dont on strukturera les réunions de travail constitue, selon les observateurs de la vie internationale, un saut qualitatif majeur par rapport aux sommets précédents où l'on se contentait de constater que la pluie tombait."
+          },
+          {
+            "kind": "h2",
+            "text": "Des avancées décisives sur l'ordre du jour"
+          },
+          {
+            "kind": "p",
+            "text": "Parmi les acquis majeurs de cette troisième édition depuis 1977, on note la création d’un groupe de travail permanent chargé de valider la couleur des classeurs qui abriteront les futures notes conceptuelles. Cette avancée, qualifiée d’encourageante par plusieurs délégations, démontre une réelle prise de conscience de la gravité des enjeux logistiques."
+          },
+          {
+            "kind": "p",
+            "text": "Plusieurs comités thématiques ont également été esquissés. L'un d'eux aura pour mission spécifique de déterminer si le terme « hydratation » doit précéder le mot « gestion » dans les titres des futurs sous-amendements. Les représentants ont accepté de se revoir très prochainement pour décider si cette question fera l'objet d'un vote à main levée ou d'une note de synthèse de trois pages."
+          },
+          {
+            "kind": "h2",
+            "text": "Vers un sommet préparatoire de confirmation"
+          },
+          {
+            "kind": "p",
+            "text": "Forts de ce succès organisationnel, les participants sont repartis avec le sentiment du devoir accompli. Le cadre étant désormais suffisamment dessiné pour être admiré de loin, la communauté internationale peut envisager sereinement la programmation d'une réunion préliminaire destinée à confirmer le bien-fondé de ce qui vient d'être esquissé."
+          },
+          {
+            "kind": "p",
+            "text": "Les délégations ont quitté Abou Dhabi en se félicitant d’avoir posé les bases d'une fondation qui permettra peut-être, un jour, d'évoquer le sujet principal lors d'une pause café."
+          }
+        ]
+      },
+      "issues": [
+        {
+          "code": "chapo_trop_long",
+          "msg": "Chapo: 279 caracteres (maximum 260)"
+        }
+      ],
+      "judge": null,
+      "status": "quarantined",
+      "retries": 0
+    },
+    {
+      "id": "8e6cb88cae06",
+      "createdAt": "2026-12-12T10:15:04.820Z",
+      "slotKey": "2026-12-12#4",
+      "topic": {
+        "id": "591e9b914b05",
+        "title": "A Abou Dhabi, la Conférence des Nations unies sur l’eau s’achève sur quelques notes d’espoir : « On sent que ça se structure »",
+        "summary": "Troisième du genre depuis 1977, un sommet de l’ONU sur l’eau s’est tenu aux Emirats arabes unis du 8 au 10 décembre. Il a enregistré des progrès sur la définition d’un cadre international de négociations autour des enjeux liés à la gestion de l’eau.",
+        "url": "https://www.lemonde.fr/planete/article/2026/12/11/a-abou-dhabi-la-conference-des-nations-unies-sur-l-eau-s-acheve-sur-quelques-notes-d-espoir-on-sent-que-ca-se-structure_6820758_3244.html",
+        "publishedAt": "2026-12-11T18:00:20.000Z",
+        "feedId": "lemonde-planete",
+        "sourceName": "Le Monde - Planète",
+        "category": "environnement",
+        "score": 4.5,
+        "kind": "news",
+        "forcedCategory": "environnement"
+      },
+      "article": {
+        "status": "ready_for_review",
+        "rejection_reason": "",
+        "title": "Sommet sur l’eau à Abou Dhabi : Les diplomates célèbrent « l’immense avancée » d’avoir défini la couleur du dossier",
+        "chapo": "Réunis pendant trois jours aux Émirats arabes unis, les représentants de 190 pays ont réussi l'exploit d'adopter un cadre préliminaire fixant la disposition de la table des futures négociations. Une victoire saluée par tous les experts.",
+        "category": "environnement",
+        "tags": [
+          "environnement",
+          "eau",
+          "onu",
+          "diplomatie",
+          "abou dhabi"
+        ],
+        "seo_description": "Le sommet de l'ONU sur l'eau s'achève sur un consensus historique : la validation du sommaire du calendrier des futures réunions préparatoires.",
+        "angle": "Traiter la mise en place d'un simple cadre de négociation diplomatique comme un succès absolu en poussant l'abstraction managériale jusqu'à l'absurde.",
+        "fictional_elements": [
+          "Professeur Barnabé Delahaye et son Centre d'observation des réunions internationales",
+          "La sous-commission Z sur la pénurie d'eau douce planifiée pour 2038",
+          "Le débat diplomatique sur le terme fluide transparent réutilisable"
+        ],
+        "author": "Yves Verts",
+        "image_prompt": "Dessin de presse montrant une immense salle de conférence diplomatique ultra-moderne et vide, avec une seule feuille de papier posée au centre d'une table monumentale.",
+        "image_alt": "Une vaste salle de conférence diplomatique vide avec une feuille au milieu d'une table ronde.",
+        "quality_checks": {
+          "facts_verified": true,
+          "fiction_clearly_satirical": true,
+          "no_invented_quotes": true,
+          "no_personal_attack": true,
+          "original_angle": true,
+          "no_known_duplicate": true
+        },
+        "body": [
+          {
+            "kind": "p",
+            "text": "Après trois jours de travaux d'une intensité rare dans les pavillons climatisés d'Abou Dhabi, les délégués internationaux ont enfin pu pousser un grand soupir de soulagement. La troisième Conférence des Nations unies sur l’eau s’est achevée ce vendredi sur une note de triomphalisme mesuré : l'adoption officielle d'un « pré-cadre de concertation visant à harmoniser la structure des échanges à venir »."
+          },
+          {
+            "kind": "h2",
+            "text": "Une avancée méthodologique sans précédent"
+          },
+          {
+            "kind": "p",
+            "text": "Pour le professeur Barnabé Delahaye, chercheur fictif au Centre d'observation des réunions internationales, le saut qualitatif est indiscutable. En 1977, lors du premier sommet du genre, on abordait encore les sujets de fond sans avoir défini si les dossiers devaient être reliés à gauche ou en haut. Aujourd'hui, non seulement nous sommes d'accord sur la disposition des chaises, mais nous avons validé le principe d'une marge de 2,5 centimètres sur l'ensemble des documents de travail. C'est une structuration majeure."
+          },
+          {
+            "kind": "p",
+            "text": "Selon plusieurs observateurs, l'atmosphère est restée particulièrement constructive tout au long des débats, malgré une vive tension survenue mercredi après-midi quant à l'ordre alphabétique des futurs groupes de réflexion. Un compromis de haute volée a finalement permis d'attribuer la lettre A à la « Cohésion des calendriers », repoussant l'examen de la ressource en eau à la sous-commission Z, dont la création est envisagée pour 2038."
+          },
+          {
+            "kind": "h2",
+            "text": "L'élan collectif maintenu à température ambiante"
+          },
+          {
+            "kind": "p",
+            "text": "Interrogés à la sortie du complexe, les diplomates n'ont pas caché leur satisfaction devant ce qu'ils qualifient de véritable victoire du dialogue. Un délégué a notamment salué l'exploit d'avoir conservé le mot « eau » dans le titre de la note de synthèse, malgré les réserves initiales de plusieurs délégations qui préféraient la formule plus neutre de « fluide transparent réutilisable »."
+          },
+          {
+            "kind": "p",
+            "text": "Reste désormais à concrétiser ce formidable départ. Dès le printemps prochain, un comité d'experts se réunira à Genève pour déterminer si le sommet suivant aura lieu dans une salle moquettée ou sur du parquet, une étape indispensable avant d'envisager la rédaction du premier alinéa de l'ordre du jour."
+          }
+        ]
+      },
+      "issues": [
+        {
+          "code": "citation_personne_reelle",
+          "msg": "Citation placee pres de conference des nations, nations: ne cite aucun propos a une personne reelle"
+        }
+      ],
+      "judge": null,
+      "status": "quarantined",
+      "retries": 0
     }
   ],
   "history": [
@@ -2306,6 +2496,30 @@
       ],
       "messages": [
         "Titre: 132 caracteres (maximum 120)"
+      ]
+    },
+    {
+      "ts": "2026-12-12T10:12:34.845Z",
+      "slot": "2026-12-12#3",
+      "topic": "A Abou Dhabi, la Conférence des Nations unies sur l’eau s’achève sur quelques notes d’espoir : « On sent que ça se structure »",
+      "stage": "validation",
+      "reasons": [
+        "chapo_trop_long"
+      ],
+      "messages": [
+        "Chapo: 279 caracteres (maximum 260)"
+      ]
+    },
+    {
+      "ts": "2026-12-12T10:15:04.820Z",
+      "slot": "2026-12-12#4",
+      "topic": "A Abou Dhabi, la Conférence des Nations unies sur l’eau s’achève sur quelques notes d’espoir : « On sent que ça se structure »",
+      "stage": "validation",
+      "reasons": [
+        "citation_personne_reelle"
+      ],
+      "messages": [
+        "Citation placee pres de conference des nations, nations: ne cite aucun propos a une personne reelle"
       ]
     }
   ]

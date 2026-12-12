@@ -84,3 +84,32 @@
 {"ts":"2026-12-12T09:43:28.114Z","runId":"20261212094231-7f26","level":"warn","event":"validate.deterministic_failed","slot":"2026-12-12#3","attempt":2,"issues":["titre_trop_long"]}
 {"ts":"2026-12-12T09:43:28.115Z","runId":"20261212094231-7f26","level":"warn","event":"slot.quarantined","slot":"2026-12-12#3","reasons":["titre_trop_long"]}
 {"ts":"2026-12-12T09:43:28.121Z","runId":"20261212094231-7f26","level":"warn","event":"slot.failed","slot":"2026-12-12#3","reason":"titre_trop_long"}
+{"ts":"2026-12-12T10:12:33.941Z","runId":"20261212101233-03e7","level":"info","event":"cycle.start","date":"2026-12-12","due":["2026-12-12#3","2026-12-12#4"],"remainingToday":2,"dryRun":false}
+{"ts":"2026-12-12T10:12:34.843Z","runId":"20261212101233-03e7","level":"info","event":"collect.feed_ok","feed":"franceinfo-une","parsed":30,"kept":25}
+{"ts":"2026-12-12T10:12:34.844Z","runId":"20261212101233-03e7","level":"info","event":"collect.feed_ok","feed":"lemonde-une","parsed":16,"kept":16}
+{"ts":"2026-12-12T10:12:34.844Z","runId":"20261212101233-03e7","level":"info","event":"collect.feed_ok","feed":"liberation","parsed":20,"kept":20}
+{"ts":"2026-12-12T10:12:34.844Z","runId":"20261212101233-03e7","level":"info","event":"collect.feed_ok","feed":"france24","parsed":24,"kept":22}
+{"ts":"2026-12-12T10:12:34.844Z","runId":"20261212101233-03e7","level":"info","event":"collect.feed_ok","feed":"lemonde-politique","parsed":20,"kept":15}
+{"ts":"2026-12-12T10:12:34.844Z","runId":"20261212101233-03e7","level":"info","event":"collect.feed_ok","feed":"franceinfo-politique","parsed":19,"kept":19}
+{"ts":"2026-12-12T10:12:34.844Z","runId":"20261212101233-03e7","level":"info","event":"collect.feed_ok","feed":"lemonde-international","parsed":20,"kept":13}
+{"ts":"2026-12-12T10:12:34.844Z","runId":"20261212101233-03e7","level":"info","event":"collect.feed_ok","feed":"lemonde-eco","parsed":20,"kept":10}
+{"ts":"2026-12-12T10:12:34.844Z","runId":"20261212101233-03e7","level":"info","event":"collect.feed_ok","feed":"lemonde-pixels","parsed":20,"kept":12}
+{"ts":"2026-12-12T10:12:34.844Z","runId":"20261212101233-03e7","level":"info","event":"collect.feed_ok","feed":"lemonde-culture","parsed":20,"kept":17}
+{"ts":"2026-12-12T10:12:34.844Z","runId":"20261212101233-03e7","level":"info","event":"collect.feed_ok","feed":"lemonde-sport","parsed":20,"kept":6}
+{"ts":"2026-12-12T10:12:34.845Z","runId":"20261212101233-03e7","level":"info","event":"collect.feed_ok","feed":"lemonde-planete","parsed":20,"kept":6}
+{"ts":"2026-12-12T10:12:34.845Z","runId":"20261212101233-03e7","level":"info","event":"collect.done","items":181}
+{"ts":"2026-12-12T10:12:34.911Z","runId":"20261212101233-03e7","level":"info","event":"topic.selection","slot":"2026-12-12#3","target":"environnement","candidates":181,"rejected":2,"chosen":"A Abou Dhabi, la Conférence des Nations unies sur l’eau s’achève sur quelques notes d’espoir : « On sent que ça se structure »","score":4.5}
+{"ts":"2026-12-12T10:14:03.989Z","runId":"20261212101233-03e7","level":"warn","event":"gemini.retry","purpose":"generate","status":504,"attempt":1,"delayMs":4483}
+{"ts":"2026-12-12T10:14:28.715Z","runId":"20261212101233-03e7","level":"info","event":"gemini.call","purpose":"generate","model":"gemini-3.6-flash","inputTokens":4668,"outputTokens":2852,"costUsd":0.028392}
+{"ts":"2026-12-12T10:14:28.780Z","runId":"20261212101233-03e7","level":"warn","event":"validate.deterministic_failed","slot":"2026-12-12#3","attempt":1,"issues":["titre_trop_long"]}
+{"ts":"2026-12-12T10:15:04.748Z","runId":"20261212101233-03e7","level":"info","event":"gemini.call","purpose":"generate","model":"gemini-3.6-flash","inputTokens":4718,"outputTokens":2381,"costUsd":0.024935}
+{"ts":"2026-12-12T10:15:04.814Z","runId":"20261212101233-03e7","level":"warn","event":"validate.deterministic_failed","slot":"2026-12-12#3","attempt":2,"issues":["chapo_trop_long"]}
+{"ts":"2026-12-12T10:15:04.814Z","runId":"20261212101233-03e7","level":"warn","event":"slot.quarantined","slot":"2026-12-12#3","reasons":["chapo_trop_long"]}
+{"ts":"2026-12-12T10:15:04.820Z","runId":"20261212101233-03e7","level":"warn","event":"slot.failed","slot":"2026-12-12#3","reason":"chapo_trop_long"}
+{"ts":"2026-12-12T10:15:04.875Z","runId":"20261212101233-03e7","level":"info","event":"topic.selection","slot":"2026-12-12#4","target":"environnement","candidates":181,"rejected":2,"chosen":"A Abou Dhabi, la Conférence des Nations unies sur l’eau s’achève sur quelques notes d’espoir : « On sent que ça se structure »","score":4.5}
+{"ts":"2026-12-12T10:15:38.804Z","runId":"20261212101233-03e7","level":"info","event":"gemini.call","purpose":"generate","model":"gemini-3.6-flash","inputTokens":4668,"outputTokens":2575,"costUsd":0.026315}
+{"ts":"2026-12-12T10:15:38.862Z","runId":"20261212101233-03e7","level":"warn","event":"validate.deterministic_failed","slot":"2026-12-12#4","attempt":1,"issues":["titre_trop_long"]}
+{"ts":"2026-12-12T10:15:59.790Z","runId":"20261212101233-03e7","level":"info","event":"gemini.call","purpose":"generate","model":"gemini-3.6-flash","inputTokens":4718,"outputTokens":3129,"costUsd":0.030545}
+{"ts":"2026-12-12T10:15:59.849Z","runId":"20261212101233-03e7","level":"warn","event":"validate.deterministic_failed","slot":"2026-12-12#4","attempt":2,"issues":["citation_personne_reelle"]}
+{"ts":"2026-12-12T10:15:59.850Z","runId":"20261212101233-03e7","level":"warn","event":"slot.quarantined","slot":"2026-12-12#4","reasons":["citation_personne_reelle"]}
+{"ts":"2026-12-12T10:15:59.855Z","runId":"20261212101233-03e7","level":"warn","event":"slot.failed","slot":"2026-12-12#4","reason":"citation_personne_reelle"}
