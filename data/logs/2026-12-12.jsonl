@@ -40,3 +40,26 @@
 {"ts":"2026-12-12T08:42:49.373Z","runId":"20261212084230-cf9f","level":"info","event":"gemini.call","purpose":"image_judge","model":"gemini-3.5-flash-lite","inputTokens":1240,"outputTokens":60,"costUsd":0.000522}
 {"ts":"2026-12-12T08:42:49.373Z","runId":"20261212084230-cf9f","level":"info","event":"image.ok","slot":"2026-12-12#1","bytes":100928,"costUsd":0}
 {"ts":"2026-12-12T08:42:49.380Z","runId":"20261212084230-cf9f","level":"info","event":"publish.ok","slot":"2026-12-12#1","id":"792bfe72a768","slug":"une-etude-a-12-millions-d-euros-confirme-que-les-jeunes","url":"/articles/une-etude-a-12-millions-d-euros-confirme-que-les-jeunes/","attempt":1,"dryRun":false}
+{"ts":"2026-12-12T09:12:25.878Z","runId":"20261212091225-9f24","level":"info","event":"cycle.start","date":"2026-12-12","due":["2026-12-12#2"],"remainingToday":3,"dryRun":false}
+{"ts":"2026-12-12T09:12:26.267Z","runId":"20261212091225-9f24","level":"info","event":"collect.feed_ok","feed":"franceinfo-une","parsed":29,"kept":25}
+{"ts":"2026-12-12T09:12:26.268Z","runId":"20261212091225-9f24","level":"info","event":"collect.feed_ok","feed":"lemonde-une","parsed":16,"kept":16}
+{"ts":"2026-12-12T09:12:26.268Z","runId":"20261212091225-9f24","level":"info","event":"collect.feed_ok","feed":"liberation","parsed":20,"kept":20}
+{"ts":"2026-12-12T09:12:26.268Z","runId":"20261212091225-9f24","level":"info","event":"collect.feed_ok","feed":"france24","parsed":24,"kept":22}
+{"ts":"2026-12-12T09:12:26.268Z","runId":"20261212091225-9f24","level":"info","event":"collect.feed_ok","feed":"lemonde-politique","parsed":20,"kept":16}
+{"ts":"2026-12-12T09:12:26.268Z","runId":"20261212091225-9f24","level":"info","event":"collect.feed_ok","feed":"franceinfo-politique","parsed":19,"kept":19}
+{"ts":"2026-12-12T09:12:26.268Z","runId":"20261212091225-9f24","level":"info","event":"collect.feed_ok","feed":"lemonde-international","parsed":20,"kept":13}
+{"ts":"2026-12-12T09:12:26.268Z","runId":"20261212091225-9f24","level":"info","event":"collect.feed_ok","feed":"lemonde-eco","parsed":20,"kept":11}
+{"ts":"2026-12-12T09:12:26.268Z","runId":"20261212091225-9f24","level":"info","event":"collect.feed_ok","feed":"lemonde-pixels","parsed":20,"kept":12}
+{"ts":"2026-12-12T09:12:26.268Z","runId":"20261212091225-9f24","level":"info","event":"collect.feed_ok","feed":"lemonde-culture","parsed":20,"kept":16}
+{"ts":"2026-12-12T09:12:26.268Z","runId":"20261212091225-9f24","level":"info","event":"collect.feed_ok","feed":"lemonde-sport","parsed":20,"kept":6}
+{"ts":"2026-12-12T09:12:26.268Z","runId":"20261212091225-9f24","level":"info","event":"collect.feed_ok","feed":"lemonde-planete","parsed":20,"kept":6}
+{"ts":"2026-12-12T09:12:26.268Z","runId":"20261212091225-9f24","level":"info","event":"collect.done","items":182}
+{"ts":"2026-12-12T09:12:26.440Z","runId":"20261212091225-9f24","level":"info","event":"topic.selection","slot":"2026-12-12#2","target":"politique","candidates":182,"rejected":4,"chosen":"Budget 2027 : comment Sébastien Lecornu a-t-il obtenu la non-censure du RN ?","score":7}
+{"ts":"2026-12-12T09:13:55.745Z","runId":"20261212091225-9f24","level":"warn","event":"gemini.retry","purpose":"generate","status":504,"attempt":1,"delayMs":4370}
+{"ts":"2026-12-12T09:14:30.776Z","runId":"20261212091225-9f24","level":"info","event":"gemini.call","purpose":"generate","model":"gemini-3.6-flash","inputTokens":4695,"outputTokens":2792,"costUsd":0.027983}
+{"ts":"2026-12-12T09:14:30.827Z","runId":"20261212091225-9f24","level":"warn","event":"validate.deterministic_failed","slot":"2026-12-12#2","attempt":1,"issues":["chapo_trop_long"]}
+{"ts":"2026-12-12T09:15:59.901Z","runId":"20261212091225-9f24","level":"warn","event":"gemini.retry","purpose":"generate","status":504,"attempt":1,"delayMs":4275}
+{"ts":"2026-12-12T09:16:25.463Z","runId":"20261212091225-9f24","level":"info","event":"gemini.call","purpose":"generate","model":"gemini-3.6-flash","inputTokens":4745,"outputTokens":3340,"costUsd":0.032168}
+{"ts":"2026-12-12T09:16:26.338Z","runId":"20261212091225-9f24","level":"info","event":"gemini.call","purpose":"judge","model":"gemini-3.5-flash-lite","inputTokens":867,"outputTokens":103,"costUsd":0.000518}
+{"ts":"2026-12-12T09:16:26.338Z","runId":"20261212091225-9f24","level":"info","event":"judge.result","slot":"2026-12-12#2","attempt":2,"humor":7,"coherence":9,"risk":1,"issues":[]}
+{"ts":"2026-12-12T09:16:26.348Z","runId":"20261212091225-9f24","level":"info","event":"publish.ok","slot":"2026-12-12#2","id":"257e0d76957f","slug":"budget-2027-l-assemblee-nationale-invente-le-concept-d","url":"/articles/budget-2027-l-assemblee-nationale-invente-le-concept-d/","attempt":2,"dryRun":false}

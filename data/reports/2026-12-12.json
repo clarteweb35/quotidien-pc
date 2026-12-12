@@ -1,8 +1,15 @@
 {
   "date": "2026-12-12",
   "target": 5,
-  "publishedCount": 2,
+  "publishedCount": 3,
   "articles": [
+    {
+      "id": "257e0d76957f",
+      "ref": "261212-03",
+      "title": "Budget 2027 : l’Assemblée nationale invente le concept d’« opposition d’abstention passionnée »",
+      "category": "politique",
+      "slug": "budget-2027-l-assemblee-nationale-invente-le-concept-d"
+    },
     {
       "id": "750c31f4ea00",
       "ref": "261212-01",
@@ -44,8 +51,13 @@
     {
       "idx": 2,
       "hhmm": "10:10",
-      "status": "pending",
-      "attempts": 0
+      "attempts": 1,
+      "status": "published",
+      "startedAt": "2026-12-12T09:12:26.269Z",
+      "articleId": "257e0d76957f",
+      "publishedAt": "2026-12-12T09:12:26.269Z",
+      "topicId": "cebf1cbf4918",
+      "lastError": null
     },
     {
       "idx": 3,
@@ -63,18 +75,18 @@
   "rejections": 0,
   "quarantined": 21,
   "api": {
-    "calls": 7,
-    "inputTokens": 17314,
-    "outputTokens": 8357,
-    "costUsd": 0.084024,
+    "calls": 10,
+    "inputTokens": 27621,
+    "outputTokens": 14592,
+    "costUsd": 0.144693,
     "dailyCapUsd": 1,
-    "monthCostUsd": 3.005524,
+    "monthCostUsd": 3.066193,
     "monthlyCapUsd": 15
   },
   "paused": false,
   "lastRun": {
-    "at": "2026-12-12T08:42:30.164Z",
-    "runId": "20261212084230-cf9f",
+    "at": "2026-12-12T09:12:25.855Z",
+    "runId": "20261212091225-9f24",
     "published": 1,
     "stopped": null
   }

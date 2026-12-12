@@ -8152,6 +8152,46 @@
       "seenAt": "2026-12-12T08:42:30.827Z",
       "status": "used",
       "usedAt": "2026-12-12T08:42:30.827Z"
+    },
+    "78720e05dde6": {
+      "title": "CNews : des appels à manifester dans plusieurs villes pour « débrancher » la chaîne",
+      "url": "https://www.lemonde.fr/politique/article/2026/12/12/cnews-des-appels-a-manifester-dans-plusieurs-villes-pour-debrancher-la-chaine_6821135_823448.html",
+      "category": "politique",
+      "seenAt": "2026-12-12T09:12:26.269Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "b562dd1cc401": {
+      "title": "La Poste : les maires opposés à la réduction des services postaux, les négociations sont au point mort",
+      "url": "https://www.lemonde.fr/economie/article/2026/12/11/la-poste-les-maires-opposes-a-la-reduction-des-services-postaux-les-negociations-sont-au-point-mort_6820761_3234.html",
+      "category": "politique",
+      "seenAt": "2026-12-12T09:12:26.269Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "a991c3eea6bd": {
+      "title": "Succession d’Antonio Guterres à la tête de l’ONU : Emmanuel Macron, en soutenant discrètement Lana Nusseibeh, la candidate émiratie, irrite le Quai d’Orsay",
+      "url": "https://www.lemonde.fr/international/article/2026/12/11/succession-d-antonio-guterres-a-la-tete-de-l-onu-emmanuel-macron-en-soutenant-discretement-lana-nusseibeh-la-candidate-emiratie-irrite-le-quai-d-orsay_6820744_3210.html",
+      "category": "politique",
+      "seenAt": "2026-12-12T09:12:26.269Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "c410948c0d43": {
+      "title": "L'ancien maire de Nîmes Jean Bousquet, fondateur de la marque Cacharel, est mort à l'âge de 94 ans",
+      "url": "https://www.franceinfo.fr/politique/l-ancien-maire-de-nimes-jean-bousquet-fondateur-de-la-marque-cacharel-est-mort-a-l-age-de-94-ans_8325669.html#xtor=RSS-3-%5Bpolitique%5D",
+      "category": "politique",
+      "seenAt": "2026-12-12T09:12:26.269Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "cebf1cbf4918": {
+      "title": "Budget 2027 : comment Sébastien Lecornu a-t-il obtenu la non-censure du RN ?",
+      "url": "https://www.franceinfo.fr/politique/gouvernement-de-sebastien-lecornu/budget-2027-comment-sebastien-lecornu-a-t-il-obtenu-la-non-censure-du-rn_8325903.html#xtor=RSS-3-%5Bpolitique%5D",
+      "category": "politique",
+      "seenAt": "2026-12-12T09:12:26.269Z",
+      "status": "used",
+      "usedAt": "2026-12-12T09:12:26.269Z"
     }
   },
   "slots": {
@@ -9952,12 +9992,21 @@
         "publishedAt": "2026-12-12T08:42:30.827Z",
         "topicId": "8dc7e4e03c55",
         "lastError": null
+      },
+      "2": {
+        "attempts": 1,
+        "status": "published",
+        "startedAt": "2026-12-12T09:12:26.269Z",
+        "articleId": "257e0d76957f",
+        "publishedAt": "2026-12-12T09:12:26.269Z",
+        "topicId": "cebf1cbf4918",
+        "lastError": null
       }
     }
   },
   "lastRun": {
-    "at": "2026-12-12T08:42:30.164Z",
-    "runId": "20261212084230-cf9f",
+    "at": "2026-12-12T09:12:25.855Z",
+    "runId": "20261212091225-9f24",
     "published": 1,
     "stopped": null
   },
