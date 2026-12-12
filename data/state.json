@@ -10360,7 +10360,7 @@
     },
     "2026-12-12": {
       "status": "failed",
-      "attempts": 1,
+      "attempts": 2,
       "lastError": "image_indisponible"
     }
   }

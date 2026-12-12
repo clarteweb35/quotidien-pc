@@ -154,3 +154,19 @@
 {"ts":"2026-12-12T10:44:40.157Z","runId":"20261212104229-0f02","level":"info","event":"gemini.call","purpose":"caricature","model":"gemini-3.6-flash","inputTokens":256,"outputTokens":969,"costUsd":0.007652}
 {"ts":"2026-12-12T10:44:44.013Z","runId":"20261212104229-0f02","level":"info","event":"gemini.call","purpose":"image_judge","model":"gemini-3.5-flash-lite","inputTokens":1258,"outputTokens":100,"costUsd":0.000627}
 {"ts":"2026-12-12T10:44:44.013Z","runId":"20261212104229-0f02","level":"warn","event":"image.rejected","slot":"caricature#2026-12-12","problems":["Le visage du bureaucrate evoque fortement une personne reelle identifiable (caricature politique)","Presence de signatures ou textes lisibles dans l'image"],"flags":{"person":true,"text":true,"photo":false,"disturbing":false}}
+{"ts":"2026-12-12T11:12:39.064Z","runId":"20261212111238-6e98","level":"info","event":"cycle.start","date":"2026-12-12","due":[],"remainingToday":0,"dryRun":false}
+{"ts":"2026-12-12T11:12:39.914Z","runId":"20261212111238-6e98","level":"warn","event":"collect.feed_failed","feed":"franceinfo-une","error":"HTTP 403"}
+{"ts":"2026-12-12T11:12:39.914Z","runId":"20261212111238-6e98","level":"info","event":"collect.feed_ok","feed":"lemonde-une","parsed":16,"kept":16}
+{"ts":"2026-12-12T11:12:39.914Z","runId":"20261212111238-6e98","level":"info","event":"collect.feed_ok","feed":"liberation","parsed":20,"kept":20}
+{"ts":"2026-12-12T11:12:39.915Z","runId":"20261212111238-6e98","level":"info","event":"collect.feed_ok","feed":"france24","parsed":24,"kept":23}
+{"ts":"2026-12-12T11:12:39.915Z","runId":"20261212111238-6e98","level":"info","event":"collect.feed_ok","feed":"lemonde-politique","parsed":20,"kept":15}
+{"ts":"2026-12-12T11:12:39.915Z","runId":"20261212111238-6e98","level":"warn","event":"collect.feed_failed","feed":"franceinfo-politique","error":"HTTP 403"}
+{"ts":"2026-12-12T11:12:39.915Z","runId":"20261212111238-6e98","level":"info","event":"collect.feed_ok","feed":"lemonde-international","parsed":20,"kept":13}
+{"ts":"2026-12-12T11:12:39.915Z","runId":"20261212111238-6e98","level":"info","event":"collect.feed_ok","feed":"lemonde-eco","parsed":20,"kept":11}
+{"ts":"2026-12-12T11:12:39.915Z","runId":"20261212111238-6e98","level":"info","event":"collect.feed_ok","feed":"lemonde-pixels","parsed":20,"kept":12}
+{"ts":"2026-12-12T11:12:39.915Z","runId":"20261212111238-6e98","level":"info","event":"collect.feed_ok","feed":"lemonde-culture","parsed":20,"kept":17}
+{"ts":"2026-12-12T11:12:39.915Z","runId":"20261212111238-6e98","level":"info","event":"collect.feed_ok","feed":"lemonde-sport","parsed":20,"kept":7}
+{"ts":"2026-12-12T11:12:39.915Z","runId":"20261212111238-6e98","level":"info","event":"collect.feed_ok","feed":"lemonde-planete","parsed":20,"kept":6}
+{"ts":"2026-12-12T11:13:32.024Z","runId":"20261212111238-6e98","level":"info","event":"gemini.call","purpose":"caricature","model":"gemini-3.6-flash","inputTokens":256,"outputTokens":1067,"costUsd":0.008387}
+{"ts":"2026-12-12T11:13:36.637Z","runId":"20261212111238-6e98","level":"info","event":"gemini.call","purpose":"image_judge","model":"gemini-3.5-flash-lite","inputTokens":1256,"outputTokens":87,"costUsd":0.000594}
+{"ts":"2026-12-12T11:13:36.638Z","runId":"20261212111238-6e98","level":"warn","event":"image.rejected","slot":"caricature#2026-12-12","problems":["Présence de texte ou signature visible sur l'image (Riret, Aichai, AO)"],"flags":{"person":false,"text":true,"photo":false,"disturbing":false}}
