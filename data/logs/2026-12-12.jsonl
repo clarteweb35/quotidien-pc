@@ -19,3 +19,24 @@
 {"ts":"2026-12-12T08:13:11.497Z","runId":"20261212081232-e5c7","level":"info","event":"gemini.call","purpose":"judge","model":"gemini-3.5-flash-lite","inputTokens":831,"outputTokens":91,"costUsd":0.000477}
 {"ts":"2026-12-12T08:13:11.497Z","runId":"20261212081232-e5c7","level":"info","event":"judge.result","slot":"2026-12-12#0","attempt":2,"humor":7,"coherence":8,"risk":1,"issues":[]}
 {"ts":"2026-12-12T08:13:11.502Z","runId":"20261212081232-e5c7","level":"info","event":"publish.ok","slot":"2026-12-12#0","id":"750c31f4ea00","slug":"edito-pourquoi-les-candidats-totalement-neufs-sont-bien","url":"/articles/edito-pourquoi-les-candidats-totalement-neufs-sont-bien/","attempt":2,"dryRun":false}
+{"ts":"2026-12-12T08:42:30.180Z","runId":"20261212084230-cf9f","level":"info","event":"cycle.start","date":"2026-12-12","due":["2026-12-12#1"],"remainingToday":4,"dryRun":false}
+{"ts":"2026-12-12T08:42:30.824Z","runId":"20261212084230-cf9f","level":"info","event":"collect.feed_ok","feed":"franceinfo-une","parsed":28,"kept":25}
+{"ts":"2026-12-12T08:42:30.824Z","runId":"20261212084230-cf9f","level":"info","event":"collect.feed_ok","feed":"lemonde-une","parsed":16,"kept":16}
+{"ts":"2026-12-12T08:42:30.825Z","runId":"20261212084230-cf9f","level":"info","event":"collect.feed_ok","feed":"liberation","parsed":20,"kept":20}
+{"ts":"2026-12-12T08:42:30.825Z","runId":"20261212084230-cf9f","level":"info","event":"collect.feed_ok","feed":"france24","parsed":24,"kept":23}
+{"ts":"2026-12-12T08:42:30.825Z","runId":"20261212084230-cf9f","level":"info","event":"collect.feed_ok","feed":"lemonde-politique","parsed":20,"kept":16}
+{"ts":"2026-12-12T08:42:30.825Z","runId":"20261212084230-cf9f","level":"info","event":"collect.feed_ok","feed":"franceinfo-politique","parsed":19,"kept":19}
+{"ts":"2026-12-12T08:42:30.825Z","runId":"20261212084230-cf9f","level":"info","event":"collect.feed_ok","feed":"lemonde-international","parsed":20,"kept":13}
+{"ts":"2026-12-12T08:42:30.825Z","runId":"20261212084230-cf9f","level":"info","event":"collect.feed_ok","feed":"lemonde-eco","parsed":20,"kept":13}
+{"ts":"2026-12-12T08:42:30.826Z","runId":"20261212084230-cf9f","level":"info","event":"collect.feed_ok","feed":"lemonde-pixels","parsed":20,"kept":12}
+{"ts":"2026-12-12T08:42:30.826Z","runId":"20261212084230-cf9f","level":"info","event":"collect.feed_ok","feed":"lemonde-culture","parsed":20,"kept":14}
+{"ts":"2026-12-12T08:42:30.826Z","runId":"20261212084230-cf9f","level":"info","event":"collect.feed_ok","feed":"lemonde-sport","parsed":20,"kept":7}
+{"ts":"2026-12-12T08:42:30.826Z","runId":"20261212084230-cf9f","level":"info","event":"collect.feed_ok","feed":"lemonde-planete","parsed":20,"kept":5}
+{"ts":"2026-12-12T08:42:30.826Z","runId":"20261212084230-cf9f","level":"info","event":"collect.done","items":183}
+{"ts":"2026-12-12T08:42:30.959Z","runId":"20261212084230-cf9f","level":"info","event":"topic.selection","slot":"2026-12-12#1","target":"tech","candidates":183,"rejected":0,"chosen":"Ils ont peur de l’IA mais sont prêts à s’y former : le rapport de plus en plus ambivalent des jeunes à cette technologie","score":7.5}
+{"ts":"2026-12-12T08:42:43.476Z","runId":"20261212084230-cf9f","level":"info","event":"gemini.call","purpose":"generate","model":"gemini-3.6-flash","inputTokens":4647,"outputTokens":1768,"costUsd":0.020231}
+{"ts":"2026-12-12T08:42:44.442Z","runId":"20261212084230-cf9f","level":"info","event":"gemini.call","purpose":"judge","model":"gemini-3.5-flash-lite","inputTokens":921,"outputTokens":56,"costUsd":0.000416}
+{"ts":"2026-12-12T08:42:44.442Z","runId":"20261212084230-cf9f","level":"info","event":"judge.result","slot":"2026-12-12#1","attempt":1,"humor":7,"coherence":9,"risk":0,"issues":[]}
+{"ts":"2026-12-12T08:42:49.373Z","runId":"20261212084230-cf9f","level":"info","event":"gemini.call","purpose":"image_judge","model":"gemini-3.5-flash-lite","inputTokens":1240,"outputTokens":60,"costUsd":0.000522}
+{"ts":"2026-12-12T08:42:49.373Z","runId":"20261212084230-cf9f","level":"info","event":"image.ok","slot":"2026-12-12#1","bytes":100928,"costUsd":0}
+{"ts":"2026-12-12T08:42:49.380Z","runId":"20261212084230-cf9f","level":"info","event":"publish.ok","slot":"2026-12-12#1","id":"792bfe72a768","slug":"une-etude-a-12-millions-d-euros-confirme-que-les-jeunes","url":"/articles/une-etude-a-12-millions-d-euros-confirme-que-les-jeunes/","attempt":1,"dryRun":false}

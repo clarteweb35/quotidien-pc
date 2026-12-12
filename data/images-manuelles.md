@@ -5,6 +5,11 @@ Formats : `.jpg`, `.png`, `.webp` · paysage 16:9 conseillé, 1280 px de large m
 
 ## Sans image (40)
 
+### `261212-02` — Une étude à 12 millions d’euros confirme que les jeunes craignent l’IA mais l’utilisent quand même
+- Rubrique : tech
+- Description suggérée : Un groupe d'étudiants vus de dos dans une bibliothèque, fixant des écrans d'ordinateurs portables avec des expressions perplexes, style dessin de presse
+- Style conseillé : Illustration éditoriale de presse française, dessin à l'encre et aquarelle sur papier ivoire, trait expressif, palette sobre (noir, ivoire, rouge sombre, touches de couleur douce), composition lisible en format paysage.
+
 ### `261212-01` — Édito : Pourquoi les candidats « totalement neufs » sont bien meilleurs quand ils ont 30 ans de carrière
 - Rubrique : editos
 - Description suggérée : Un dessin de presse montrant un grand panneau électoral vintage dépoussiéré au plumeau dans un bureau, style caricature.
@@ -198,11 +203,6 @@ Formats : `.jpg`, `.png`, `.webp` · paysage 16:9 conseillé, 1280 px de large m
 ### `261202-02` — Transition énergétique : un bilan chiffré prouve qu'on peut se passer du nucléaire en coupant tout à 18h02
 - Rubrique : environnement
 - Description suggérée : Un tableau de bord en bois garni de cadrans en papier et d'une seule bougie allumée dans une pièce sombre où une silhouette de dos tricote un pull géant.
-- Style conseillé : Illustration éditoriale de presse française, dessin à l'encre et aquarelle sur papier ivoire, trait expressif, palette sobre (noir, ivoire, rouge sombre, touches de couleur douce), composition lisible en format paysage.
-
-### `261202-01` — Édito : Abaisser le droit de vote à 16 ans est une demi-mesure, votons dès la maternité
-- Rubrique : editos
-- Description suggérée : Un berceau en bois ancien posé dans un bureau de vote traditionnel à côté d'une urne transparente, dans l'ambiance solennelle d'une salle de mairie.
 - Style conseillé : Illustration éditoriale de presse française, dessin à l'encre et aquarelle sur papier ivoire, trait expressif, palette sobre (noir, ivoire, rouge sombre, touches de couleur douce), composition lisible en format paysage.
 
 ## Déjà illustrés (0)

@@ -1,7 +1,7 @@
 {
   "date": "2026-12-12",
   "target": 5,
-  "publishedCount": 1,
+  "publishedCount": 2,
   "articles": [
     {
       "id": "750c31f4ea00",
@@ -9,6 +9,13 @@
       "title": "Édito : Pourquoi les candidats « totalement neufs » sont bien meilleurs quand ils ont 30 ans de carrière",
       "category": "editos",
       "slug": "edito-pourquoi-les-candidats-totalement-neufs-sont-bien"
+    },
+    {
+      "id": "792bfe72a768",
+      "ref": "261212-02",
+      "title": "Une étude à 12 millions d’euros confirme que les jeunes craignent l’IA mais l’utilisent quand même",
+      "category": "tech",
+      "slug": "une-etude-a-12-millions-d-euros-confirme-que-les-jeunes"
     }
   ],
   "slots": [
@@ -26,8 +33,13 @@
     {
       "idx": 1,
       "hhmm": "09:40",
-      "status": "pending",
-      "attempts": 0
+      "attempts": 1,
+      "status": "published",
+      "startedAt": "2026-12-12T08:42:30.827Z",
+      "articleId": "792bfe72a768",
+      "publishedAt": "2026-12-12T08:42:30.827Z",
+      "topicId": "8dc7e4e03c55",
+      "lastError": null
     },
     {
       "idx": 2,
@@ -51,18 +63,18 @@
   "rejections": 0,
   "quarantined": 21,
   "api": {
-    "calls": 3,
-    "inputTokens": 10506,
-    "outputTokens": 6473,
-    "costUsd": 0.062855,
+    "calls": 7,
+    "inputTokens": 17314,
+    "outputTokens": 8357,
+    "costUsd": 0.084024,
     "dailyCapUsd": 1,
-    "monthCostUsd": 2.984355,
+    "monthCostUsd": 3.005524,
     "monthlyCapUsd": 15
   },
   "paused": false,
   "lastRun": {
-    "at": "2026-12-12T08:12:32.352Z",
-    "runId": "20261212081232-e5c7",
+    "at": "2026-12-12T08:42:30.164Z",
+    "runId": "20261212084230-cf9f",
     "published": 1,
     "stopped": null
   }

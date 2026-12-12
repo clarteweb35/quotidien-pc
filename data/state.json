@@ -8144,6 +8144,14 @@
       "seenAt": "2026-12-12T08:12:33.282Z",
       "status": "used",
       "usedAt": "2026-12-12T08:12:33.282Z"
+    },
+    "8dc7e4e03c55": {
+      "title": "Ils ont peur de l’IA mais sont prêts à s’y former : le rapport de plus en plus ambivalent des jeunes à cette technologie",
+      "url": "https://www.lemonde.fr/idees/article/2026/12/12/ils-ont-peur-de-l-ia-mais-sont-prets-a-s-y-former-le-rapport-de-plus-en-plus-ambivalent-des-jeunes-a-cette-technologie_6821104_3232.html",
+      "category": "tech",
+      "seenAt": "2026-12-12T08:42:30.827Z",
+      "status": "used",
+      "usedAt": "2026-12-12T08:42:30.827Z"
     }
   },
   "slots": {
@@ -9935,12 +9943,21 @@
         "publishedAt": "2026-12-12T08:12:33.282Z",
         "topicId": "41f6d37d20dd",
         "lastError": null
+      },
+      "1": {
+        "attempts": 1,
+        "status": "published",
+        "startedAt": "2026-12-12T08:42:30.827Z",
+        "articleId": "792bfe72a768",
+        "publishedAt": "2026-12-12T08:42:30.827Z",
+        "topicId": "8dc7e4e03c55",
+        "lastError": null
       }
     }
   },
   "lastRun": {
-    "at": "2026-12-12T08:12:32.352Z",
-    "runId": "20261212081232-e5c7",
+    "at": "2026-12-12T08:42:30.164Z",
+    "runId": "20261212084230-cf9f",
     "published": 1,
     "stopped": null
   },
