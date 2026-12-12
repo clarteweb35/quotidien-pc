@@ -5,6 +5,11 @@ Formats : `.jpg`, `.png`, `.webp` · paysage 16:9 conseillé, 1280 px de large m
 
 ## Sans image (40)
 
+### `261212-01` — Édito : Pourquoi les candidats « totalement neufs » sont bien meilleurs quand ils ont 30 ans de carrière
+- Rubrique : editos
+- Description suggérée : Un dessin de presse montrant un grand panneau électoral vintage dépoussiéré au plumeau dans un bureau, style caricature.
+- Style conseillé : Illustration éditoriale de presse française, dessin à l'encre et aquarelle sur papier ivoire, trait expressif, palette sobre (noir, ivoire, rouge sombre, touches de couleur douce), composition lisible en format paysage.
+
 ### `261211-05` — Bourse de New York : Les casques bleus déployés à Wall Street après une baisse traumatisante de 1,2 % du Dow Jones
 - Rubrique : monde
 - Description suggérée : Une vue d'ensemble d'une grande rue financière bordée de bâtiments imposants avec des écrans lumineux affichant des courbes rouges, tandis que des secouristes en gilet fluo apportent des tasses de thé chaud à des silhouettes en costume sombre vues de dos.
@@ -198,11 +203,6 @@ Formats : `.jpg`, `.png`, `.webp` · paysage 16:9 conseillé, 1280 px de large m
 ### `261202-01` — Édito : Abaisser le droit de vote à 16 ans est une demi-mesure, votons dès la maternité
 - Rubrique : editos
 - Description suggérée : Un berceau en bois ancien posé dans un bureau de vote traditionnel à côté d'une urne transparente, dans l'ambiance solennelle d'une salle de mairie.
-- Style conseillé : Illustration éditoriale de presse française, dessin à l'encre et aquarelle sur papier ivoire, trait expressif, palette sobre (noir, ivoire, rouge sombre, touches de couleur douce), composition lisible en format paysage.
-
-### `261201-05` — Droit de vote à 16 ans : les partis politiques déploient des observateurs assermentés devant les grilles des lycées
-- Rubrique : politique
-- Description suggérée : Un homme en costume cravate strict, vu de dos, tenant un bloc-notes sous le bras et observant avec un sérieux extrême un banc public vide devant une grille d'école, style dessin de presse épuré.
 - Style conseillé : Illustration éditoriale de presse française, dessin à l'encre et aquarelle sur papier ivoire, trait expressif, palette sobre (noir, ivoire, rouge sombre, touches de couleur douce), composition lisible en format paysage.
 
 ## Déjà illustrés (0)

@@ -1,109 +1,6 @@
 {
   "version": 1,
   "topics": {
-    "712e854eaea2": {
-      "title": "Dans l’affaire des millions d’actions Hermès disparues, la justice s’interroge sur le rôle de LVMH",
-      "url": "https://www.lemonde.fr/societe/article/2026/10/29/dans-l-affaire-des-millions-d-actions-hermes-disparues-la-justice-s-interroge-sur-le-role-de-lvmh_6802374_3224.html",
-      "category": "economie",
-      "seenAt": "2026-10-30T11:18:43.261Z",
-      "status": "excluded",
-      "reason": "sensitive"
-    },
-    "9ec098e50913": {
-      "title": "A la BCE, Christine Lagarde annonce son départ et veut « s’engager sur des sujets qui ne sont pas des sujets de politique monétaire »",
-      "url": "https://www.lemonde.fr/economie/article/2026/10/29/a-la-bce-christine-lagarde-annonce-son-depart-et-veut-s-engager-sur-des-sujets-qui-ne-sont-pas-des-sujets-de-politique-monetaire_6802379_3234.html",
-      "category": "economie",
-      "seenAt": "2026-10-30T11:18:43.261Z",
-      "status": "in_progress"
-    },
-    "2f6f557c1f8e": {
-      "title": "Collision tragique en Espagne : tristesse et indignation dans tout le pays",
-      "url": "https://www.france24.com/fr/vid%C3%A9o/20261030-collision-tragique-en-espagne-tristesse-et-indignation-dans-tout-le-pays",
-      "category": "monde",
-      "seenAt": "2026-10-30T11:19:41.871Z",
-      "status": "excluded",
-      "reason": "sensitive"
-    },
-    "3edf3c6f7119": {
-      "title": "Turquie : l'effondrement d'une colonne rocheuse classée à l'UNESCO fait 3 morts",
-      "url": "https://www.france24.com/fr/vid%C3%A9o/20261030-turquie-l-effondrement-d-une-colonne-rocheuse-class%C3%A9e-%C3%A0-l-unesco-fait-3-morts",
-      "category": "monde",
-      "seenAt": "2026-10-30T11:19:41.871Z",
-      "status": "excluded",
-      "reason": "sensitive"
-    },
-    "65501dd9858b": {
-      "title": "Attentat à Trappes et à La Verrière : l'assassin présumé n'a \"aucun regret\"",
-      "url": "https://www.france24.com/fr/vid%C3%A9o/20261030-attentat-%C3%A0-trappes-et-%C3%A0-la-verri%C3%A8re-le-tireur-pr%C3%A9sum%C3%A9-n-a-aucun-regret",
-      "category": "monde",
-      "seenAt": "2026-10-30T11:19:41.871Z",
-      "status": "excluded",
-      "reason": "sensitive"
-    },
-    "2a5e876d1f54": {
-      "title": "Accident ferrovaire tragique en Espagne : le pays plongé dans son deuxième jour de deuil national",
-      "url": "https://www.france24.com/fr/vid%C3%A9o/20261030-accident-ferrovaire-tragique-en-espagne-le-pays-plong%C3%A9-dans-son-deuxi%C3%A8me-jour-de-deuil-national",
-      "category": "monde",
-      "seenAt": "2026-10-30T11:19:41.871Z",
-      "status": "excluded",
-      "reason": "sensitive"
-    },
-    "143299adad1f": {
-      "title": "\"Novaïa Gazeta cesse d'exister\": le journal russe contraint de fermer sous la pression des autorités",
-      "url": "https://www.france24.com/fr/europe/20261030-nova%C3%AFa-gazeta-cesse-d-exister-le-journal-russe-contraint-de-fermer-sous-la-pression-des-autorit%C3%A9s",
-      "category": "monde",
-      "seenAt": "2026-10-30T11:19:41.871Z",
-      "status": "excluded",
-      "reason": "sensitive"
-    },
-    "82d33f4a1488": {
-      "title": "Trappes : \"Ils dénoncent le climat de haine qui a servi de terreau à ce drame\"",
-      "url": "https://www.france24.com/fr/%C3%A9missions/dans-la-presse/20261030-trappes-ils-d%C3%A9noncent-le-climat-de-haine-qui-a-servi-de-terreau-%C3%A0-ce-drame",
-      "category": "monde",
-      "seenAt": "2026-10-30T11:19:41.871Z",
-      "status": "excluded",
-      "reason": "sensitive"
-    },
-    "4d5986538fba": {
-      "title": "Cryptomonnaies : une cyberattaque massive pousse Binance à geler 2,5 milliards de dollars",
-      "url": "https://www.france24.com/fr/%C3%A9co-tech/20261030-cryptomonnaies-binance-cyberattaque-massive-gel-2-5-milliards-de-dollars-bitcoin-ether",
-      "category": "monde",
-      "seenAt": "2026-10-30T11:19:41.871Z",
-      "status": "excluded",
-      "reason": "sensitive"
-    },
-    "d06c1fc49d34": {
-      "title": "Cuauhtémoc Cardenas, emblème de la gauche et de la transition démocratique au Mexique, est mort",
-      "url": "https://www.lemonde.fr/disparitions/article/2026/10/30/cuauhtemoc-cardenas-embleme-de-la-gauche-et-de-la-transition-democratique-au-mexique-est-mort_6803075_3382.html",
-      "category": "monde",
-      "seenAt": "2026-10-30T11:19:41.871Z",
-      "status": "excluded",
-      "reason": "sensitive"
-    },
-    "032937c81e70": {
-      "title": "En Indonésie, la pollution de l’air due aux incendies a causé la mort de 3 560 personnes en septembre",
-      "url": "https://www.lemonde.fr/planete/article/2026/10/30/en-indonesie-les-incendies-ont-cause-3-560-morts-liees-a-la-pollution-de-l-air-en-septembre_6802919_3244.html",
-      "category": "monde",
-      "seenAt": "2026-10-30T11:19:41.871Z",
-      "status": "excluded",
-      "reason": "sensitive"
-    },
-    "74f25b7ea2bc": {
-      "title": "« Ils nous ont tués » : les adieux de la rédaction de « Novaïa Gazeta », journal russe indépendant, contraint par les autorités de cesser son activité",
-      "url": "https://www.lemonde.fr/international/article/2026/10/30/ils-nous-ont-tues-les-adieux-de-la-redaction-de-novaia-gazeta-journal-russe-independant-contraint-par-les-autorites-de-cesser-son-activite_6802913_3210.html",
-      "category": "monde",
-      "seenAt": "2026-10-30T11:19:41.871Z",
-      "status": "excluded",
-      "reason": "sensitive"
-    },
-    "80c7f57b587f": {
-      "title": "Mobilisation en France : \"un dispositif exceptionnel\" de 70 000 forces de l'ordre déployé",
-      "url": "https://www.france24.com/fr/vid%C3%A9o/20261030-mobilisation-en-france-un-dispositif-exceptionnel-de-70-000-forces-de-l-ordre-d%C3%A9ploy%C3%A9",
-      "category": "monde",
-      "seenAt": "2026-10-30T11:19:41.871Z",
-      "status": "used",
-      "usedAt": "2026-10-30T11:19:41.871Z"
-    },
     "ed514d51910c": {
       "title": "Jerry Gorovoy, l’ombre fidèle de l’artiste Louise Bourgeois",
       "url": "https://www.lemonde.fr/m-le-mag/article/2026/10/31/jerry-gorovoy-l-ombre-fidele-de-l-artiste-louise-bourgeois_6803384_4500055.html",
@@ -8031,6 +7928,222 @@
       "seenAt": "2026-12-11T11:12:35.965Z",
       "status": "used",
       "usedAt": "2026-12-11T11:12:35.965Z"
+    },
+    "b7c1392cdd87": {
+      "title": "Plusieurs fortes explosions dans une usine d'explosifs en Serbie font au moins 300 blessés",
+      "url": "https://www.franceinfo.fr/monde/de-fortes-explosions-dans-une-usine-d-explosifs-en-serbie-font-un-tres-grand-nombre-de-blesses_8326308.html#xtor=RSS-3-[lestitres]",
+      "category": "societe",
+      "seenAt": "2026-12-12T08:12:33.282Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "1afe85e24e4d": {
+      "title": "Aux Etats-Unis, un tireur a visé un centre islamique faisant un mort et un blessé, avant d'être abattu par un témoin",
+      "url": "https://www.franceinfo.fr/monde/usa/fusillades-aux-etats-unis/aux-etats-unis-un-tireur-a-vise-un-centre-islamique-faisant-un-mort-et-un-blesse-a-milwaukee-avant-d-etre-abattu-par-un-temoin_8325993.html#xtor=RSS-3-[lestitres]",
+      "category": "societe",
+      "seenAt": "2026-12-12T08:12:33.282Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "b402fbbc247d": {
+      "title": "\"Cela n'envoie pas le bon signal aux industriels\" : le gouvernement allège la taxe sur les produits sucrés et inquiète les associations",
+      "url": "https://www.franceinfo.fr/sante/cela-n-envoie-pas-le-bon-signal-aux-industriels-le-gouvernement-allege-la-taxe-sur-les-produits-sucres-et-inquiete-les-associations_8325894.html#xtor=RSS-3-[lestitres]",
+      "category": "societe",
+      "seenAt": "2026-12-12T08:12:33.282Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "05f2113cf053": {
+      "title": "\"A 22 ans, perdre la vie pour une chose pareille... \" : un millier de personnes ont rendu hommage à Valentin Rey, tué à Nîmes à l'arme blanche",
+      "url": "https://www.franceinfo.fr/faits-divers/a-22-ans-perdre-la-vie-pour-une-chose-pareille-un-millier-de-personnes-ont-rendu-hommage-a-valentin-rey-tue-a-nimes-a-l-arme-blanche_8325840.html#xtor=RSS-3-[lestitres]",
+      "category": "societe",
+      "seenAt": "2026-12-12T08:12:33.282Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "c0b1e49db750": {
+      "title": "La doyenne de l'humanité, la Britannique Ethel Caterham, est morte à l'âge de 117 ans et 111 jours",
+      "url": "https://www.franceinfo.fr/monde/royaume-uni/la-doyenne-de-l-humanite-la-britannique-ethel-caterham-est-morte-a-l-age-de-117-ans-et-111-jours_8325963.html#xtor=RSS-3-[lestitres]",
+      "category": "societe",
+      "seenAt": "2026-12-12T08:12:33.282Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "bef9c115ef93": {
+      "title": "Des frappes israéliennes font 10 morts dans la bande de Gaza, au lendemain de l'investiture du successeur de Benyamin Nétanyahou, Gadi Eisenkot",
+      "url": "https://www.franceinfo.fr/monde/proche-orient/israel-palestine/des-frappes-israeliennes-font-huit-morts-dans-la-bande-de-gaza-au-lendemain-de-l-investiture-du-successeur-de-benyamin-netanyahou-gadi-eisenkot_8325834.html#xtor=RSS-3-[lestitres]",
+      "category": "societe",
+      "seenAt": "2026-12-12T08:12:33.282Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "47f0a643bbe5": {
+      "title": "Une frappe russe sur un bus dans le sud de l'Ukraine fait moins 20 morts, 5 personnes tués dans une attaque contre un taxi collectif",
+      "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/au-moins-20-morts-dans-une-frappe-russe-sur-un-bus-dans-le-sud-de-l-ukraine_8325324.html#xtor=RSS-3-[lestitres]",
+      "category": "societe",
+      "seenAt": "2026-12-12T08:12:33.282Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "1786749ece49": {
+      "title": "En Serbie, environ 300 blessés admis aux urgences à Belgrade en raison des déflagrations survenues dans une usine d’explosifs",
+      "url": "https://www.lemonde.fr/international/article/2026/12/12/en-serbie-environ-300-blesses-admis-aux-urgences-a-belgrade-apres-des-deflagrations-dans-une-usine-d-explosifs_6821137_3210.html",
+      "category": "societe",
+      "seenAt": "2026-12-12T08:12:33.282Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "f7338772e6e7": {
+      "title": "Meurtre de Valentin à Nîmes : comment l’extrême droite tente de récupérer l’émotion causée par le drame",
+      "url": "https://www.lemonde.fr/societe/article/2026/12/12/meurtre-de-valentin-a-nimes-comment-l-extreme-droite-tente-de-recuperer-l-emotion-causee-par-le-drame_6821071_3224.html",
+      "category": "societe",
+      "seenAt": "2026-12-12T08:12:33.282Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "eb41c4b1fa28": {
+      "title": "Sur les pentes du Garlaban, la Provence chante Pagnol",
+      "url": "https://www.lemonde.fr/m-styles/article/2026/12/12/sur-les-pentes-du-garlaban-la-provence-chante-pagnol_6821039_4497319.html",
+      "category": "societe",
+      "seenAt": "2026-12-12T08:12:33.282Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "0f99f1063d11": {
+      "title": "Etats-Unis : un tireur a fait un mort et un blessé au centre islamique de Milwaukee",
+      "url": "https://www.lemonde.fr/international/article/2026/12/12/etats-unis-deux-morts-et-un-blesse-dans-une-fusillade-au-centre-islamique-de-milwaukee_6820807_3210.html",
+      "category": "societe",
+      "seenAt": "2026-12-12T08:12:33.282Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "cd097f3a9c77": {
+      "title": "En Serbie, une violente explosion dans une usine de munitions près de Belgrade fait au moins 300 blessés",
+      "url": "https://www.liberation.fr/international/europe/en-serbie-une-violente-explosion-dans-une-usine-de-munitions-fait-au-moins-300-blesses-pres-de-belgrade-20261212_TCB6VZ7IXNGZRNY5DDWL7JP77A/",
+      "category": "societe",
+      "seenAt": "2026-12-12T08:12:33.282Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "c757d6e2a533": {
+      "title": "Poursuivi pour viols et agressions sexuelles sur trois femmes, l’avocat Juan Branco obtient un non-lieu",
+      "url": "https://www.liberation.fr/societe/police-justice/poursuivi-pour-viols-et-agressions-sexuelles-sur-trois-femmes-lavocat-juan-branco-obtient-un-non-lieu-20261211_OMLMX2MOMRHZRFC6P33OI5SD5A/",
+      "category": "societe",
+      "seenAt": "2026-12-12T08:12:33.282Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "008202ec4fe1": {
+      "title": "En Ardèche, la chambre d’agriculture gagnée par la Confédération paysanne victime des ponctions du département LR : «On ne peut pas faire de chantage aux indemnités»",
+      "url": "https://www.liberation.fr/environnement/agriculture/en-ardeche-la-confederation-paysanne-victime-des-ponctions-du-departement-lr-on-ne-peut-pas-faire-de-chantage-aux-indemnites-20261211_TLPDBF7NQBBPHL5FJITULWKRHI/",
+      "category": "societe",
+      "seenAt": "2026-12-12T08:12:33.282Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "336fdc979b60": {
+      "title": "En Serbie, une violente déflagration dans une usine d'explosifs fait environ 300 blessés",
+      "url": "https://www.france24.com/fr/europe/20261212-serbie-explosions-usine-explosifs-environ-300-bless%C3%A9s-belgrade",
+      "category": "monde",
+      "seenAt": "2026-12-12T08:12:33.282Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "d4ed5e6036e7": {
+      "title": "Guerre en Ukraine : des trêves pour les fêtes et un échange de prisonniers en discussion",
+      "url": "https://www.france24.com/fr/vid%C3%A9o/20261212-guerre-en-ukraine-des-tr%C3%AAves-pour-les-f%C3%AAtes-et-un-%C3%A9change-de-prisonniers-en-discussion",
+      "category": "monde",
+      "seenAt": "2026-12-12T08:12:33.282Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "de9c61ede76c": {
+      "title": "\"Une chance pour arrêter la guerre\" : Zelensky soutient le projet de cessez-le-feu pour les fêtes",
+      "url": "https://www.france24.com/fr/europe/20261211-chance-pour-arreter-la-guerre-zelensky-soutient-projet-cessez-le-feu-de-trump-ukraine-russie",
+      "category": "monde",
+      "seenAt": "2026-12-12T08:12:33.282Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "a22c488481d2": {
+      "title": "L'Australie victime d'une vague inédite de cyberattaques amplifiées par l'IA",
+      "url": "https://www.france24.com/fr/asie-pacifique/20261211-cyberattaques-australie",
+      "category": "monde",
+      "seenAt": "2026-12-12T08:12:33.282Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "60d559d753e3": {
+      "title": "Aux États-Unis, une fusillade mortelle dans un centre islamique de Milwaukee",
+      "url": "https://www.france24.com/fr/am%C3%A9riques/20261211-aux-%C3%A9tats-unis-une-fusillade-fait-plusieurs-victimes-dans-un-centre-islamique-de-milwaukee",
+      "category": "monde",
+      "seenAt": "2026-12-12T08:12:33.282Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "ecd55d8b3795": {
+      "title": "Haïti : malgré l'intervention armée “la population est prise en otage” par les gangs",
+      "url": "https://www.france24.com/fr/am%C3%A9riques/20261211-ha%C3%AFti-intervention-arm%C3%A9e-population-otage-gangs",
+      "category": "monde",
+      "seenAt": "2026-12-12T08:12:33.282Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "6994fd4b7f15": {
+      "title": "Punch, le petit singe qui avait marqué les réseaux sociaux, est mort",
+      "url": "https://www.france24.com/fr/vid%C3%A9o/20261211-punch-le-petit-singe-qui-avait-marqu%C3%A9-les-r%C3%A9seaux-sociaux-est-mort",
+      "category": "monde",
+      "seenAt": "2026-12-12T08:12:33.282Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "e5fee216b12b": {
+      "title": "Mark Carney reçoit Narendra Modi pour parachever la réconciliation entre le Canada et l’Inde après une grave crise diplomatique",
+      "url": "https://www.lemonde.fr/international/article/2026/12/12/mark-carney-recoit-narendra-modi-pour-parachever-la-reconciliation-entre-le-canada-et-l-inde-apres-une-grave-crise-diplomatique_6821132_3210.html",
+      "category": "monde",
+      "seenAt": "2026-12-12T08:12:33.282Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "5cf06bcf2aed": {
+      "title": "Epidémie de rougeole aux Etats-Unis : chez les amish, les ravages du virus et des antivax",
+      "url": "https://www.lemonde.fr/m-le-mag/article/2026/12/12/epidemie-de-rougeole-aux-etats-unis-chez-les-amish-les-ravages-du-virus-et-des-antivax_6821110_4500055.html",
+      "category": "monde",
+      "seenAt": "2026-12-12T08:12:33.282Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "5c9d73cff5f0": {
+      "title": "Guerre en Ukraine : A Zaporijia, où le bourdonnement mortel des drones va croissant, « on comprend à quel point les Russes veulent nous détruire »",
+      "url": "https://www.lemonde.fr/international/article/2026/12/12/guerre-en-ukraine-a-zaporijia-ou-le-bourdonnement-mortel-des-drones-va-croissant-on-comprend-a-quel-point-les-russes-veulent-nous-detruire_6821106_3210.html",
+      "category": "monde",
+      "seenAt": "2026-12-12T08:12:33.282Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "867959622117": {
+      "title": "La Britannique Ethel Caterham, doyenne de l’humanité, est morte à l’âge de 117 ans",
+      "url": "https://www.lemonde.fr/disparitions/article/2026/12/12/la-britannique-ethel-caterham-doyenne-de-l-humanite-est-morte-a-l-age-de-117-ans_6820907_3382.html",
+      "category": "monde",
+      "seenAt": "2026-12-12T08:12:33.282Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "4f0ea24b1599": {
+      "title": "EN DIRECT, guerre en Ukraine : Volodymyr Zelensky affirme que le suspect de l’attentat de Kiev a des « liens avec la Russie »",
+      "url": "https://www.lemonde.fr/international/live/2026/12/12/en-direct-guerre-en-ukraine-volodymyr-zelensky-affirme-que-le-suspect-de-l-attentat-a-kiev-a-des-liens-avec-la-russie_6818765_3210.html",
+      "category": "monde",
+      "seenAt": "2026-12-12T08:12:33.282Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "41f6d37d20dd": {
+      "title": "Présidentielle 2027 : David Lisnard, un vieux routier du libéralisme sous le costume de l’homme neuf",
+      "url": "https://www.lemonde.fr/politique/article/2026/12/12/presidentielle-2027-david-lisnard-un-vieux-routier-du-liberalisme-decomplexe-sous-le-costume-de-l-homme-neuf_6821123_823448.html",
+      "category": "editos",
+      "seenAt": "2026-12-12T08:12:33.282Z",
+      "status": "used",
+      "usedAt": "2026-12-12T08:12:33.282Z"
     }
   },
   "slots": {
@@ -9812,11 +9925,22 @@
         "topicId": "607e7e0cb357",
         "lastError": null
       }
+    },
+    "2026-12-12": {
+      "0": {
+        "attempts": 1,
+        "status": "published",
+        "startedAt": "2026-12-12T08:12:33.282Z",
+        "articleId": "750c31f4ea00",
+        "publishedAt": "2026-12-12T08:12:33.282Z",
+        "topicId": "41f6d37d20dd",
+        "lastError": null
+      }
     }
   },
   "lastRun": {
-    "at": "2026-12-11T10:12:39.924Z",
-    "runId": "20261211101239-10bf",
+    "at": "2026-12-12T08:12:32.352Z",
+    "runId": "20261212081232-e5c7",
     "published": 1,
     "stopped": null
   },
