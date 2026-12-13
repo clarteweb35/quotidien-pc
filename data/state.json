@@ -1,110 +1,6 @@
 {
   "version": 1,
   "topics": {
-    "ed514d51910c": {
-      "title": "Jerry Gorovoy, l’ombre fidèle de l’artiste Louise Bourgeois",
-      "url": "https://www.lemonde.fr/m-le-mag/article/2026/10/31/jerry-gorovoy-l-ombre-fidele-de-l-artiste-louise-bourgeois_6803384_4500055.html",
-      "category": "culture",
-      "seenAt": "2026-10-31T10:51:08.366Z",
-      "status": "excluded",
-      "reason": "sensitive"
-    },
-    "492ff4e5ef34": {
-      "title": "« Les Disparus des Argonnes », sur France.tv : la colère d’une mère contre la Grande Muette",
-      "url": "https://www.lemonde.fr/culture/article/2026/10/30/les-disparus-des-argonnes-sur-france-tv-la-colere-d-une-mere-contre-la-grande-muette_6803115_3246.html",
-      "category": "culture",
-      "seenAt": "2026-10-31T10:51:08.366Z",
-      "status": "excluded",
-      "reason": "sensitive"
-    },
-    "6c79251c9e8c": {
-      "title": "A la BNF, une plongée époustouflante dans la photographie japonaise, du traumatisme nucléaire au minimalisme zen",
-      "url": "https://www.lemonde.fr/culture/article/2026/10/30/a-la-bnf-une-plongee-epoustouflante-dans-la-photographie-japonaise-du-traumatisme-nucleaire-au-minimalisme-zen_6802766_3246.html",
-      "category": "culture",
-      "seenAt": "2026-10-31T10:51:08.366Z",
-      "status": "excluded",
-      "reason": "sensitive"
-    },
-    "f3d71047c388": {
-      "title": "Sélection galerie : Tim Eitel expose un monde trompeur chez Jousse Entreprise",
-      "url": "https://www.lemonde.fr/culture/article/2026/10/31/selection-galerie-tim-eitel-expose-un-monde-trompeur-chez-jousse-entreprise_6803493_3246.html",
-      "category": "culture",
-      "seenAt": "2026-10-31T10:51:08.366Z",
-      "status": "used",
-      "usedAt": "2026-10-31T10:51:08.366Z"
-    },
-    "6990e0dcc76d": {
-      "title": "En images : les fossiles du Quercy, témoins d’un bouleversement climatique",
-      "url": "https://www.lemonde.fr/sciences/video/2026/10/30/en-images-les-fossiles-du-quercy-temoins-d-un-bouleversement-climatique_6803064_1650684.html",
-      "category": "environnement",
-      "seenAt": "2026-10-31T10:53:13.096Z",
-      "status": "excluded",
-      "reason": "sensitive"
-    },
-    "7a5033d2f7f6": {
-      "title": "A la COP17 d’Erevan, malgré les divergences, les Etats s’entendent sur des textes pour tenter de protéger la nature",
-      "url": "https://www.lemonde.fr/planete/article/2026/10/30/a-la-cop17-d-erevan-malgre-les-divergences-les-etats-s-entendent-sur-des-textes-pour-tenter-de-proteger-la-nature_6803202_3244.html",
-      "category": "environnement",
-      "seenAt": "2026-10-31T10:53:13.096Z",
-      "status": "used",
-      "usedAt": "2026-10-31T10:53:13.096Z"
-    },
-    "f0495e217bb2": {
-      "title": "Attentat raciste à Trappes : \"La France, c'est nous\" dit Ali Rabeh",
-      "url": "https://www.france24.com/fr/vid%C3%A9o/20261031-attentat-raciste-%C3%A0-trappes-la-france-c-est-nous-dit-ali-rabeh",
-      "category": "monde",
-      "seenAt": "2026-10-31T10:53:44.075Z",
-      "status": "excluded",
-      "reason": "sensitive"
-    },
-    "adf9e097c06c": {
-      "title": "Espagne : la difficile identification des victimes de la collision ferroviaire",
-      "url": "https://www.france24.com/fr/vid%C3%A9o/20261031-espagne-la-difficile-identification-des-victimes-de-la-collision-ferroviaire",
-      "category": "monde",
-      "seenAt": "2026-10-31T10:53:44.075Z",
-      "status": "excluded",
-      "reason": "sensitive"
-    },
-    "b7af4d2a906d": {
-      "title": "Depuis les États-Unis, Flavio Bolsonaro se dit victime d'une \"persécution\" au Brésil",
-      "url": "https://www.france24.com/fr/am%C3%A9riques/20261030-depuis-les-%C3%A9tats-unis-flavio-bolsonaro-se-dit-victime-d-une-pers%C3%A9cution-au-br%C3%A9sil",
-      "category": "monde",
-      "seenAt": "2026-10-31T10:53:44.075Z",
-      "status": "excluded",
-      "reason": "sensitive"
-    },
-    "6ea57d006ee4": {
-      "title": "MAGA : pourquoi le camp de Trump se fracture - Décryptage disponible sur YouTube",
-      "url": "https://www.france24.com/fr/vid%C3%A9o/20261030-maga-pourquoi-le-camp-de-trump-se-fracture-d%C3%A9cryptage-disponible-sur-youtube",
-      "category": "monde",
-      "seenAt": "2026-10-31T10:53:44.075Z",
-      "status": "excluded",
-      "reason": "sensitive"
-    },
-    "2fc373f9a604": {
-      "title": "A New York, le prix des crèches et des écoles et des structures de garde est si exorbitant qu’avoir un enfant est devenu un luxe",
-      "url": "https://www.lemonde.fr/economie/article/2026/10/31/a-new-york-le-prix-des-creches-et-des-ecoles-et-des-structures-de-garde-est-si-exorbitant-qu-avoir-un-enfant-est-devenu-un-luxe_6803386_3234.html",
-      "category": "monde",
-      "seenAt": "2026-10-31T10:53:44.075Z",
-      "status": "excluded",
-      "reason": "sensitive"
-    },
-    "728e0c2efd76": {
-      "title": "Pénurie de navires et tarifs record : comment la guerre au Moyen-Orient fait bondir les prix du transport de pétrole",
-      "url": "https://www.lemonde.fr/economie/article/2026/10/31/penurie-de-navires-et-tarifs-record-comment-la-guerre-au-moyen-orient-fait-bondir-les-prix-du-transport-de-petrole_6803378_3234.html",
-      "category": "monde",
-      "seenAt": "2026-10-31T10:53:44.075Z",
-      "status": "excluded",
-      "reason": "sensitive"
-    },
-    "273404c33b6b": {
-      "title": "Après le rapprochement inédit entre le Canada et l’UE, les premières retombées concrètes",
-      "url": "https://www.lemonde.fr/international/article/2026/10/31/apres-le-rapprochement-inedit-entre-le-canada-et-l-ue-les-premieres-retombees-concretes_6803372_3210.html",
-      "category": "monde",
-      "seenAt": "2026-10-31T10:53:44.075Z",
-      "status": "used",
-      "usedAt": "2026-10-31T10:53:44.075Z"
-    },
     "98642455e693": {
       "title": "Mobilisations sociales : six semaines d’un mouvement aussi actif sur les réseaux sociaux que dans la rue",
       "url": "https://www.lemonde.fr/politique/article/2026/10/31/mobilisation-sociale-six-semaines-d-un-mouvement-aussi-actif-sur-les-reseaux-sociaux-que-dans-la-rue_6803368_823448.html",
@@ -8304,6 +8200,254 @@
       "seenAt": "2026-12-12T11:42:29.604Z",
       "status": "used",
       "usedAt": "2026-12-12T11:42:29.604Z"
+    },
+    "517c073cd45c": {
+      "title": "\"C'était comme un film d'horreur\" : en Serbie, la solidarité s'organise dans les villes voisines de l'usine soufflée par une explosion",
+      "url": "https://www.franceinfo.fr/monde/europe/explosion-meurtriere-dans-une-usine-en-serbie/reportage-c-etait-comme-un-film-d-horreur-en-serbie-la-solidarite-s-organise-dans-les-villes-voisines-de-l-usine-soufflee-par-une-explosion_8141603.html#xtor=RSS-3-[lestitres]",
+      "category": "societe",
+      "seenAt": "2026-12-13T08:12:28.538Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "d30ef345bea9": {
+      "title": "Gérard Filoche, figure du PS puis de la gauche de la gauche, est mort à l'âge de 80 ans",
+      "url": "https://www.franceinfo.fr/politique/gerard-filoche-figure-du-ps-puis-de-la-gauche-de-la-gauche-est-mort-a-l-age-de-80-ans_8327067.html#xtor=RSS-3-[lestitres]",
+      "category": "societe",
+      "seenAt": "2026-12-13T08:12:28.538Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "61302839cfba": {
+      "title": "Le ministère de l'Economie de nouveau victime d'une cyberattaque, cette fois à la direction générale du Trésor",
+      "url": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/le-ministere-de-l-economie-de-nouveau-victime-d-une-cyberattaque-cette-fois-a-la-direction-generale-du-tresor_8326923.html#xtor=RSS-3-[lestitres]",
+      "category": "societe",
+      "seenAt": "2026-12-13T08:12:28.538Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "ee826f156ec2": {
+      "title": "La piste raciste non retenue après la mort de Valentin à Nîmes, la victime déjà connue de la justice",
+      "url": "https://www.franceinfo.fr/faits-divers/la-piste-raciste-non-retenue-apres-la-mort-de-valentin-a-nimes-la-victime-deja-connue-de-la-justice_8326788.html#xtor=RSS-3-[lestitres]",
+      "category": "societe",
+      "seenAt": "2026-12-13T08:12:28.538Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "a8dc8c4a5a26": {
+      "title": "En Ukraine, la défense antiaérienne peine à s’adapter au cycle très court des innovations russes",
+      "url": "https://www.lemonde.fr/international/article/2026/12/13/en-ukraine-la-defense-antiaerienne-peine-a-s-adapter-au-cycle-tres-court-des-innovations-russes_6821347_3210.html",
+      "category": "societe",
+      "seenAt": "2026-12-13T08:12:28.538Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "d4a0b356235f": {
+      "title": "La Serbie entame un deuil national de trois jours après l’explosion meurtrière d’une usine ; la piste d’un sabotage n’est pas exclue",
+      "url": "https://www.lemonde.fr/international/article/2026/12/13/la-serbie-entame-un-deuil-national-de-trois-jours-apres-l-explosion-meurtiere-d-une-usine-la-piste-d-un-sabotage-n-est-pas-exclue_6821355_3210.html",
+      "category": "societe",
+      "seenAt": "2026-12-13T08:12:28.538Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "5190de30a31f": {
+      "title": "Gérard Filoche, ancienne figure de l’aile gauche du Parti socialiste, est mort à l’âge de 80 ans",
+      "url": "https://www.lemonde.fr/disparitions/article/2026/12/12/gerard-filoche-ancienne-figure-de-l-aile-gauche-du-parti-socialiste-est-mort-a-l-age-de-80-ans_6821205_3382.html",
+      "category": "societe",
+      "seenAt": "2026-12-13T08:12:28.538Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "ea38a7ee9044": {
+      "title": "Disparition de Marion Wagon : le père demande à Emmanuel Macron l’intégration de l’ADN de sa fille au fichier national automatisé des empreintes génétiques",
+      "url": "https://www.lemonde.fr/societe/article/2026/12/13/disparition-de-marion-wagon-le-pere-demande-a-emmanuel-macron-l-integration-de-l-adn-de-sa-fille-au-fichier-national-automatise-des-empreintes-genetiques_6821360_3224.html",
+      "category": "societe",
+      "seenAt": "2026-12-13T08:12:28.538Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "5b3a8d0fbecd": {
+      "title": "Bercy de nouveau victime d’une cyberattaque, après un vol de données massif cet été",
+      "url": "https://www.liberation.fr/economie/economie-numerique/bercy-de-nouveau-victime-dune-cyberattaque-apres-un-vol-de-donnees-massif-cet-ete-20261212_5WH2IPLJXRBQ5EM2EMGK4FDIWE/",
+      "category": "societe",
+      "seenAt": "2026-12-13T08:12:28.538Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "d9a12fe9f650": {
+      "title": "Dans l’Ain, le Planning familial renaît pour «contribuer à ce que personne ne soit oublié»",
+      "url": "https://www.liberation.fr/societe/droits-des-femmes/dans-lain-le-planning-familial-renait-pour-contribuer-a-ce-que-personne-ne-soit-oublie-20261213_4Q5NMTQIBRHEFDJL3OMQ6RSR3U/",
+      "category": "societe",
+      "seenAt": "2026-12-13T08:12:28.538Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "f1533c75b5bc": {
+      "title": "A Kure, les ambitions militaires du Japon suscitent des critiques",
+      "url": "https://www.liberation.fr/international/asie-pacifique/a-kure-les-ambitions-militaires-du-japon-suscitent-des-critiques-20261212_WZDOBFMQLVDOVHS2KGSSGYEB74/",
+      "category": "societe",
+      "seenAt": "2026-12-13T08:12:28.538Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "84a38da5370b": {
+      "title": "Sur le plateau de Millevaches, à la recherche des «camps d’entraînement terroristes» fantasmés par David Lisnard",
+      "url": "https://www.liberation.fr/societe/sur-le-plateau-de-millevaches-a-la-recherche-des-camps-dentrainement-terroristes-fantasmes-par-david-lisnard-20261212_3LUNI6IFZZCIVG3OCSXC3AOEJM/",
+      "category": "societe",
+      "seenAt": "2026-12-13T08:12:28.538Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "ce5099768c32": {
+      "title": "Loger ceux qui nous nourrissent : dans le Sud-Ouest, les initiatives pour du logement social paysan fleurissent",
+      "url": "https://www.liberation.fr/economie/loger-ceux-qui-nous-nourrissent-dans-le-sud-ouest-les-initiatives-pour-du-logement-social-paysan-fleurissent-20261212_MGUBILZ7QFGAHJOHXNO36WHBMM/",
+      "category": "societe",
+      "seenAt": "2026-12-13T08:12:28.538Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "aa4ccddec3e2": {
+      "title": "Questionnaire sur les VSS : l’Ecole devrait être une forteresse inexpugnable contre le viol, par Giulia Foïs",
+      "url": "https://www.liberation.fr/idees-et-debats/opinions/questionnaire-sur-les-vss-lecole-devrait-etre-une-forteresse-inexpugnable-contre-le-viol-par-giulia-fois-20261212_LA5CQTKHYVEUDJE3Y6JZHBK7UI/",
+      "category": "societe",
+      "seenAt": "2026-12-13T08:12:28.538Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "404fb21afc8a": {
+      "title": "«Ici, c’est la tranquillité» : à Paris, dix ans après la bronca, la promesse tenue du centre pour SDF du XVIe arrondissement",
+      "url": "https://www.liberation.fr/societe/logement/ici-cest-la-tranquillite-a-paris-dix-ans-apres-la-bronca-la-promesse-tenue-du-centre-pour-sdf-du-xvie-arrondissement-20261212_TRHXN5PCNNBADOY6UNDJPSRNCY/",
+      "category": "societe",
+      "seenAt": "2026-12-13T08:12:28.538Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "2f9b5fecc33b": {
+      "title": "Serbie : deuil national de trois jours après l'explosion meurtrière",
+      "url": "https://www.france24.com/fr/vid%C3%A9o/20261213-serbie-deuil-national-de-trois-jours-apr%C3%A8s-l-explosion-meurtri%C3%A8re",
+      "category": "monde",
+      "seenAt": "2026-12-13T08:12:28.538Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "a76c84a7c095": {
+      "title": "Sous le choc après une explosion meurtrière, la Serbie entre en deuil national",
+      "url": "https://www.france24.com/fr/europe/20261213-sous-le-choc-apr%C3%A8s-une-explosion-meurtri%C3%A8re-la-serbie-entre-en-deuil-national",
+      "category": "monde",
+      "seenAt": "2026-12-13T08:12:28.538Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "6122a9ebf487": {
+      "title": "Nouvelles frappes des Houthis en Arabie saoudite, après une attaque meurtrière à Aden au Yémen",
+      "url": "https://www.france24.com/fr/moyen-orient/20261212-nouvelles-frappes-des-houthis-en-arabie-saoudite-apr%C3%A8s-une-attaque-meurtri%C3%A8re-%C3%A0-aden-au-y%C3%A9men",
+      "category": "monde",
+      "seenAt": "2026-12-13T08:12:28.538Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "dcd12f2051bd": {
+      "title": "Explosions en Serbie : le pays décrète trois jours de deuil national",
+      "url": "https://www.france24.com/fr/vid%C3%A9o/20261212-explosions-en-serbie-le-pays-d%C3%A9cr%C3%A8te-trois-jours-de-deuil-national",
+      "category": "monde",
+      "seenAt": "2026-12-13T08:12:28.538Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "fb802232eb69": {
+      "title": "Éthiopie : Human Rights Watch documente de potentiels crimes de guerre au Tigré",
+      "url": "https://www.france24.com/fr/vid%C3%A9o/20261212-%C3%A9thiopie-human-rights-watch-documente-de-potentiels-crimes-de-guerre-au-tigr%C3%A9",
+      "category": "monde",
+      "seenAt": "2026-12-13T08:12:28.538Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "a2da61700ca2": {
+      "title": "Explosions meurtrières en Serbie : ce que l'on sait",
+      "url": "https://www.france24.com/fr/vid%C3%A9o/20261212-explosions-meurtri%C3%A8res-en-serbie-ce-que-l-on-sait",
+      "category": "monde",
+      "seenAt": "2026-12-13T08:12:28.538Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "232968cfd9e5": {
+      "title": "Décès de Ginette Kolinka : comment continuer de transmettre la mémoire de la Shoah ?",
+      "url": "https://www.france24.com/fr/%C3%A9missions/une-semaine-en-france/20261212-d%C3%A9c%C3%A8s-de-ginette-kolinka-comment-continuer-de-transmettre-la-m%C3%A9moire-de-la-shoah",
+      "category": "monde",
+      "seenAt": "2026-12-13T08:12:28.538Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "e84b22609b37": {
+      "title": "Ce que l'on sait de la déflagration meurtrière dans une usine d'explosifs en Serbie",
+      "url": "https://www.france24.com/fr/europe/20261212-ce-que-l-on-sait-d%C3%A9flagration-meurtri%C3%A8re-dans-usine-explosifs-serbie-baric",
+      "category": "monde",
+      "seenAt": "2026-12-13T08:12:28.538Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "a7508de71335": {
+      "title": "Gaza : \"N'importe quel homme qui remplace Netanyahu, c'est un avantage\" pour les Palestiniens",
+      "url": "https://www.france24.com/fr/vid%C3%A9o/20261212-gaza-n-importe-quel-homme-qui-remplace-netanyahu-c-est-un-avantage-pour-les-palestiniens",
+      "category": "monde",
+      "seenAt": "2026-12-13T08:12:28.538Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "d4bb0134c6d0": {
+      "title": "Israël : manifestations rivales à Tel-Aviv entre partisans de Gadi Eisenkot et de Benyamin Nétanyahou",
+      "url": "https://www.lemonde.fr/international/article/2026/12/13/israel-manifestations-rivales-a-tel-aviv-entre-partisans-de-gadi-eisenkot-et-de-benyamin-netanyahou_6821341_3210.html",
+      "category": "monde",
+      "seenAt": "2026-12-13T08:12:28.538Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "f86eb2c243e9": {
+      "title": "EN DIRECT, guerre en Ukraine : Vladimir Poutine participera au sommet du G20 par visioconférence, selon Donald Trump",
+      "url": "https://www.lemonde.fr/international/live/2026/12/13/en-direct-guerre-en-ukraine-vladimir-poutine-participera-au-sommet-du-g20-par-visioconference-selon-donald-trump_6821338_3210.html",
+      "category": "monde",
+      "seenAt": "2026-12-13T08:12:28.538Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "a63533ef2d1f": {
+      "title": "Le Pérou a perdu près de 60 % de sa surface glacière en 62 ans en raison du réchauffement climatique, selon le ministère de l’environnement",
+      "url": "https://www.lemonde.fr/planete/article/2026/12/12/le-perou-a-perdu-pres-de-60-de-sa-surface-glaciere-en-62-ans-en-raison-du-rechauffement-climatique-selon-le-ministere-de-l-environnement_6821204_3244.html",
+      "category": "monde",
+      "seenAt": "2026-12-13T08:12:28.538Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "96ebfdd27c8c": {
+      "title": "EN DIRECT, guerre en Ukraine : les dernières informations",
+      "url": "https://www.lemonde.fr/international/live/2026/12/12/en-direct-guerre-en-ukraine-les-dernieres-informations_6818765_3210.html",
+      "category": "monde",
+      "seenAt": "2026-12-13T08:12:28.538Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "da2b2b5ba8cf": {
+      "title": "Serbie : les images des violentes explosions qui ont fait 11 morts et plus de 1 600 blessés",
+      "url": "https://www.lemonde.fr/international/video/2026/12/12/serbie-les-images-des-violentes-explosions-qui-ont-fait-11-morts-et-plus-de-1-600-blesses_6821186_3210.html",
+      "category": "monde",
+      "seenAt": "2026-12-13T08:12:28.538Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "b3a388283a07": {
+      "title": "Quatre déserteurs russes racontent l’horreur de la guerre de Poutine : « Plus d’une centaine de soldats sont morts dans mes bras »",
+      "url": "https://www.lemonde.fr/international/article/2026/12/12/quatre-deserteurs-russes-racontent-l-horreur-de-la-guerre-de-poutine-plus-d-une-centaine-de-soldats-sont-morts-dans-mes-bras_6821180_3210.html",
+      "category": "monde",
+      "seenAt": "2026-12-13T08:12:28.538Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "253074b2b8e4": {
+      "title": "\"Ça peut donner une forme de mauvaise conscience\" : le résultat du vote des Ecologistes sur l'alliance avec Jean-Luc Mélenchon attendu dimanche matin, en pleine nouvelle polémique visant LFI",
+      "url": "https://www.franceinfo.fr/elections/ca-peut-donner-une-forme-de-mauvaise-conscience-les-adherents-des-ecologistes-votent-sur-l-alliance-avec-jean-luc-melenchon-alors-qu-une-nouvelle-polemique-touche-lfi_8326704.html#xtor=RSS-3-[lestitres]",
+      "category": "editos",
+      "seenAt": "2026-12-13T08:12:28.538Z",
+      "status": "used",
+      "usedAt": "2026-12-13T08:12:28.538Z"
     }
   },
   "slots": {
@@ -10132,12 +10276,23 @@
         "publishedAt": "2026-12-12T10:43:22.702Z",
         "topicId": "ebf0fa58fb06"
       }
+    },
+    "2026-12-13": {
+      "0": {
+        "attempts": 1,
+        "status": "published",
+        "startedAt": "2026-12-13T08:12:28.538Z",
+        "articleId": "926b5587f2ff",
+        "publishedAt": "2026-12-13T08:12:28.538Z",
+        "topicId": "253074b2b8e4",
+        "lastError": null
+      }
     }
   },
   "lastRun": {
-    "at": "2026-12-12T10:42:29.118Z",
-    "runId": "20261212104229-0f02",
-    "published": 2,
+    "at": "2026-12-13T08:12:28.121Z",
+    "runId": "20261213081228-dfbc",
+    "published": 1,
     "stopped": null
   },
   "caricatures": {

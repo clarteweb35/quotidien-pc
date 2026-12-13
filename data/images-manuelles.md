@@ -5,6 +5,11 @@ Formats : `.jpg`, `.png`, `.webp` · paysage 16:9 conseillé, 1280 px de large m
 
 ## Sans image (40)
 
+### `261213-01` — Édito : Pour une alliance politique réussie, exigeons un quota garanti de 48,7 % de mauvaise conscience
+- Rubrique : editos
+- Description suggérée : Un dessin de presse stylisé montrant une balance de précision pesant un bulletin de vote en papier d'un côté et une petite calculatrice de bureau de l'autre.
+- Style conseillé : Illustration éditoriale de presse française, dessin à l'encre et aquarelle sur papier ivoire, trait expressif, palette sobre (noir, ivoire, rouge sombre, touches de couleur douce), composition lisible en format paysage.
+
 ### `261212-05` — Néons, sonos et roues de caddie : la rigoureuse décomposition d'un billet de 100 euros en supermarché
 - Rubrique : societe
 - Description suggérée : Un gigantesque ticket de caisse annoté se déroulant le long de l'allée d'un supermarché vide, avec des lignes de compte absurdes, style dessin de presse, sans visage visible.
@@ -198,11 +203,6 @@ Formats : `.jpg`, `.png`, `.webp` · paysage 16:9 conseillé, 1280 px de large m
 ### `261204-02` — Fermeture des MJC : les usagers invités à faire du théâtre d'improvisation chez eux à voix basse
 - Rubrique : culture
 - Description suggérée : Dessin de presse d'une personne vue de dos dans une cuisine sombre, déclamant une tirade de théâtre en chuchotant face à une porte de placard fermée.
-- Style conseillé : Illustration éditoriale de presse française, dessin à l'encre et aquarelle sur papier ivoire, trait expressif, palette sobre (noir, ivoire, rouge sombre, touches de couleur douce), composition lisible en format paysage.
-
-### `261204-01` — Édito : Si l’algorithme m’a trouvé un « jumeau musical », qu’il commence par régler la moitié de mon abonnement
-- Rubrique : editos
-- Description suggérée : Un bureau d'éditorialiste classique avec deux enceintes acoustiques identiques posées de façon parfaitement symétrique, ambiance feutrée et sobre, style dessin de presse satirique.
 - Style conseillé : Illustration éditoriale de presse française, dessin à l'encre et aquarelle sur papier ivoire, trait expressif, palette sobre (noir, ivoire, rouge sombre, touches de couleur douce), composition lisible en format paysage.
 
 ## Déjà illustrés (0)
