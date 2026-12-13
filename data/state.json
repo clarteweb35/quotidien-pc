@@ -8456,6 +8456,30 @@
       "seenAt": "2026-12-13T08:42:31.341Z",
       "status": "used",
       "usedAt": "2026-12-13T08:42:31.341Z"
+    },
+    "c1536468e3ee": {
+      "title": "Dans l’intimité de Claude Monet en cinq photos",
+      "url": "https://www.lemonde.fr/culture/article/2026/12/13/dans-l-intimite-de-claude-monet-en-cinq-photos_6821346_3246.html",
+      "category": "culture",
+      "seenAt": "2026-12-13T09:12:26.167Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "5a7e01b1fa10": {
+      "title": "Pour le réalisateur Travis Knight, « “Wildwood. La prophétie de la forêt” est une histoire qui parle d’amour, de perte et de deuil »",
+      "url": "https://www.lemonde.fr/culture/article/2026/12/12/pour-le-realisateur-travis-knight-wildwood-la-prophetie-de-la-foret-est-une-histoire-qui-parle-d-amour-de-perte-et-de-deuil_6821163_3246.html",
+      "category": "culture",
+      "seenAt": "2026-12-13T09:12:26.167Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "a5d1d026ca83": {
+      "title": "« Flow », sur Arte.tv : l’époustouflant périple d’un chat noir dans un monde postapocalyptique",
+      "url": "https://www.lemonde.fr/culture/article/2026/12/12/flow-sur-arte-tv-l-epoustouflant-periple-d-un-chat-noir-dans-un-monde-postapocalyptique_6821187_3246.html",
+      "category": "culture",
+      "seenAt": "2026-12-13T09:12:26.167Z",
+      "status": "used",
+      "usedAt": "2026-12-13T09:12:26.167Z"
     }
   },
   "slots": {
@@ -10303,12 +10327,21 @@
         "publishedAt": "2026-12-13T08:42:31.341Z",
         "topicId": "8c948db1e286",
         "lastError": null
+      },
+      "2": {
+        "attempts": 1,
+        "status": "published",
+        "startedAt": "2026-12-13T09:12:26.167Z",
+        "articleId": "b02434d11e7f",
+        "publishedAt": "2026-12-13T09:12:26.167Z",
+        "topicId": "a5d1d026ca83",
+        "lastError": null
       }
     }
   },
   "lastRun": {
-    "at": "2026-12-13T08:42:30.422Z",
-    "runId": "20261213084230-c435",
+    "at": "2026-12-13T09:12:25.634Z",
+    "runId": "20261213091225-3a14",
     "published": 1,
     "stopped": null
   },

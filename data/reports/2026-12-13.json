@@ -1,8 +1,15 @@
 {
   "date": "2026-12-13",
   "target": 5,
-  "publishedCount": 2,
+  "publishedCount": 3,
   "articles": [
+    {
+      "id": "b02434d11e7f",
+      "ref": "261213-03",
+      "title": "Culture : La commission d'aide à la création expérimente la réunion sans dialogue",
+      "category": "culture",
+      "slug": "culture-la-commission-d-aide-a-la-creation-experimente-la"
+    },
     {
       "id": "926b5587f2ff",
       "ref": "261213-01",
@@ -44,8 +51,13 @@
     {
       "idx": 2,
       "hhmm": "10:10",
-      "status": "pending",
-      "attempts": 0
+      "attempts": 1,
+      "status": "published",
+      "startedAt": "2026-12-13T09:12:26.167Z",
+      "articleId": "b02434d11e7f",
+      "publishedAt": "2026-12-13T09:12:26.167Z",
+      "topicId": "a5d1d026ca83",
+      "lastError": null
     },
     {
       "idx": 3,
@@ -63,18 +75,18 @@
   "rejections": 0,
   "quarantined": 24,
   "api": {
-    "calls": 7,
-    "inputTokens": 17283,
-    "outputTokens": 9667,
-    "costUsd": 0.093648,
+    "calls": 9,
+    "inputTokens": 23003,
+    "outputTokens": 11684,
+    "costUsd": 0.115802,
     "dailyCapUsd": 1,
-    "monthCostUsd": 3.443777,
+    "monthCostUsd": 3.465931,
     "monthlyCapUsd": 15
   },
   "paused": false,
   "lastRun": {
-    "at": "2026-12-13T08:42:30.422Z",
-    "runId": "20261213084230-c435",
+    "at": "2026-12-13T09:12:25.634Z",
+    "runId": "20261213091225-3a14",
     "published": 1,
     "stopped": null
   }

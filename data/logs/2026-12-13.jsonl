@@ -42,3 +42,24 @@
 {"ts":"2026-12-13T08:43:26.807Z","runId":"20261213084230-c435","level":"info","event":"image.ok","slot":"2026-12-13#1","bytes":62272,"costUsd":0}
 {"ts":"2026-12-13T08:43:26.817Z","runId":"20261213084230-c435","level":"info","event":"publish.ok","slot":"2026-12-13#1","id":"25cdf7e6b128","slug":"nba-cup-une-etude-de-400-pages-confirme-que-marquer-plus-de","url":"/articles/nba-cup-une-etude-de-400-pages-confirme-que-marquer-plus-de/","attempt":2,"dryRun":false}
 {"ts":"2026-12-13T08:52:26.417Z","runId":"20261213085226-c036","level":"info","event":"cycle.start","date":"2026-12-13","due":[],"remainingToday":3,"dryRun":false}
+{"ts":"2026-12-13T09:12:25.643Z","runId":"20261213091225-3a14","level":"info","event":"cycle.start","date":"2026-12-13","due":["2026-12-13#2"],"remainingToday":3,"dryRun":false}
+{"ts":"2026-12-13T09:12:26.165Z","runId":"20261213091225-3a14","level":"info","event":"collect.feed_ok","feed":"franceinfo-une","parsed":31,"kept":25}
+{"ts":"2026-12-13T09:12:26.165Z","runId":"20261213091225-3a14","level":"info","event":"collect.feed_ok","feed":"lemonde-une","parsed":16,"kept":16}
+{"ts":"2026-12-13T09:12:26.165Z","runId":"20261213091225-3a14","level":"info","event":"collect.feed_ok","feed":"liberation","parsed":20,"kept":18}
+{"ts":"2026-12-13T09:12:26.166Z","runId":"20261213091225-3a14","level":"info","event":"collect.feed_ok","feed":"france24","parsed":24,"kept":24}
+{"ts":"2026-12-13T09:12:26.166Z","runId":"20261213091225-3a14","level":"info","event":"collect.feed_ok","feed":"lemonde-politique","parsed":20,"kept":16}
+{"ts":"2026-12-13T09:12:26.166Z","runId":"20261213091225-3a14","level":"info","event":"collect.feed_ok","feed":"franceinfo-politique","parsed":20,"kept":20}
+{"ts":"2026-12-13T09:12:26.166Z","runId":"20261213091225-3a14","level":"info","event":"collect.feed_ok","feed":"lemonde-international","parsed":20,"kept":16}
+{"ts":"2026-12-13T09:12:26.166Z","runId":"20261213091225-3a14","level":"info","event":"collect.feed_ok","feed":"lemonde-eco","parsed":20,"kept":12}
+{"ts":"2026-12-13T09:12:26.166Z","runId":"20261213091225-3a14","level":"info","event":"collect.feed_ok","feed":"lemonde-pixels","parsed":20,"kept":7}
+{"ts":"2026-12-13T09:12:26.166Z","runId":"20261213091225-3a14","level":"info","event":"collect.feed_ok","feed":"lemonde-culture","parsed":20,"kept":15}
+{"ts":"2026-12-13T09:12:26.166Z","runId":"20261213091225-3a14","level":"info","event":"collect.feed_ok","feed":"lemonde-sport","parsed":20,"kept":7}
+{"ts":"2026-12-13T09:12:26.166Z","runId":"20261213091225-3a14","level":"info","event":"collect.feed_ok","feed":"lemonde-planete","parsed":20,"kept":4}
+{"ts":"2026-12-13T09:12:26.166Z","runId":"20261213091225-3a14","level":"info","event":"collect.done","items":180}
+{"ts":"2026-12-13T09:12:26.253Z","runId":"20261213091225-3a14","level":"info","event":"topic.selection","slot":"2026-12-13#2","target":"culture","candidates":180,"rejected":13,"chosen":"« Flow », sur Arte.tv : l’époustouflant périple d’un chat noir dans un monde postapocalyptique","score":3.5}
+{"ts":"2026-12-13T09:12:28.071Z","runId":"20261213091225-3a14","level":"warn","event":"gemini.retry","purpose":"generate","status":503,"attempt":1,"delayMs":4523}
+{"ts":"2026-12-13T09:14:02.145Z","runId":"20261213091225-3a14","level":"warn","event":"gemini.fallback_model","from":"gemini-3.6-flash","to":"gemini-3.8-flash"}
+{"ts":"2026-12-13T09:14:33.283Z","runId":"20261213091225-3a14","level":"info","event":"gemini.call","purpose":"generate","model":"gemini-3.8-flash","inputTokens":4658,"outputTokens":1961,"costUsd":0.021695}
+{"ts":"2026-12-13T09:14:34.085Z","runId":"20261213091225-3a14","level":"info","event":"gemini.call","purpose":"judge","model":"gemini-3.5-flash-lite","inputTokens":1062,"outputTokens":56,"costUsd":0.000459}
+{"ts":"2026-12-13T09:14:34.086Z","runId":"20261213091225-3a14","level":"info","event":"judge.result","slot":"2026-12-13#2","attempt":1,"humor":8,"coherence":9,"risk":0,"issues":[]}
+{"ts":"2026-12-13T09:14:34.091Z","runId":"20261213091225-3a14","level":"info","event":"publish.ok","slot":"2026-12-13#2","id":"b02434d11e7f","slug":"culture-la-commission-d-aide-a-la-creation-experimente-la","url":"/articles/culture-la-commission-d-aide-a-la-creation-experimente-la/","attempt":1,"dryRun":false}

@@ -5,6 +5,11 @@ Formats : `.jpg`, `.png`, `.webp` · paysage 16:9 conseillé, 1280 px de large m
 
 ## Sans image (40)
 
+### `261213-03` — Culture : La commission d'aide à la création expérimente la réunion sans dialogue
+- Rubrique : culture
+- Description suggérée : Une longue table de réunion dans une salle feutrée où des silhouettes administratives en costume se regardent fixement sans parler, avec une carafe d'eau au centre, vue d'ensemble silencieuse et dépouillée.
+- Style conseillé : Illustration éditoriale de presse française, dessin à l'encre et aquarelle sur papier ivoire, trait expressif, palette sobre (noir, ivoire, rouge sombre, touches de couleur douce), composition lisible en format paysage.
+
 ### `261213-02` — NBA Cup : Une étude de 400 pages confirme que marquer plus de points aide à gagner la finale
 - Rubrique : sport
 - Description suggérée : Dessin de presse montrant un grand tableau noir couvert de calculs mathématiques complexes et d'équations au bord d'un terrain de basket-ball vide.
@@ -198,11 +203,6 @@ Formats : `.jpg`, `.png`, `.webp` · paysage 16:9 conseillé, 1280 px de large m
 ### `261205-01` — Édito : 112 milliards d'euros de dégâts climatiques ? Il est grand temps d'assainir les finances de la météo
 - Rubrique : editos
 - Description suggérée : Un homme distingué en costume gris tenant une calculatrice vers le ciel alors qu'un gros nuage noir déverse des factures au-dessus d'une petite ville, style dessin de presse
-- Style conseillé : Illustration éditoriale de presse française, dessin à l'encre et aquarelle sur papier ivoire, trait expressif, palette sobre (noir, ivoire, rouge sombre, touches de couleur douce), composition lisible en format paysage.
-
-### `261204-04` — Entrée en Bourse d’un géant de l’IA : l’actionnaire réclame 12 % de rentabilité et au moins 4 % d’éthique
-- Rubrique : economie
-- Description suggérée : Dessin de presse satirique montrant un homme d'affaires vu de dos devant un graphique boursier où la courbe du cours de bourse monte tandis qu'une petite courbe verte marquée éthique plafonne tout en bas.
 - Style conseillé : Illustration éditoriale de presse française, dessin à l'encre et aquarelle sur papier ivoire, trait expressif, palette sobre (noir, ivoire, rouge sombre, touches de couleur douce), composition lisible en format paysage.
 
 ## Déjà illustrés (0)
