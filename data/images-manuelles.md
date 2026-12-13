@@ -5,6 +5,11 @@ Formats : `.jpg`, `.png`, `.webp` · paysage 16:9 conseillé, 1280 px de large m
 
 ## Sans image (40)
 
+### `261213-02` — NBA Cup : Une étude de 400 pages confirme que marquer plus de points aide à gagner la finale
+- Rubrique : sport
+- Description suggérée : Dessin de presse montrant un grand tableau noir couvert de calculs mathématiques complexes et d'équations au bord d'un terrain de basket-ball vide.
+- Style conseillé : Illustration éditoriale de presse française, dessin à l'encre et aquarelle sur papier ivoire, trait expressif, palette sobre (noir, ivoire, rouge sombre, touches de couleur douce), composition lisible en format paysage.
+
 ### `261213-01` — Édito : Pour une alliance politique réussie, exigeons un quota garanti de 48,7 % de mauvaise conscience
 - Rubrique : editos
 - Description suggérée : Un dessin de presse stylisé montrant une balance de précision pesant un bulletin de vote en papier d'un côté et une petite calculatrice de bureau de l'autre.
@@ -198,11 +203,6 @@ Formats : `.jpg`, `.png`, `.webp` · paysage 16:9 conseillé, 1280 px de large m
 ### `261204-04` — Entrée en Bourse d’un géant de l’IA : l’actionnaire réclame 12 % de rentabilité et au moins 4 % d’éthique
 - Rubrique : economie
 - Description suggérée : Dessin de presse satirique montrant un homme d'affaires vu de dos devant un graphique boursier où la courbe du cours de bourse monte tandis qu'une petite courbe verte marquée éthique plafonne tout en bas.
-- Style conseillé : Illustration éditoriale de presse française, dessin à l'encre et aquarelle sur papier ivoire, trait expressif, palette sobre (noir, ivoire, rouge sombre, touches de couleur douce), composition lisible en format paysage.
-
-### `261204-02` — Fermeture des MJC : les usagers invités à faire du théâtre d'improvisation chez eux à voix basse
-- Rubrique : culture
-- Description suggérée : Dessin de presse d'une personne vue de dos dans une cuisine sombre, déclamant une tirade de théâtre en chuchotant face à une porte de placard fermée.
 - Style conseillé : Illustration éditoriale de presse française, dessin à l'encre et aquarelle sur papier ivoire, trait expressif, palette sobre (noir, ivoire, rouge sombre, touches de couleur douce), composition lisible en format paysage.
 
 ## Déjà illustrés (0)

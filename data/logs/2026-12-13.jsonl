@@ -17,3 +17,27 @@
 {"ts":"2026-12-13T08:12:52.996Z","runId":"20261213081228-dfbc","level":"info","event":"gemini.call","purpose":"judge","model":"gemini-3.5-flash-lite","inputTokens":1013,"outputTokens":56,"costUsd":0.000444}
 {"ts":"2026-12-13T08:12:52.997Z","runId":"20261213081228-dfbc","level":"info","event":"judge.result","slot":"2026-12-13#0","attempt":1,"humor":7,"coherence":9,"risk":1,"issues":[]}
 {"ts":"2026-12-13T08:12:53.004Z","runId":"20261213081228-dfbc","level":"info","event":"publish.ok","slot":"2026-12-13#0","id":"926b5587f2ff","slug":"edito-pour-une-alliance-politique-reussie-exigeons-un-quota","url":"/articles/edito-pour-une-alliance-politique-reussie-exigeons-un-quota/","attempt":1,"dryRun":false}
+{"ts":"2026-12-13T08:42:30.685Z","runId":"20261213084230-c435","level":"info","event":"cycle.start","date":"2026-12-13","due":["2026-12-13#1"],"remainingToday":4,"dryRun":false}
+{"ts":"2026-12-13T08:42:31.339Z","runId":"20261213084230-c435","level":"info","event":"collect.feed_ok","feed":"franceinfo-une","parsed":31,"kept":25}
+{"ts":"2026-12-13T08:42:31.339Z","runId":"20261213084230-c435","level":"info","event":"collect.feed_ok","feed":"lemonde-une","parsed":16,"kept":16}
+{"ts":"2026-12-13T08:42:31.339Z","runId":"20261213084230-c435","level":"info","event":"collect.feed_ok","feed":"liberation","parsed":20,"kept":18}
+{"ts":"2026-12-13T08:42:31.339Z","runId":"20261213084230-c435","level":"info","event":"collect.feed_ok","feed":"france24","parsed":24,"kept":24}
+{"ts":"2026-12-13T08:42:31.340Z","runId":"20261213084230-c435","level":"info","event":"collect.feed_ok","feed":"lemonde-politique","parsed":20,"kept":16}
+{"ts":"2026-12-13T08:42:31.340Z","runId":"20261213084230-c435","level":"info","event":"collect.feed_ok","feed":"franceinfo-politique","parsed":20,"kept":19}
+{"ts":"2026-12-13T08:42:31.340Z","runId":"20261213084230-c435","level":"info","event":"collect.feed_ok","feed":"lemonde-international","parsed":20,"kept":16}
+{"ts":"2026-12-13T08:42:31.340Z","runId":"20261213084230-c435","level":"info","event":"collect.feed_ok","feed":"lemonde-eco","parsed":20,"kept":12}
+{"ts":"2026-12-13T08:42:31.340Z","runId":"20261213084230-c435","level":"info","event":"collect.feed_ok","feed":"lemonde-pixels","parsed":20,"kept":6}
+{"ts":"2026-12-13T08:42:31.340Z","runId":"20261213084230-c435","level":"info","event":"collect.feed_ok","feed":"lemonde-culture","parsed":20,"kept":16}
+{"ts":"2026-12-13T08:42:31.340Z","runId":"20261213084230-c435","level":"info","event":"collect.feed_ok","feed":"lemonde-sport","parsed":20,"kept":7}
+{"ts":"2026-12-13T08:42:31.340Z","runId":"20261213084230-c435","level":"info","event":"collect.feed_ok","feed":"lemonde-planete","parsed":20,"kept":4}
+{"ts":"2026-12-13T08:42:31.340Z","runId":"20261213084230-c435","level":"info","event":"collect.done","items":179}
+{"ts":"2026-12-13T08:42:31.439Z","runId":"20261213084230-c435","level":"info","event":"topic.selection","slot":"2026-12-13#1","target":"sport","candidates":179,"rejected":2,"chosen":"Boston s’adjuge la NBA Cup face aux Spurs, nouveau revers en finale pour Victor Wembanyama","score":4.5}
+{"ts":"2026-12-13T08:42:54.597Z","runId":"20261213084230-c435","level":"info","event":"gemini.call","purpose":"generate","model":"gemini-3.6-flash","inputTokens":4654,"outputTokens":2689,"costUsd":0.027149}
+{"ts":"2026-12-13T08:42:54.681Z","runId":"20261213084230-c435","level":"warn","event":"validate.deterministic_failed","slot":"2026-12-13#1","attempt":1,"issues":["chapo_trop_long"]}
+{"ts":"2026-12-13T08:43:14.880Z","runId":"20261213084230-c435","level":"info","event":"gemini.call","purpose":"generate","model":"gemini-3.6-flash","inputTokens":4704,"outputTokens":4049,"costUsd":0.037424}
+{"ts":"2026-12-13T08:43:16.368Z","runId":"20261213084230-c435","level":"warn","event":"gemini.retry","purpose":"judge","status":503,"attempt":1,"delayMs":4101}
+{"ts":"2026-12-13T08:43:22.098Z","runId":"20261213084230-c435","level":"info","event":"gemini.call","purpose":"judge","model":"gemini-3.5-flash-lite","inputTokens":845,"outputTokens":98,"costUsd":0.000499}
+{"ts":"2026-12-13T08:43:22.099Z","runId":"20261213084230-c435","level":"info","event":"judge.result","slot":"2026-12-13#1","attempt":2,"humor":7,"coherence":9,"risk":0,"issues":[]}
+{"ts":"2026-12-13T08:43:26.806Z","runId":"20261213084230-c435","level":"info","event":"gemini.call","purpose":"image_judge","model":"gemini-3.5-flash-lite","inputTokens":1235,"outputTokens":60,"costUsd":0.000521}
+{"ts":"2026-12-13T08:43:26.807Z","runId":"20261213084230-c435","level":"info","event":"image.ok","slot":"2026-12-13#1","bytes":62272,"costUsd":0}
+{"ts":"2026-12-13T08:43:26.817Z","runId":"20261213084230-c435","level":"info","event":"publish.ok","slot":"2026-12-13#1","id":"25cdf7e6b128","slug":"nba-cup-une-etude-de-400-pages-confirme-que-marquer-plus-de","url":"/articles/nba-cup-une-etude-de-400-pages-confirme-que-marquer-plus-de/","attempt":2,"dryRun":false}

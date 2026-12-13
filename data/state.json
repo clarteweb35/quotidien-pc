@@ -8448,6 +8448,14 @@
       "seenAt": "2026-12-13T08:12:28.538Z",
       "status": "used",
       "usedAt": "2026-12-13T08:12:28.538Z"
+    },
+    "8c948db1e286": {
+      "title": "Boston s’adjuge la NBA Cup face aux Spurs, nouveau revers en finale pour Victor Wembanyama",
+      "url": "https://www.lemonde.fr/sport/article/2026/12/12/boston-s-adjuge-la-nba-cup-face-aux-spurs-nouveau-revers-en-finale-pour-victor-wembanyama_6821109_3242.html",
+      "category": "sport",
+      "seenAt": "2026-12-13T08:42:31.341Z",
+      "status": "used",
+      "usedAt": "2026-12-13T08:42:31.341Z"
     }
   },
   "slots": {
@@ -10286,12 +10294,21 @@
         "publishedAt": "2026-12-13T08:12:28.538Z",
         "topicId": "253074b2b8e4",
         "lastError": null
+      },
+      "1": {
+        "attempts": 1,
+        "status": "published",
+        "startedAt": "2026-12-13T08:42:31.341Z",
+        "articleId": "25cdf7e6b128",
+        "publishedAt": "2026-12-13T08:42:31.341Z",
+        "topicId": "8c948db1e286",
+        "lastError": null
       }
     }
   },
   "lastRun": {
-    "at": "2026-12-13T08:12:28.121Z",
-    "runId": "20261213081228-dfbc",
+    "at": "2026-12-13T08:42:30.422Z",
+    "runId": "20261213084230-c435",
     "published": 1,
     "stopped": null
   },

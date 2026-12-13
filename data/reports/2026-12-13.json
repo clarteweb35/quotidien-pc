@@ -1,7 +1,7 @@
 {
   "date": "2026-12-13",
   "target": 5,
-  "publishedCount": 1,
+  "publishedCount": 2,
   "articles": [
     {
       "id": "926b5587f2ff",
@@ -9,6 +9,13 @@
       "title": "Édito : Pour une alliance politique réussie, exigeons un quota garanti de 48,7 % de mauvaise conscience",
       "category": "editos",
       "slug": "edito-pour-une-alliance-politique-reussie-exigeons-un-quota"
+    },
+    {
+      "id": "25cdf7e6b128",
+      "ref": "261213-02",
+      "title": "NBA Cup : Une étude de 400 pages confirme que marquer plus de points aide à gagner la finale",
+      "category": "sport",
+      "slug": "nba-cup-une-etude-de-400-pages-confirme-que-marquer-plus-de"
     }
   ],
   "slots": [
@@ -26,8 +33,13 @@
     {
       "idx": 1,
       "hhmm": "09:40",
-      "status": "pending",
-      "attempts": 0
+      "attempts": 1,
+      "status": "published",
+      "startedAt": "2026-12-13T08:42:31.341Z",
+      "articleId": "25cdf7e6b128",
+      "publishedAt": "2026-12-13T08:42:31.341Z",
+      "topicId": "8c948db1e286",
+      "lastError": null
     },
     {
       "idx": 2,
@@ -51,18 +63,18 @@
   "rejections": 0,
   "quarantined": 24,
   "api": {
-    "calls": 2,
-    "inputTokens": 5845,
-    "outputTokens": 2771,
-    "costUsd": 0.028055,
+    "calls": 7,
+    "inputTokens": 17283,
+    "outputTokens": 9667,
+    "costUsd": 0.093648,
     "dailyCapUsd": 1,
-    "monthCostUsd": 3.378184,
+    "monthCostUsd": 3.443777,
     "monthlyCapUsd": 15
   },
   "paused": false,
   "lastRun": {
-    "at": "2026-12-13T08:12:28.121Z",
-    "runId": "20261213081228-dfbc",
+    "at": "2026-12-13T08:42:30.422Z",
+    "runId": "20261213084230-c435",
     "published": 1,
     "stopped": null
   }
