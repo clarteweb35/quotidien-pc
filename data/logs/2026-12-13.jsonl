@@ -86,3 +86,24 @@
 {"ts":"2026-12-13T09:45:23.232Z","runId":"20261213094232-1f8d","level":"info","event":"gemini.call","purpose":"judge","model":"gemini-3.5-flash-lite","inputTokens":992,"outputTokens":79,"costUsd":0.000495}
 {"ts":"2026-12-13T09:45:23.232Z","runId":"20261213094232-1f8d","level":"info","event":"judge.result","slot":"2026-12-13#3","attempt":2,"humor":8,"coherence":9,"risk":1,"issues":[]}
 {"ts":"2026-12-13T09:45:23.240Z","runId":"20261213094232-1f8d","level":"info","event":"publish.ok","slot":"2026-12-13#3","id":"54a343b66f2e","slug":"pea-le-bilan-chiffre-des-18-mois-requis-pour-transferer-400","url":"/articles/pea-le-bilan-chiffre-des-18-mois-requis-pour-transferer-400/","attempt":2,"dryRun":false}
+{"ts":"2026-12-13T10:12:30.300Z","runId":"20261213101230-c4b0","level":"info","event":"cycle.start","date":"2026-12-13","due":["2026-12-13#4"],"remainingToday":1,"dryRun":false}
+{"ts":"2026-12-13T10:12:30.682Z","runId":"20261213101230-c4b0","level":"info","event":"collect.feed_ok","feed":"franceinfo-une","parsed":31,"kept":25}
+{"ts":"2026-12-13T10:12:30.682Z","runId":"20261213101230-c4b0","level":"info","event":"collect.feed_ok","feed":"lemonde-une","parsed":16,"kept":16}
+{"ts":"2026-12-13T10:12:30.682Z","runId":"20261213101230-c4b0","level":"info","event":"collect.feed_ok","feed":"liberation","parsed":20,"kept":19}
+{"ts":"2026-12-13T10:12:30.683Z","runId":"20261213101230-c4b0","level":"info","event":"collect.feed_ok","feed":"france24","parsed":24,"kept":23}
+{"ts":"2026-12-13T10:12:30.683Z","runId":"20261213101230-c4b0","level":"info","event":"collect.feed_ok","feed":"lemonde-politique","parsed":20,"kept":18}
+{"ts":"2026-12-13T10:12:30.683Z","runId":"20261213101230-c4b0","level":"info","event":"collect.feed_ok","feed":"franceinfo-politique","parsed":20,"kept":20}
+{"ts":"2026-12-13T10:12:30.683Z","runId":"20261213101230-c4b0","level":"info","event":"collect.feed_ok","feed":"lemonde-international","parsed":20,"kept":14}
+{"ts":"2026-12-13T10:12:30.683Z","runId":"20261213101230-c4b0","level":"info","event":"collect.feed_ok","feed":"lemonde-eco","parsed":20,"kept":11}
+{"ts":"2026-12-13T10:12:30.683Z","runId":"20261213101230-c4b0","level":"info","event":"collect.feed_ok","feed":"lemonde-pixels","parsed":20,"kept":7}
+{"ts":"2026-12-13T10:12:30.683Z","runId":"20261213101230-c4b0","level":"info","event":"collect.feed_ok","feed":"lemonde-culture","parsed":20,"kept":16}
+{"ts":"2026-12-13T10:12:30.683Z","runId":"20261213101230-c4b0","level":"info","event":"collect.feed_ok","feed":"lemonde-sport","parsed":20,"kept":8}
+{"ts":"2026-12-13T10:12:30.683Z","runId":"20261213101230-c4b0","level":"info","event":"collect.feed_ok","feed":"lemonde-planete","parsed":20,"kept":4}
+{"ts":"2026-12-13T10:12:30.683Z","runId":"20261213101230-c4b0","level":"info","event":"collect.done","items":181}
+{"ts":"2026-12-13T10:12:30.816Z","runId":"20261213101230-c4b0","level":"info","event":"topic.selection","slot":"2026-12-13#4","target":"monde","candidates":181,"rejected":1,"chosen":"Présidentielle 2027 : à Lyon, David Lisnard veut consolider sa campagne avant la trêve de Noël","score":6}
+{"ts":"2026-12-13T10:12:31.799Z","runId":"20261213101230-c4b0","level":"warn","event":"gemini.retry","purpose":"generate","status":503,"attempt":1,"delayMs":4946}
+{"ts":"2026-12-13T10:13:34.058Z","runId":"20261213101230-c4b0","level":"warn","event":"gemini.fallback_model","from":"gemini-3.6-flash","to":"gemini-3.8-flash"}
+{"ts":"2026-12-13T10:14:18.094Z","runId":"20261213101230-c4b0","level":"info","event":"gemini.call","purpose":"generate","model":"gemini-3.8-flash","inputTokens":4698,"outputTokens":1925,"costUsd":0.021485}
+{"ts":"2026-12-13T10:14:18.927Z","runId":"20261213101230-c4b0","level":"info","event":"gemini.call","purpose":"judge","model":"gemini-3.5-flash-lite","inputTokens":1035,"outputTokens":89,"costUsd":0.000533}
+{"ts":"2026-12-13T10:14:18.927Z","runId":"20261213101230-c4b0","level":"info","event":"judge.result","slot":"2026-12-13#4","attempt":1,"humor":7,"coherence":8,"risk":1,"issues":[]}
+{"ts":"2026-12-13T10:14:18.932Z","runId":"20261213101230-c4b0","level":"info","event":"publish.ok","slot":"2026-12-13#4","id":"f198e5649b44","slug":"diplomatie-les-observateurs-de-l-onu-fascines-par-la-treve","url":"/articles/diplomatie-les-observateurs-de-l-onu-fascines-par-la-treve/","attempt":1,"dryRun":false}

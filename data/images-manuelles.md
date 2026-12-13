@@ -5,6 +5,11 @@ Formats : `.jpg`, `.png`, `.webp` · paysage 16:9 conseillé, 1280 px de large m
 
 ## Sans image (40)
 
+### `261213-05` — Diplomatie : Les observateurs de l’ONU fascinés par la trêve politique des fêtes en France
+- Rubrique : monde
+- Description suggérée : Dans une grande halle de congrès vue de dos, deux diplomates en costume avec des badges d'observateurs internationaux prennent des notes sur un carnet en observant une tribune vide surmontée d'une guirlande de fête.
+- Style conseillé : Illustration éditoriale de presse française, dessin à l'encre et aquarelle sur papier ivoire, trait expressif, palette sobre (noir, ivoire, rouge sombre, touches de couleur douce), composition lisible en format paysage.
+
 ### `261213-04` — PEA : le bilan chiffré des 18 mois requis pour transférer 400 euros d'une banque à une autre
 - Rubrique : economie
 - Description suggérée : Un coffre-fort de banque couvert de toiles d'araignées et de poussière, entouré d'empilements grotesques de dossiers en papier jaunis, style dessin de presse.
@@ -198,11 +203,6 @@ Formats : `.jpg`, `.png`, `.webp` · paysage 16:9 conseillé, 1280 px de large m
 ### `261205-03` — Face aux progrès de l’IA, le Haut Comité des Mathématiques se réunit en urgence pour ne surtout rien préciser
 - Rubrique : tech
 - Description suggérée : Dans un grand amphithéâtre universitaire, des scientifiques vus de dos observent un immense tableau noir complètement vierge de toute équation.
-- Style conseillé : Illustration éditoriale de presse française, dessin à l'encre et aquarelle sur papier ivoire, trait expressif, palette sobre (noir, ivoire, rouge sombre, touches de couleur douce), composition lisible en format paysage.
-
-### `261205-02` — Maison Blanche : un bilan chiffré salue quatre mois d’efficacité garantie sans la moindre question
-- Rubrique : monde
-- Description suggérée : Une salle de presse américaine officielle entièrement vide, avec des rangées de fauteuils et un pupitre en bois avec des micros sans personne derrière, ambiance calme et solennelle, style dessin de presse.
 - Style conseillé : Illustration éditoriale de presse française, dessin à l'encre et aquarelle sur papier ivoire, trait expressif, palette sobre (noir, ivoire, rouge sombre, touches de couleur douce), composition lisible en format paysage.
 
 ## Déjà illustrés (0)

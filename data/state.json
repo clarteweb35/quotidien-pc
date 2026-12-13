@@ -8488,6 +8488,22 @@
       "seenAt": "2026-12-13T09:42:33.263Z",
       "status": "used",
       "usedAt": "2026-12-13T09:42:33.263Z"
+    },
+    "ff601b24d716": {
+      "title": "G20 : Trump accueille les dirigeants mondiaux dans son golf à Miami, Poutine présent à distance",
+      "url": "https://www.france24.com/fr/am%C3%A9riques/20261212-g20-trump-accueille-les-dirigeants-mondiaux-dans-son-golf-%C3%A0-miami-poutine-pr%C3%A9sent-%C3%A0-distance",
+      "category": "monde",
+      "seenAt": "2026-12-13T10:12:30.684Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "279e56ac6b27": {
+      "title": "Présidentielle 2027 : à Lyon, David Lisnard veut consolider sa campagne avant la trêve de Noël",
+      "url": "https://www.france24.com/fr/france/20261213-en-direct-presidentielle-2027-lyon-david-lisnard-meeting-campagne-avant-treve-noel-france-politique",
+      "category": "monde",
+      "seenAt": "2026-12-13T10:12:30.684Z",
+      "status": "used",
+      "usedAt": "2026-12-13T10:12:30.684Z"
     }
   },
   "slots": {
@@ -10353,12 +10369,21 @@
         "publishedAt": "2026-12-13T09:42:33.263Z",
         "topicId": "9583811376ad",
         "lastError": null
+      },
+      "4": {
+        "attempts": 1,
+        "status": "published",
+        "startedAt": "2026-12-13T10:12:30.684Z",
+        "articleId": "f198e5649b44",
+        "publishedAt": "2026-12-13T10:12:30.684Z",
+        "topicId": "279e56ac6b27",
+        "lastError": null
       }
     }
   },
   "lastRun": {
-    "at": "2026-12-13T09:42:32.439Z",
-    "runId": "20261213094232-1f8d",
+    "at": "2026-12-13T10:12:30.030Z",
+    "runId": "20261213101230-c4b0",
     "published": 1,
     "stopped": null
   },
