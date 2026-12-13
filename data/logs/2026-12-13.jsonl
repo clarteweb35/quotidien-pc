@@ -41,3 +41,4 @@
 {"ts":"2026-12-13T08:43:26.806Z","runId":"20261213084230-c435","level":"info","event":"gemini.call","purpose":"image_judge","model":"gemini-3.5-flash-lite","inputTokens":1235,"outputTokens":60,"costUsd":0.000521}
 {"ts":"2026-12-13T08:43:26.807Z","runId":"20261213084230-c435","level":"info","event":"image.ok","slot":"2026-12-13#1","bytes":62272,"costUsd":0}
 {"ts":"2026-12-13T08:43:26.817Z","runId":"20261213084230-c435","level":"info","event":"publish.ok","slot":"2026-12-13#1","id":"25cdf7e6b128","slug":"nba-cup-une-etude-de-400-pages-confirme-que-marquer-plus-de","url":"/articles/nba-cup-une-etude-de-400-pages-confirme-que-marquer-plus-de/","attempt":2,"dryRun":false}
+{"ts":"2026-12-13T08:52:26.417Z","runId":"20261213085226-c036","level":"info","event":"cycle.start","date":"2026-12-13","due":[],"remainingToday":3,"dryRun":false}
