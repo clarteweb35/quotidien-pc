@@ -125,3 +125,4 @@
 {"ts":"2026-12-13T10:43:10.403Z","runId":"20261213104239-a8b2","level":"info","event":"image.ok","slot":"caricature#2026-12-13","bytes":104204,"costUsd":0}
 {"ts":"2026-12-13T10:43:10.410Z","runId":"20261213104239-a8b2","level":"info","event":"caricature.ok","date":"2026-12-13","titre":"L'Art de la Nuance"}
 {"ts":"2026-12-13T11:12:32.114Z","runId":"20261213111231-23e2","level":"info","event":"cycle.start","date":"2026-12-13","due":[],"remainingToday":0,"dryRun":false}
+{"ts":"2026-12-13T11:42:39.239Z","runId":"20261213114239-0490","level":"info","event":"cycle.start","date":"2026-12-13","due":[],"remainingToday":0,"dryRun":false}
