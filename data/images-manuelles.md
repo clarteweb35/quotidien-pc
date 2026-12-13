@@ -5,6 +5,11 @@ Formats : `.jpg`, `.png`, `.webp` · paysage 16:9 conseillé, 1280 px de large m
 
 ## Sans image (40)
 
+### `261213-04` — PEA : le bilan chiffré des 18 mois requis pour transférer 400 euros d'une banque à une autre
+- Rubrique : economie
+- Description suggérée : Un coffre-fort de banque couvert de toiles d'araignées et de poussière, entouré d'empilements grotesques de dossiers en papier jaunis, style dessin de presse.
+- Style conseillé : Illustration éditoriale de presse française, dessin à l'encre et aquarelle sur papier ivoire, trait expressif, palette sobre (noir, ivoire, rouge sombre, touches de couleur douce), composition lisible en format paysage.
+
 ### `261213-03` — Culture : La commission d'aide à la création expérimente la réunion sans dialogue
 - Rubrique : culture
 - Description suggérée : Une longue table de réunion dans une salle feutrée où des silhouettes administratives en costume se regardent fixement sans parler, avec une carafe d'eau au centre, vue d'ensemble silencieuse et dépouillée.
@@ -198,11 +203,6 @@ Formats : `.jpg`, `.png`, `.webp` · paysage 16:9 conseillé, 1280 px de large m
 ### `261205-02` — Maison Blanche : un bilan chiffré salue quatre mois d’efficacité garantie sans la moindre question
 - Rubrique : monde
 - Description suggérée : Une salle de presse américaine officielle entièrement vide, avec des rangées de fauteuils et un pupitre en bois avec des micros sans personne derrière, ambiance calme et solennelle, style dessin de presse.
-- Style conseillé : Illustration éditoriale de presse française, dessin à l'encre et aquarelle sur papier ivoire, trait expressif, palette sobre (noir, ivoire, rouge sombre, touches de couleur douce), composition lisible en format paysage.
-
-### `261205-01` — Édito : 112 milliards d'euros de dégâts climatiques ? Il est grand temps d'assainir les finances de la météo
-- Rubrique : editos
-- Description suggérée : Un homme distingué en costume gris tenant une calculatrice vers le ciel alors qu'un gros nuage noir déverse des factures au-dessus d'une petite ville, style dessin de presse
 - Style conseillé : Illustration éditoriale de presse française, dessin à l'encre et aquarelle sur papier ivoire, trait expressif, palette sobre (noir, ivoire, rouge sombre, touches de couleur douce), composition lisible en format paysage.
 
 ## Déjà illustrés (0)

@@ -8480,6 +8480,14 @@
       "seenAt": "2026-12-13T09:12:26.167Z",
       "status": "used",
       "usedAt": "2026-12-13T09:12:26.167Z"
+    },
+    "9583811376ad": {
+      "title": "PEA : changer de banque ou de courtier, un transfert qui peut virer au parcours du combattant",
+      "url": "https://www.lemonde.fr/argent/article/2026/12/13/pea-changer-de-banque-ou-de-courtier-un-transfert-qui-peut-virer-au-parcours-du-combattant_6821343_1657007.html",
+      "category": "economie",
+      "seenAt": "2026-12-13T09:42:33.263Z",
+      "status": "used",
+      "usedAt": "2026-12-13T09:42:33.263Z"
     }
   },
   "slots": {
@@ -10336,12 +10344,21 @@
         "publishedAt": "2026-12-13T09:12:26.167Z",
         "topicId": "a5d1d026ca83",
         "lastError": null
+      },
+      "3": {
+        "attempts": 1,
+        "status": "published",
+        "startedAt": "2026-12-13T09:42:33.263Z",
+        "articleId": "54a343b66f2e",
+        "publishedAt": "2026-12-13T09:42:33.263Z",
+        "topicId": "9583811376ad",
+        "lastError": null
       }
     }
   },
   "lastRun": {
-    "at": "2026-12-13T09:12:25.634Z",
-    "runId": "20261213091225-3a14",
+    "at": "2026-12-13T09:42:32.439Z",
+    "runId": "20261213094232-1f8d",
     "published": 1,
     "stopped": null
   },

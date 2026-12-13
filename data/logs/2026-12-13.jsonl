@@ -63,3 +63,26 @@
 {"ts":"2026-12-13T09:14:34.085Z","runId":"20261213091225-3a14","level":"info","event":"gemini.call","purpose":"judge","model":"gemini-3.5-flash-lite","inputTokens":1062,"outputTokens":56,"costUsd":0.000459}
 {"ts":"2026-12-13T09:14:34.086Z","runId":"20261213091225-3a14","level":"info","event":"judge.result","slot":"2026-12-13#2","attempt":1,"humor":8,"coherence":9,"risk":0,"issues":[]}
 {"ts":"2026-12-13T09:14:34.091Z","runId":"20261213091225-3a14","level":"info","event":"publish.ok","slot":"2026-12-13#2","id":"b02434d11e7f","slug":"culture-la-commission-d-aide-a-la-creation-experimente-la","url":"/articles/culture-la-commission-d-aide-a-la-creation-experimente-la/","attempt":1,"dryRun":false}
+{"ts":"2026-12-13T09:42:32.458Z","runId":"20261213094232-1f8d","level":"info","event":"cycle.start","date":"2026-12-13","due":["2026-12-13#3"],"remainingToday":2,"dryRun":false}
+{"ts":"2026-12-13T09:42:33.261Z","runId":"20261213094232-1f8d","level":"info","event":"collect.feed_ok","feed":"franceinfo-une","parsed":31,"kept":25}
+{"ts":"2026-12-13T09:42:33.261Z","runId":"20261213094232-1f8d","level":"info","event":"collect.feed_ok","feed":"lemonde-une","parsed":16,"kept":16}
+{"ts":"2026-12-13T09:42:33.261Z","runId":"20261213094232-1f8d","level":"info","event":"collect.feed_ok","feed":"liberation","parsed":20,"kept":19}
+{"ts":"2026-12-13T09:42:33.261Z","runId":"20261213094232-1f8d","level":"info","event":"collect.feed_ok","feed":"france24","parsed":24,"kept":23}
+{"ts":"2026-12-13T09:42:33.261Z","runId":"20261213094232-1f8d","level":"info","event":"collect.feed_ok","feed":"lemonde-politique","parsed":20,"kept":19}
+{"ts":"2026-12-13T09:42:33.261Z","runId":"20261213094232-1f8d","level":"info","event":"collect.feed_ok","feed":"franceinfo-politique","parsed":20,"kept":20}
+{"ts":"2026-12-13T09:42:33.262Z","runId":"20261213094232-1f8d","level":"info","event":"collect.feed_ok","feed":"lemonde-international","parsed":20,"kept":14}
+{"ts":"2026-12-13T09:42:33.262Z","runId":"20261213094232-1f8d","level":"info","event":"collect.feed_ok","feed":"lemonde-eco","parsed":20,"kept":11}
+{"ts":"2026-12-13T09:42:33.262Z","runId":"20261213094232-1f8d","level":"info","event":"collect.feed_ok","feed":"lemonde-pixels","parsed":20,"kept":7}
+{"ts":"2026-12-13T09:42:33.262Z","runId":"20261213094232-1f8d","level":"info","event":"collect.feed_ok","feed":"lemonde-culture","parsed":20,"kept":15}
+{"ts":"2026-12-13T09:42:33.262Z","runId":"20261213094232-1f8d","level":"info","event":"collect.feed_ok","feed":"lemonde-sport","parsed":20,"kept":7}
+{"ts":"2026-12-13T09:42:33.262Z","runId":"20261213094232-1f8d","level":"info","event":"collect.feed_ok","feed":"lemonde-planete","parsed":20,"kept":4}
+{"ts":"2026-12-13T09:42:33.262Z","runId":"20261213094232-1f8d","level":"info","event":"collect.done","items":180}
+{"ts":"2026-12-13T09:42:33.385Z","runId":"20261213094232-1f8d","level":"info","event":"topic.selection","slot":"2026-12-13#3","target":"economie","candidates":180,"rejected":3,"chosen":"PEA : changer de banque ou de courtier, un transfert qui peut virer au parcours du combattant","score":6}
+{"ts":"2026-12-13T09:43:28.861Z","runId":"20261213094232-1f8d","level":"info","event":"gemini.call","purpose":"generate","model":"gemini-3.6-flash","inputTokens":4641,"outputTokens":3268,"costUsd":0.031472}
+{"ts":"2026-12-13T09:43:28.949Z","runId":"20261213094232-1f8d","level":"warn","event":"validate.deterministic_failed","slot":"2026-12-13#3","attempt":1,"issues":["titre_trop_long","chapo_trop_long","copie_source"]}
+{"ts":"2026-12-13T09:44:58.036Z","runId":"20261213094232-1f8d","level":"warn","event":"gemini.retry","purpose":"generate","status":504,"attempt":1,"delayMs":4979}
+{"ts":"2026-12-13T09:45:15.144Z","runId":"20261213094232-1f8d","level":"info","event":"gemini.call","purpose":"generate","model":"gemini-3.6-flash","inputTokens":4716,"outputTokens":2415,"costUsd":0.025187}
+{"ts":"2026-12-13T09:45:18.237Z","runId":"20261213094232-1f8d","level":"warn","event":"gemini.retry","purpose":"judge","status":503,"attempt":1,"delayMs":4006}
+{"ts":"2026-12-13T09:45:23.232Z","runId":"20261213094232-1f8d","level":"info","event":"gemini.call","purpose":"judge","model":"gemini-3.5-flash-lite","inputTokens":992,"outputTokens":79,"costUsd":0.000495}
+{"ts":"2026-12-13T09:45:23.232Z","runId":"20261213094232-1f8d","level":"info","event":"judge.result","slot":"2026-12-13#3","attempt":2,"humor":8,"coherence":9,"risk":1,"issues":[]}
+{"ts":"2026-12-13T09:45:23.240Z","runId":"20261213094232-1f8d","level":"info","event":"publish.ok","slot":"2026-12-13#3","id":"54a343b66f2e","slug":"pea-le-bilan-chiffre-des-18-mois-requis-pour-transferer-400","url":"/articles/pea-le-bilan-chiffre-des-18-mois-requis-pour-transferer-400/","attempt":2,"dryRun":false}

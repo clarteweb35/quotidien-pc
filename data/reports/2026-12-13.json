@@ -1,7 +1,7 @@
 {
   "date": "2026-12-13",
   "target": 5,
-  "publishedCount": 3,
+  "publishedCount": 4,
   "articles": [
     {
       "id": "b02434d11e7f",
@@ -23,6 +23,13 @@
       "title": "NBA Cup : Une étude de 400 pages confirme que marquer plus de points aide à gagner la finale",
       "category": "sport",
       "slug": "nba-cup-une-etude-de-400-pages-confirme-que-marquer-plus-de"
+    },
+    {
+      "id": "54a343b66f2e",
+      "ref": "261213-04",
+      "title": "PEA : le bilan chiffré des 18 mois requis pour transférer 400 euros d'une banque à une autre",
+      "category": "economie",
+      "slug": "pea-le-bilan-chiffre-des-18-mois-requis-pour-transferer-400"
     }
   ],
   "slots": [
@@ -62,8 +69,13 @@
     {
       "idx": 3,
       "hhmm": "10:40",
-      "status": "pending",
-      "attempts": 0
+      "attempts": 1,
+      "status": "published",
+      "startedAt": "2026-12-13T09:42:33.263Z",
+      "articleId": "54a343b66f2e",
+      "publishedAt": "2026-12-13T09:42:33.263Z",
+      "topicId": "9583811376ad",
+      "lastError": null
     },
     {
       "idx": 4,
@@ -75,18 +87,18 @@
   "rejections": 0,
   "quarantined": 24,
   "api": {
-    "calls": 9,
-    "inputTokens": 23003,
-    "outputTokens": 11684,
-    "costUsd": 0.115802,
+    "calls": 12,
+    "inputTokens": 33352,
+    "outputTokens": 17446,
+    "costUsd": 0.172956,
     "dailyCapUsd": 1,
-    "monthCostUsd": 3.465931,
+    "monthCostUsd": 3.523085,
     "monthlyCapUsd": 15
   },
   "paused": false,
   "lastRun": {
-    "at": "2026-12-13T09:12:25.634Z",
-    "runId": "20261213091225-3a14",
+    "at": "2026-12-13T09:42:32.439Z",
+    "runId": "20261213094232-1f8d",
     "published": 1,
     "stopped": null
   }
