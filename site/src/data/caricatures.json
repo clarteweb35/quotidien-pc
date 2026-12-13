@@ -1,5 +1,19 @@
 [
   {
+    "date": "2026-12-13",
+    "titre": "L'Art de la Nuance",
+    "legende": "Quand deux foules passionnées s'opposent catégoriquement pour décider si la cravate du pouvoir doit être rouge ou bordeaux.",
+    "alt": "Deux foules de silhouettes s'opposent face à deux tribunes où deux figures politiques identiques en costume se hurlent dessus.",
+    "image": "images/caricatures/2026-12-13.webp",
+    "credit": "Dessin généré par IA · Le Quotidien Presque Certain",
+    "publishedAt": "2026-12-13T10:42:39.413Z",
+    "source": {
+      "name": "France 24",
+      "title": "Israël : deux manifestations rivales des soutiens d'Einsekot et de Netanyahu à Tel-Aviv",
+      "url": "https://www.france24.com/fr/moyen-orient/20261212-isra%C3%ABl-manifestations-rivales-%C3%A0-tel-aviv-entre-soutiens-d-einsekot-et-de-netanyahu"
+    }
+  },
+  {
     "date": "2026-12-12",
     "titre": "Haute sécurité",
     "legende": "Trois mois suffiront largement pour renforcer avec du ruban adhésif des serveurs datant du siècle dernier face à des intelligences artificielles surpuissantes.",

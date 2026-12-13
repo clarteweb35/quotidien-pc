@@ -8504,6 +8504,14 @@
       "seenAt": "2026-12-13T10:12:30.684Z",
       "status": "used",
       "usedAt": "2026-12-13T10:12:30.684Z"
+    },
+    "a7c282f06ad4": {
+      "title": "Israël : deux manifestations rivales des soutiens d'Einsekot et de Netanyahu à Tel-Aviv",
+      "url": "https://www.france24.com/fr/moyen-orient/20261212-isra%C3%ABl-manifestations-rivales-%C3%A0-tel-aviv-entre-soutiens-d-einsekot-et-de-netanyahu",
+      "category": "monde",
+      "seenAt": "2026-12-13T10:42:39.413Z",
+      "status": "used",
+      "usedAt": "2026-12-13T10:42:39.413Z"
     }
   },
   "slots": {
@@ -10616,6 +10624,11 @@
     "2026-12-12": {
       "status": "published",
       "attempts": 3,
+      "lastError": null
+    },
+    "2026-12-13": {
+      "status": "published",
+      "attempts": 1,
       "lastError": null
     }
   }
