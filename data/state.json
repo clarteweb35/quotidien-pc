@@ -8784,6 +8784,21 @@
       "seenAt": "2026-12-14T09:44:45.488Z",
       "status": "used",
       "usedAt": "2026-12-14T09:44:45.488Z"
+    },
+    "bd93eb1cdc32": {
+      "title": "Des applaudissements pour Quentin Deranque, pas un mot sur l’attentat de Trappes : Lisnard choisit ses victimes",
+      "url": "https://www.liberation.fr/politique/des-applaudissements-pour-quentin-deranque-pas-un-mot-sur-lattentat-de-trappes-lisnard-choisit-ses-victimes-20261214_ZINIEFYORBH4BEJMWRCCIYNJFI/",
+      "category": "societe",
+      "seenAt": "2026-12-14T10:12:45.067Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "c421d18e7e2c": {
+      "title": "\"Il y a une règle d'éthique à poser\", explique l'écrivain Hervé le Tellier qui plaide pour retirer le nom de \"livre\" aux textes générés par l'IA",
+      "url": "https://www.franceinfo.fr/culture/livres/roman/il-y-a-une-regle-d-ethique-a-poser-explique-l-ecrivain-herve-le-tellier-qui-plaide-pour-retirer-le-nom-de-livre-aux-textes-generes-par-l-ia_8328426.html#xtor=RSS-3-[lestitres]",
+      "category": "societe",
+      "seenAt": "2026-12-14T10:12:45.067Z",
+      "status": "in_progress"
     }
   },
   "slots": {
@@ -10696,14 +10711,20 @@
         "publishedAt": "2026-12-14T09:44:45.488Z",
         "topicId": "ev-recyclage",
         "lastError": null
+      },
+      "4": {
+        "attempts": 1,
+        "status": "failed",
+        "startedAt": "2026-12-14T10:12:45.067Z",
+        "lastError": "gemini_unavailable: Gemini indisponible apres 2 tentatives (503): {\"error\":{\"code\":503,\"message\":\"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\"status\":\"UNAVAILABLE\"}}"
       }
     }
   },
   "lastRun": {
-    "at": "2026-12-14T09:42:28.970Z",
-    "runId": "20261214094228-7fa2",
-    "published": 2,
-    "stopped": null
+    "at": "2026-12-14T10:12:43.789Z",
+    "runId": "20261214101243-fa8a",
+    "published": 0,
+    "stopped": "gemini_unavailable"
   },
   "caricatures": {
     "2026-10-27": {
