@@ -8744,6 +8744,37 @@
       "seenAt": "2026-12-14T08:42:33.245Z",
       "status": "used",
       "usedAt": "2026-12-14T08:42:33.245Z"
+    },
+    "f4fa0e88c1cf": {
+      "title": "« La politique a pourri toutes les soirées de novembre » : des enfants « insoumis » en mission pour convaincre leurs parents de voter LFI",
+      "url": "https://www.lemonde.fr/election-presidentielle-2027/article/2026/12/14/la-politique-a-pourri-toutes-les-soirees-de-novembre-des-enfants-insoumis-en-mission-pour-convaincre-leurs-parents-de-voter-lfi_6821509_6205049.html",
+      "category": "politique",
+      "seenAt": "2026-12-14T09:12:33.426Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "08f8e191ffc6": {
+      "title": "Emmanuel Macron de retour à Saint-Martin, neuf ans après l'ouragan Irma qui avait dévasté l'île des Caraïbes",
+      "url": "https://www.franceinfo.fr/politique/emmanuel-macron/emmanuel-macron-de-retour-a-saint-martin-neuf-ans-apres-l-ouragan-irma-qui-avait-devaste-l-ile-des-caraibes_8328021.html#xtor=RSS-3-%5Bpolitique%5D",
+      "category": "politique",
+      "seenAt": "2026-12-14T09:12:33.426Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "6d78a6727107": {
+      "title": "VIDEO. A Lyon, David Lisnard dénonce \"la violence politique portée par l'extrême gauche\" et rappelle le \"meurtre atroce\" de Quentin Deranque",
+      "url": "https://www.franceinfo.fr/politique/david-lisnard/video-a-lyon-david-lisnard-denonce-la-violence-portee-par-l-extreme-gauche-et-rappelle-le-meurtre-atroce-de-quentin-deranque_8327820.html#xtor=RSS-3-%5Bpolitique%5D",
+      "category": "politique",
+      "seenAt": "2026-12-14T09:12:33.426Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "d94a8089fb99": {
+      "title": "« En période de campagne électorale, le mauvais algorithme, c’est bien sûr toujours celui qui pousse les messages du camp d’en face »",
+      "url": "https://www.lemonde.fr/idees/article/2026/12/13/en-periode-de-campagne-electorale-le-mauvais-algorithme-c-est-bien-sur-toujours-celui-qui-pousse-les-messages-du-camp-d-en-face_6821413_3232.html",
+      "category": "politique",
+      "seenAt": "2026-12-14T09:12:33.426Z",
+      "status": "in_progress"
     }
   },
   "slots": {
@@ -10638,14 +10669,20 @@
         "publishedAt": "2026-12-14T08:42:33.245Z",
         "topicId": "c741dbc16ae4",
         "lastError": null
+      },
+      "2": {
+        "attempts": 1,
+        "status": "failed",
+        "startedAt": "2026-12-14T09:12:33.426Z",
+        "lastError": "gemini_unavailable: Gemini indisponible apres 2 tentatives (503): {\"error\":{\"code\":503,\"message\":\"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\"status\":\"UNAVAILABLE\"}}"
       }
     }
   },
   "lastRun": {
-    "at": "2026-12-14T08:42:32.408Z",
-    "runId": "20261214084232-7c86",
-    "published": 1,
-    "stopped": null
+    "at": "2026-12-14T09:12:32.456Z",
+    "runId": "20261214091232-f9f6",
+    "published": 0,
+    "stopped": "gemini_unavailable"
   },
   "caricatures": {
     "2026-10-27": {

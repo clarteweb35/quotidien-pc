@@ -41,3 +41,22 @@
 {"ts":"2026-12-14T08:43:42.668Z","runId":"20261214084232-7c86","level":"info","event":"gemini.call","purpose":"image_judge","model":"gemini-3.5-flash-lite","inputTokens":1243,"outputTokens":60,"costUsd":0.000523}
 {"ts":"2026-12-14T08:43:42.669Z","runId":"20261214084232-7c86","level":"info","event":"image.ok","slot":"2026-12-14#1","bytes":67934,"costUsd":0}
 {"ts":"2026-12-14T08:43:42.678Z","runId":"20261214084232-7c86","level":"info","event":"publish.ok","slot":"2026-12-14#1","id":"0e5a53dd168b","slug":"normes-les-textes-generes-par-ia-officiellement-rebaptises","url":"/articles/normes-les-textes-generes-par-ia-officiellement-rebaptises/","attempt":2,"dryRun":false}
+{"ts":"2026-12-14T09:12:32.485Z","runId":"20261214091232-f9f6","level":"info","event":"cycle.start","date":"2026-12-14","due":["2026-12-14#2"],"remainingToday":3,"dryRun":false}
+{"ts":"2026-12-14T09:12:33.423Z","runId":"20261214091232-f9f6","level":"info","event":"collect.feed_ok","feed":"franceinfo-une","parsed":31,"kept":25}
+{"ts":"2026-12-14T09:12:33.424Z","runId":"20261214091232-f9f6","level":"info","event":"collect.feed_ok","feed":"lemonde-une","parsed":16,"kept":16}
+{"ts":"2026-12-14T09:12:33.424Z","runId":"20261214091232-f9f6","level":"info","event":"collect.feed_ok","feed":"liberation","parsed":20,"kept":20}
+{"ts":"2026-12-14T09:12:33.424Z","runId":"20261214091232-f9f6","level":"info","event":"collect.feed_ok","feed":"france24","parsed":24,"kept":23}
+{"ts":"2026-12-14T09:12:33.424Z","runId":"20261214091232-f9f6","level":"info","event":"collect.feed_ok","feed":"lemonde-politique","parsed":20,"kept":17}
+{"ts":"2026-12-14T09:12:33.424Z","runId":"20261214091232-f9f6","level":"info","event":"collect.feed_ok","feed":"franceinfo-politique","parsed":20,"kept":20}
+{"ts":"2026-12-14T09:12:33.424Z","runId":"20261214091232-f9f6","level":"info","event":"collect.feed_ok","feed":"lemonde-international","parsed":20,"kept":16}
+{"ts":"2026-12-14T09:12:33.425Z","runId":"20261214091232-f9f6","level":"info","event":"collect.feed_ok","feed":"lemonde-eco","parsed":20,"kept":11}
+{"ts":"2026-12-14T09:12:33.425Z","runId":"20261214091232-f9f6","level":"info","event":"collect.feed_ok","feed":"lemonde-pixels","parsed":20,"kept":1}
+{"ts":"2026-12-14T09:12:33.425Z","runId":"20261214091232-f9f6","level":"info","event":"collect.feed_ok","feed":"lemonde-culture","parsed":20,"kept":12}
+{"ts":"2026-12-14T09:12:33.425Z","runId":"20261214091232-f9f6","level":"info","event":"collect.feed_ok","feed":"lemonde-sport","parsed":20,"kept":5}
+{"ts":"2026-12-14T09:12:33.425Z","runId":"20261214091232-f9f6","level":"info","event":"collect.feed_ok","feed":"lemonde-planete","parsed":20,"kept":2}
+{"ts":"2026-12-14T09:12:33.425Z","runId":"20261214091232-f9f6","level":"info","event":"collect.done","items":168}
+{"ts":"2026-12-14T09:12:33.733Z","runId":"20261214091232-f9f6","level":"info","event":"topic.selection","slot":"2026-12-14#2","target":"politique","candidates":168,"rejected":3,"chosen":"« En période de campagne électorale, le mauvais algorithme, c’est bien sûr toujours celui qui pousse les messages du camp d’en face »","score":7}
+{"ts":"2026-12-14T09:12:37.112Z","runId":"20261214091232-f9f6","level":"warn","event":"gemini.retry","purpose":"generate","status":503,"attempt":1,"delayMs":4428}
+{"ts":"2026-12-14T09:12:58.486Z","runId":"20261214091232-f9f6","level":"warn","event":"gemini.fallback_model","from":"gemini-3.6-flash","to":"gemini-3.8-flash"}
+{"ts":"2026-12-14T09:14:27.472Z","runId":"20261214091232-f9f6","level":"warn","event":"gemini.retry","purpose":"generate","status":504,"attempt":1,"delayMs":4563}
+{"ts":"2026-12-14T09:16:00.654Z","runId":"20261214091232-f9f6","level":"error","event":"cycle.stopped","reason":"gemini_unavailable","error":"Gemini indisponible apres 2 tentatives (503): {\"error\":{\"code\":503,\"message\":\"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\"status\":\"UNAVAILABLE\"}}"}
