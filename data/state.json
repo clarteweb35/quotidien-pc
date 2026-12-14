@@ -8773,8 +8773,17 @@
       "title": "« En période de campagne électorale, le mauvais algorithme, c’est bien sûr toujours celui qui pousse les messages du camp d’en face »",
       "url": "https://www.lemonde.fr/idees/article/2026/12/13/en-periode-de-campagne-electorale-le-mauvais-algorithme-c-est-bien-sur-toujours-celui-qui-pousse-les-messages-du-camp-d-en-face_6821413_3232.html",
       "category": "politique",
-      "seenAt": "2026-12-14T09:12:33.426Z",
-      "status": "in_progress"
+      "seenAt": "2026-12-14T09:42:29.461Z",
+      "status": "used",
+      "usedAt": "2026-12-14T09:42:29.461Z"
+    },
+    "ev-recyclage": {
+      "title": "Le tri sélectif et la poubelle jaune qui juge nos choix",
+      "url": "",
+      "category": "environnement",
+      "seenAt": "2026-12-14T09:44:45.488Z",
+      "status": "used",
+      "usedAt": "2026-12-14T09:44:45.488Z"
     }
   },
   "slots": {
@@ -10671,18 +10680,30 @@
         "lastError": null
       },
       "2": {
+        "attempts": 2,
+        "status": "published",
+        "startedAt": "2026-12-14T09:42:29.461Z",
+        "lastError": null,
+        "articleId": "b7b95e1b80b0",
+        "publishedAt": "2026-12-14T09:42:29.461Z",
+        "topicId": "d94a8089fb99"
+      },
+      "3": {
         "attempts": 1,
-        "status": "failed",
-        "startedAt": "2026-12-14T09:12:33.426Z",
-        "lastError": "gemini_unavailable: Gemini indisponible apres 2 tentatives (503): {\"error\":{\"code\":503,\"message\":\"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\"status\":\"UNAVAILABLE\"}}"
+        "status": "published",
+        "startedAt": "2026-12-14T09:44:45.488Z",
+        "articleId": "0db5b9424312",
+        "publishedAt": "2026-12-14T09:44:45.488Z",
+        "topicId": "ev-recyclage",
+        "lastError": null
       }
     }
   },
   "lastRun": {
-    "at": "2026-12-14T09:12:32.456Z",
-    "runId": "20261214091232-f9f6",
-    "published": 0,
-    "stopped": "gemini_unavailable"
+    "at": "2026-12-14T09:42:28.970Z",
+    "runId": "20261214094228-7fa2",
+    "published": 2,
+    "stopped": null
   },
   "caricatures": {
     "2026-10-27": {

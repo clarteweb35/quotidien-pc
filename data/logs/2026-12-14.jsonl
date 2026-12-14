@@ -60,3 +60,34 @@
 {"ts":"2026-12-14T09:12:58.486Z","runId":"20261214091232-f9f6","level":"warn","event":"gemini.fallback_model","from":"gemini-3.6-flash","to":"gemini-3.8-flash"}
 {"ts":"2026-12-14T09:14:27.472Z","runId":"20261214091232-f9f6","level":"warn","event":"gemini.retry","purpose":"generate","status":504,"attempt":1,"delayMs":4563}
 {"ts":"2026-12-14T09:16:00.654Z","runId":"20261214091232-f9f6","level":"error","event":"cycle.stopped","reason":"gemini_unavailable","error":"Gemini indisponible apres 2 tentatives (503): {\"error\":{\"code\":503,\"message\":\"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\"status\":\"UNAVAILABLE\"}}"}
+{"ts":"2026-12-14T09:42:28.992Z","runId":"20261214094228-7fa2","level":"info","event":"cycle.start","date":"2026-12-14","due":["2026-12-14#2","2026-12-14#3"],"remainingToday":3,"dryRun":false}
+{"ts":"2026-12-14T09:42:29.458Z","runId":"20261214094228-7fa2","level":"info","event":"collect.feed_ok","feed":"franceinfo-une","parsed":31,"kept":25}
+{"ts":"2026-12-14T09:42:29.458Z","runId":"20261214094228-7fa2","level":"info","event":"collect.feed_ok","feed":"lemonde-une","parsed":16,"kept":16}
+{"ts":"2026-12-14T09:42:29.458Z","runId":"20261214094228-7fa2","level":"info","event":"collect.feed_ok","feed":"liberation","parsed":20,"kept":20}
+{"ts":"2026-12-14T09:42:29.458Z","runId":"20261214094228-7fa2","level":"info","event":"collect.feed_ok","feed":"france24","parsed":24,"kept":22}
+{"ts":"2026-12-14T09:42:29.459Z","runId":"20261214094228-7fa2","level":"info","event":"collect.feed_ok","feed":"lemonde-politique","parsed":20,"kept":17}
+{"ts":"2026-12-14T09:42:29.459Z","runId":"20261214094228-7fa2","level":"info","event":"collect.feed_ok","feed":"franceinfo-politique","parsed":20,"kept":20}
+{"ts":"2026-12-14T09:42:29.459Z","runId":"20261214094228-7fa2","level":"info","event":"collect.feed_ok","feed":"lemonde-international","parsed":20,"kept":14}
+{"ts":"2026-12-14T09:42:29.459Z","runId":"20261214094228-7fa2","level":"info","event":"collect.feed_ok","feed":"lemonde-eco","parsed":20,"kept":10}
+{"ts":"2026-12-14T09:42:29.460Z","runId":"20261214094228-7fa2","level":"info","event":"collect.feed_ok","feed":"lemonde-pixels","parsed":20,"kept":2}
+{"ts":"2026-12-14T09:42:29.460Z","runId":"20261214094228-7fa2","level":"info","event":"collect.feed_ok","feed":"lemonde-culture","parsed":20,"kept":12}
+{"ts":"2026-12-14T09:42:29.460Z","runId":"20261214094228-7fa2","level":"info","event":"collect.feed_ok","feed":"lemonde-sport","parsed":20,"kept":5}
+{"ts":"2026-12-14T09:42:29.460Z","runId":"20261214094228-7fa2","level":"info","event":"collect.feed_ok","feed":"lemonde-planete","parsed":20,"kept":2}
+{"ts":"2026-12-14T09:42:29.460Z","runId":"20261214094228-7fa2","level":"info","event":"collect.done","items":165}
+{"ts":"2026-12-14T09:42:29.670Z","runId":"20261214094228-7fa2","level":"info","event":"topic.selection","slot":"2026-12-14#2","target":"politique","candidates":165,"rejected":0,"chosen":"« En période de campagne électorale, le mauvais algorithme, c’est bien sûr toujours celui qui pousse les messages du camp d’en face »","score":7}
+{"ts":"2026-12-14T09:42:30.415Z","runId":"20261214094228-7fa2","level":"warn","event":"gemini.retry","purpose":"generate","status":503,"attempt":1,"delayMs":4629}
+{"ts":"2026-12-14T09:43:21.432Z","runId":"20261214094228-7fa2","level":"warn","event":"gemini.fallback_model","from":"gemini-3.6-flash","to":"gemini-3.8-flash"}
+{"ts":"2026-12-14T09:44:40.465Z","runId":"20261214094228-7fa2","level":"info","event":"gemini.call","purpose":"generate","model":"gemini-3.8-flash","inputTokens":4651,"outputTokens":1952,"costUsd":0.021617}
+{"ts":"2026-12-14T09:44:45.482Z","runId":"20261214094228-7fa2","level":"info","event":"gemini.call","purpose":"judge","model":"gemini-3.5-flash-lite","inputTokens":1043,"outputTokens":83,"costUsd":0.00052}
+{"ts":"2026-12-14T09:44:45.482Z","runId":"20261214094228-7fa2","level":"info","event":"judge.result","slot":"2026-12-14#2","attempt":1,"humor":8,"coherence":9,"risk":1,"issues":[]}
+{"ts":"2026-12-14T09:44:45.488Z","runId":"20261214094228-7fa2","level":"info","event":"publish.ok","slot":"2026-12-14#2","id":"b7b95e1b80b0","slug":"campagne-2027-le-rigoureux-bilan-chiffre-de-la-censure","url":"/articles/campagne-2027-le-rigoureux-bilan-chiffre-de-la-censure/","attempt":1,"dryRun":false}
+{"ts":"2026-12-14T09:44:45.517Z","runId":"20261214094228-7fa2","level":"info","event":"topic.selection","slot":"2026-12-14#3","target":"environnement","candidates":165,"rejected":2,"chosen":null}
+{"ts":"2026-12-14T09:44:45.517Z","runId":"20261214094228-7fa2","level":"warn","event":"topic.evergreen_fallback","slot":"2026-12-14#3","theme":"Le tri sélectif et la poubelle jaune qui juge nos choix","target":"environnement"}
+{"ts":"2026-12-14T09:44:46.037Z","runId":"20261214094228-7fa2","level":"warn","event":"gemini.retry","purpose":"generate","status":503,"attempt":1,"delayMs":4003}
+{"ts":"2026-12-14T09:44:52.498Z","runId":"20261214094228-7fa2","level":"warn","event":"gemini.fallback_model","from":"gemini-3.6-flash","to":"gemini-3.8-flash"}
+{"ts":"2026-12-14T09:46:21.073Z","runId":"20261214094228-7fa2","level":"warn","event":"gemini.retry","purpose":"generate","status":504,"attempt":1,"delayMs":4364}
+{"ts":"2026-12-14T09:47:09.256Z","runId":"20261214094228-7fa2","level":"info","event":"gemini.call","purpose":"generate","model":"gemini-3.8-flash","inputTokens":4521,"outputTokens":1699,"costUsd":0.019524}
+{"ts":"2026-12-14T09:47:10.177Z","runId":"20261214094228-7fa2","level":"warn","event":"gemini.retry","purpose":"judge","status":503,"attempt":1,"delayMs":4233}
+{"ts":"2026-12-14T09:47:15.321Z","runId":"20261214094228-7fa2","level":"info","event":"gemini.call","purpose":"judge","model":"gemini-3.5-flash-lite","inputTokens":1025,"outputTokens":56,"costUsd":0.000448}
+{"ts":"2026-12-14T09:47:15.321Z","runId":"20261214094228-7fa2","level":"info","event":"judge.result","slot":"2026-12-14#3","attempt":1,"humor":8,"coherence":9,"risk":0,"issues":[]}
+{"ts":"2026-12-14T09:47:15.326Z","runId":"20261214094228-7fa2","level":"info","event":"publish.ok","slot":"2026-12-14#3","id":"0db5b9424312","slug":"gestion-des-dechets-la-commission-de-concertation-sur-le","url":"/articles/gestion-des-dechets-la-commission-de-concertation-sur-le/","attempt":1,"dryRun":false}

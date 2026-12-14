@@ -1,14 +1,28 @@
 {
   "date": "2026-12-14",
   "target": 5,
-  "publishedCount": 2,
+  "publishedCount": 4,
   "articles": [
+    {
+      "id": "b7b95e1b80b0",
+      "ref": "261214-03",
+      "title": "Campagne 2027 : le rigoureux bilan chiffré de la censure algorithmique subie à 100 % par tous les états-majors",
+      "category": "politique",
+      "slug": "campagne-2027-le-rigoureux-bilan-chiffre-de-la-censure"
+    },
     {
       "id": "e89f34502285",
       "ref": "261214-01",
       "title": "Édito : Pour sauver nos librairies, interdisons enfin la lecture des livres",
       "category": "editos",
       "slug": "edito-pour-sauver-nos-librairies-interdisons-enfin-la"
+    },
+    {
+      "id": "0db5b9424312",
+      "ref": "261214-04",
+      "title": "Gestion des déchets : la commission de concertation sur le bac jaune parvient à ne rien trancher sur le pot de yaourt",
+      "category": "environnement",
+      "slug": "gestion-des-dechets-la-commission-de-concertation-sur-le"
     },
     {
       "id": "0e5a53dd168b",
@@ -44,16 +58,24 @@
     {
       "idx": 2,
       "hhmm": "10:10",
-      "attempts": 1,
-      "status": "failed",
-      "startedAt": "2026-12-14T09:12:33.426Z",
-      "lastError": "gemini_unavailable: Gemini indisponible apres 2 tentatives (503): {\"error\":{\"code\":503,\"message\":\"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\"status\":\"UNAVAILABLE\"}}"
+      "attempts": 2,
+      "status": "published",
+      "startedAt": "2026-12-14T09:42:29.461Z",
+      "lastError": null,
+      "articleId": "b7b95e1b80b0",
+      "publishedAt": "2026-12-14T09:42:29.461Z",
+      "topicId": "d94a8089fb99"
     },
     {
       "idx": 3,
       "hhmm": "10:40",
-      "status": "pending",
-      "attempts": 0
+      "attempts": 1,
+      "status": "published",
+      "startedAt": "2026-12-14T09:44:45.488Z",
+      "articleId": "0db5b9424312",
+      "publishedAt": "2026-12-14T09:44:45.488Z",
+      "topicId": "ev-recyclage",
+      "lastError": null
     },
     {
       "idx": 4,
@@ -65,19 +87,19 @@
   "rejections": 0,
   "quarantined": 24,
   "api": {
-    "calls": 7,
-    "inputTokens": 17418,
-    "outputTokens": 10176,
-    "costUsd": 0.097723,
+    "calls": 11,
+    "inputTokens": 28658,
+    "outputTokens": 13966,
+    "costUsd": 0.139832,
     "dailyCapUsd": 1,
-    "monthCostUsd": 3.65077,
+    "monthCostUsd": 3.692879,
     "monthlyCapUsd": 15
   },
   "paused": false,
   "lastRun": {
-    "at": "2026-12-14T09:12:32.456Z",
-    "runId": "20261214091232-f9f6",
-    "published": 0,
-    "stopped": "gemini_unavailable"
+    "at": "2026-12-14T09:42:28.970Z",
+    "runId": "20261214094228-7fa2",
+    "published": 2,
+    "stopped": null
   }
 }

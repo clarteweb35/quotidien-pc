@@ -5,6 +5,16 @@ Formats : `.jpg`, `.png`, `.webp` · paysage 16:9 conseillé, 1280 px de large m
 
 ## Sans image (40)
 
+### `261214-04` — Gestion des déchets : la commission de concertation sur le bac jaune parvient à ne rien trancher sur le pot de yaourt
+- Rubrique : environnement
+- Description suggérée : Dans une salle municipale sobre, des participants vus de dos autour d'une table ovale observent avec une gravité solennelle un bac de tri sélectif jaune fermé posé au bout de la pièce.
+- Style conseillé : Illustration éditoriale de presse française, dessin à l'encre et aquarelle sur papier ivoire, trait expressif, palette sobre (noir, ivoire, rouge sombre, touches de couleur douce), composition lisible en format paysage.
+
+### `261214-03` — Campagne 2027 : le rigoureux bilan chiffré de la censure algorithmique subie à 100 % par tous les états-majors
+- Rubrique : politique
+- Description suggérée : Un bureau de campagne électorale plongé dans la pénombre, où des militants vus de dos scrutent des graphiques absurdes et des courbes en dents de scie projetés sur un mur défraîchi.
+- Style conseillé : Illustration éditoriale de presse française, dessin à l'encre et aquarelle sur papier ivoire, trait expressif, palette sobre (noir, ivoire, rouge sombre, touches de couleur douce), composition lisible en format paysage.
+
 ### `261214-02` — Normes : les textes générés par IA officiellement rebaptisés « assemblages d’encre à feuilleter »
 - Rubrique : tech
 - Description suggérée : Dessin de presse montrant une étagère de librairie séparée en deux avec des étiquettes administratives géantes, un contrôleur mesurant un ouvrage avec un pied à coulisse.
@@ -193,16 +203,6 @@ Formats : `.jpg`, `.png`, `.webp` · paysage 16:9 conseillé, 1280 px de large m
 ### `261206-02` — Quand les rassemblements politiques se transforment définitivement en parties de jeu de rôle grandeur nature
 - Rubrique : societe
 - Description suggérée : Un grand hall d'exposition ou une foire, avec une tribune officielle où se tient une foule de silhouettes vues de dos portant des capes médiévales et tenant des pancartes d'administration publique, ambiance cartoon de presse.
-- Style conseillé : Illustration éditoriale de presse française, dessin à l'encre et aquarelle sur papier ivoire, trait expressif, palette sobre (noir, ivoire, rouge sombre, touches de couleur douce), composition lisible en format paysage.
-
-### `261206-01` — Édito : 83,8 millions de promesses de dons ? Il est grand temps d’exiger des chiffres ronds
-- Rubrique : editos
-- Description suggérée : Un compteur électronique géant sur un plateau de télévision sombre, affichant un chiffre lumineux avec une virgule géante légèrement de travers sous les spots.
-- Style conseillé : Illustration éditoriale de presse française, dessin à l'encre et aquarelle sur papier ivoire, trait expressif, palette sobre (noir, ivoire, rouge sombre, touches de couleur douce), composition lisible en format paysage.
-
-### `261205-05` — Agriculture : des céréaliers de la Sarthe surveillent la banquise arctique pour ajuster la cuisson du pain
-- Rubrique : environnement
-- Description suggérée : Un agriculteur en bottes de paille et casquette de travail, debout dans un champ de blé sous le soleil, tenant une tablette affichant une carte météo du cercle arctique avec des blocs de glace. Style dessin de presse satirique.
 - Style conseillé : Illustration éditoriale de presse française, dessin à l'encre et aquarelle sur papier ivoire, trait expressif, palette sobre (noir, ivoire, rouge sombre, touches de couleur douce), composition lisible en format paysage.
 
 ## Déjà illustrés (0)
