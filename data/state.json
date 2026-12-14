@@ -8736,6 +8736,14 @@
       "seenAt": "2026-12-14T08:12:37.094Z",
       "status": "used",
       "usedAt": "2026-12-14T08:12:37.094Z"
+    },
+    "c741dbc16ae4": {
+      "title": "« Les contenus générés par IA ne sont pas des livres » : Muriel Barbery, Philippe Jaenada, Virginie Despentes, Isabelle Sorente et plus de 170 écrivains s’inquiètent des attaques contre la création et le savoir",
+      "url": "https://www.lemonde.fr/idees/article/2026/12/13/les-contenus-generes-par-ia-ne-sont-pas-des-livres-muriel-barbery-philippe-jaenada-virginie-despentes-herve-le-tellier-et-plus-de-170-ecrivains-s-inquietent-des-attaques-contre-la-creation-et-le-savoir_6821350_3232.html",
+      "category": "tech",
+      "seenAt": "2026-12-14T08:42:33.245Z",
+      "status": "used",
+      "usedAt": "2026-12-14T08:42:33.245Z"
     }
   },
   "slots": {
@@ -10621,12 +10629,21 @@
         "publishedAt": "2026-12-14T08:12:37.094Z",
         "topicId": "fbc9e1b707ab",
         "lastError": null
+      },
+      "1": {
+        "attempts": 1,
+        "status": "published",
+        "startedAt": "2026-12-14T08:42:33.245Z",
+        "articleId": "0e5a53dd168b",
+        "publishedAt": "2026-12-14T08:42:33.245Z",
+        "topicId": "c741dbc16ae4",
+        "lastError": null
       }
     }
   },
   "lastRun": {
-    "at": "2026-12-14T08:12:36.110Z",
-    "runId": "20261214081236-49b9",
+    "at": "2026-12-14T08:42:32.408Z",
+    "runId": "20261214084232-7c86",
     "published": 1,
     "stopped": null
   },

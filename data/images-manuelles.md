@@ -5,6 +5,11 @@ Formats : `.jpg`, `.png`, `.webp` · paysage 16:9 conseillé, 1280 px de large m
 
 ## Sans image (40)
 
+### `261214-02` — Normes : les textes générés par IA officiellement rebaptisés « assemblages d’encre à feuilleter »
+- Rubrique : tech
+- Description suggérée : Dessin de presse montrant une étagère de librairie séparée en deux avec des étiquettes administratives géantes, un contrôleur mesurant un ouvrage avec un pied à coulisse.
+- Style conseillé : Illustration éditoriale de presse française, dessin à l'encre et aquarelle sur papier ivoire, trait expressif, palette sobre (noir, ivoire, rouge sombre, touches de couleur douce), composition lisible en format paysage.
+
 ### `261214-01` — Édito : Pour sauver nos librairies, interdisons enfin la lecture des livres
 - Rubrique : editos
 - Description suggérée : Dessin de presse satirique représentant une librairie chic où tous les livres sur les étagères sont enveloppés dans de lourdes chaînes et des cadenas transparents, avec un client qui regarde respectueusement un ouvrage sans le toucher.
@@ -198,11 +203,6 @@ Formats : `.jpg`, `.png`, `.webp` · paysage 16:9 conseillé, 1280 px de large m
 ### `261205-05` — Agriculture : des céréaliers de la Sarthe surveillent la banquise arctique pour ajuster la cuisson du pain
 - Rubrique : environnement
 - Description suggérée : Un agriculteur en bottes de paille et casquette de travail, debout dans un champ de blé sous le soleil, tenant une tablette affichant une carte météo du cercle arctique avec des blocs de glace. Style dessin de presse satirique.
-- Style conseillé : Illustration éditoriale de presse française, dessin à l'encre et aquarelle sur papier ivoire, trait expressif, palette sobre (noir, ivoire, rouge sombre, touches de couleur douce), composition lisible en format paysage.
-
-### `261205-04` — Droit de vote à 16 ans : la commission spéciale parvient à siéger quatre heures sans prononcer un seul chiffre
-- Rubrique : politique
-- Description suggérée : Une salle de commission parlementaire en dessin de presse avec des sieges en velours rouge, des micros sur table et un tableau blanc totalement vierge devant lequel des silhouettes d elus hochent la tete de maniere indecise.
 - Style conseillé : Illustration éditoriale de presse française, dessin à l'encre et aquarelle sur papier ivoire, trait expressif, palette sobre (noir, ivoire, rouge sombre, touches de couleur douce), composition lisible en format paysage.
 
 ## Déjà illustrés (0)

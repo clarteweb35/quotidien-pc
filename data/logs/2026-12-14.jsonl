@@ -18,3 +18,26 @@
 {"ts":"2026-12-14T08:12:56.559Z","runId":"20261214081236-49b9","level":"info","event":"gemini.call","purpose":"judge","model":"gemini-3.5-flash-lite","inputTokens":1006,"outputTokens":56,"costUsd":0.000442}
 {"ts":"2026-12-14T08:12:56.560Z","runId":"20261214081236-49b9","level":"info","event":"judge.result","slot":"2026-12-14#0","attempt":1,"humor":8,"coherence":9,"risk":0,"issues":[]}
 {"ts":"2026-12-14T08:12:56.567Z","runId":"20261214081236-49b9","level":"info","event":"publish.ok","slot":"2026-12-14#0","id":"e89f34502285","slug":"edito-pour-sauver-nos-librairies-interdisons-enfin-la","url":"/articles/edito-pour-sauver-nos-librairies-interdisons-enfin-la/","attempt":1,"dryRun":false}
+{"ts":"2026-12-14T08:42:32.445Z","runId":"20261214084232-7c86","level":"info","event":"cycle.start","date":"2026-12-14","due":["2026-12-14#1"],"remainingToday":4,"dryRun":false}
+{"ts":"2026-12-14T08:42:33.242Z","runId":"20261214084232-7c86","level":"info","event":"collect.feed_ok","feed":"franceinfo-une","parsed":31,"kept":25}
+{"ts":"2026-12-14T08:42:33.242Z","runId":"20261214084232-7c86","level":"info","event":"collect.feed_ok","feed":"lemonde-une","parsed":16,"kept":16}
+{"ts":"2026-12-14T08:42:33.243Z","runId":"20261214084232-7c86","level":"info","event":"collect.feed_ok","feed":"liberation","parsed":20,"kept":20}
+{"ts":"2026-12-14T08:42:33.243Z","runId":"20261214084232-7c86","level":"info","event":"collect.feed_ok","feed":"france24","parsed":24,"kept":23}
+{"ts":"2026-12-14T08:42:33.243Z","runId":"20261214084232-7c86","level":"info","event":"collect.feed_ok","feed":"lemonde-politique","parsed":20,"kept":17}
+{"ts":"2026-12-14T08:42:33.243Z","runId":"20261214084232-7c86","level":"info","event":"collect.feed_ok","feed":"franceinfo-politique","parsed":20,"kept":20}
+{"ts":"2026-12-14T08:42:33.243Z","runId":"20261214084232-7c86","level":"info","event":"collect.feed_ok","feed":"lemonde-international","parsed":20,"kept":15}
+{"ts":"2026-12-14T08:42:33.243Z","runId":"20261214084232-7c86","level":"info","event":"collect.feed_ok","feed":"lemonde-eco","parsed":20,"kept":13}
+{"ts":"2026-12-14T08:42:33.244Z","runId":"20261214084232-7c86","level":"info","event":"collect.feed_ok","feed":"lemonde-pixels","parsed":20,"kept":1}
+{"ts":"2026-12-14T08:42:33.244Z","runId":"20261214084232-7c86","level":"info","event":"collect.feed_ok","feed":"lemonde-culture","parsed":20,"kept":11}
+{"ts":"2026-12-14T08:42:33.244Z","runId":"20261214084232-7c86","level":"info","event":"collect.feed_ok","feed":"lemonde-sport","parsed":20,"kept":5}
+{"ts":"2026-12-14T08:42:33.244Z","runId":"20261214084232-7c86","level":"info","event":"collect.feed_ok","feed":"lemonde-planete","parsed":20,"kept":3}
+{"ts":"2026-12-14T08:42:33.244Z","runId":"20261214084232-7c86","level":"info","event":"collect.done","items":169}
+{"ts":"2026-12-14T08:42:33.296Z","runId":"20261214084232-7c86","level":"info","event":"topic.selection","slot":"2026-12-14#1","target":"tech","candidates":169,"rejected":0,"chosen":"« Les contenus générés par IA ne sont pas des livres » : Muriel Barbery, Philippe Jaenada, Virginie Despentes, Isabelle Sorente et plus de 170 écrivains s’inquiètent des attaques contre la création et le savoir","score":5}
+{"ts":"2026-12-14T08:43:06.774Z","runId":"20261214084232-7c86","level":"info","event":"gemini.call","purpose":"generate","model":"gemini-3.6-flash","inputTokens":4717,"outputTokens":3567,"costUsd":0.033828}
+{"ts":"2026-12-14T08:43:06.874Z","runId":"20261214084232-7c86","level":"warn","event":"validate.deterministic_failed","slot":"2026-12-14#1","attempt":1,"issues":["chapo_trop_long"]}
+{"ts":"2026-12-14T08:43:36.653Z","runId":"20261214084232-7c86","level":"info","event":"gemini.call","purpose":"generate","model":"gemini-3.6-flash","inputTokens":4767,"outputTokens":3314,"costUsd":0.032006}
+{"ts":"2026-12-14T08:43:37.565Z","runId":"20261214084232-7c86","level":"info","event":"gemini.call","purpose":"judge","model":"gemini-3.5-flash-lite","inputTokens":880,"outputTokens":78,"costUsd":0.000459}
+{"ts":"2026-12-14T08:43:37.566Z","runId":"20261214084232-7c86","level":"info","event":"judge.result","slot":"2026-12-14#1","attempt":2,"humor":7,"coherence":9,"risk":1,"issues":[]}
+{"ts":"2026-12-14T08:43:42.668Z","runId":"20261214084232-7c86","level":"info","event":"gemini.call","purpose":"image_judge","model":"gemini-3.5-flash-lite","inputTokens":1243,"outputTokens":60,"costUsd":0.000523}
+{"ts":"2026-12-14T08:43:42.669Z","runId":"20261214084232-7c86","level":"info","event":"image.ok","slot":"2026-12-14#1","bytes":67934,"costUsd":0}
+{"ts":"2026-12-14T08:43:42.678Z","runId":"20261214084232-7c86","level":"info","event":"publish.ok","slot":"2026-12-14#1","id":"0e5a53dd168b","slug":"normes-les-textes-generes-par-ia-officiellement-rebaptises","url":"/articles/normes-les-textes-generes-par-ia-officiellement-rebaptises/","attempt":2,"dryRun":false}

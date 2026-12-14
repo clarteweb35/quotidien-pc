@@ -1,7 +1,7 @@
 {
   "date": "2026-12-14",
   "target": 5,
-  "publishedCount": 1,
+  "publishedCount": 2,
   "articles": [
     {
       "id": "e89f34502285",
@@ -9,6 +9,13 @@
       "title": "Édito : Pour sauver nos librairies, interdisons enfin la lecture des livres",
       "category": "editos",
       "slug": "edito-pour-sauver-nos-librairies-interdisons-enfin-la"
+    },
+    {
+      "id": "0e5a53dd168b",
+      "ref": "261214-02",
+      "title": "Normes : les textes générés par IA officiellement rebaptisés « assemblages d’encre à feuilleter »",
+      "category": "tech",
+      "slug": "normes-les-textes-generes-par-ia-officiellement-rebaptises"
     }
   ],
   "slots": [
@@ -26,8 +33,13 @@
     {
       "idx": 1,
       "hhmm": "09:40",
-      "status": "pending",
-      "attempts": 0
+      "attempts": 1,
+      "status": "published",
+      "startedAt": "2026-12-14T08:42:33.245Z",
+      "articleId": "0e5a53dd168b",
+      "publishedAt": "2026-12-14T08:42:33.245Z",
+      "topicId": "c741dbc16ae4",
+      "lastError": null
     },
     {
       "idx": 2,
@@ -51,18 +63,18 @@
   "rejections": 0,
   "quarantined": 24,
   "api": {
-    "calls": 2,
-    "inputTokens": 5811,
-    "outputTokens": 3157,
-    "costUsd": 0.030907,
+    "calls": 7,
+    "inputTokens": 17418,
+    "outputTokens": 10176,
+    "costUsd": 0.097723,
     "dailyCapUsd": 1,
-    "monthCostUsd": 3.583954,
+    "monthCostUsd": 3.65077,
     "monthlyCapUsd": 15
   },
   "paused": false,
   "lastRun": {
-    "at": "2026-12-14T08:12:36.110Z",
-    "runId": "20261214081236-49b9",
+    "at": "2026-12-14T08:42:32.408Z",
+    "runId": "20261214084232-7c86",
     "published": 1,
     "stopped": null
   }
