@@ -8456,6 +8456,286 @@
       "seenAt": "2026-12-13T10:42:39.413Z",
       "status": "used",
       "usedAt": "2026-12-13T10:42:39.413Z"
+    },
+    "0d34d48d424a": {
+      "title": "\"Tout s'est mis à voler autour de moi\" : en Serbie, les habitants de Baric sous le choc après les explosions meurtrières dans une usine d'armement",
+      "url": "https://www.franceinfo.fr/monde/europe/explosion-meurtriere-dans-une-usine-en-serbie/reportage-tout-s-est-mis-a-voler-autour-de-moi-en-serbie-les-habitants-de-baric-sous-le-choc-apres-les-explosions-meurtrieres-dans-une-usine-d-armement_8328243.html#xtor=RSS-3-[lestitres]",
+      "category": "societe",
+      "seenAt": "2026-12-14T08:12:37.094Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "670ad9777a90": {
+      "title": "\"Réaliser que quelqu'un a brisé ton enfant, c'est impardonnable\" : la colère des parents après de nouvelles accusations de violences sexuelles dans le périscolaire à Paris",
+      "url": "https://www.franceinfo.fr/societe/education/violences-dans-le-periscolaire/temoignages-realiser-que-quelqu-un-a-brise-ton-enfant-c-est-impardonnable-la-colere-des-parents-apres-de-nouvelles-accusations-de-violences-sexuelles-dans-le-periscolaire-a-paris_8327787.html#xtor=RSS-3-[lestitres]",
+      "category": "societe",
+      "seenAt": "2026-12-14T08:12:37.094Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "e3699b290ce1": {
+      "title": "Un séisme fait 61 morts et une centaine de blessés dans le nord-ouest de la Chine",
+      "url": "https://www.franceinfo.fr/monde/chine/un-seisme-fait-61-morts-et-une-centaine-de-blesses-dans-le-nord-ouest-de-la-chine_8328279.html#xtor=RSS-3-[lestitres]",
+      "category": "societe",
+      "seenAt": "2026-12-14T08:12:37.094Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "36eddd571014": {
+      "title": "Délais rallongés pour les aides aux commerçants et entreprises touchées par des dégradations et des pillages lors des mobilisations",
+      "url": "https://www.franceinfo.fr/replay-radio/le-brief-eco/delais-rallonges-pour-les-aides-aux-commercants-et-entreprises-touchees-par-des-degradations-et-des-pillages-lors-des-mobilisations_8306268.html#xtor=RSS-3-[lestitres]",
+      "category": "societe",
+      "seenAt": "2026-12-14T08:12:37.094Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "0e400cb05e42": {
+      "title": "\"C'est tout ce qu'on peut faire\" : à Belgrade, des centaines d'habitants donnent leur sang après l'explosion meurtrière",
+      "url": "https://www.franceinfo.fr/monde/europe/explosion-meurtriere-dans-une-usine-en-serbie/c-est-tout-ce-qu-on-peut-faire-a-belgrade-des-centaines-d-habitants-donnent-leur-sang-apres-l-explosion-meurtriere_8327937.html#xtor=RSS-3-[lestitres]",
+      "category": "societe",
+      "seenAt": "2026-12-14T08:12:37.094Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "b82daa9e5028": {
+      "title": "\"On évite de sortir avec les enfants\" : quand les résidents font appel à des brigades privées pour sécuriser leurs logements",
+      "url": "https://www.franceinfo.fr/societe/on-evite-de-sortir-avec-les-enfants-quand-les-residents-font-appel-a-des-brigades-privees-pour-securiser-leurs-logements_8328054.html#xtor=RSS-3-[lestitres]",
+      "category": "societe",
+      "seenAt": "2026-12-14T08:12:37.094Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "9832fd874b43": {
+      "title": "Affaire de Riaumont : l’ombre d’« un demi-siècle de violences » sur des enfants « sans recours, rejetés de tous »",
+      "url": "https://www.lemonde.fr/societe/article/2026/12/13/affaire-riaumont-l-ombre-d-un-demi-siecle-de-violences-sur-des-enfants-sans-recours-rejetes-de-tous_6821418_3224.html",
+      "category": "societe",
+      "seenAt": "2026-12-14T08:12:37.094Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "8f5fcf6ccc78": {
+      "title": "Un séisme de magnitude 5,8 fait 61 morts et une centaine de blessés dans le nord-ouest de la Chine",
+      "url": "https://www.lemonde.fr/international/article/2026/12/14/un-seisme-de-magnitude-5-8-fait-au-moins-39-morts-dans-le-nord-ouest-de-la-chine_6821500_3210.html",
+      "category": "societe",
+      "seenAt": "2026-12-14T08:12:37.094Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "33768c4f5249": {
+      "title": "« Se préoccuper du patrimoine des enfants dès leur naissance traduit les doutes de nos sociétés sur leur capacité à assurer la prospérité des générations futures »",
+      "url": "https://www.lemonde.fr/idees/article/2026/12/14/se-preoccuper-du-patrimoine-des-enfants-des-leur-naissance-traduit-les-doutes-de-nos-societes-sur-leur-capacite-a-assurer-la-prosperite-des-generations-futures_6821516_3232.html",
+      "category": "societe",
+      "seenAt": "2026-12-14T08:12:37.094Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "7d002cc6b9ed": {
+      "title": "Meurtre de Valentin à Nîmes : une marche non autorisée, à l’appel de groupes d’ultradroite, rassemble plusieurs centaines de personnes",
+      "url": "https://www.lemonde.fr/societe/article/2026/12/13/meurtre-de-valentin-a-nimes-une-marche-non-autorisee-a-l-appel-de-plusieurs-groupes-d-ultradroite-rassemble-plusieurs-centaines-de-personnes_6821407_3224.html",
+      "category": "societe",
+      "seenAt": "2026-12-14T08:12:37.094Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "a8f629a3215f": {
+      "title": "Trotskiste fervent, défenseur ardent des droits des travailleurs, toujours engagé en politique, Gérard Filoche s’est éteint à l’âge de 80 ans",
+      "url": "https://www.lemonde.fr/disparitions/article/2026/12/14/trotskiste-fervent-defenseur-ardent-des-droits-des-travailleurs-toujours-engage-en-politique-gerard-filoche-s-est-eteint-a-l-age-de-80-ans_6821510_3382.html",
+      "category": "societe",
+      "seenAt": "2026-12-14T08:12:37.094Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "6c1d5ecc7114": {
+      "title": "G20 en Floride ou les funérailles de l’ordre ancien",
+      "url": "https://www.liberation.fr/idees-et-debats/tribunes/g20-en-floride-ou-les-funerailles-de-lordre-ancien-20261211_LTJJ5GUX5NCEDMJISBLY6Y65YQ/",
+      "category": "societe",
+      "seenAt": "2026-12-14T08:12:37.094Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "e9f4f9675297": {
+      "title": "En Serbie, la stupeur après l’explosion dévastatrice d’une usine : «Cette nuit-là fait remonter des souvenirs enfouis»",
+      "url": "https://www.liberation.fr/international/europe/en-serbie-la-stupeur-apres-lexplosion-devastatrice-dune-usine-de-munitions-que-fait-cet-endroit-au-milieu-dune-zone-industrielle-20261213_ENKARLGSZRFYNOI255HHJBQ77A/",
+      "category": "societe",
+      "seenAt": "2026-12-14T08:12:37.094Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "3c586328969d": {
+      "title": "Présidentielle : à Lyon, David Lisnard réussit sa démonstration de force et chasse à droite toute",
+      "url": "https://www.liberation.fr/politique/a-lyon-lisnard-reussit-sa-demonstration-de-force-et-chasse-a-droite-toute-20261213_NV26K7EDTFACDA3NSTL6ILTPO4/",
+      "category": "societe",
+      "seenAt": "2026-12-14T08:12:37.094Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "42ae41f601c7": {
+      "title": "Mort de Gérard Filoche, éternel militant et figure tonitruante du Parti socialiste",
+      "url": "https://www.liberation.fr/politique/mort-de-gerard-filoche-eternel-militant-et-figure-tonitruante-du-parti-socialiste-20261213_VUAEZKZEVVCKHAVL5UOPA67OXU/",
+      "category": "societe",
+      "seenAt": "2026-12-14T08:12:37.094Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "a688138af195": {
+      "title": "Conflit au Yémen : les Houthis et Riyad se rendent coup pour coup",
+      "url": "https://www.liberation.fr/international/moyen-orient/conflit-au-yemen-les-houthis-et-riyad-se-rendent-coup-pour-coup-20261213_7O3NBVFXAZDYZND7OIOK6PDYEI/",
+      "category": "societe",
+      "seenAt": "2026-12-14T08:12:37.094Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "406baf53e693": {
+      "title": "Fin du ticket de métro: pour les Parisiens, la fin d'une époque",
+      "url": "https://www.france24.com/fr/%C3%A9missions/dans-la-presse/20261214-fin-du-ticket-de-m%C3%A9tro-parisien-pour-les-parisiens-la-fin-d-une-%C3%A9poque",
+      "category": "monde",
+      "seenAt": "2026-12-14T08:12:37.094Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "e16b8820d017": {
+      "title": "🔴 Un séisme de magnitude 5,8 fait au moins 61 morts dans le nord-ouest de la Chine",
+      "url": "https://www.france24.com/fr/asie-pacifique/20261214-chine-seisme-tremblement-de-terre-5-8-morts-blesses-gansu",
+      "category": "monde",
+      "seenAt": "2026-12-14T08:12:37.094Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "690203721397": {
+      "title": "70ème sommet ordinaire de la CEDEAO",
+      "url": "https://www.france24.com/fr/%C3%A9missions/journal-de-l-afrique/20261213-70%C3%A8me-sommet-ordinaire-de-la-cedeao",
+      "category": "monde",
+      "seenAt": "2026-12-14T08:12:37.094Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "e9515d857a07": {
+      "title": "Explosion dans une mine de charbon en Inde : deux ouvriers tués et quarantaine d'autres piégés",
+      "url": "https://www.france24.com/fr/asie-pacifique/20261213-en-inde-une-quarantaine-de-mineurs-pi%C3%A9g%C3%A9s-dans-une-mine-de-charbon-apr%C3%A8s-une-explosion",
+      "category": "monde",
+      "seenAt": "2026-12-14T08:12:37.094Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "e70e53b3d327": {
+      "title": "David Teboul : \"Ginette Kolinka n'arrivait plus à pleurer\"",
+      "url": "https://www.france24.com/fr/%C3%A9missions/au-c%C5%93ur-de-l-info-l-invit%C3%A9/20261213-david-teboul-ginette-kolinka-n-arrivait-plus-%C3%A0-pleurer",
+      "category": "monde",
+      "seenAt": "2026-12-14T08:12:37.094Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "6da132dedd66": {
+      "title": "David Lisnard : à son premier meeting, il fustige la violence \"portée par l'extrême gauche\"",
+      "url": "https://www.france24.com/fr/vid%C3%A9o/20261213-david-lisnard-%C3%A0-son-premier-meeting-il-fustige-la-violence-port%C3%A9e-par-l-extr%C3%AAme-gauche",
+      "category": "monde",
+      "seenAt": "2026-12-14T08:12:37.094Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "3fbe52acc04b": {
+      "title": "Australie : une minute de silence sur la plage de Bondi, un an après la tuerie antisémite",
+      "url": "https://www.france24.com/fr/asie-pacifique/20261213-un-an-apr%C3%A8s-la-tuerie-antis%C3%A9mite-de-bondi-beach-%C3%A0-sydney-l-australie-se-recueille",
+      "category": "monde",
+      "seenAt": "2026-12-14T08:12:37.094Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "051d2204e979": {
+      "title": "Pasqual Maragall, ancien président de la Catalogne et maire de Barcelone lors des JO de 1992, est mort",
+      "url": "https://www.lemonde.fr/international/article/2026/12/14/pasqual-maragall-ancien-president-de-la-catalogne-et-maire-de-barcelone-lors-des-jo-de-1992-est-mort_6821524_3210.html",
+      "category": "monde",
+      "seenAt": "2026-12-14T08:12:37.094Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "5880ff64caba": {
+      "title": "Le Maroc et la Tunisie, victimes collatérales de la loi sur le « made in Europe » dans le secteur automobile",
+      "url": "https://www.lemonde.fr/afrique/article/2026/12/14/le-maroc-et-la-tunisie-victimes-collaterales-de-la-loi-sur-le-made-in-europe-dans-le-secteur-automobile_6821521_3212.html",
+      "category": "monde",
+      "seenAt": "2026-12-14T08:12:37.094Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "783943f51635": {
+      "title": "Guerre en Ukraine : « en 2026, se réunir autour d’un arbre de Noël est devenu dangereux »",
+      "url": "https://www.lemonde.fr/international/article/2026/12/14/guerre-en-ukraine-en-2026-se-reunir-autour-d-un-arbre-de-noel-est-devenu-dangereux_6821522_3210.html",
+      "category": "monde",
+      "seenAt": "2026-12-14T08:12:37.094Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "7a71f803365c": {
+      "title": "EN DIRECT, guerre en Ukraine : Emmanuel Macron dit avoir insisté auprès de Donald Trump sur le « soutien » à apporter à Kiev, avant le sommet du G20",
+      "url": "https://www.lemonde.fr/international/live/2026/12/14/en-direct-guerre-en-ukraine-emmanuel-macron-dit-avoir-insiste-aupres-de-donald-trump-sur-le-soutien-a-apporter-a-kiev-avant-le-sommet-du-g20_6821338_3210.html",
+      "category": "monde",
+      "seenAt": "2026-12-14T08:12:37.094Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "2497f8d3f7c0": {
+      "title": "Stéphane Audoin-Rouzeau, historien : « Face à ce qui pourrait se jouer entre l’OTAN et la Russie, nous demeurons dans une inconscience dangereuse »",
+      "url": "https://www.lemonde.fr/idees/article/2026/12/14/stephane-audoin-rouzeau-historien-face-a-ce-qui-pourrait-se-jouer-entre-l-otan-et-la-russie-nous-demeurons-dans-une-inconscience-dangereuse_6821514_3232.html",
+      "category": "monde",
+      "seenAt": "2026-12-14T08:12:37.094Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "0041cc8577ee": {
+      "title": "En Colombie, six militaires tués dans une nouvelle attaque de drones chargés d’explosifs",
+      "url": "https://www.lemonde.fr/international/article/2026/12/14/en-colombie-six-militaires-tues-dans-une-nouvelle-attaque-de-drones-charges-d-explosifs_6821434_3210.html",
+      "category": "monde",
+      "seenAt": "2026-12-14T08:12:37.094Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "cc060f5b90b4": {
+      "title": "Steve Witkoff et Jared Kushner, les envoyés très spécieux de Donald Trump pour résoudre la guerre en Ukraine",
+      "url": "https://www.lemonde.fr/international/article/2026/12/13/steve-witkoff-et-jared-kushner-les-envoyes-tres-specieux-de-donald-trump-pour-resoudre-le-conflit-ukrainien_6821415_3210.html",
+      "category": "monde",
+      "seenAt": "2026-12-14T08:12:37.094Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "95b4ce6c5a02": {
+      "title": "Explosion dans une usine en Serbie : le bilan passe à 14 morts après la découverte de nouveaux corps ; le pays entame trois jours de deuil national",
+      "url": "https://www.lemonde.fr/international/article/2026/12/13/explosion-dans-une-usine-en-serbie-le-bilan-passe-a-14-morts-apres-la-decouverte-de-nouveaux-corps-le-pays-entame-trois-jours-de-deuil-national_6821355_3211.html",
+      "category": "monde",
+      "seenAt": "2026-12-14T08:12:37.094Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "824aea21e4f3": {
+      "title": "Après le meurtre brutal de Jacky Liang par des adolescents à New York, le débat sur la justice des mineurs monte aux Etats-Unis",
+      "url": "https://www.lemonde.fr/international/article/2026/12/13/apres-le-meurtre-brutal-de-jacky-liang-par-des-adolescents-a-new-york-le-debat-sur-la-justice-des-mineurs-monte-aux-etats-unis_6821412_3210.html",
+      "category": "monde",
+      "seenAt": "2026-12-14T08:12:37.094Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "a630eefad0bf": {
+      "title": "L’UE est « prête à relancer » les relations avec Israël, affirme Ursula von der Leyen, après l’investiture de Gadi Eisenkot",
+      "url": "https://www.lemonde.fr/international/article/2026/12/13/l-ue-est-prete-a-relancer-les-relations-avec-israel-affirme-ursula-von-der-leyen-apres-l-investiture-de-gadi-eisenkot_6821408_3210.html",
+      "category": "monde",
+      "seenAt": "2026-12-14T08:12:37.094Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "a25fdc313eac": {
+      "title": "En Egypte, le procès de six journalistes accusés de terrorisme reporté, deux d’entre eux remis en liberté",
+      "url": "https://www.lemonde.fr/afrique/article/2026/12/13/en-egypte-le-proces-de-six-journalistes-accuses-de-terrorisme-reporte-deux-d-entre-eux-remis-en-liberte_6821406_3212.html",
+      "category": "monde",
+      "seenAt": "2026-12-14T08:12:37.094Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "fbc9e1b707ab": {
+      "title": "La résistance des libraires, confrontés à la crise",
+      "url": "https://www.lemonde.fr/podcasts/article/2026/12/14/la-resistance-des-libraires-confrontes-a-la-crise_6821503_5463015.html",
+      "category": "editos",
+      "seenAt": "2026-12-14T08:12:37.094Z",
+      "status": "used",
+      "usedAt": "2026-12-14T08:12:37.094Z"
     }
   },
   "slots": {
@@ -10331,11 +10611,22 @@
         "topicId": "279e56ac6b27",
         "lastError": null
       }
+    },
+    "2026-12-14": {
+      "0": {
+        "attempts": 1,
+        "status": "published",
+        "startedAt": "2026-12-14T08:12:37.094Z",
+        "articleId": "e89f34502285",
+        "publishedAt": "2026-12-14T08:12:37.094Z",
+        "topicId": "fbc9e1b707ab",
+        "lastError": null
+      }
     }
   },
   "lastRun": {
-    "at": "2026-12-13T10:12:30.030Z",
-    "runId": "20261213101230-c4b0",
+    "at": "2026-12-14T08:12:36.110Z",
+    "runId": "20261214081236-49b9",
     "published": 1,
     "stopped": null
   },

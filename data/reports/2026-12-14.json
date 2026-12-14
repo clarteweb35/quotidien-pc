@@ -1,14 +1,27 @@
 {
   "date": "2026-12-14",
   "target": 5,
-  "publishedCount": 0,
-  "articles": [],
+  "publishedCount": 1,
+  "articles": [
+    {
+      "id": "e89f34502285",
+      "ref": "261214-01",
+      "title": "Édito : Pour sauver nos librairies, interdisons enfin la lecture des livres",
+      "category": "editos",
+      "slug": "edito-pour-sauver-nos-librairies-interdisons-enfin-la"
+    }
+  ],
   "slots": [
     {
       "idx": 0,
       "hhmm": "09:10",
-      "status": "pending",
-      "attempts": 0
+      "attempts": 1,
+      "status": "published",
+      "startedAt": "2026-12-14T08:12:37.094Z",
+      "articleId": "e89f34502285",
+      "publishedAt": "2026-12-14T08:12:37.094Z",
+      "topicId": "fbc9e1b707ab",
+      "lastError": null
     },
     {
       "idx": 1,
@@ -38,18 +51,18 @@
   "rejections": 0,
   "quarantined": 24,
   "api": {
-    "calls": 0,
-    "inputTokens": 0,
-    "outputTokens": 0,
-    "costUsd": 0,
+    "calls": 2,
+    "inputTokens": 5811,
+    "outputTokens": 3157,
+    "costUsd": 0.030907,
     "dailyCapUsd": 1,
-    "monthCostUsd": 3.553047,
+    "monthCostUsd": 3.583954,
     "monthlyCapUsd": 15
   },
   "paused": false,
   "lastRun": {
-    "at": "2026-12-13T10:12:30.030Z",
-    "runId": "20261213101230-c4b0",
+    "at": "2026-12-14T08:12:36.110Z",
+    "runId": "20261214081236-49b9",
     "published": 1,
     "stopped": null
   }

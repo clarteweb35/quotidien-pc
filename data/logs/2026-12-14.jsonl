@@ -1,1 +1,20 @@
 {"ts":"2026-12-14T00:45:05.593Z","runId":"20261214004505-8c5e","level":"info","event":"cycle.start","date":"2026-12-14","due":[],"remainingToday":5,"dryRun":false}
+{"ts":"2026-12-14T08:12:36.146Z","runId":"20261214081236-49b9","level":"info","event":"cycle.start","date":"2026-12-14","due":["2026-12-14#0"],"remainingToday":5,"dryRun":false}
+{"ts":"2026-12-14T08:12:37.092Z","runId":"20261214081236-49b9","level":"info","event":"collect.feed_ok","feed":"franceinfo-une","parsed":32,"kept":25}
+{"ts":"2026-12-14T08:12:37.092Z","runId":"20261214081236-49b9","level":"info","event":"collect.feed_ok","feed":"lemonde-une","parsed":16,"kept":16}
+{"ts":"2026-12-14T08:12:37.092Z","runId":"20261214081236-49b9","level":"info","event":"collect.feed_ok","feed":"liberation","parsed":20,"kept":20}
+{"ts":"2026-12-14T08:12:37.092Z","runId":"20261214081236-49b9","level":"info","event":"collect.feed_ok","feed":"france24","parsed":24,"kept":23}
+{"ts":"2026-12-14T08:12:37.092Z","runId":"20261214081236-49b9","level":"info","event":"collect.feed_ok","feed":"lemonde-politique","parsed":20,"kept":17}
+{"ts":"2026-12-14T08:12:37.092Z","runId":"20261214081236-49b9","level":"info","event":"collect.feed_ok","feed":"franceinfo-politique","parsed":20,"kept":20}
+{"ts":"2026-12-14T08:12:37.093Z","runId":"20261214081236-49b9","level":"info","event":"collect.feed_ok","feed":"lemonde-international","parsed":20,"kept":16}
+{"ts":"2026-12-14T08:12:37.093Z","runId":"20261214081236-49b9","level":"info","event":"collect.feed_ok","feed":"lemonde-eco","parsed":20,"kept":12}
+{"ts":"2026-12-14T08:12:37.093Z","runId":"20261214081236-49b9","level":"info","event":"collect.feed_ok","feed":"lemonde-pixels","parsed":20,"kept":2}
+{"ts":"2026-12-14T08:12:37.093Z","runId":"20261214081236-49b9","level":"info","event":"collect.feed_ok","feed":"lemonde-culture","parsed":20,"kept":11}
+{"ts":"2026-12-14T08:12:37.093Z","runId":"20261214081236-49b9","level":"info","event":"collect.feed_ok","feed":"lemonde-sport","parsed":20,"kept":5}
+{"ts":"2026-12-14T08:12:37.093Z","runId":"20261214081236-49b9","level":"info","event":"collect.feed_ok","feed":"lemonde-planete","parsed":20,"kept":4}
+{"ts":"2026-12-14T08:12:37.093Z","runId":"20261214081236-49b9","level":"info","event":"collect.done","items":171}
+{"ts":"2026-12-14T08:12:37.642Z","runId":"20261214081236-49b9","level":"info","event":"topic.selection","slot":"2026-12-14#0","target":"editos","candidates":171,"rejected":34,"chosen":"La résistance des libraires, confrontés à la crise","score":7.5}
+{"ts":"2026-12-14T08:12:55.921Z","runId":"20261214081236-49b9","level":"info","event":"gemini.call","purpose":"generate","model":"gemini-3.6-flash","inputTokens":4805,"outputTokens":3101,"costUsd":0.030465}
+{"ts":"2026-12-14T08:12:56.559Z","runId":"20261214081236-49b9","level":"info","event":"gemini.call","purpose":"judge","model":"gemini-3.5-flash-lite","inputTokens":1006,"outputTokens":56,"costUsd":0.000442}
+{"ts":"2026-12-14T08:12:56.560Z","runId":"20261214081236-49b9","level":"info","event":"judge.result","slot":"2026-12-14#0","attempt":1,"humor":8,"coherence":9,"risk":0,"issues":[]}
+{"ts":"2026-12-14T08:12:56.567Z","runId":"20261214081236-49b9","level":"info","event":"publish.ok","slot":"2026-12-14#0","id":"e89f34502285","slug":"edito-pour-sauver-nos-librairies-interdisons-enfin-la","url":"/articles/edito-pour-sauver-nos-librairies-interdisons-enfin-la/","attempt":1,"dryRun":false}

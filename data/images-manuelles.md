@@ -5,6 +5,11 @@ Formats : `.jpg`, `.png`, `.webp` · paysage 16:9 conseillé, 1280 px de large m
 
 ## Sans image (40)
 
+### `261214-01` — Édito : Pour sauver nos librairies, interdisons enfin la lecture des livres
+- Rubrique : editos
+- Description suggérée : Dessin de presse satirique représentant une librairie chic où tous les livres sur les étagères sont enveloppés dans de lourdes chaînes et des cadenas transparents, avec un client qui regarde respectueusement un ouvrage sans le toucher.
+- Style conseillé : Illustration éditoriale de presse française, dessin à l'encre et aquarelle sur papier ivoire, trait expressif, palette sobre (noir, ivoire, rouge sombre, touches de couleur douce), composition lisible en format paysage.
+
 ### `261213-05` — Diplomatie : Les observateurs de l’ONU fascinés par la trêve politique des fêtes en France
 - Rubrique : monde
 - Description suggérée : Dans une grande halle de congrès vue de dos, deux diplomates en costume avec des badges d'observateurs internationaux prennent des notes sur un carnet en observant une tribune vide surmontée d'une guirlande de fête.
@@ -198,11 +203,6 @@ Formats : `.jpg`, `.png`, `.webp` · paysage 16:9 conseillé, 1280 px de large m
 ### `261205-04` — Droit de vote à 16 ans : la commission spéciale parvient à siéger quatre heures sans prononcer un seul chiffre
 - Rubrique : politique
 - Description suggérée : Une salle de commission parlementaire en dessin de presse avec des sieges en velours rouge, des micros sur table et un tableau blanc totalement vierge devant lequel des silhouettes d elus hochent la tete de maniere indecise.
-- Style conseillé : Illustration éditoriale de presse française, dessin à l'encre et aquarelle sur papier ivoire, trait expressif, palette sobre (noir, ivoire, rouge sombre, touches de couleur douce), composition lisible en format paysage.
-
-### `261205-03` — Face aux progrès de l’IA, le Haut Comité des Mathématiques se réunit en urgence pour ne surtout rien préciser
-- Rubrique : tech
-- Description suggérée : Dans un grand amphithéâtre universitaire, des scientifiques vus de dos observent un immense tableau noir complètement vierge de toute équation.
 - Style conseillé : Illustration éditoriale de presse française, dessin à l'encre et aquarelle sur papier ivoire, trait expressif, palette sobre (noir, ivoire, rouge sombre, touches de couleur douce), composition lisible en format paysage.
 
 ## Déjà illustrés (0)
