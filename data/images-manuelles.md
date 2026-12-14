@@ -5,6 +5,11 @@ Formats : `.jpg`, `.png`, `.webp` · paysage 16:9 conseillé, 1280 px de large m
 
 ## Sans image (40)
 
+### `261214-05` — Littérature et IA : quatre heures de table ronde pour convenir que le mot compte
+- Rubrique : societe
+- Description suggérée : Une grande table de réunion encombrée de carafes d'eau tiède, de dossiers cartonnés fermés et de tasses à café vides, dans une salle administrative aux stores à demi baissés.
+- Style conseillé : Illustration éditoriale de presse française, dessin à l'encre et aquarelle sur papier ivoire, trait expressif, palette sobre (noir, ivoire, rouge sombre, touches de couleur douce), composition lisible en format paysage.
+
 ### `261214-04` — Gestion des déchets : la commission de concertation sur le bac jaune parvient à ne rien trancher sur le pot de yaourt
 - Rubrique : environnement
 - Description suggérée : Dans une salle municipale sobre, des participants vus de dos autour d'une table ovale observent avec une gravité solennelle un bac de tri sélectif jaune fermé posé au bout de la pièce.
@@ -198,11 +203,6 @@ Formats : `.jpg`, `.png`, `.webp` · paysage 16:9 conseillé, 1280 px de large m
 ### `261206-03` — Mondiaux de natation : la Fédération internationale contrainte d’inventer de nouvelles nages pour occuper Léon Marchand
 - Rubrique : sport
 - Description suggérée : Une piscine de compétition vue du haut avec des lignes d'eau dessinées en zigzags complexes et un tableau d'affichage électronique affichant des chiffres incohérents, style dessin de presse satirique.
-- Style conseillé : Illustration éditoriale de presse française, dessin à l'encre et aquarelle sur papier ivoire, trait expressif, palette sobre (noir, ivoire, rouge sombre, touches de couleur douce), composition lisible en format paysage.
-
-### `261206-02` — Quand les rassemblements politiques se transforment définitivement en parties de jeu de rôle grandeur nature
-- Rubrique : societe
-- Description suggérée : Un grand hall d'exposition ou une foire, avec une tribune officielle où se tient une foule de silhouettes vues de dos portant des capes médiévales et tenant des pancartes d'administration publique, ambiance cartoon de presse.
 - Style conseillé : Illustration éditoriale de presse française, dessin à l'encre et aquarelle sur papier ivoire, trait expressif, palette sobre (noir, ivoire, rouge sombre, touches de couleur douce), composition lisible en format paysage.
 
 ## Déjà illustrés (0)

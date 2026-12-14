@@ -145,3 +145,30 @@
 {"ts":"2026-12-14T10:46:53.486Z","runId":"20261214104244-844a","level":"info","event":"gemini.call","purpose":"image_judge","model":"gemini-3.5-flash-lite","inputTokens":1267,"outputTokens":60,"costUsd":0.00053}
 {"ts":"2026-12-14T10:46:53.486Z","runId":"20261214104244-844a","level":"info","event":"image.ok","slot":"caricature#2026-12-14","bytes":132920,"costUsd":0}
 {"ts":"2026-12-14T10:46:53.493Z","runId":"20261214104244-844a","level":"info","event":"caricature.ok","date":"2026-12-14","titre":"La vitesse de la lumière administrative"}
+{"ts":"2026-12-14T11:12:31.715Z","runId":"20261214111231-f9cc","level":"info","event":"cycle.start","date":"2026-12-14","due":["2026-12-14#4"],"remainingToday":1,"dryRun":false}
+{"ts":"2026-12-14T11:12:32.022Z","runId":"20261214111231-f9cc","level":"info","event":"collect.feed_ok","feed":"franceinfo-une","parsed":31,"kept":25}
+{"ts":"2026-12-14T11:12:32.023Z","runId":"20261214111231-f9cc","level":"info","event":"collect.feed_ok","feed":"lemonde-une","parsed":16,"kept":16}
+{"ts":"2026-12-14T11:12:32.023Z","runId":"20261214111231-f9cc","level":"info","event":"collect.feed_ok","feed":"liberation","parsed":20,"kept":19}
+{"ts":"2026-12-14T11:12:32.023Z","runId":"20261214111231-f9cc","level":"info","event":"collect.feed_ok","feed":"france24","parsed":24,"kept":22}
+{"ts":"2026-12-14T11:12:32.023Z","runId":"20261214111231-f9cc","level":"info","event":"collect.feed_ok","feed":"lemonde-politique","parsed":20,"kept":18}
+{"ts":"2026-12-14T11:12:32.023Z","runId":"20261214111231-f9cc","level":"info","event":"collect.feed_ok","feed":"franceinfo-politique","parsed":20,"kept":20}
+{"ts":"2026-12-14T11:12:32.023Z","runId":"20261214111231-f9cc","level":"info","event":"collect.feed_ok","feed":"lemonde-international","parsed":20,"kept":11}
+{"ts":"2026-12-14T11:12:32.023Z","runId":"20261214111231-f9cc","level":"info","event":"collect.feed_ok","feed":"lemonde-eco","parsed":20,"kept":10}
+{"ts":"2026-12-14T11:12:32.024Z","runId":"20261214111231-f9cc","level":"info","event":"collect.feed_ok","feed":"lemonde-pixels","parsed":20,"kept":2}
+{"ts":"2026-12-14T11:12:32.024Z","runId":"20261214111231-f9cc","level":"info","event":"collect.feed_ok","feed":"lemonde-culture","parsed":20,"kept":14}
+{"ts":"2026-12-14T11:12:32.024Z","runId":"20261214111231-f9cc","level":"info","event":"collect.feed_ok","feed":"lemonde-sport","parsed":20,"kept":5}
+{"ts":"2026-12-14T11:12:32.024Z","runId":"20261214111231-f9cc","level":"info","event":"collect.feed_ok","feed":"lemonde-planete","parsed":20,"kept":2}
+{"ts":"2026-12-14T11:12:32.024Z","runId":"20261214111231-f9cc","level":"info","event":"collect.done","items":164}
+{"ts":"2026-12-14T11:12:32.448Z","runId":"20261214111231-f9cc","level":"info","event":"topic.selection","slot":"2026-12-14#4","target":"societe","candidates":164,"rejected":3,"chosen":"\"Il y a une règle d'éthique à poser\", explique l'écrivain Hervé le Tellier qui plaide pour retirer le nom de \"livre\" aux textes générés par l'IA","score":8.5}
+{"ts":"2026-12-14T11:13:29.415Z","runId":"20261214111231-f9cc","level":"warn","event":"gemini.retry","purpose":"generate","status":503,"attempt":1,"delayMs":4288}
+{"ts":"2026-12-14T11:14:17.967Z","runId":"20261214111231-f9cc","level":"warn","event":"gemini.fallback_model","from":"gemini-3.6-flash","to":"gemini-3.8-flash"}
+{"ts":"2026-12-14T11:15:39.320Z","runId":"20261214111231-f9cc","level":"info","event":"gemini.call","purpose":"generate","model":"gemini-3.8-flash","inputTokens":4699,"outputTokens":1843,"costUsd":0.020871}
+{"ts":"2026-12-14T11:15:39.420Z","runId":"20261214111231-f9cc","level":"warn","event":"validate.deterministic_failed","slot":"2026-12-14#4","attempt":1,"issues":["chapo_trop_long"]}
+{"ts":"2026-12-14T11:17:08.541Z","runId":"20261214111231-f9cc","level":"warn","event":"gemini.retry","purpose":"generate","status":504,"attempt":1,"delayMs":4146}
+{"ts":"2026-12-14T11:17:12.970Z","runId":"20261214111231-f9cc","level":"warn","event":"gemini.fallback_model","from":"gemini-3.6-flash","to":"gemini-3.8-flash"}
+{"ts":"2026-12-14T11:17:16.518Z","runId":"20261214111231-f9cc","level":"warn","event":"gemini.retry","purpose":"generate","status":503,"attempt":1,"delayMs":4941}
+{"ts":"2026-12-14T11:18:20.402Z","runId":"20261214111231-f9cc","level":"info","event":"gemini.call","purpose":"generate","model":"gemini-3.8-flash","inputTokens":4749,"outputTokens":1446,"costUsd":0.017969}
+{"ts":"2026-12-14T11:18:21.202Z","runId":"20261214111231-f9cc","level":"warn","event":"gemini.retry","purpose":"judge","status":503,"attempt":1,"delayMs":4989}
+{"ts":"2026-12-14T11:18:26.970Z","runId":"20261214111231-f9cc","level":"info","event":"gemini.call","purpose":"judge","model":"gemini-3.5-flash-lite","inputTokens":926,"outputTokens":100,"costUsd":0.000528}
+{"ts":"2026-12-14T11:18:26.970Z","runId":"20261214111231-f9cc","level":"info","event":"judge.result","slot":"2026-12-14#4","attempt":2,"humor":8,"coherence":9,"risk":1,"issues":[]}
+{"ts":"2026-12-14T11:18:26.980Z","runId":"20261214111231-f9cc","level":"info","event":"publish.ok","slot":"2026-12-14#4","id":"cc9f98d6fd0b","slug":"litterature-et-ia-quatre-heures-de-table-ronde-pour","url":"/articles/litterature-et-ia-quatre-heures-de-table-ronde-pour/","attempt":2,"dryRun":false}

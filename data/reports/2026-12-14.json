@@ -1,7 +1,7 @@
 {
   "date": "2026-12-14",
   "target": 5,
-  "publishedCount": 4,
+  "publishedCount": 5,
   "articles": [
     {
       "id": "b7b95e1b80b0",
@@ -23,6 +23,13 @@
       "title": "Gestion des déchets : la commission de concertation sur le bac jaune parvient à ne rien trancher sur le pot de yaourt",
       "category": "environnement",
       "slug": "gestion-des-dechets-la-commission-de-concertation-sur-le"
+    },
+    {
+      "id": "cc9f98d6fd0b",
+      "ref": "261214-05",
+      "title": "Littérature et IA : quatre heures de table ronde pour convenir que le mot compte",
+      "category": "societe",
+      "slug": "litterature-et-ia-quatre-heures-de-table-ronde-pour"
     },
     {
       "id": "0e5a53dd168b",
@@ -80,28 +87,31 @@
     {
       "idx": 4,
       "hhmm": "11:10",
-      "attempts": 2,
-      "status": "failed",
-      "startedAt": "2026-12-14T10:42:45.905Z",
-      "lastError": "gemini_unavailable: Gemini indisponible apres 2 tentatives (503): {\"error\":{\"code\":503,\"message\":\"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\"status\":\"UNAVAILABLE\"}}"
+      "attempts": 3,
+      "status": "published",
+      "startedAt": "2026-12-14T11:12:32.025Z",
+      "lastError": null,
+      "articleId": "cc9f98d6fd0b",
+      "publishedAt": "2026-12-14T11:12:32.025Z",
+      "topicId": "c421d18e7e2c"
     }
   ],
   "rejections": 0,
   "quarantined": 24,
   "api": {
-    "calls": 14,
-    "inputTokens": 30229,
-    "outputTokens": 14880,
-    "costUsd": 0.147223,
+    "calls": 17,
+    "inputTokens": 40603,
+    "outputTokens": 18269,
+    "costUsd": 0.186591,
     "dailyCapUsd": 1,
-    "monthCostUsd": 3.70027,
+    "monthCostUsd": 3.739638,
     "monthlyCapUsd": 15
   },
   "paused": false,
   "lastRun": {
-    "at": "2026-12-14T10:42:44.938Z",
-    "runId": "20261214104244-844a",
-    "published": 0,
-    "stopped": "gemini_unavailable"
+    "at": "2026-12-14T11:12:31.682Z",
+    "runId": "20261214111231-f9cc",
+    "published": 1,
+    "stopped": null
   }
 }

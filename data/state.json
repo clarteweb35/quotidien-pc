@@ -8797,8 +8797,9 @@
       "title": "\"Il y a une règle d'éthique à poser\", explique l'écrivain Hervé le Tellier qui plaide pour retirer le nom de \"livre\" aux textes générés par l'IA",
       "url": "https://www.franceinfo.fr/culture/livres/roman/il-y-a-une-regle-d-ethique-a-poser-explique-l-ecrivain-herve-le-tellier-qui-plaide-pour-retirer-le-nom-de-livre-aux-textes-generes-par-l-ia_8328426.html#xtor=RSS-3-[lestitres]",
       "category": "societe",
-      "seenAt": "2026-12-14T10:42:45.905Z",
-      "status": "in_progress"
+      "seenAt": "2026-12-14T11:12:32.025Z",
+      "status": "used",
+      "usedAt": "2026-12-14T11:12:32.025Z"
     },
     "0f93b7ed337b": {
       "title": "Mort de Kamilya sur un passage piéton à Vallauris : le motard condamné à 5 ans de prison dont 30 mois ferme",
@@ -8855,6 +8856,14 @@
       "seenAt": "2026-12-14T10:46:44.430Z",
       "status": "used",
       "usedAt": "2026-12-14T10:46:44.430Z"
+    },
+    "bf070b817e42": {
+      "title": "Un jeune homme enlevé, séquestré et violenté sur fond de cryptomonnaies dans les Hauts-de-Seine",
+      "url": "https://www.franceinfo.fr/faits-divers/enlevements/un-jeune-homme-enleve-sequestre-et-violente-sur-fond-de-cryptomonnaies-dans-les-hauts-de-seine_8328588.html#xtor=RSS-3-[lestitres]",
+      "category": "societe",
+      "seenAt": "2026-12-14T11:12:32.025Z",
+      "status": "excluded",
+      "reason": "sensitive"
     }
   },
   "slots": {
@@ -10769,18 +10778,21 @@
         "lastError": null
       },
       "4": {
-        "attempts": 2,
-        "status": "failed",
-        "startedAt": "2026-12-14T10:42:45.905Z",
-        "lastError": "gemini_unavailable: Gemini indisponible apres 2 tentatives (503): {\"error\":{\"code\":503,\"message\":\"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\"status\":\"UNAVAILABLE\"}}"
+        "attempts": 3,
+        "status": "published",
+        "startedAt": "2026-12-14T11:12:32.025Z",
+        "lastError": null,
+        "articleId": "cc9f98d6fd0b",
+        "publishedAt": "2026-12-14T11:12:32.025Z",
+        "topicId": "c421d18e7e2c"
       }
     }
   },
   "lastRun": {
-    "at": "2026-12-14T10:42:44.938Z",
-    "runId": "20261214104244-844a",
-    "published": 0,
-    "stopped": "gemini_unavailable"
+    "at": "2026-12-14T11:12:31.682Z",
+    "runId": "20261214111231-f9cc",
+    "published": 1,
+    "stopped": null
   },
   "caricatures": {
     "2026-10-27": {
