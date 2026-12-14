@@ -8797,8 +8797,64 @@
       "title": "\"Il y a une règle d'éthique à poser\", explique l'écrivain Hervé le Tellier qui plaide pour retirer le nom de \"livre\" aux textes générés par l'IA",
       "url": "https://www.franceinfo.fr/culture/livres/roman/il-y-a-une-regle-d-ethique-a-poser-explique-l-ecrivain-herve-le-tellier-qui-plaide-pour-retirer-le-nom-de-livre-aux-textes-generes-par-l-ia_8328426.html#xtor=RSS-3-[lestitres]",
       "category": "societe",
-      "seenAt": "2026-12-14T10:12:45.067Z",
+      "seenAt": "2026-12-14T10:42:45.905Z",
       "status": "in_progress"
+    },
+    "0f93b7ed337b": {
+      "title": "Mort de Kamilya sur un passage piéton à Vallauris : le motard condamné à 5 ans de prison dont 30 mois ferme",
+      "url": "https://france3-regions.franceinfo.fr/provence-alpes-cote-d-azur/alpes-maritimes/antibes/mort-de-kamilya-sur-un-passage-pieton-a-vallauris-le-motard-condamne-a-5-ans-de-prison-dont-30-mois-ferme-3465803.html#xtor=RSS-3-[lestitres]",
+      "category": "societe",
+      "seenAt": "2026-12-14T10:42:45.905Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "1592187d740f": {
+      "title": "Mort de Punch : pourquoi pleure-t-on autant les animaux stars d'internet ?",
+      "url": "https://www.franceinfo.fr/replay-radio/l-il-de-constance/mort-de-punch-pourquoi-pleure-t-on-autant-les-animaux-stars-d-internet_8306274.html#xtor=RSS-3-[lestitres]",
+      "category": "societe",
+      "seenAt": "2026-12-14T10:42:45.905Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "897074103b3f": {
+      "title": "L’Australie rend hommage aux victimes de l’attentat antisémite de la plage de Bondi, à Sydney",
+      "url": "https://www.lemonde.fr/international/article/2026/12/14/sydney-l-australie-rend-hommage-aux-victimes-de-la-tuerie-antisemite-de-la-plage-de-bondi_6821543_3210.html",
+      "category": "societe",
+      "seenAt": "2026-12-14T10:42:45.905Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "c32b53663f48": {
+      "title": "En Chine, les images du séisme de magnitude 5,8 qui a fait 61 morts",
+      "url": "https://www.lemonde.fr/international/video/2026/12/14/en-chine-les-images-du-seisme-de-magnitude-5-8-qui-a-fait-61-morts_6821551_3210.html",
+      "category": "monde",
+      "seenAt": "2026-12-14T10:46:44.430Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "2ecb1b6670e0": {
+      "title": "EN DIRECT, guerre en Ukraine : le Kremlin annonce une prochaine déclaration sur la possibilité d’une trêve de Noël en Ukraine",
+      "url": "https://www.lemonde.fr/international/live/2026/12/14/en-direct-guerre-en-ukraine-le-kremlin-annonce-une-prochaine-declaration-sur-la-possibilite-d-une-treve-de-noel-en-ukraine_6821338_3210.html",
+      "category": "monde",
+      "seenAt": "2026-12-14T10:46:44.430Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "ef20028ed051": {
+      "title": "En Inde, une explosion dans une mine de charbon fait au moins deux morts, une cinquantaine de mineurs bloqués",
+      "url": "https://www.lemonde.fr/international/article/2026/12/14/inde-une-explosion-dans-une-mine-de-charbon-fait-au-moins-deux-morts-une-cinquantaine-de-mineurs-bloques_6821545_3210.html",
+      "category": "monde",
+      "seenAt": "2026-12-14T10:46:44.430Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "cedc3556d66c": {
+      "title": "Israël : le nouveau gouvernement approuve une commission d'enquête sur le 7 Octobre",
+      "url": "https://www.france24.com/fr/vid%C3%A9o/20261214-isra%C3%ABl-le-nouveau-gouvernement-approuve-une-commission-d-enqu%C3%AAte-sur-le-7-octobre",
+      "category": "monde",
+      "seenAt": "2026-12-14T10:46:44.430Z",
+      "status": "used",
+      "usedAt": "2026-12-14T10:46:44.430Z"
     }
   },
   "slots": {
@@ -10713,16 +10769,16 @@
         "lastError": null
       },
       "4": {
-        "attempts": 1,
+        "attempts": 2,
         "status": "failed",
-        "startedAt": "2026-12-14T10:12:45.067Z",
+        "startedAt": "2026-12-14T10:42:45.905Z",
         "lastError": "gemini_unavailable: Gemini indisponible apres 2 tentatives (503): {\"error\":{\"code\":503,\"message\":\"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\"status\":\"UNAVAILABLE\"}}"
       }
     }
   },
   "lastRun": {
-    "at": "2026-12-14T10:12:43.789Z",
-    "runId": "20261214101243-fa8a",
+    "at": "2026-12-14T10:42:44.938Z",
+    "runId": "20261214104244-844a",
     "published": 0,
     "stopped": "gemini_unavailable"
   },
@@ -10958,6 +11014,11 @@
       "lastError": null
     },
     "2026-12-13": {
+      "status": "published",
+      "attempts": 1,
+      "lastError": null
+    },
+    "2026-12-14": {
       "status": "published",
       "attempts": 1,
       "lastError": null
