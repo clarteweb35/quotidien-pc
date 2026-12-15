@@ -1,7 +1,7 @@
 {
   "date": "2026-12-15",
   "target": 5,
-  "publishedCount": 3,
+  "publishedCount": 5,
   "articles": [
     {
       "id": "b8ce61c04568",
@@ -18,11 +18,25 @@
       "slug": "edito-pour-eradiquer-la-haine-dans-le-debat-public"
     },
     {
+      "id": "2f807509125f",
+      "ref": "261215-04",
+      "title": "Fin du ticket de métro en carton : le ministère des Finances envisage de baser le franc fiscal sur le trombone",
+      "category": "economie",
+      "slug": "fin-du-ticket-de-metro-en-carton-le-ministere-des-finances"
+    },
+    {
       "id": "fd8f97a28632",
       "ref": "261215-02",
       "title": "Formule 1 : le bilan télémétrique très rigoureux des 1 442 soupirs de Frédéric Vasseur chez Ferrari",
       "category": "sport",
       "slug": "formule-1-le-bilan-telemetrique-tres-rigoureux-des-1-442"
+    },
+    {
+      "id": "17d3dec0738f",
+      "ref": "261215-05",
+      "title": "G20 à Miami : les dirigeants bloquent huit heures sur la rédaction d'un adjectif rejeté par le correcteur automatique",
+      "category": "monde",
+      "slug": "g20-a-miami-les-dirigeants-bloquent-huit-heures-sur-la"
     }
   ],
   "slots": [
@@ -62,34 +76,42 @@
     {
       "idx": 3,
       "hhmm": "10:40",
-      "attempts": 1,
-      "status": "failed",
-      "startedAt": "2026-12-15T09:42:35.564Z",
-      "lastError": "gemini_unavailable: Gemini indisponible apres 2 tentatives (503): {\"error\":{\"code\":503,\"message\":\"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\"status\":\"UNAVAILABLE\"}}"
+      "attempts": 2,
+      "status": "published",
+      "startedAt": "2026-12-15T10:12:32.576Z",
+      "lastError": null,
+      "articleId": "2f807509125f",
+      "publishedAt": "2026-12-15T10:12:32.576Z",
+      "topicId": "e58c1a67fe2e"
     },
     {
       "idx": 4,
       "hhmm": "11:10",
-      "status": "pending",
-      "attempts": 0
+      "attempts": 1,
+      "status": "published",
+      "startedAt": "2026-12-15T10:17:51.817Z",
+      "articleId": "17d3dec0738f",
+      "publishedAt": "2026-12-15T10:17:51.817Z",
+      "topicId": "6ddbb39e7f32",
+      "lastError": null
     }
   ],
   "rejections": 0,
   "quarantined": 24,
   "api": {
-    "calls": 12,
-    "inputTokens": 37169,
-    "outputTokens": 18723,
-    "costUsd": 0.189835,
+    "calls": 17,
+    "inputTokens": 53042,
+    "outputTokens": 25420,
+    "costUsd": 0.261004,
     "dailyCapUsd": 1,
-    "monthCostUsd": 3.929473,
+    "monthCostUsd": 4.000642,
     "monthlyCapUsd": 15
   },
   "paused": false,
   "lastRun": {
-    "at": "2026-12-15T09:42:34.509Z",
-    "runId": "20261215094234-cccf",
-    "published": 0,
-    "stopped": "gemini_unavailable"
+    "at": "2026-12-15T10:12:31.653Z",
+    "runId": "20261215101231-cacd",
+    "published": 2,
+    "stopped": null
   }
 }

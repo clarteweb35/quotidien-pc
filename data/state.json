@@ -9085,8 +9085,33 @@
       "title": "Ticket de métro dans « Le Monde », d’indicateur du coût de la vie à bout de carton obsolète",
       "url": "https://www.lemonde.fr/m-le-mag/article/2026/12/15/ticket-de-metro-dans-le-monde-d-indicateur-du-cout-de-la-vie-a-bout-de-carton-obsolete_6560039_4500056.html",
       "category": "economie",
-      "seenAt": "2026-12-15T09:42:35.564Z",
-      "status": "in_progress"
+      "seenAt": "2026-12-15T10:12:32.576Z",
+      "status": "used",
+      "usedAt": "2026-12-15T10:12:32.576Z"
+    },
+    "15fbd54adb28": {
+      "title": "Hommage à Ginette Kolinka : pour Marine Le Pen, la cérémonie ne peut se faire en \"excluant\" le RN",
+      "url": "https://www.france24.com/fr/france/20261215-hommage-ginette-kolinka-le-pen-presence-rn-ceremonie-invalides-extreme-droite",
+      "category": "monde",
+      "seenAt": "2026-12-15T10:17:51.817Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "fa87fbcdb20c": {
+      "title": "Au G20, les images du face-à-face entre Vladimir Poutine et les Européens",
+      "url": "https://www.lemonde.fr/international/video/2026/12/15/au-g20-les-images-du-face-a-face-entre-vladimir-poutine-et-les-europeens_6821807_3210.html",
+      "category": "monde",
+      "seenAt": "2026-12-15T10:17:51.817Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "6ddbb39e7f32": {
+      "title": "En direct : l'intelligence artificielle au sommet du G20 mardi",
+      "url": "https://www.france24.com/fr/am%C3%A9riques/20261215-en-direct-intelligence-artificielle-sommet-g20-mardi",
+      "category": "monde",
+      "seenAt": "2026-12-15T10:17:51.817Z",
+      "status": "used",
+      "usedAt": "2026-12-15T10:17:51.817Z"
     }
   },
   "slots": {
@@ -11039,18 +11064,30 @@
         "lastError": null
       },
       "3": {
+        "attempts": 2,
+        "status": "published",
+        "startedAt": "2026-12-15T10:12:32.576Z",
+        "lastError": null,
+        "articleId": "2f807509125f",
+        "publishedAt": "2026-12-15T10:12:32.576Z",
+        "topicId": "e58c1a67fe2e"
+      },
+      "4": {
         "attempts": 1,
-        "status": "failed",
-        "startedAt": "2026-12-15T09:42:35.564Z",
-        "lastError": "gemini_unavailable: Gemini indisponible apres 2 tentatives (503): {\"error\":{\"code\":503,\"message\":\"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\"status\":\"UNAVAILABLE\"}}"
+        "status": "published",
+        "startedAt": "2026-12-15T10:17:51.817Z",
+        "articleId": "17d3dec0738f",
+        "publishedAt": "2026-12-15T10:17:51.817Z",
+        "topicId": "6ddbb39e7f32",
+        "lastError": null
       }
     }
   },
   "lastRun": {
-    "at": "2026-12-15T09:42:34.509Z",
-    "runId": "20261215094234-cccf",
-    "published": 0,
-    "stopped": "gemini_unavailable"
+    "at": "2026-12-15T10:12:31.653Z",
+    "runId": "20261215101231-cacd",
+    "published": 2,
+    "stopped": null
   },
   "caricatures": {
     "2026-10-27": {

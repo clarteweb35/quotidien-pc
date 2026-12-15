@@ -83,3 +83,31 @@
 {"ts":"2026-12-15T09:43:25.803Z","runId":"20261215094234-cccf","level":"info","event":"gemini.call","purpose":"generate","model":"gemini-3.6-flash","inputTokens":4738,"outputTokens":2895,"costUsd":0.02882}
 {"ts":"2026-12-15T09:43:26.846Z","runId":"20261215094234-cccf","level":"warn","event":"gemini.retry","purpose":"judge","status":503,"attempt":1,"delayMs":4299}
 {"ts":"2026-12-15T09:43:31.856Z","runId":"20261215094234-cccf","level":"error","event":"cycle.stopped","reason":"gemini_unavailable","error":"Gemini indisponible apres 2 tentatives (503): {\"error\":{\"code\":503,\"message\":\"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\"status\":\"UNAVAILABLE\"}}"}
+{"ts":"2026-12-15T10:12:31.682Z","runId":"20261215101231-cacd","level":"info","event":"cycle.start","date":"2026-12-15","due":["2026-12-15#3","2026-12-15#4"],"remainingToday":2,"dryRun":false}
+{"ts":"2026-12-15T10:12:32.574Z","runId":"20261215101231-cacd","level":"info","event":"collect.feed_ok","feed":"franceinfo-une","parsed":32,"kept":25}
+{"ts":"2026-12-15T10:12:32.574Z","runId":"20261215101231-cacd","level":"info","event":"collect.feed_ok","feed":"lemonde-une","parsed":16,"kept":16}
+{"ts":"2026-12-15T10:12:32.575Z","runId":"20261215101231-cacd","level":"info","event":"collect.feed_ok","feed":"liberation","parsed":20,"kept":20}
+{"ts":"2026-12-15T10:12:32.575Z","runId":"20261215101231-cacd","level":"info","event":"collect.feed_ok","feed":"france24","parsed":24,"kept":23}
+{"ts":"2026-12-15T10:12:32.575Z","runId":"20261215101231-cacd","level":"info","event":"collect.feed_ok","feed":"lemonde-politique","parsed":20,"kept":15}
+{"ts":"2026-12-15T10:12:32.575Z","runId":"20261215101231-cacd","level":"info","event":"collect.feed_ok","feed":"franceinfo-politique","parsed":19,"kept":19}
+{"ts":"2026-12-15T10:12:32.575Z","runId":"20261215101231-cacd","level":"info","event":"collect.feed_ok","feed":"lemonde-international","parsed":20,"kept":14}
+{"ts":"2026-12-15T10:12:32.575Z","runId":"20261215101231-cacd","level":"info","event":"collect.feed_ok","feed":"lemonde-eco","parsed":20,"kept":12}
+{"ts":"2026-12-15T10:12:32.575Z","runId":"20261215101231-cacd","level":"info","event":"collect.feed_ok","feed":"lemonde-pixels","parsed":20,"kept":12}
+{"ts":"2026-12-15T10:12:32.575Z","runId":"20261215101231-cacd","level":"info","event":"collect.feed_ok","feed":"lemonde-culture","parsed":20,"kept":9}
+{"ts":"2026-12-15T10:12:32.575Z","runId":"20261215101231-cacd","level":"info","event":"collect.feed_ok","feed":"lemonde-sport","parsed":20,"kept":3}
+{"ts":"2026-12-15T10:12:32.575Z","runId":"20261215101231-cacd","level":"info","event":"collect.feed_ok","feed":"lemonde-planete","parsed":20,"kept":8}
+{"ts":"2026-12-15T10:12:32.575Z","runId":"20261215101231-cacd","level":"info","event":"collect.done","items":176}
+{"ts":"2026-12-15T10:12:32.693Z","runId":"20261215101231-cacd","level":"info","event":"topic.selection","slot":"2026-12-15#3","target":"economie","candidates":176,"rejected":0,"chosen":"Ticket de métro dans « Le Monde », d’indicateur du coût de la vie à bout de carton obsolète","score":5}
+{"ts":"2026-12-15T10:13:31.243Z","runId":"20261215101231-cacd","level":"info","event":"gemini.call","purpose":"generate","model":"gemini-3.6-flash","inputTokens":4685,"outputTokens":2800,"costUsd":0.028028}
+{"ts":"2026-12-15T10:13:31.323Z","runId":"20261215101231-cacd","level":"warn","event":"validate.deterministic_failed","slot":"2026-12-15#3","attempt":1,"issues":["chapo_trop_long"]}
+{"ts":"2026-12-15T10:15:00.390Z","runId":"20261215101231-cacd","level":"warn","event":"gemini.retry","purpose":"generate","status":504,"attempt":1,"delayMs":4334}
+{"ts":"2026-12-15T10:16:34.484Z","runId":"20261215101231-cacd","level":"warn","event":"gemini.fallback_model","from":"gemini-3.6-flash","to":"gemini-3.8-flash"}
+{"ts":"2026-12-15T10:17:50.930Z","runId":"20261215101231-cacd","level":"info","event":"gemini.call","purpose":"generate","model":"gemini-3.8-flash","inputTokens":4735,"outputTokens":1549,"costUsd":0.01872}
+{"ts":"2026-12-15T10:17:51.809Z","runId":"20261215101231-cacd","level":"info","event":"gemini.call","purpose":"judge","model":"gemini-3.5-flash-lite","inputTokens":958,"outputTokens":56,"costUsd":0.000427}
+{"ts":"2026-12-15T10:17:51.809Z","runId":"20261215101231-cacd","level":"info","event":"judge.result","slot":"2026-12-15#3","attempt":2,"humor":8,"coherence":9,"risk":0,"issues":[]}
+{"ts":"2026-12-15T10:17:51.817Z","runId":"20261215101231-cacd","level":"info","event":"publish.ok","slot":"2026-12-15#3","id":"2f807509125f","slug":"fin-du-ticket-de-metro-en-carton-le-ministere-des-finances","url":"/articles/fin-du-ticket-de-metro-en-carton-le-ministere-des-finances/","attempt":2,"dryRun":false}
+{"ts":"2026-12-15T10:17:52.025Z","runId":"20261215101231-cacd","level":"info","event":"topic.selection","slot":"2026-12-15#4","target":"monde","candidates":176,"rejected":2,"chosen":"En direct : l'intelligence artificielle au sommet du G20 mardi","score":7}
+{"ts":"2026-12-15T10:18:13.927Z","runId":"20261215101231-cacd","level":"info","event":"gemini.call","purpose":"generate","model":"gemini-3.6-flash","inputTokens":4638,"outputTokens":2210,"costUsd":0.023532}
+{"ts":"2026-12-15T10:18:14.745Z","runId":"20261215101231-cacd","level":"info","event":"gemini.call","purpose":"judge","model":"gemini-3.5-flash-lite","inputTokens":857,"outputTokens":82,"costUsd":0.000462}
+{"ts":"2026-12-15T10:18:14.745Z","runId":"20261215101231-cacd","level":"info","event":"judge.result","slot":"2026-12-15#4","attempt":1,"humor":7,"coherence":9,"risk":1,"issues":[]}
+{"ts":"2026-12-15T10:18:14.752Z","runId":"20261215101231-cacd","level":"info","event":"publish.ok","slot":"2026-12-15#4","id":"17d3dec0738f","slug":"g20-a-miami-les-dirigeants-bloquent-huit-heures-sur-la","url":"/articles/g20-a-miami-les-dirigeants-bloquent-huit-heures-sur-la/","attempt":1,"dryRun":false}

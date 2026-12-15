@@ -5,6 +5,16 @@ Formats : `.jpg`, `.png`, `.webp` · paysage 16:9 conseillé, 1280 px de large m
 
 ## Sans image (40)
 
+### `261215-05` — G20 à Miami : les dirigeants bloquent huit heures sur la rédaction d'un adjectif rejeté par le correcteur automatique
+- Rubrique : monde
+- Description suggérée : Dans une grande salle de conférence internationale à la moquette bleue, des hommes et femmes en costume sombre vus de dos observent un écran géant affichant un curseur clignotant sur une page blanche.
+- Style conseillé : Illustration éditoriale de presse française, dessin à l'encre et aquarelle sur papier ivoire, trait expressif, palette sobre (noir, ivoire, rouge sombre, touches de couleur douce), composition lisible en format paysage.
+
+### `261215-04` — Fin du ticket de métro en carton : le ministère des Finances envisage de baser le franc fiscal sur le trombone
+- Rubrique : economie
+- Description suggérée : Un petit ticket de métro en carton jaune posé sur un piédestal de velours rouge sous une cloche de verre dans un grand bureau ministériel désert.
+- Style conseillé : Illustration éditoriale de presse française, dessin à l'encre et aquarelle sur papier ivoire, trait expressif, palette sobre (noir, ivoire, rouge sombre, touches de couleur douce), composition lisible en format paysage.
+
 ### `261215-03` — Audiovisuel : après 17 régularisations en un an, une enquête émet l’hypothèse d’un « léger pli habitudinaire »
 - Rubrique : culture
 - Description suggérée : Dessin de presse montrant un énorme classeur administratif débordant de dossiers rouges de rappel à l'ordre posé sur un bureau d'analyste désert.
@@ -193,16 +203,6 @@ Formats : `.jpg`, `.png`, `.webp` · paysage 16:9 conseillé, 1280 px de large m
 ### `261207-03` — Tech : Un assistant vocal entre dans le Livre des records après 14 000 excuses consécutives
 - Rubrique : tech
 - Description suggérée : Une enceinte connectée posée sur une table dans un salon moderne, entourée de bulles de bande dessinée remplies de points d'interrogation et de petits émoticônes désolés, style dessin de presse humoristique.
-- Style conseillé : Illustration éditoriale de presse française, dessin à l'encre et aquarelle sur papier ivoire, trait expressif, palette sobre (noir, ivoire, rouge sombre, touches de couleur douce), composition lisible en format paysage.
-
-### `261207-02` — Sommet d'Avion : une détermination de fer pour ne rien céder et surtout ne rien préciser
-- Rubrique : monde
-- Description suggérée : Vue de dos d'un pupitre officiel sur une scène éclairée par des projecteurs bleus et rouges, devant un parterre de chaises de parrainage vides.
-- Style conseillé : Illustration éditoriale de presse française, dessin à l'encre et aquarelle sur papier ivoire, trait expressif, palette sobre (noir, ivoire, rouge sombre, touches de couleur douce), composition lisible en format paysage.
-
-### `261207-01` — Édito : Saluons enfin la formidable paresse des cyberpirates modernes
-- Rubrique : editos
-- Description suggérée : Un dessin de presse stylisé représentant la silhouette d'un pirate informatique en pyjama, les pieds posés sur un bureau, lisant un magazine pendant que son ordinateur travaille tout seul avec des petits graphiques animés.
 - Style conseillé : Illustration éditoriale de presse française, dessin à l'encre et aquarelle sur papier ivoire, trait expressif, palette sobre (noir, ivoire, rouge sombre, touches de couleur douce), composition lisible en format paysage.
 
 ## Déjà illustrés (0)
