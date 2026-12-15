@@ -63,3 +63,23 @@
 {"ts":"2026-12-15T09:14:32.467Z","runId":"20261215091245-fca3","level":"info","event":"gemini.call","purpose":"judge","model":"gemini-3.5-flash-lite","inputTokens":887,"outputTokens":88,"costUsd":0.000486}
 {"ts":"2026-12-15T09:14:32.467Z","runId":"20261215091245-fca3","level":"info","event":"judge.result","slot":"2026-12-15#2","attempt":2,"humor":7,"coherence":9,"risk":1,"issues":[]}
 {"ts":"2026-12-15T09:14:32.475Z","runId":"20261215091245-fca3","level":"info","event":"publish.ok","slot":"2026-12-15#2","id":"b8ce61c04568","slug":"audiovisuel-apres-17-regularisations-en-un-an-une-enquete","url":"/articles/audiovisuel-apres-17-regularisations-en-un-an-une-enquete/","attempt":2,"dryRun":false}
+{"ts":"2026-12-15T09:42:34.540Z","runId":"20261215094234-cccf","level":"info","event":"cycle.start","date":"2026-12-15","due":["2026-12-15#3"],"remainingToday":2,"dryRun":false}
+{"ts":"2026-12-15T09:42:35.562Z","runId":"20261215094234-cccf","level":"info","event":"collect.feed_ok","feed":"franceinfo-une","parsed":32,"kept":25}
+{"ts":"2026-12-15T09:42:35.562Z","runId":"20261215094234-cccf","level":"info","event":"collect.feed_ok","feed":"lemonde-une","parsed":16,"kept":16}
+{"ts":"2026-12-15T09:42:35.562Z","runId":"20261215094234-cccf","level":"info","event":"collect.feed_ok","feed":"liberation","parsed":20,"kept":20}
+{"ts":"2026-12-15T09:42:35.562Z","runId":"20261215094234-cccf","level":"info","event":"collect.feed_ok","feed":"france24","parsed":24,"kept":23}
+{"ts":"2026-12-15T09:42:35.562Z","runId":"20261215094234-cccf","level":"info","event":"collect.feed_ok","feed":"lemonde-politique","parsed":20,"kept":16}
+{"ts":"2026-12-15T09:42:35.562Z","runId":"20261215094234-cccf","level":"info","event":"collect.feed_ok","feed":"franceinfo-politique","parsed":19,"kept":19}
+{"ts":"2026-12-15T09:42:35.563Z","runId":"20261215094234-cccf","level":"info","event":"collect.feed_ok","feed":"lemonde-international","parsed":20,"kept":15}
+{"ts":"2026-12-15T09:42:35.563Z","runId":"20261215094234-cccf","level":"info","event":"collect.feed_ok","feed":"lemonde-eco","parsed":20,"kept":11}
+{"ts":"2026-12-15T09:42:35.563Z","runId":"20261215094234-cccf","level":"info","event":"collect.feed_ok","feed":"lemonde-pixels","parsed":20,"kept":12}
+{"ts":"2026-12-15T09:42:35.563Z","runId":"20261215094234-cccf","level":"info","event":"collect.feed_ok","feed":"lemonde-culture","parsed":20,"kept":9}
+{"ts":"2026-12-15T09:42:35.563Z","runId":"20261215094234-cccf","level":"info","event":"collect.feed_ok","feed":"lemonde-sport","parsed":20,"kept":3}
+{"ts":"2026-12-15T09:42:35.563Z","runId":"20261215094234-cccf","level":"info","event":"collect.feed_ok","feed":"lemonde-planete","parsed":20,"kept":8}
+{"ts":"2026-12-15T09:42:35.563Z","runId":"20261215094234-cccf","level":"info","event":"collect.done","items":177}
+{"ts":"2026-12-15T09:42:35.699Z","runId":"20261215094234-cccf","level":"info","event":"topic.selection","slot":"2026-12-15#3","target":"economie","candidates":177,"rejected":0,"chosen":"Ticket de métro dans « Le Monde », d’indicateur du coût de la vie à bout de carton obsolète","score":5}
+{"ts":"2026-12-15T09:43:01.019Z","runId":"20261215094234-cccf","level":"info","event":"gemini.call","purpose":"generate","model":"gemini-3.6-flash","inputTokens":4688,"outputTokens":2360,"costUsd":0.024732}
+{"ts":"2026-12-15T09:43:01.111Z","runId":"20261215094234-cccf","level":"warn","event":"validate.deterministic_failed","slot":"2026-12-15#3","attempt":1,"issues":["chapo_trop_long"]}
+{"ts":"2026-12-15T09:43:25.803Z","runId":"20261215094234-cccf","level":"info","event":"gemini.call","purpose":"generate","model":"gemini-3.6-flash","inputTokens":4738,"outputTokens":2895,"costUsd":0.02882}
+{"ts":"2026-12-15T09:43:26.846Z","runId":"20261215094234-cccf","level":"warn","event":"gemini.retry","purpose":"judge","status":503,"attempt":1,"delayMs":4299}
+{"ts":"2026-12-15T09:43:31.856Z","runId":"20261215094234-cccf","level":"error","event":"cycle.stopped","reason":"gemini_unavailable","error":"Gemini indisponible apres 2 tentatives (503): {\"error\":{\"code\":503,\"message\":\"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\"status\":\"UNAVAILABLE\"}}"}

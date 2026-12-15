@@ -9080,6 +9080,13 @@
       "seenAt": "2026-12-15T09:12:46.587Z",
       "status": "used",
       "usedAt": "2026-12-15T09:12:46.587Z"
+    },
+    "e58c1a67fe2e": {
+      "title": "Ticket de métro dans « Le Monde », d’indicateur du coût de la vie à bout de carton obsolète",
+      "url": "https://www.lemonde.fr/m-le-mag/article/2026/12/15/ticket-de-metro-dans-le-monde-d-indicateur-du-cout-de-la-vie-a-bout-de-carton-obsolete_6560039_4500056.html",
+      "category": "economie",
+      "seenAt": "2026-12-15T09:42:35.564Z",
+      "status": "in_progress"
     }
   },
   "slots": {
@@ -11030,14 +11037,20 @@
         "publishedAt": "2026-12-15T09:12:46.587Z",
         "topicId": "98d466be0dc0",
         "lastError": null
+      },
+      "3": {
+        "attempts": 1,
+        "status": "failed",
+        "startedAt": "2026-12-15T09:42:35.564Z",
+        "lastError": "gemini_unavailable: Gemini indisponible apres 2 tentatives (503): {\"error\":{\"code\":503,\"message\":\"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\"status\":\"UNAVAILABLE\"}}"
       }
     }
   },
   "lastRun": {
-    "at": "2026-12-15T09:12:45.286Z",
-    "runId": "20261215091245-fca3",
-    "published": 1,
-    "stopped": null
+    "at": "2026-12-15T09:42:34.509Z",
+    "runId": "20261215094234-cccf",
+    "published": 0,
+    "stopped": "gemini_unavailable"
   },
   "caricatures": {
     "2026-10-27": {
