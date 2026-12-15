@@ -19,3 +19,26 @@
 {"ts":"2026-12-15T08:13:10.832Z","runId":"20261215081233-2d8a","level":"info","event":"gemini.call","purpose":"judge","model":"gemini-3.5-flash-lite","inputTokens":931,"outputTokens":56,"costUsd":0.000419}
 {"ts":"2026-12-15T08:13:10.832Z","runId":"20261215081233-2d8a","level":"info","event":"judge.result","slot":"2026-12-15#0","attempt":2,"humor":8,"coherence":9,"risk":0,"issues":[]}
 {"ts":"2026-12-15T08:13:10.840Z","runId":"20261215081233-2d8a","level":"info","event":"publish.ok","slot":"2026-12-15#0","id":"27f77e1af31d","slug":"edito-pour-eradiquer-la-haine-dans-le-debat-public","url":"/articles/edito-pour-eradiquer-la-haine-dans-le-debat-public/","attempt":2,"dryRun":false}
+{"ts":"2026-12-15T08:42:34.233Z","runId":"20261215084234-4b22","level":"info","event":"cycle.start","date":"2026-12-15","due":["2026-12-15#1"],"remainingToday":4,"dryRun":false}
+{"ts":"2026-12-15T08:42:35.045Z","runId":"20261215084234-4b22","level":"info","event":"collect.feed_ok","feed":"franceinfo-une","parsed":32,"kept":25}
+{"ts":"2026-12-15T08:42:35.045Z","runId":"20261215084234-4b22","level":"info","event":"collect.feed_ok","feed":"lemonde-une","parsed":16,"kept":16}
+{"ts":"2026-12-15T08:42:35.045Z","runId":"20261215084234-4b22","level":"info","event":"collect.feed_ok","feed":"liberation","parsed":20,"kept":20}
+{"ts":"2026-12-15T08:42:35.045Z","runId":"20261215084234-4b22","level":"info","event":"collect.feed_ok","feed":"france24","parsed":24,"kept":22}
+{"ts":"2026-12-15T08:42:35.045Z","runId":"20261215084234-4b22","level":"info","event":"collect.feed_ok","feed":"lemonde-politique","parsed":20,"kept":16}
+{"ts":"2026-12-15T08:42:35.046Z","runId":"20261215084234-4b22","level":"info","event":"collect.feed_ok","feed":"franceinfo-politique","parsed":19,"kept":19}
+{"ts":"2026-12-15T08:42:35.046Z","runId":"20261215084234-4b22","level":"info","event":"collect.feed_ok","feed":"lemonde-international","parsed":20,"kept":16}
+{"ts":"2026-12-15T08:42:35.046Z","runId":"20261215084234-4b22","level":"info","event":"collect.feed_ok","feed":"lemonde-eco","parsed":20,"kept":13}
+{"ts":"2026-12-15T08:42:35.046Z","runId":"20261215084234-4b22","level":"info","event":"collect.feed_ok","feed":"lemonde-pixels","parsed":20,"kept":12}
+{"ts":"2026-12-15T08:42:35.046Z","runId":"20261215084234-4b22","level":"info","event":"collect.feed_ok","feed":"lemonde-culture","parsed":20,"kept":8}
+{"ts":"2026-12-15T08:42:35.046Z","runId":"20261215084234-4b22","level":"info","event":"collect.feed_ok","feed":"lemonde-sport","parsed":20,"kept":3}
+{"ts":"2026-12-15T08:42:35.046Z","runId":"20261215084234-4b22","level":"info","event":"collect.feed_ok","feed":"lemonde-planete","parsed":20,"kept":7}
+{"ts":"2026-12-15T08:42:35.047Z","runId":"20261215084234-4b22","level":"info","event":"collect.done","items":177}
+{"ts":"2026-12-15T08:42:35.113Z","runId":"20261215084234-4b22","level":"info","event":"topic.selection","slot":"2026-12-15#1","target":"sport","candidates":177,"rejected":1,"chosen":"La démission de Frédéric Vasseur à la tête de Ferrari acte son échec à ramener l’écurie au sommet de la F1","score":4.5}
+{"ts":"2026-12-15T08:44:04.274Z","runId":"20261215084234-4b22","level":"warn","event":"gemini.retry","purpose":"generate","status":504,"attempt":1,"delayMs":4805}
+{"ts":"2026-12-15T08:45:38.268Z","runId":"20261215084234-4b22","level":"warn","event":"gemini.fallback_model","from":"gemini-3.6-flash","to":"gemini-3.8-flash"}
+{"ts":"2026-12-15T08:46:51.425Z","runId":"20261215084234-4b22","level":"info","event":"gemini.call","purpose":"generate","model":"gemini-3.8-flash","inputTokens":4662,"outputTokens":1677,"costUsd":0.019571}
+{"ts":"2026-12-15T08:46:52.398Z","runId":"20261215084234-4b22","level":"info","event":"gemini.call","purpose":"judge","model":"gemini-3.5-flash-lite","inputTokens":970,"outputTokens":93,"costUsd":0.000524}
+{"ts":"2026-12-15T08:46:52.398Z","runId":"20261215084234-4b22","level":"info","event":"judge.result","slot":"2026-12-15#1","attempt":1,"humor":7,"coherence":9,"risk":1,"issues":[]}
+{"ts":"2026-12-15T08:46:56.240Z","runId":"20261215084234-4b22","level":"info","event":"gemini.call","purpose":"image_judge","model":"gemini-3.5-flash-lite","inputTokens":1260,"outputTokens":60,"costUsd":0.000528}
+{"ts":"2026-12-15T08:46:56.241Z","runId":"20261215084234-4b22","level":"info","event":"image.ok","slot":"2026-12-15#1","bytes":86840,"costUsd":0}
+{"ts":"2026-12-15T08:46:56.249Z","runId":"20261215084234-4b22","level":"info","event":"publish.ok","slot":"2026-12-15#1","id":"fd8f97a28632","slug":"formule-1-le-bilan-telemetrique-tres-rigoureux-des-1-442","url":"/articles/formule-1-le-bilan-telemetrique-tres-rigoureux-des-1-442/","attempt":1,"dryRun":false}

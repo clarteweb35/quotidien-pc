@@ -5,6 +5,11 @@ Formats : `.jpg`, `.png`, `.webp` · paysage 16:9 conseillé, 1280 px de large m
 
 ## Sans image (40)
 
+### `261215-02` — Formule 1 : le bilan télémétrique très rigoureux des 1 442 soupirs de Frédéric Vasseur chez Ferrari
+- Rubrique : sport
+- Description suggérée : Dans les stands d'un circuit automobile rouge vif, un tableau noir couvert de graphiques absurdes et de courbes de télémétrie sur des soupirs, deux casques de course posés côte à côte, ambiance dessin de presse sans texte.
+- Style conseillé : Illustration éditoriale de presse française, dessin à l'encre et aquarelle sur papier ivoire, trait expressif, palette sobre (noir, ivoire, rouge sombre, touches de couleur douce), composition lisible en format paysage.
+
 ### `261215-01` — ÉDITO - Pour éradiquer la haine dans le débat public, supprimons enfin l'usage des mots
 - Rubrique : editos
 - Description suggérée : Un pupitre en bois noble dans un hémicycle parlementaire désert et baigné d'une lumière solennelle, avec un micro éteint posé devant un fauteuil en velours rouge, style dessin de presse satirique.
@@ -198,11 +203,6 @@ Formats : `.jpg`, `.png`, `.webp` · paysage 16:9 conseillé, 1280 px de large m
 ### `261206-05` — Reconversion : Selon une étude d'impact, masser un teckel procure 84 % de sens en plus que de remplir un fichier Excel
 - Rubrique : economie
 - Description suggérée : Dans une boutique élégante et lumineuse pour animaux au sol en parquet, un homme de trente-cinq ans en tablier chic tend délicatement une tasse en céramique à un petit chien assis sur un coussin.
-- Style conseillé : Illustration éditoriale de presse française, dessin à l'encre et aquarelle sur papier ivoire, trait expressif, palette sobre (noir, ivoire, rouge sombre, touches de couleur douce), composition lisible en format paysage.
-
-### `261206-04` — Téléthon : la dramaturgie du 3637 élevée au rang de patrimoine culturel inmatériel
-- Rubrique : culture
-- Description suggérée : Dessin de presse représentant un plateau de télévision désert avec un immense compteur lumineux à chiffres rouges au centre, éclairé par un seul projecteur dans une ambiance théâtrale.
 - Style conseillé : Illustration éditoriale de presse française, dessin à l'encre et aquarelle sur papier ivoire, trait expressif, palette sobre (noir, ivoire, rouge sombre, touches de couleur douce), composition lisible en format paysage.
 
 ## Déjà illustrés (0)

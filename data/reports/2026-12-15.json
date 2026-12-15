@@ -1,7 +1,7 @@
 {
   "date": "2026-12-15",
   "target": 5,
-  "publishedCount": 1,
+  "publishedCount": 2,
   "articles": [
     {
       "id": "27f77e1af31d",
@@ -9,6 +9,13 @@
       "title": "ÉDITO - Pour éradiquer la haine dans le débat public, supprimons enfin l'usage des mots",
       "category": "editos",
       "slug": "edito-pour-eradiquer-la-haine-dans-le-debat-public"
+    },
+    {
+      "id": "fd8f97a28632",
+      "ref": "261215-02",
+      "title": "Formule 1 : le bilan télémétrique très rigoureux des 1 442 soupirs de Frédéric Vasseur chez Ferrari",
+      "category": "sport",
+      "slug": "formule-1-le-bilan-telemetrique-tres-rigoureux-des-1-442"
     }
   ],
   "slots": [
@@ -26,8 +33,13 @@
     {
       "idx": 1,
       "hhmm": "09:40",
-      "status": "pending",
-      "attempts": 0
+      "attempts": 1,
+      "status": "published",
+      "startedAt": "2026-12-15T08:42:35.047Z",
+      "articleId": "fd8f97a28632",
+      "publishedAt": "2026-12-15T08:42:35.047Z",
+      "topicId": "dfa8f2ef4f43",
+      "lastError": null
     },
     {
       "idx": 2,
@@ -51,18 +63,18 @@
   "rejections": 0,
   "quarantined": 24,
   "api": {
-    "calls": 3,
-    "inputTokens": 10597,
-    "outputTokens": 5234,
-    "costUsd": 0.053753,
+    "calls": 7,
+    "inputTokens": 17489,
+    "outputTokens": 7064,
+    "costUsd": 0.074376,
     "dailyCapUsd": 1,
-    "monthCostUsd": 3.793391,
+    "monthCostUsd": 3.814014,
     "monthlyCapUsd": 15
   },
   "paused": false,
   "lastRun": {
-    "at": "2026-12-15T08:12:33.146Z",
-    "runId": "20261215081233-2d8a",
+    "at": "2026-12-15T08:42:34.198Z",
+    "runId": "20261215084234-4b22",
     "published": 1,
     "stopped": null
   }

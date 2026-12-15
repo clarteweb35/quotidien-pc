@@ -9056,6 +9056,14 @@
       "seenAt": "2026-12-15T08:12:33.940Z",
       "status": "used",
       "usedAt": "2026-12-15T08:12:33.940Z"
+    },
+    "dfa8f2ef4f43": {
+      "title": "La démission de Frédéric Vasseur à la tête de Ferrari acte son échec à ramener l’écurie au sommet de la F1",
+      "url": "https://www.lemonde.fr/sport/article/2026/12/14/la-demission-de-frederic-vasseur-a-la-tete-de-ferrari-acte-son-echec-a-ramener-l-ecurie-au-sommet-de-la-f1_6821573_3242.html",
+      "category": "sport",
+      "seenAt": "2026-12-15T08:42:35.047Z",
+      "status": "used",
+      "usedAt": "2026-12-15T08:42:35.047Z"
     }
   },
   "slots": {
@@ -10988,12 +10996,21 @@
         "publishedAt": "2026-12-15T08:12:33.940Z",
         "topicId": "6a63c51601b4",
         "lastError": null
+      },
+      "1": {
+        "attempts": 1,
+        "status": "published",
+        "startedAt": "2026-12-15T08:42:35.047Z",
+        "articleId": "fd8f97a28632",
+        "publishedAt": "2026-12-15T08:42:35.047Z",
+        "topicId": "dfa8f2ef4f43",
+        "lastError": null
       }
     }
   },
   "lastRun": {
-    "at": "2026-12-15T08:12:33.146Z",
-    "runId": "20261215081233-2d8a",
+    "at": "2026-12-15T08:42:34.198Z",
+    "runId": "20261215084234-4b22",
     "published": 1,
     "stopped": null
   },
