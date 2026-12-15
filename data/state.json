@@ -9112,6 +9112,22 @@
       "seenAt": "2026-12-15T10:17:51.817Z",
       "status": "used",
       "usedAt": "2026-12-15T10:17:51.817Z"
+    },
+    "680f28653013": {
+      "title": "Espagne : les TGV entre Madrid et l’Andalousie reprennent jeudi, un mois et demi après la tragédie d’Urda, qui a fait 69 morts",
+      "url": "https://www.lemonde.fr/international/article/2026/12/15/espagne-les-tgv-entre-madrid-et-l-andalousie-reprennent-jeudi-un-mois-et-demi-apres-la-tragedie-d-urda-qui-a-fait-69-morts_6821815_3210.html",
+      "category": "monde",
+      "seenAt": "2026-12-15T10:42:31.808Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "ec75a8872b0c": {
+      "title": "Au G20 à Miami, l'IA et sa régulation au programme de mardi",
+      "url": "https://www.france24.com/fr/am%C3%A9riques/20261215-au-g20-%C3%A0-miami-l-ia-et-sa-r%C3%A9gulation-au-programme-de-mardi",
+      "category": "monde",
+      "seenAt": "2026-12-15T10:42:31.808Z",
+      "status": "used",
+      "usedAt": "2026-12-15T10:42:31.808Z"
     }
   },
   "slots": {
@@ -11326,6 +11342,11 @@
       "lastError": null
     },
     "2026-12-14": {
+      "status": "published",
+      "attempts": 1,
+      "lastError": null
+    },
+    "2026-12-15": {
       "status": "published",
       "attempts": 1,
       "lastError": null

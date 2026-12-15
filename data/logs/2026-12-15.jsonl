@@ -111,3 +111,21 @@
 {"ts":"2026-12-15T10:18:14.745Z","runId":"20261215101231-cacd","level":"info","event":"gemini.call","purpose":"judge","model":"gemini-3.5-flash-lite","inputTokens":857,"outputTokens":82,"costUsd":0.000462}
 {"ts":"2026-12-15T10:18:14.745Z","runId":"20261215101231-cacd","level":"info","event":"judge.result","slot":"2026-12-15#4","attempt":1,"humor":7,"coherence":9,"risk":1,"issues":[]}
 {"ts":"2026-12-15T10:18:14.752Z","runId":"20261215101231-cacd","level":"info","event":"publish.ok","slot":"2026-12-15#4","id":"17d3dec0738f","slug":"g20-a-miami-les-dirigeants-bloquent-huit-heures-sur-la","url":"/articles/g20-a-miami-les-dirigeants-bloquent-huit-heures-sur-la/","attempt":1,"dryRun":false}
+{"ts":"2026-12-15T10:42:31.807Z","runId":"20261215104231-1e80","level":"info","event":"cycle.start","date":"2026-12-15","due":[],"remainingToday":0,"dryRun":false}
+{"ts":"2026-12-15T10:42:32.315Z","runId":"20261215104231-1e80","level":"info","event":"collect.feed_ok","feed":"franceinfo-une","parsed":32,"kept":25}
+{"ts":"2026-12-15T10:42:32.315Z","runId":"20261215104231-1e80","level":"info","event":"collect.feed_ok","feed":"lemonde-une","parsed":16,"kept":16}
+{"ts":"2026-12-15T10:42:32.315Z","runId":"20261215104231-1e80","level":"info","event":"collect.feed_ok","feed":"liberation","parsed":20,"kept":20}
+{"ts":"2026-12-15T10:42:32.315Z","runId":"20261215104231-1e80","level":"info","event":"collect.feed_ok","feed":"france24","parsed":24,"kept":23}
+{"ts":"2026-12-15T10:42:32.316Z","runId":"20261215104231-1e80","level":"info","event":"collect.feed_ok","feed":"lemonde-politique","parsed":20,"kept":15}
+{"ts":"2026-12-15T10:42:32.316Z","runId":"20261215104231-1e80","level":"info","event":"collect.feed_ok","feed":"franceinfo-politique","parsed":19,"kept":19}
+{"ts":"2026-12-15T10:42:32.316Z","runId":"20261215104231-1e80","level":"info","event":"collect.feed_ok","feed":"lemonde-international","parsed":20,"kept":14}
+{"ts":"2026-12-15T10:42:32.316Z","runId":"20261215104231-1e80","level":"info","event":"collect.feed_ok","feed":"lemonde-eco","parsed":20,"kept":11}
+{"ts":"2026-12-15T10:42:32.316Z","runId":"20261215104231-1e80","level":"info","event":"collect.feed_ok","feed":"lemonde-pixels","parsed":20,"kept":12}
+{"ts":"2026-12-15T10:42:32.316Z","runId":"20261215104231-1e80","level":"info","event":"collect.feed_ok","feed":"lemonde-culture","parsed":20,"kept":10}
+{"ts":"2026-12-15T10:42:32.316Z","runId":"20261215104231-1e80","level":"info","event":"collect.feed_ok","feed":"lemonde-sport","parsed":20,"kept":3}
+{"ts":"2026-12-15T10:42:32.316Z","runId":"20261215104231-1e80","level":"info","event":"collect.feed_ok","feed":"lemonde-planete","parsed":20,"kept":8}
+{"ts":"2026-12-15T10:42:39.785Z","runId":"20261215104231-1e80","level":"warn","event":"gemini.retry","purpose":"caricature","status":503,"attempt":1,"delayMs":4878}
+{"ts":"2026-12-15T10:43:11.606Z","runId":"20261215104231-1e80","level":"info","event":"gemini.call","purpose":"caricature","model":"gemini-3.6-flash","inputTokens":275,"outputTokens":1136,"costUsd":0.008933}
+{"ts":"2026-12-15T10:43:14.852Z","runId":"20261215104231-1e80","level":"info","event":"gemini.call","purpose":"image_judge","model":"gemini-3.5-flash-lite","inputTokens":1264,"outputTokens":60,"costUsd":0.000529}
+{"ts":"2026-12-15T10:43:14.852Z","runId":"20261215104231-1e80","level":"info","event":"image.ok","slot":"caricature#2026-12-15","bytes":121058,"costUsd":0}
+{"ts":"2026-12-15T10:43:14.860Z","runId":"20261215104231-1e80","level":"info","event":"caricature.ok","date":"2026-12-15","titre":"Laissez venir à nous l'IA"}
