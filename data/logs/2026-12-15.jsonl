@@ -42,3 +42,24 @@
 {"ts":"2026-12-15T08:46:56.240Z","runId":"20261215084234-4b22","level":"info","event":"gemini.call","purpose":"image_judge","model":"gemini-3.5-flash-lite","inputTokens":1260,"outputTokens":60,"costUsd":0.000528}
 {"ts":"2026-12-15T08:46:56.241Z","runId":"20261215084234-4b22","level":"info","event":"image.ok","slot":"2026-12-15#1","bytes":86840,"costUsd":0}
 {"ts":"2026-12-15T08:46:56.249Z","runId":"20261215084234-4b22","level":"info","event":"publish.ok","slot":"2026-12-15#1","id":"fd8f97a28632","slug":"formule-1-le-bilan-telemetrique-tres-rigoureux-des-1-442","url":"/articles/formule-1-le-bilan-telemetrique-tres-rigoureux-des-1-442/","attempt":1,"dryRun":false}
+{"ts":"2026-12-15T09:12:45.740Z","runId":"20261215091245-fca3","level":"info","event":"cycle.start","date":"2026-12-15","due":["2026-12-15#2"],"remainingToday":3,"dryRun":false}
+{"ts":"2026-12-15T09:12:46.585Z","runId":"20261215091245-fca3","level":"info","event":"collect.feed_ok","feed":"franceinfo-une","parsed":32,"kept":25}
+{"ts":"2026-12-15T09:12:46.586Z","runId":"20261215091245-fca3","level":"info","event":"collect.feed_ok","feed":"lemonde-une","parsed":16,"kept":16}
+{"ts":"2026-12-15T09:12:46.586Z","runId":"20261215091245-fca3","level":"info","event":"collect.feed_ok","feed":"liberation","parsed":20,"kept":20}
+{"ts":"2026-12-15T09:12:46.586Z","runId":"20261215091245-fca3","level":"info","event":"collect.feed_ok","feed":"france24","parsed":24,"kept":22}
+{"ts":"2026-12-15T09:12:46.586Z","runId":"20261215091245-fca3","level":"info","event":"collect.feed_ok","feed":"lemonde-politique","parsed":20,"kept":17}
+{"ts":"2026-12-15T09:12:46.586Z","runId":"20261215091245-fca3","level":"info","event":"collect.feed_ok","feed":"franceinfo-politique","parsed":19,"kept":19}
+{"ts":"2026-12-15T09:12:46.586Z","runId":"20261215091245-fca3","level":"info","event":"collect.feed_ok","feed":"lemonde-international","parsed":20,"kept":15}
+{"ts":"2026-12-15T09:12:46.586Z","runId":"20261215091245-fca3","level":"info","event":"collect.feed_ok","feed":"lemonde-eco","parsed":20,"kept":13}
+{"ts":"2026-12-15T09:12:46.586Z","runId":"20261215091245-fca3","level":"info","event":"collect.feed_ok","feed":"lemonde-pixels","parsed":20,"kept":12}
+{"ts":"2026-12-15T09:12:46.586Z","runId":"20261215091245-fca3","level":"info","event":"collect.feed_ok","feed":"lemonde-culture","parsed":20,"kept":9}
+{"ts":"2026-12-15T09:12:46.586Z","runId":"20261215091245-fca3","level":"info","event":"collect.feed_ok","feed":"lemonde-sport","parsed":20,"kept":3}
+{"ts":"2026-12-15T09:12:46.587Z","runId":"20261215091245-fca3","level":"info","event":"collect.feed_ok","feed":"lemonde-planete","parsed":20,"kept":6}
+{"ts":"2026-12-15T09:12:46.587Z","runId":"20261215091245-fca3","level":"info","event":"collect.done","items":177}
+{"ts":"2026-12-15T09:12:46.660Z","runId":"20261215091245-fca3","level":"info","event":"topic.selection","slot":"2026-12-15#2","target":"culture","candidates":177,"rejected":4,"chosen":"CNews : combien de sanctions l’Arcom a-t-elle prononcées contre la chaîne ?","score":4.5}
+{"ts":"2026-12-15T09:14:02.676Z","runId":"20261215091245-fca3","level":"info","event":"gemini.call","purpose":"generate","model":"gemini-3.6-flash","inputTokens":4663,"outputTokens":2684,"costUsd":0.027125}
+{"ts":"2026-12-15T09:14:02.746Z","runId":"20261215091245-fca3","level":"warn","event":"validate.deterministic_failed","slot":"2026-12-15#2","attempt":1,"issues":["copie_source"]}
+{"ts":"2026-12-15T09:14:31.634Z","runId":"20261215091245-fca3","level":"info","event":"gemini.call","purpose":"generate","model":"gemini-3.6-flash","inputTokens":4704,"outputTokens":3632,"costUsd":0.034296}
+{"ts":"2026-12-15T09:14:32.467Z","runId":"20261215091245-fca3","level":"info","event":"gemini.call","purpose":"judge","model":"gemini-3.5-flash-lite","inputTokens":887,"outputTokens":88,"costUsd":0.000486}
+{"ts":"2026-12-15T09:14:32.467Z","runId":"20261215091245-fca3","level":"info","event":"judge.result","slot":"2026-12-15#2","attempt":2,"humor":7,"coherence":9,"risk":1,"issues":[]}
+{"ts":"2026-12-15T09:14:32.475Z","runId":"20261215091245-fca3","level":"info","event":"publish.ok","slot":"2026-12-15#2","id":"b8ce61c04568","slug":"audiovisuel-apres-17-regularisations-en-un-an-une-enquete","url":"/articles/audiovisuel-apres-17-regularisations-en-un-an-une-enquete/","attempt":2,"dryRun":false}

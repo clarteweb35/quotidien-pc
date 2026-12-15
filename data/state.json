@@ -9064,6 +9064,22 @@
       "seenAt": "2026-12-15T08:42:35.047Z",
       "status": "used",
       "usedAt": "2026-12-15T08:42:35.047Z"
+    },
+    "ed96861f38e2": {
+      "title": "« Zones d’ombre, les meurtres non élucidés de Michel Fourniret », sur France.tv : retour sur le sinistre parcours de l’« ogre des Ardennes »",
+      "url": "https://www.lemonde.fr/culture/article/2026/12/14/zones-d-ombre-les-meurtres-non-elucides-de-michel-fourniret-sur-france-tv-retour-sur-le-sinistre-parcours-de-l-ogre-des-ardennes_6821596_3246.html",
+      "category": "culture",
+      "seenAt": "2026-12-15T09:12:46.587Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "98d466be0dc0": {
+      "title": "CNews : combien de sanctions l’Arcom a-t-elle prononcées contre la chaîne ?",
+      "url": "https://www.lemonde.fr/les-decodeurs/article/2026/12/14/cnews-combien-de-sanctions-l-arcom-a-t-elle-prononcees-contre-la-chaine_6821606_4355770.html",
+      "category": "culture",
+      "seenAt": "2026-12-15T09:12:46.587Z",
+      "status": "used",
+      "usedAt": "2026-12-15T09:12:46.587Z"
     }
   },
   "slots": {
@@ -11005,12 +11021,21 @@
         "publishedAt": "2026-12-15T08:42:35.047Z",
         "topicId": "dfa8f2ef4f43",
         "lastError": null
+      },
+      "2": {
+        "attempts": 1,
+        "status": "published",
+        "startedAt": "2026-12-15T09:12:46.587Z",
+        "articleId": "b8ce61c04568",
+        "publishedAt": "2026-12-15T09:12:46.587Z",
+        "topicId": "98d466be0dc0",
+        "lastError": null
       }
     }
   },
   "lastRun": {
-    "at": "2026-12-15T08:42:34.198Z",
-    "runId": "20261215084234-4b22",
+    "at": "2026-12-15T09:12:45.286Z",
+    "runId": "20261215091245-fca3",
     "published": 1,
     "stopped": null
   },

@@ -1,8 +1,15 @@
 {
   "date": "2026-12-15",
   "target": 5,
-  "publishedCount": 2,
+  "publishedCount": 3,
   "articles": [
+    {
+      "id": "b8ce61c04568",
+      "ref": "261215-03",
+      "title": "Audiovisuel : après 17 régularisations en un an, une enquête émet l’hypothèse d’un « léger pli habitudinaire »",
+      "category": "culture",
+      "slug": "audiovisuel-apres-17-regularisations-en-un-an-une-enquete"
+    },
     {
       "id": "27f77e1af31d",
       "ref": "261215-01",
@@ -44,8 +51,13 @@
     {
       "idx": 2,
       "hhmm": "10:10",
-      "status": "pending",
-      "attempts": 0
+      "attempts": 1,
+      "status": "published",
+      "startedAt": "2026-12-15T09:12:46.587Z",
+      "articleId": "b8ce61c04568",
+      "publishedAt": "2026-12-15T09:12:46.587Z",
+      "topicId": "98d466be0dc0",
+      "lastError": null
     },
     {
       "idx": 3,
@@ -63,18 +75,18 @@
   "rejections": 0,
   "quarantined": 24,
   "api": {
-    "calls": 7,
-    "inputTokens": 17489,
-    "outputTokens": 7064,
-    "costUsd": 0.074376,
+    "calls": 10,
+    "inputTokens": 27743,
+    "outputTokens": 13468,
+    "costUsd": 0.136283,
     "dailyCapUsd": 1,
-    "monthCostUsd": 3.814014,
+    "monthCostUsd": 3.875921,
     "monthlyCapUsd": 15
   },
   "paused": false,
   "lastRun": {
-    "at": "2026-12-15T08:42:34.198Z",
-    "runId": "20261215084234-4b22",
+    "at": "2026-12-15T09:12:45.286Z",
+    "runId": "20261215091245-fca3",
     "published": 1,
     "stopped": null
   }
