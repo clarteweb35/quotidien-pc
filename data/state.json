@@ -1,70 +1,6 @@
 {
   "version": 1,
   "topics": {
-    "7f9792f84636": {
-      "title": "Des réfrigérateurs de supermarchés belges, luxembourgeois et suédois victimes de cyberattaques",
-      "url": "https://www.france24.com/fr/europe/20261102-europe-des-chaines-de-supermarches-victimes-incidents-informatiques-sur-refrigerateurs",
-      "category": "monde",
-      "seenAt": "2026-11-02T13:22:40.462Z",
-      "status": "excluded",
-      "reason": "sensitive"
-    },
-    "b6bd849444cf": {
-      "title": "États-Unis : neuf morts dans le crash d’un avion en Floride",
-      "url": "https://www.france24.com/fr/vid%C3%A9o/20261102-%C3%A9tats-unis-neuf-morts-dans-le-crash-d-un-avion-en-floride",
-      "category": "monde",
-      "seenAt": "2026-11-02T13:22:40.462Z",
-      "status": "excluded",
-      "reason": "sensitive"
-    },
-    "fb0d2fea6a25": {
-      "title": "Iran : le président Trump avertit devoir \"à un moment, donner un coup de massue\" à Téhéran",
-      "url": "https://www.france24.com/fr/vid%C3%A9o/20261102-iran-le-pr%C3%A9sident-trump-avertit-devoir-%C3%A0-un-moment-donner-un-coup-de-massue-%C3%A0-t%C3%A9h%C3%A9ran",
-      "category": "monde",
-      "seenAt": "2026-11-02T13:22:40.462Z",
-      "status": "excluded",
-      "reason": "sensitive"
-    },
-    "e64a6f88a288": {
-      "title": "En Jordanie, « on aimerait tant un apaisement dans la région pour que le tourisme reparte »",
-      "url": "https://www.lemonde.fr/international/article/2026/11/02/en-jordanie-on-aimerait-tant-un-apaisement-dans-la-region-pour-que-le-tourisme-reparte_6805246_3210.html",
-      "category": "monde",
-      "seenAt": "2026-11-02T13:22:40.462Z",
-      "status": "excluded",
-      "reason": "sensitive"
-    },
-    "42a772046541": {
-      "title": "L’impunité des meurtres de journalistes repart à la hausse, une première depuis 2012, selon l’Unesco",
-      "url": "https://www.lemonde.fr/international/article/2026/11/02/l-impunite-des-meurtres-de-journalistes-repart-a-la-hausse-une-premiere-depuis-2012-selon-l-unesco_6805223_3210.html",
-      "category": "monde",
-      "seenAt": "2026-11-02T13:22:40.462Z",
-      "status": "excluded",
-      "reason": "sensitive"
-    },
-    "60f7d451b110": {
-      "title": "Crash d’avion en Floride : l’enregistrement de la pilote avant l’accident",
-      "url": "https://www.lemonde.fr/international/video/2026/11/02/crash-d-avion-en-floride-l-enregistrement-de-la-pilote-avant-l-accident_6805186_3210.html",
-      "category": "monde",
-      "seenAt": "2026-11-02T13:22:40.462Z",
-      "status": "excluded",
-      "reason": "sensitive"
-    },
-    "05757d34ccac": {
-      "title": "Industrie navale militaire : l’Allemagne affiche ses nouvelles ambitions",
-      "url": "https://www.lemonde.fr/economie/article/2026/11/02/industrie-navale-militaire-l-allemagne-affiche-ses-nouvelles-ambitions_6805019_3234.html",
-      "category": "monde",
-      "seenAt": "2026-11-02T13:22:40.462Z",
-      "status": "excluded",
-      "reason": "sensitive"
-    },
-    "80a13b6c2c4c": {
-      "title": "Midterms 2026 : les reniements de Donald Trump l’exposent à un vote sanction de la part des électeurs américains",
-      "url": "https://www.lemonde.fr/international/article/2026/11/02/midterms-2026-les-reniements-de-donald-trump-l-exposent-a-un-vote-sanction-de-la-part-des-electeurs-americains_6804843_3210.html",
-      "category": "monde",
-      "seenAt": "2026-11-02T13:22:40.462Z",
-      "status": "excluded",
-      "reason": "sensitive"
-    },
     "b11c108d99d0": {
       "title": "Goncourt 2026 : le prix décerné à Philippe Jaenada pour \"L'inconnue du quai de Javel\"",
       "url": "https://www.france24.com/fr/vid%C3%A9o/20261103-goncourt-2026-le-prix-d%C3%A9cern%C3%A9-%C3%A0-philippe-jaenada-pour-l-inconnue-du-quai-de-javel",
@@ -8864,6 +8800,262 @@
       "seenAt": "2026-12-14T11:12:32.025Z",
       "status": "excluded",
       "reason": "sensitive"
+    },
+    "6cdca184db2d": {
+      "title": "Hommage à Ginette Kolinka : \"À chaque fois que la République nous convoque nous répondons présent\", affirme le député RN Sébastien Chenu",
+      "url": "https://www.franceinfo.fr/politique/front-national/hommage-a-ginette-kolinka-a-chaque-fois-que-la-republique-nous-convoque-nous-repondons-present-affirme-le-depute-rn-sebastien-chenu_8329887.html#xtor=RSS-3-[lestitres]",
+      "category": "societe",
+      "seenAt": "2026-12-15T08:12:33.940Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "aabbca9c04e8": {
+      "title": "\"Les allumettes sont dans la cuisine si tu veux resouffler tes bougies\" : accessibles parfois dès cinq ans, les peluches dotées d'IA se multiplient pour Noël mais avec quels garde-fous ?",
+      "url": "https://www.franceinfo.fr/replay-radio/le-choix-franceinfo/reportage-les-allumettes-sont-dans-la-cuisine-si-tu-veux-resouffler-tes-bougies-accessibles-parfois-des-cinq-ans-les-peluches-dotees-d-ia-se-multiplient-pour-noel-mais-avec-quels-garde-fous_8307708.html#xtor=RSS-3-[lestitres]",
+      "category": "societe",
+      "seenAt": "2026-12-15T08:12:33.940Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "ca4cd2b5d1ad": {
+      "title": "De Sting aux dirigeants du monde entier, le combat de Raoni pour l'Amazonie",
+      "url": "https://www.franceinfo.fr/replay-radio/d-un-monde-a-l-autre/de-sting-aux-dirigeants-du-monde-entier-le-combat-de-raoni-pour-l-amazonie_8307735.html#xtor=RSS-3-[lestitres]",
+      "category": "societe",
+      "seenAt": "2026-12-15T08:12:33.940Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "061bd1374d11": {
+      "title": "Affaire Marion Wagon : le décret ouvrant la possibilité de comparer l'ADN de la disparue au fichier national a été publié au Journal officiel",
+      "url": "https://www.franceinfo.fr/faits-divers/affaire-marion-wagon-le-decret-ouvrant-la-possibilite-de-comparer-l-adn-de-la-disparue-au-fichier-national-a-ete-publie-au-journal-officiel_8329698.html#xtor=RSS-3-[lestitres]",
+      "category": "societe",
+      "seenAt": "2026-12-15T08:12:33.940Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "12d90630f70e": {
+      "title": "\"C'est impossible d'acheter plus grand\" : le PTZ parentalité sera-t-il suffisant pour aider les familles face aux prix de l'immobilier ?",
+      "url": "https://www.franceinfo.fr/economie/immobilier/reportage-c-est-impossible-d-acheter-plus-grand-le-ptz-parentalite-sera-t-il-suffisant-pour-aider-les-familles-face-aux-prix-de-l-immobilier_8329317.html#xtor=RSS-3-[lestitres]",
+      "category": "societe",
+      "seenAt": "2026-12-15T08:12:33.940Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "3d54d1dce8da": {
+      "title": "Deux gendarmes seront jugés en Guadeloupe pour homicide involontaire, après la mort d'un automobiliste à la suite d'un contrôle routier en 2020",
+      "url": "https://www.franceinfo.fr/faits-divers/deux-gendarmes-seront-juges-en-guadeloupe-pour-homicide-involontaire-apres-la-mort-d-un-automobiliste-a-la-suite-d-un-controle-routier-en-2020_8329704.html#xtor=RSS-3-[lestitres]",
+      "category": "societe",
+      "seenAt": "2026-12-15T08:12:33.940Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "ddafa48212e7": {
+      "title": "Un homme tire sur sa compagne puis sur des policiers en plein Paris avant de se suicider",
+      "url": "https://www.franceinfo.fr/faits-divers/un-homme-se-suicide-apres-avoir-tire-sur-sa-compagne-puis-sur-des-policiers_8329431.html#xtor=RSS-3-[lestitres]",
+      "category": "societe",
+      "seenAt": "2026-12-15T08:12:33.940Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "20806b03d3e0": {
+      "title": "\"On aurait dit une fusée qui approche\" : au cœur de Barič, ville serbe ravagée par plusieurs explosions",
+      "url": "https://www.franceinfo.fr/monde/europe/explosion-meurtriere-dans-une-usine-en-serbie/on-aurait-dit-une-fusee-qui-approche-au-c-ur-de-baric-ville-serbe-ravagee-par-plusieurs-explosions_8329836.html#xtor=RSS-3-[lestitres]",
+      "category": "societe",
+      "seenAt": "2026-12-15T08:12:33.940Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "29261161b4b3": {
+      "title": "Le cacique Raoni, célèbre défenseur de l'Amazonie et des peuples autochtones, est mort à l'âge de 94 ans",
+      "url": "https://www.franceinfo.fr/monde/ameriques/amazonie/le-cacique-raoni-celebre-defenseur-de-l-amazonie-et-des-peuples-autochtones-est-mort-a-l-age-de-94-ans_8062043.html#xtor=RSS-3-[lestitres]",
+      "category": "societe",
+      "seenAt": "2026-12-15T08:12:33.940Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "71db80ab9122": {
+      "title": "\"Ce serait vraiment un outrage à sa mémoire\" : la belle-fille de Ginette Kolinka se dit fermement opposée à la présence du RN à l'hommage national",
+      "url": "https://www.franceinfo.fr/politique/temoignage-ce-serait-vraiment-un-outrage-a-sa-memoire-la-belle-fille-de-ginette-kolinka-se-dit-fermement-opposee-a-la-presence-du-rn-a-l-hommage-national_8329257.html#xtor=RSS-3-[lestitres]",
+      "category": "societe",
+      "seenAt": "2026-12-15T08:12:33.940Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "b7e176738cbd": {
+      "title": "Au G20, Vladimir Poutine s’offre une tribune en mondovision, les Européens lui opposent un bloc uni en soutien à l’Ukraine",
+      "url": "https://www.lemonde.fr/international/article/2026/12/15/au-g20-les-europeens-opposent-a-vladimir-poutine-un-bloc-uni-en-soutien-a-l-ukraine_6821770_3210.html",
+      "category": "societe",
+      "seenAt": "2026-12-15T08:12:33.940Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "af2e0ac9d6a2": {
+      "title": "« On n’est pas prêts à la guerre maintenant et on ne sera pas prêts dans mille jours » : au Royaume-Uni, les parlementaires s’inquiètent d’une défense britannique affaiblie",
+      "url": "https://www.lemonde.fr/international/article/2026/12/15/au-royaume-uni-face-a-la-menace-russe-l-appel-aux-armes-d-une-defense-britannique-affaiblie_6821788_3210.html",
+      "category": "societe",
+      "seenAt": "2026-12-15T08:12:33.940Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "d387104bbb6c": {
+      "title": "EN DIRECT, guerre en Ukraine : un important échange de prisonniers commencera en Biélorussie ce mardi, annonce l’agence officielle biélorusse",
+      "url": "https://www.lemonde.fr/international/live/2026/12/15/en-direct-guerre-en-ukraine-des-bombardements-sur-zaporijia-font-au-moins-neuf-blesses_6821338_3210.html",
+      "category": "societe",
+      "seenAt": "2026-12-15T08:12:33.940Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "770701f7c001": {
+      "title": "Hommage à Ginette Kolinka : la famille s’oppose « à la présence de représentants du Rassemblement national »",
+      "url": "https://www.lemonde.fr/politique/article/2026/12/14/hommage-a-ginette-kolinka-la-famille-s-oppose-a-la-presence-de-representants-du-rassemblement-national_6821612_823448.html",
+      "category": "societe",
+      "seenAt": "2026-12-15T08:12:33.940Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "5e5e599614f3": {
+      "title": "Affaire Marion Wagon : le décret permettant de comparer l’ADN de la fillette, disparue en 1996 à l’âge de 10 ans, à un fichier national a été publié",
+      "url": "https://www.lemonde.fr/societe/article/2026/12/15/affaire-marion-wagon-publication-du-decret-permettant-d-integrer-l-adn-de-l-enfant-disparue-a-une-base-de-donnees-nationale-des-empreintes-genetiques_6821772_3224.html",
+      "category": "societe",
+      "seenAt": "2026-12-15T08:12:33.940Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "6a585c9c6d32": {
+      "title": "Les séries de la semaine : « Nourrices », « Le Meurtre de JonBenét Ramsey » et « Conte de deux cités »",
+      "url": "https://www.lemonde.fr/culture/article/2026/12/15/les-series-de-la-semaine-nourrices-le-meurtre-de-jonbenet-ramsey-et-conte-de-deux-cites_6821768_3246.html",
+      "category": "societe",
+      "seenAt": "2026-12-15T08:12:33.940Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "5fa2c20d81e7": {
+      "title": "Meurtre d’Angela Rostas, femme rom enceinte de sept mois (1/3) : récit d’un engrenage fatal sur fond de racisme",
+      "url": "https://www.liberation.fr/societe/police-justice/meurtre-dangela-rostas-femme-rom-enceinte-de-sept-mois-13-recit-dun-engrenage-fatal-sur-fond-de-racisme-20261215_A57QYWXGXNHWJNMEW4RPES5Q2E/",
+      "category": "societe",
+      "seenAt": "2026-12-15T08:12:33.940Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "1bd73d6b6e29": {
+      "title": "Mort de Raoni Metuktire, le visage et les combats de l’Amazonie",
+      "url": "https://www.liberation.fr/environnement/mort-de-raoni-metuktire-le-visage-et-les-combats-de-lamazonie-20261214_CLKA2EMLMREKDGUBXTC7KDRQL4/",
+      "category": "societe",
+      "seenAt": "2026-12-15T08:12:33.940Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "c7d34435108d": {
+      "title": "A Monaco, les «Dossiers du Rocher» contaminent le sommet de la police",
+      "url": "https://www.liberation.fr/societe/police-justice/a-monaco-les-dossiers-du-rocher-contaminent-le-sommet-de-la-police-20261215_NMWL2ZGBP5CUHIXWXSRKWVF3SQ/",
+      "category": "societe",
+      "seenAt": "2026-12-15T08:12:33.940Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "cd634a1861f8": {
+      "title": "Violences sexuelles : anatomie d’une justice inefficace",
+      "url": "https://www.liberation.fr/idees-et-debats/tribunes/violences-sexuelles-anatomie-dune-justice-inefficace-20261215_NT4BVAGZVZFEZOSCQHFDZPXBUA/",
+      "category": "societe",
+      "seenAt": "2026-12-15T08:12:33.940Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "bb13667fbd11": {
+      "title": "Déremboursement du Zoladex, un traitement contre le cancer : pour certains patients, «le sentiment de repartir de zéro»",
+      "url": "https://www.liberation.fr/societe/sante/deremboursement-du-zoladex-un-traitement-contre-le-cancer-pour-certains-patients-le-sentiment-de-repartir-de-zero-20261215_FGNW4NQRJ5FGRFBWCGWISPRTQU/",
+      "category": "societe",
+      "seenAt": "2026-12-15T08:12:33.940Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "d9693c7d73b8": {
+      "title": "La dépouille du chef Raoni entame son dernier voyage, deuil officiel de trois jours",
+      "url": "https://www.france24.com/fr/am%C3%A9riques/20261215-la-d%C3%A9pouille-du-chef-raoni-entame-son-dernier-voyage-deuil-officiel-de-trois-jours",
+      "category": "monde",
+      "seenAt": "2026-12-15T08:12:33.940Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "be135b82f604": {
+      "title": "G20 : face à l'intransigeance de Vladimir Poutine sur l'Ukraine, les Européens font front",
+      "url": "https://www.france24.com/fr/am%C3%A9riques/20261214-g20-intransigeance-vladimir-poutine-ukraine-europeens-font-front-donald-trump",
+      "category": "monde",
+      "seenAt": "2026-12-15T08:12:33.940Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "e2bc1b5cd5da": {
+      "title": "Raoni: la mort du gardien de l'Amazonie",
+      "url": "https://www.france24.com/fr/%C3%A9missions/%C3%A9l%C3%A9ment-terre-la-quotidienne/20261214-raoni-la-mort-du-gardien-de-l-amazonie",
+      "category": "monde",
+      "seenAt": "2026-12-15T08:12:33.940Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "e7b91e7e9b2a": {
+      "title": "Sommet du G20 : une photo de famille, sans le ministre russe Sergueï Lavrov",
+      "url": "https://www.france24.com/fr/vid%C3%A9o/20261214-sommet-du-g20-une-photo-de-famille-sans-le-ministre-russe-sergue%C3%AF-lavrov",
+      "category": "monde",
+      "seenAt": "2026-12-15T08:12:33.940Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "9b2da80f9939": {
+      "title": "Le chef Raoni, fervent défenseur de l'Amazonie au Brésil, est décédé",
+      "url": "https://www.france24.com/fr/am%C3%A9riques/20261214-raoni-l-embl%C3%A9matique-chef-indig%C3%A8ne-br%C3%A9silien-est-d%C3%A9c%C3%A9d%C3%A9",
+      "category": "monde",
+      "seenAt": "2026-12-15T08:12:33.940Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "44896ac8840b": {
+      "title": "En Birmanie, le « vénérable W » et les prêcheurs de haine sont de retour",
+      "url": "https://www.lemonde.fr/international/article/2026/12/15/en-birmanie-le-venerable-w-et-les-precheurs-de-haine-sont-de-retour_6821666_3210.html",
+      "category": "monde",
+      "seenAt": "2026-12-15T08:12:33.940Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "fd612daa581e": {
+      "title": "« Il avait le pouvoir de vie ou de mort, d’ouvrir ou de fermer la barrière » : Madjaliwa Safari condamné à dix-huit années de prison par la justice française pour son rôle dans le génocide des Tutsi au Rwanda",
+      "url": "https://www.lemonde.fr/afrique/article/2026/12/14/il-avait-le-pouvoir-de-vie-ou-de-mort-d-ouvrir-ou-de-fermer-la-barriere-madjaliwa-safari-condamne-a-dix-huit-annees-de-prison-par-la-justice-francaise-pour-son-role-dans-le-genocide-des-tutsi-au-rwanda_6821629_3212.html",
+      "category": "monde",
+      "seenAt": "2026-12-15T08:12:33.940Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "9c79f247c941": {
+      "title": "Raoni, figure de proue de la lutte pour la préservation de l’Amazonie et de ses communautés indigènes, est mort",
+      "url": "https://www.lemonde.fr/disparitions/article/2026/12/14/raoni-figure-de-proue-de-la-lutte-pour-la-preservation-de-l-amazonie-et-de-ses-communautes-indigenes-est-mort_6821618_3382.html",
+      "category": "monde",
+      "seenAt": "2026-12-15T08:12:33.940Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "8394ee1b7455": {
+      "title": "En Israël, la gestion des otages au cœur de la commission d’enquête sur le 7-Octobre",
+      "url": "https://www.lemonde.fr/international/article/2026/12/14/en-israel-la-gestion-des-otages-au-c-ur-de-la-commission-d-enquete-sur-le-7-octobre_6821617_3210.html",
+      "category": "monde",
+      "seenAt": "2026-12-15T08:12:33.940Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "3afb23e81486": {
+      "title": "Candidature de Lana Nusseibeh à l’ONU : « Le Conseil de sécurité est à nouveau sur le point de trahir les femmes soudanaises »",
+      "url": "https://www.lemonde.fr/idees/article/2026/12/14/candidature-de-lana-nusseibeh-a-l-onu-le-conseil-de-securite-est-a-nouveau-sur-le-point-de-trahir-les-femmes-soudanaises_6821615_3232.html",
+      "category": "monde",
+      "seenAt": "2026-12-15T08:12:33.940Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "6a63c51601b4": {
+      "title": "Inéligibilité, circonstances aggravantes… Que contient le projet de loi contre le racisme et l'antisémitisme, étudié au Sénat à partir de mardi ?",
+      "url": "https://www.franceinfo.fr/politique/parlement-francais/senat/ineligibilite-circonstances-aggravantes-que-contient-le-projet-de-loi-contre-le-racisme-et-l-antisemitisme-etudie-au-senat-a-partir-de-mardi_8327724.html#xtor=RSS-3-[lestitres]",
+      "category": "editos",
+      "seenAt": "2026-12-15T08:12:33.940Z",
+      "status": "used",
+      "usedAt": "2026-12-15T08:12:33.940Z"
     }
   },
   "slots": {
@@ -10786,11 +10978,22 @@
         "publishedAt": "2026-12-14T11:12:32.025Z",
         "topicId": "c421d18e7e2c"
       }
+    },
+    "2026-12-15": {
+      "0": {
+        "attempts": 1,
+        "status": "published",
+        "startedAt": "2026-12-15T08:12:33.940Z",
+        "articleId": "27f77e1af31d",
+        "publishedAt": "2026-12-15T08:12:33.940Z",
+        "topicId": "6a63c51601b4",
+        "lastError": null
+      }
     }
   },
   "lastRun": {
-    "at": "2026-12-14T11:12:31.682Z",
-    "runId": "20261214111231-f9cc",
+    "at": "2026-12-15T08:12:33.146Z",
+    "runId": "20261215081233-2d8a",
     "published": 1,
     "stopped": null
   },

@@ -1,0 +1,21 @@
+{"ts":"2026-12-15T08:12:33.167Z","runId":"20261215081233-2d8a","level":"info","event":"cycle.start","date":"2026-12-15","due":["2026-12-15#0"],"remainingToday":5,"dryRun":false}
+{"ts":"2026-12-15T08:12:33.938Z","runId":"20261215081233-2d8a","level":"info","event":"collect.feed_ok","feed":"franceinfo-une","parsed":32,"kept":25}
+{"ts":"2026-12-15T08:12:33.938Z","runId":"20261215081233-2d8a","level":"info","event":"collect.feed_ok","feed":"lemonde-une","parsed":16,"kept":16}
+{"ts":"2026-12-15T08:12:33.938Z","runId":"20261215081233-2d8a","level":"info","event":"collect.feed_ok","feed":"liberation","parsed":20,"kept":20}
+{"ts":"2026-12-15T08:12:33.938Z","runId":"20261215081233-2d8a","level":"info","event":"collect.feed_ok","feed":"france24","parsed":24,"kept":22}
+{"ts":"2026-12-15T08:12:33.939Z","runId":"20261215081233-2d8a","level":"info","event":"collect.feed_ok","feed":"lemonde-politique","parsed":20,"kept":16}
+{"ts":"2026-12-15T08:12:33.939Z","runId":"20261215081233-2d8a","level":"info","event":"collect.feed_ok","feed":"franceinfo-politique","parsed":19,"kept":19}
+{"ts":"2026-12-15T08:12:33.939Z","runId":"20261215081233-2d8a","level":"info","event":"collect.feed_ok","feed":"lemonde-international","parsed":20,"kept":16}
+{"ts":"2026-12-15T08:12:33.939Z","runId":"20261215081233-2d8a","level":"info","event":"collect.feed_ok","feed":"lemonde-eco","parsed":20,"kept":14}
+{"ts":"2026-12-15T08:12:33.939Z","runId":"20261215081233-2d8a","level":"info","event":"collect.feed_ok","feed":"lemonde-pixels","parsed":20,"kept":12}
+{"ts":"2026-12-15T08:12:33.939Z","runId":"20261215081233-2d8a","level":"info","event":"collect.feed_ok","feed":"lemonde-culture","parsed":20,"kept":8}
+{"ts":"2026-12-15T08:12:33.939Z","runId":"20261215081233-2d8a","level":"info","event":"collect.feed_ok","feed":"lemonde-sport","parsed":20,"kept":3}
+{"ts":"2026-12-15T08:12:33.939Z","runId":"20261215081233-2d8a","level":"info","event":"collect.feed_ok","feed":"lemonde-planete","parsed":20,"kept":7}
+{"ts":"2026-12-15T08:12:33.939Z","runId":"20261215081233-2d8a","level":"info","event":"collect.done","items":178}
+{"ts":"2026-12-15T08:12:34.448Z","runId":"20261215081233-2d8a","level":"info","event":"topic.selection","slot":"2026-12-15#0","target":"editos","candidates":178,"rejected":31,"chosen":"Inéligibilité, circonstances aggravantes… Que contient le projet de loi contre le racisme et l'antisémitisme, étudié au Sénat à partir de mardi ?","score":7.5}
+{"ts":"2026-12-15T08:12:50.177Z","runId":"20261215081233-2d8a","level":"info","event":"gemini.call","purpose":"generate","model":"gemini-3.6-flash","inputTokens":4802,"outputTokens":2290,"costUsd":0.024378}
+{"ts":"2026-12-15T08:12:50.246Z","runId":"20261215081233-2d8a","level":"warn","event":"validate.deterministic_failed","slot":"2026-12-15#0","attempt":1,"issues":["signature_dans_le_texte"]}
+{"ts":"2026-12-15T08:13:10.083Z","runId":"20261215081233-2d8a","level":"info","event":"gemini.call","purpose":"generate","model":"gemini-3.6-flash","inputTokens":4864,"outputTokens":2888,"costUsd":0.028956}
+{"ts":"2026-12-15T08:13:10.832Z","runId":"20261215081233-2d8a","level":"info","event":"gemini.call","purpose":"judge","model":"gemini-3.5-flash-lite","inputTokens":931,"outputTokens":56,"costUsd":0.000419}
+{"ts":"2026-12-15T08:13:10.832Z","runId":"20261215081233-2d8a","level":"info","event":"judge.result","slot":"2026-12-15#0","attempt":2,"humor":8,"coherence":9,"risk":0,"issues":[]}
+{"ts":"2026-12-15T08:13:10.840Z","runId":"20261215081233-2d8a","level":"info","event":"publish.ok","slot":"2026-12-15#0","id":"27f77e1af31d","slug":"edito-pour-eradiquer-la-haine-dans-le-debat-public","url":"/articles/edito-pour-eradiquer-la-haine-dans-le-debat-public/","attempt":2,"dryRun":false}

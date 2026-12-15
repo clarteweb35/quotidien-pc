@@ -5,6 +5,11 @@ Formats : `.jpg`, `.png`, `.webp` · paysage 16:9 conseillé, 1280 px de large m
 
 ## Sans image (40)
 
+### `261215-01` — ÉDITO - Pour éradiquer la haine dans le débat public, supprimons enfin l'usage des mots
+- Rubrique : editos
+- Description suggérée : Un pupitre en bois noble dans un hémicycle parlementaire désert et baigné d'une lumière solennelle, avec un micro éteint posé devant un fauteuil en velours rouge, style dessin de presse satirique.
+- Style conseillé : Illustration éditoriale de presse française, dessin à l'encre et aquarelle sur papier ivoire, trait expressif, palette sobre (noir, ivoire, rouge sombre, touches de couleur douce), composition lisible en format paysage.
+
 ### `261214-05` — Littérature et IA : quatre heures de table ronde pour convenir que le mot compte
 - Rubrique : societe
 - Description suggérée : Une grande table de réunion encombrée de carafes d'eau tiède, de dossiers cartonnés fermés et de tasses à café vides, dans une salle administrative aux stores à demi baissés.
@@ -198,11 +203,6 @@ Formats : `.jpg`, `.png`, `.webp` · paysage 16:9 conseillé, 1280 px de large m
 ### `261206-04` — Téléthon : la dramaturgie du 3637 élevée au rang de patrimoine culturel inmatériel
 - Rubrique : culture
 - Description suggérée : Dessin de presse représentant un plateau de télévision désert avec un immense compteur lumineux à chiffres rouges au centre, éclairé par un seul projecteur dans une ambiance théâtrale.
-- Style conseillé : Illustration éditoriale de presse française, dessin à l'encre et aquarelle sur papier ivoire, trait expressif, palette sobre (noir, ivoire, rouge sombre, touches de couleur douce), composition lisible en format paysage.
-
-### `261206-03` — Mondiaux de natation : la Fédération internationale contrainte d’inventer de nouvelles nages pour occuper Léon Marchand
-- Rubrique : sport
-- Description suggérée : Une piscine de compétition vue du haut avec des lignes d'eau dessinées en zigzags complexes et un tableau d'affichage électronique affichant des chiffres incohérents, style dessin de presse satirique.
 - Style conseillé : Illustration éditoriale de presse française, dessin à l'encre et aquarelle sur papier ivoire, trait expressif, palette sobre (noir, ivoire, rouge sombre, touches de couleur douce), composition lisible en format paysage.
 
 ## Déjà illustrés (0)
