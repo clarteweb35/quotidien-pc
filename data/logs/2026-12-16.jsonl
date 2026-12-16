@@ -147,3 +147,20 @@
 {"ts":"2026-12-16T10:47:18.054Z","runId":"20261216104230-aa6b","level":"info","event":"gemini.call","purpose":"caricature","model":"gemini-3.6-flash","inputTokens":297,"outputTokens":907,"costUsd":0.007248}
 {"ts":"2026-12-16T10:47:21.857Z","runId":"20261216104230-aa6b","level":"info","event":"gemini.call","purpose":"image_judge","model":"gemini-3.5-flash-lite","inputTokens":1256,"outputTokens":102,"costUsd":0.000632}
 {"ts":"2026-12-16T10:47:21.857Z","runId":"20261216104230-aa6b","level":"warn","event":"image.rejected","slot":"caricature#2026-12-16","problems":["Présence de signatures et textes illisibles en bas de l'image (Apiel Je, 2015 et @Botcctcuelin.)"],"flags":{"person":false,"text":true,"photo":false,"disturbing":false}}
+{"ts":"2026-12-16T11:12:36.240Z","runId":"20261216111236-8450","level":"info","event":"cycle.start","date":"2026-12-16","due":[],"remainingToday":1,"dryRun":false}
+{"ts":"2026-12-16T11:12:37.600Z","runId":"20261216111236-8450","level":"info","event":"collect.feed_ok","feed":"franceinfo-une","parsed":30,"kept":25}
+{"ts":"2026-12-16T11:12:37.600Z","runId":"20261216111236-8450","level":"info","event":"collect.feed_ok","feed":"lemonde-une","parsed":16,"kept":16}
+{"ts":"2026-12-16T11:12:37.600Z","runId":"20261216111236-8450","level":"info","event":"collect.feed_ok","feed":"liberation","parsed":20,"kept":20}
+{"ts":"2026-12-16T11:12:37.600Z","runId":"20261216111236-8450","level":"info","event":"collect.feed_ok","feed":"france24","parsed":24,"kept":24}
+{"ts":"2026-12-16T11:12:37.600Z","runId":"20261216111236-8450","level":"info","event":"collect.feed_ok","feed":"lemonde-politique","parsed":20,"kept":17}
+{"ts":"2026-12-16T11:12:37.600Z","runId":"20261216111236-8450","level":"info","event":"collect.feed_ok","feed":"franceinfo-politique","parsed":20,"kept":20}
+{"ts":"2026-12-16T11:12:37.601Z","runId":"20261216111236-8450","level":"info","event":"collect.feed_ok","feed":"lemonde-international","parsed":20,"kept":12}
+{"ts":"2026-12-16T11:12:37.601Z","runId":"20261216111236-8450","level":"info","event":"collect.feed_ok","feed":"lemonde-eco","parsed":20,"kept":13}
+{"ts":"2026-12-16T11:12:37.601Z","runId":"20261216111236-8450","level":"info","event":"collect.feed_ok","feed":"lemonde-pixels","parsed":20,"kept":14}
+{"ts":"2026-12-16T11:12:37.601Z","runId":"20261216111236-8450","level":"info","event":"collect.feed_ok","feed":"lemonde-culture","parsed":20,"kept":16}
+{"ts":"2026-12-16T11:12:37.601Z","runId":"20261216111236-8450","level":"info","event":"collect.feed_ok","feed":"lemonde-sport","parsed":20,"kept":5}
+{"ts":"2026-12-16T11:12:37.601Z","runId":"20261216111236-8450","level":"info","event":"collect.feed_ok","feed":"lemonde-planete","parsed":20,"kept":6}
+{"ts":"2026-12-16T11:13:34.596Z","runId":"20261216111236-8450","level":"info","event":"gemini.call","purpose":"caricature","model":"gemini-3.6-flash","inputTokens":297,"outputTokens":642,"costUsd":0.005261}
+{"ts":"2026-12-16T11:13:38.372Z","runId":"20261216111236-8450","level":"info","event":"gemini.call","purpose":"image_judge","model":"gemini-3.5-flash-lite","inputTokens":1256,"outputTokens":60,"costUsd":0.000527}
+{"ts":"2026-12-16T11:13:38.372Z","runId":"20261216111236-8450","level":"info","event":"image.ok","slot":"caricature#2026-12-16","bytes":118900,"costUsd":0}
+{"ts":"2026-12-16T11:13:38.381Z","runId":"20261216111236-8450","level":"info","event":"caricature.ok","date":"2026-12-16","titre":"Homologation sur le ring"}
