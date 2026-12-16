@@ -9464,6 +9464,13 @@
       "seenAt": "2026-12-16T09:12:42.899Z",
       "status": "used",
       "usedAt": "2026-12-16T09:12:42.899Z"
+    },
+    "014243fc3d51": {
+      "title": "La baisse des naissances a ralenti en France, un possible « point de bascule »",
+      "url": "https://www.lemonde.fr/societe/article/2026/12/15/demographie-la-baisse-de-la-natalite-en-recul-en-2026-un-possible-un-point-de-bascule_6821903_3224.html",
+      "category": "environnement",
+      "seenAt": "2026-12-16T09:42:35.093Z",
+      "status": "rejected"
     }
   },
   "slots": {
@@ -11461,13 +11468,19 @@
         "publishedAt": "2026-12-16T09:12:42.899Z",
         "topicId": "0f194010d89f",
         "lastError": null
+      },
+      "3": {
+        "attempts": 1,
+        "status": "failed",
+        "startedAt": "2026-12-16T09:42:35.093Z",
+        "lastError": "titre_trop_long,copie_source"
       }
     }
   },
   "lastRun": {
-    "at": "2026-12-16T09:12:41.849Z",
-    "runId": "20261216091241-a0db",
-    "published": 1,
+    "at": "2026-12-16T09:42:34.417Z",
+    "runId": "20261216094234-74ed",
+    "published": 0,
     "stopped": null
   },
   "caricatures": {

@@ -2213,6 +2213,100 @@
       "judge": null,
       "status": "quarantined",
       "retries": 0
+    },
+    {
+      "id": "c42a0610ed19",
+      "createdAt": "2026-12-16T09:42:35.093Z",
+      "slotKey": "2026-12-16#3",
+      "topic": {
+        "id": "014243fc3d51",
+        "title": "La baisse des naissances a ralenti en France, un possible « point de bascule »",
+        "summary": "Dans son rapport annuel, l’Institut national d’études démographiques relève que la baisse des naissances sur les dix premiers mois de 2026 n’est que de 1,1 % par rapport à 2025, contre 2,6 % en 2025 et 2,8 % en 2024.",
+        "url": "https://www.lemonde.fr/societe/article/2026/12/15/demographie-la-baisse-de-la-natalite-en-recul-en-2026-un-possible-un-point-de-bascule_6821903_3224.html",
+        "publishedAt": "2026-12-15T18:50:04.000Z",
+        "feedId": "lemonde-planete",
+        "sourceName": "Le Monde - Planète",
+        "category": "environnement",
+        "score": 5.5,
+        "kind": "news",
+        "forcedCategory": "environnement"
+      },
+      "article": {
+        "status": "ready_for_review",
+        "rejection_reason": "",
+        "title": "Démographie : le ministère de l'Écologie s'inquiète d'un ralentissement de la baisse des naissances jugé non conforme aux objectifs carbone",
+        "chapo": "Alors que la baisse du nombre de naissances s'est stabilisée à 1,1 % sur les dix premiers mois de 2026, les experts de la planification écologique redoutent un arrêt de la dépopulation et préconisent un plan de sobriété familiale.",
+        "category": "environnement",
+        "tags": [
+          "démographie",
+          "environnement",
+          "sobriété",
+          "écologie",
+          "ined"
+        ],
+        "seo_description": "Le ralentissement de la baisse des naissances inquiète les planificateurs écologiques qui redoutent un impact sur la courbe d'émissions carbone.",
+        "angle": "Pousser l'analyse démographique jusqu'à l'absurde en traitant le ralentissement de la baisse des naissances comme une menace écologique d'excès d'activité humaine.",
+        "fictional_elements": [
+          "Commission nationale d'empreinte carbone parentale",
+          "Système de quotas de berceaux négociables",
+          "Bilan carbone prévisionnel obligatoire dès la première échographie",
+          "Permis d'agrandissement du foyer soumis à enquête publique"
+        ],
+        "author": "Jeanne Rivard",
+        "image_prompt": "Dessin de presse satirique montrant des experts en costume vus de dos dans un bureau ministériel, observant avec inquiétude une courbe démographique sur un grand graphique mural.",
+        "image_alt": "Des experts ministériels vus de dos observent anxieusement une courbe démographique sur un graphique.",
+        "quality_checks": {
+          "facts_verified": true,
+          "fiction_clearly_satirical": true,
+          "no_invented_quotes": true,
+          "no_personal_attack": true,
+          "original_angle": true,
+          "no_known_duplicate": true
+        },
+        "body": [
+          {
+            "kind": "p",
+            "text": "Le rapport annuel de l'Institut national d'études démographiques est tombé comme un couperet sur les bureaux de la planification écologique. Avec une diminution des naissances contenue à 1,1 % sur les dix premiers mois de 2026 — contre 2,6 % l'année précédente —, la baisse de la natalité française marque un coup d'arrêt jugé particulièrement préoccupant par la commission nationale d'empreinte carbone."
+          },
+          {
+            "kind": "h2",
+            "text": "Une trajectoire de berceaux jugée incompatible avec les objectifs 2050"
+          },
+          {
+            "kind": "p",
+            "text": "Réunis en urgence extraordinaire, les experts du ministère de la Transition écologique ont immédiatement modélisé ce qu'ils qualifient de surplus démographique non planifié. Selon leurs projections pessimistes, si la baisse des naissances continue de ralentir à ce rythme, la France pourrait atteindre une stagnation de son déclin d'ici 2030, voire une stabilité démographique aux alentours de 2040. Un scénario qualifié d'incompatible avec les engagements de réduction des gaz à effet de serre."
+          },
+          {
+            "kind": "p",
+            "text": "Pour compenser l'impact environnemental de ces nourrissons non annulés par la tendance, le comité de sobriété propose la mise en place d'un système de quotas de berceaux négociables. Chaque foyer recevrait un droit d'extension familiale, échangeable sur un marché secondaire contre des renoncements certifiés à l'achat d'un véhicule individuel ou l'installation de panneaux solaires en copropriété."
+          },
+          {
+            "kind": "h2",
+            "text": "Vers une étude d'impact écologique avant la première échographie"
+          },
+          {
+            "kind": "p",
+            "text": "Le rapport suggère également d'instaurer une évaluation d'empreinte carbone systématique dès la déclaration d'une grossesse. Les futurs parents devraient soumettre un dossier de bilan environnemental prévisionnel sur dix-huit ans, intégrant l'analyse du cycle de vie des biberons, le coût énergétique des lessives et l'empreinte carbone des sorties scolaires. Tout dépassement du plafond autorisé entraînerait une révision à la baisse des droits à l'équipement en puériculture."
+          },
+          {
+            "kind": "p",
+            "text": "Face à ce ralentissement inattendu de la dépopulation, les autorités envisagent une vaste campagne de sensibilisation rappelant que chaque naissance supplémentaire représente un engagement carbone majeur pour les décennies à venir. Le ministère étudie même la création d'un permis d'agrandissement du foyer soumis à une enquête publique de deux mois auprès du voisinage et des associations locales de protection de la nature."
+          }
+        ]
+      },
+      "issues": [
+        {
+          "code": "titre_trop_long",
+          "msg": "Titre: 139 caracteres (maximum 120)"
+        },
+        {
+          "code": "copie_source",
+          "msg": "Passage recopie de la source"
+        }
+      ],
+      "judge": null,
+      "status": "quarantined",
+      "retries": 0
     }
   ],
   "history": [
@@ -2520,6 +2614,20 @@
       ],
       "messages": [
         "Citation placee pres de conference des nations, nations: ne cite aucun propos a une personne reelle"
+      ]
+    },
+    {
+      "ts": "2026-12-16T09:42:35.093Z",
+      "slot": "2026-12-16#3",
+      "topic": "La baisse des naissances a ralenti en France, un possible « point de bascule »",
+      "stage": "validation",
+      "reasons": [
+        "titre_trop_long",
+        "copie_source"
+      ],
+      "messages": [
+        "Titre: 139 caracteres (maximum 120)",
+        "Passage recopie de la source"
       ]
     }
   ]

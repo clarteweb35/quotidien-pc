@@ -61,3 +61,25 @@
 {"ts":"2026-12-16T09:14:18.642Z","runId":"20261216091241-a0db","level":"info","event":"gemini.call","purpose":"judge","model":"gemini-3.5-flash-lite","inputTokens":866,"outputTokens":82,"costUsd":0.000465}
 {"ts":"2026-12-16T09:14:18.642Z","runId":"20261216091241-a0db","level":"info","event":"judge.result","slot":"2026-12-16#2","attempt":2,"humor":7,"coherence":9,"risk":1,"issues":[]}
 {"ts":"2026-12-16T09:14:18.651Z","runId":"20261216091241-a0db","level":"info","event":"publish.ok","slot":"2026-12-16#2","id":"11b1968c0a35","slug":"senat-un-texte-adopte-a-l-unanimite-declenche-l-ouverture","url":"/articles/senat-un-texte-adopte-a-l-unanimite-declenche-l-ouverture/","attempt":2,"dryRun":false}
+{"ts":"2026-12-16T09:42:34.685Z","runId":"20261216094234-74ed","level":"info","event":"cycle.start","date":"2026-12-16","due":["2026-12-16#3"],"remainingToday":2,"dryRun":false}
+{"ts":"2026-12-16T09:42:35.092Z","runId":"20261216094234-74ed","level":"info","event":"collect.feed_ok","feed":"franceinfo-une","parsed":28,"kept":25}
+{"ts":"2026-12-16T09:42:35.092Z","runId":"20261216094234-74ed","level":"info","event":"collect.feed_ok","feed":"lemonde-une","parsed":16,"kept":16}
+{"ts":"2026-12-16T09:42:35.092Z","runId":"20261216094234-74ed","level":"info","event":"collect.feed_ok","feed":"liberation","parsed":20,"kept":20}
+{"ts":"2026-12-16T09:42:35.092Z","runId":"20261216094234-74ed","level":"info","event":"collect.feed_ok","feed":"france24","parsed":24,"kept":24}
+{"ts":"2026-12-16T09:42:35.092Z","runId":"20261216094234-74ed","level":"info","event":"collect.feed_ok","feed":"lemonde-politique","parsed":20,"kept":16}
+{"ts":"2026-12-16T09:42:35.092Z","runId":"20261216094234-74ed","level":"info","event":"collect.feed_ok","feed":"franceinfo-politique","parsed":20,"kept":20}
+{"ts":"2026-12-16T09:42:35.092Z","runId":"20261216094234-74ed","level":"info","event":"collect.feed_ok","feed":"lemonde-international","parsed":20,"kept":12}
+{"ts":"2026-12-16T09:42:35.093Z","runId":"20261216094234-74ed","level":"info","event":"collect.feed_ok","feed":"lemonde-eco","parsed":20,"kept":14}
+{"ts":"2026-12-16T09:42:35.093Z","runId":"20261216094234-74ed","level":"info","event":"collect.feed_ok","feed":"lemonde-pixels","parsed":20,"kept":14}
+{"ts":"2026-12-16T09:42:35.093Z","runId":"20261216094234-74ed","level":"info","event":"collect.feed_ok","feed":"lemonde-culture","parsed":20,"kept":15}
+{"ts":"2026-12-16T09:42:35.093Z","runId":"20261216094234-74ed","level":"info","event":"collect.feed_ok","feed":"lemonde-sport","parsed":20,"kept":5}
+{"ts":"2026-12-16T09:42:35.093Z","runId":"20261216094234-74ed","level":"info","event":"collect.feed_ok","feed":"lemonde-planete","parsed":20,"kept":7}
+{"ts":"2026-12-16T09:42:35.093Z","runId":"20261216094234-74ed","level":"info","event":"collect.done","items":188}
+{"ts":"2026-12-16T09:42:35.162Z","runId":"20261216094234-74ed","level":"info","event":"topic.selection","slot":"2026-12-16#3","target":"environnement","candidates":188,"rejected":3,"chosen":"La baisse des naissances a ralenti en France, un possible « point de bascule »","score":5.5}
+{"ts":"2026-12-16T09:42:35.553Z","runId":"20261216094234-74ed","level":"warn","event":"gemini.retry","purpose":"generate","status":503,"attempt":1,"delayMs":4917}
+{"ts":"2026-12-16T09:43:57.217Z","runId":"20261216094234-74ed","level":"info","event":"gemini.call","purpose":"generate","model":"gemini-3.6-flash","inputTokens":4697,"outputTokens":2654,"costUsd":0.026951}
+{"ts":"2026-12-16T09:43:57.280Z","runId":"20261216094234-74ed","level":"warn","event":"validate.deterministic_failed","slot":"2026-12-16#3","attempt":1,"issues":["corps_trop_court"]}
+{"ts":"2026-12-16T09:45:04.887Z","runId":"20261216094234-74ed","level":"info","event":"gemini.call","purpose":"generate","model":"gemini-3.6-flash","inputTokens":4746,"outputTokens":3609,"costUsd":0.034187}
+{"ts":"2026-12-16T09:45:04.948Z","runId":"20261216094234-74ed","level":"warn","event":"validate.deterministic_failed","slot":"2026-12-16#3","attempt":2,"issues":["titre_trop_long","copie_source"]}
+{"ts":"2026-12-16T09:45:04.948Z","runId":"20261216094234-74ed","level":"warn","event":"slot.quarantined","slot":"2026-12-16#3","reasons":["titre_trop_long","copie_source"]}
+{"ts":"2026-12-16T09:45:04.957Z","runId":"20261216094234-74ed","level":"warn","event":"slot.failed","slot":"2026-12-16#3","reason":"titre_trop_long,copie_source"}
