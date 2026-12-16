@@ -5,6 +5,11 @@ Formats : `.jpg`, `.png`, `.webp` · paysage 16:9 conseillé, 1280 px de large m
 
 ## Sans image (40)
 
+### `261216-01` — ÉDITO - Pour une présidentielle apaisée, remplaçons le vote par l'examen des délais d'appel
+- Rubrique : editos
+- Description suggérée : Un gigantesque calendrier mural posé dans une salle solennelle, avec une loupe géante braquée sur une date entourée de rouge, dans le style dessin de presse satirique.
+- Style conseillé : Illustration éditoriale de presse française, dessin à l'encre et aquarelle sur papier ivoire, trait expressif, palette sobre (noir, ivoire, rouge sombre, touches de couleur douce), composition lisible en format paysage.
+
 ### `261215-05` — G20 à Miami : les dirigeants bloquent huit heures sur la rédaction d'un adjectif rejeté par le correcteur automatique
 - Rubrique : monde
 - Description suggérée : Dans une grande salle de conférence internationale à la moquette bleue, des hommes et femmes en costume sombre vus de dos observent un écran géant affichant un curseur clignotant sur une page blanche.
@@ -198,11 +203,6 @@ Formats : `.jpg`, `.png`, `.webp` · paysage 16:9 conseillé, 1280 px de large m
 ### `261207-05` — Plan climat à 50 milliards : le gouvernement exige un réchauffement d'au moins 4 °C pour rentabiliser l'investissement
 - Rubrique : politique
 - Description suggérée : Un thermometre geant en verre pose sur un pupitre officiel de ministere, entoure de piles de dossiers administratifs et de graphiques financiers ascendants, dessin de presse.
-- Style conseillé : Illustration éditoriale de presse française, dessin à l'encre et aquarelle sur papier ivoire, trait expressif, palette sobre (noir, ivoire, rouge sombre, touches de couleur douce), composition lisible en format paysage.
-
-### `261207-03` — Tech : Un assistant vocal entre dans le Livre des records après 14 000 excuses consécutives
-- Rubrique : tech
-- Description suggérée : Une enceinte connectée posée sur une table dans un salon moderne, entourée de bulles de bande dessinée remplies de points d'interrogation et de petits émoticônes désolés, style dessin de presse humoristique.
 - Style conseillé : Illustration éditoriale de presse française, dessin à l'encre et aquarelle sur papier ivoire, trait expressif, palette sobre (noir, ivoire, rouge sombre, touches de couleur douce), composition lisible en format paysage.
 
 ## Déjà illustrés (0)

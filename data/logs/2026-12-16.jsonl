@@ -1,1 +1,21 @@
 {"ts":"2026-12-16T01:00:56.221Z","runId":"20261216010056-f9aa","level":"info","event":"cycle.start","date":"2026-12-16","due":[],"remainingToday":5,"dryRun":false}
+{"ts":"2026-12-16T08:12:29.484Z","runId":"20261216081229-3a6e","level":"info","event":"cycle.start","date":"2026-12-16","due":["2026-12-16#0"],"remainingToday":5,"dryRun":false}
+{"ts":"2026-12-16T08:12:30.191Z","runId":"20261216081229-3a6e","level":"info","event":"collect.feed_ok","feed":"franceinfo-une","parsed":32,"kept":25}
+{"ts":"2026-12-16T08:12:30.191Z","runId":"20261216081229-3a6e","level":"info","event":"collect.feed_ok","feed":"lemonde-une","parsed":16,"kept":16}
+{"ts":"2026-12-16T08:12:30.191Z","runId":"20261216081229-3a6e","level":"info","event":"collect.feed_ok","feed":"liberation","parsed":20,"kept":20}
+{"ts":"2026-12-16T08:12:30.191Z","runId":"20261216081229-3a6e","level":"info","event":"collect.feed_ok","feed":"france24","parsed":24,"kept":24}
+{"ts":"2026-12-16T08:12:30.191Z","runId":"20261216081229-3a6e","level":"info","event":"collect.feed_ok","feed":"lemonde-politique","parsed":20,"kept":15}
+{"ts":"2026-12-16T08:12:30.191Z","runId":"20261216081229-3a6e","level":"info","event":"collect.feed_ok","feed":"franceinfo-politique","parsed":20,"kept":20}
+{"ts":"2026-12-16T08:12:30.191Z","runId":"20261216081229-3a6e","level":"info","event":"collect.feed_ok","feed":"lemonde-international","parsed":20,"kept":11}
+{"ts":"2026-12-16T08:12:30.192Z","runId":"20261216081229-3a6e","level":"info","event":"collect.feed_ok","feed":"lemonde-eco","parsed":20,"kept":13}
+{"ts":"2026-12-16T08:12:30.192Z","runId":"20261216081229-3a6e","level":"info","event":"collect.feed_ok","feed":"lemonde-pixels","parsed":20,"kept":13}
+{"ts":"2026-12-16T08:12:30.192Z","runId":"20261216081229-3a6e","level":"info","event":"collect.feed_ok","feed":"lemonde-culture","parsed":20,"kept":16}
+{"ts":"2026-12-16T08:12:30.192Z","runId":"20261216081229-3a6e","level":"info","event":"collect.feed_ok","feed":"lemonde-sport","parsed":20,"kept":4}
+{"ts":"2026-12-16T08:12:30.192Z","runId":"20261216081229-3a6e","level":"info","event":"collect.feed_ok","feed":"lemonde-planete","parsed":20,"kept":5}
+{"ts":"2026-12-16T08:12:30.192Z","runId":"20261216081229-3a6e","level":"info","event":"collect.done","items":182}
+{"ts":"2026-12-16T08:12:30.541Z","runId":"20261216081229-3a6e","level":"info","event":"topic.selection","slot":"2026-12-16#0","target":"editos","candidates":182,"rejected":30,"chosen":"Si l'examen du pourvoi en cassation de Marine Le Pen se tient le 4 mars 2027, que peut-il se passer pour la candidate du RN à la présidentielle ?","score":7.5}
+{"ts":"2026-12-16T08:13:58.522Z","runId":"20261216081229-3a6e","level":"warn","event":"gemini.retry","purpose":"generate","status":504,"attempt":1,"delayMs":4367}
+{"ts":"2026-12-16T08:14:29.742Z","runId":"20261216081229-3a6e","level":"info","event":"gemini.call","purpose":"generate","model":"gemini-3.6-flash","inputTokens":4841,"outputTokens":2699,"costUsd":0.027504}
+{"ts":"2026-12-16T08:14:33.778Z","runId":"20261216081229-3a6e","level":"info","event":"gemini.call","purpose":"judge","model":"gemini-3.5-flash-lite","inputTokens":997,"outputTokens":93,"costUsd":0.000532}
+{"ts":"2026-12-16T08:14:33.779Z","runId":"20261216081229-3a6e","level":"info","event":"judge.result","slot":"2026-12-16#0","attempt":1,"humor":7,"coherence":9,"risk":1,"issues":[]}
+{"ts":"2026-12-16T08:14:33.784Z","runId":"20261216081229-3a6e","level":"info","event":"publish.ok","slot":"2026-12-16#0","id":"98c9fb6a05be","slug":"edito-pour-une-presidentielle-apaisee-remplacons-le-vote","url":"/articles/edito-pour-une-presidentielle-apaisee-remplacons-le-vote/","attempt":1,"dryRun":false}

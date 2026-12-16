@@ -1,14 +1,27 @@
 {
   "date": "2026-12-16",
   "target": 5,
-  "publishedCount": 0,
-  "articles": [],
+  "publishedCount": 1,
+  "articles": [
+    {
+      "id": "98c9fb6a05be",
+      "ref": "261216-01",
+      "title": "ÉDITO - Pour une présidentielle apaisée, remplaçons le vote par l'examen des délais d'appel",
+      "category": "editos",
+      "slug": "edito-pour-une-presidentielle-apaisee-remplacons-le-vote"
+    }
+  ],
   "slots": [
     {
       "idx": 0,
       "hhmm": "09:10",
-      "status": "pending",
-      "attempts": 0
+      "attempts": 1,
+      "status": "published",
+      "startedAt": "2026-12-16T08:12:30.192Z",
+      "articleId": "98c9fb6a05be",
+      "publishedAt": "2026-12-16T08:12:30.192Z",
+      "topicId": "07b2353aeb0d",
+      "lastError": null
     },
     {
       "idx": 1,
@@ -38,19 +51,19 @@
   "rejections": 0,
   "quarantined": 24,
   "api": {
-    "calls": 0,
-    "inputTokens": 0,
-    "outputTokens": 0,
-    "costUsd": 0,
+    "calls": 2,
+    "inputTokens": 5838,
+    "outputTokens": 2792,
+    "costUsd": 0.028036,
     "dailyCapUsd": 1,
-    "monthCostUsd": 4.010104,
+    "monthCostUsd": 4.03814,
     "monthlyCapUsd": 15
   },
   "paused": false,
   "lastRun": {
-    "at": "2026-12-15T10:12:31.653Z",
-    "runId": "20261215101231-cacd",
-    "published": 2,
+    "at": "2026-12-16T08:12:29.458Z",
+    "runId": "20261216081229-3a6e",
+    "published": 1,
     "stopped": null
   }
 }

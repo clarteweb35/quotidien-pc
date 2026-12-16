@@ -9064,6 +9064,254 @@
       "seenAt": "2026-12-15T10:42:31.808Z",
       "status": "used",
       "usedAt": "2026-12-15T10:42:31.808Z"
+    },
+    "7cde46361e3a": {
+      "title": "Hommage à Ginette Kolinka : le RN \"devrait faire un pas de retrait\" estime le grand rabbin de France qui appelle à \"respecter la volonté de la famille\"",
+      "url": "https://www.franceinfo.fr/societe/shoah/ginette-kolinka/hommage-a-ginette-kolinka-le-rn-devrait-faire-un-pas-de-retrait-estime-le-grand-rabbin-de-france-qui-appelle-a-respecter-la-volonte-de-la-famille_8331486.html#xtor=RSS-3-[lestitres]",
+      "category": "societe",
+      "seenAt": "2026-12-16T08:12:30.192Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "f894ee57f6f4": {
+      "title": "Guerre en Ukraine : des frappes russes font sept morts à Kiev, quelques heures avant une visite de Volodymyr Zelensky à Paris",
+      "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/direct-guerre-en-ukraine-des-frappes-russes-font-sept-morts-a-kiev-quelques-heures-avant-une-visite-de-volodymyr-zelensky-a-paris_8331276.html#xtor=RSS-3-[lestitres]",
+      "category": "societe",
+      "seenAt": "2026-12-16T08:12:30.192Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "3e417c2560cd": {
+      "title": "Papillomavirus : \"On est un très mauvais élève dans le pays de Pasteur\", regrette le président d'Unicancer, qui plaide pour une vaccination obligatoire",
+      "url": "https://www.franceinfo.fr/sante/papillomavirus-on-est-un-tres-mauvais-eleve-dans-le-pays-de-pasteur-regrette-le-president-d-unicancer-qui-plaide-pour-une-vaccination-obligatoire_8331453.html#xtor=RSS-3-[lestitres]",
+      "category": "societe",
+      "seenAt": "2026-12-16T08:12:30.192Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "fe9fb42ed6d1": {
+      "title": "\"On perd quelque chose d'irremplaçable\" : après la disparition de Ginette Kolinka, l'une des dernières rescapées d'Auschwitz, comment faire vivre la mémoire de la Shoah ?",
+      "url": "https://www.franceinfo.fr/replay-radio/le-choix-franceinfo/on-perd-quelque-chose-d-irremplacable-apres-la-disparition-de-ginette-kolinka-l-une-des-dernieres-rescapees-d-auschwitz-comment-faire-vivre-la-memoire-de-la-shoah_8310276.html#xtor=RSS-3-[lestitres]",
+      "category": "societe",
+      "seenAt": "2026-12-16T08:12:30.192Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "b08fe7326a27": {
+      "title": "\"On ne peut pas les obliger à rester loin d'un ordinateur\" : entre prévention et sanction, la France tente d'empêcher les mineurs de basculer dans la cybercriminalité",
+      "url": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/enquete-on-ne-peut-pas-les-obliger-a-rester-loin-d-un-ordinateur-entre-prevention-et-sanction-la-france-tente-d-empecher-les-mineurs-de-basculer-dans-la-cybercriminalite_8320209.html#xtor=RSS-3-[lestitres]",
+      "category": "societe",
+      "seenAt": "2026-12-16T08:12:30.192Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "f459f79a4339": {
+      "title": "Exportations d'armes : comment la guerre en Ukraine fait évoluer la neutralité suisse",
+      "url": "https://www.franceinfo.fr/replay-radio/le-monde-et-vous/exportations-d-armes-comment-la-guerre-en-ukraine-fait-evoluer-la-neutralite-suisse_8310282.html#xtor=RSS-3-[lestitres]",
+      "category": "societe",
+      "seenAt": "2026-12-16T08:12:30.192Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "e6a952457c3d": {
+      "title": "\"Trempe tes lèvres dans le champagne !\" : avant les fêtes, une étude alerte de nouveau sur les risques de laisser les enfants goûter de l'alcool",
+      "url": "https://www.franceinfo.fr/sante/drogue-addictions/trempe-tes-levres-dans-le-champagne-avant-les-fetes-une-etude-alerte-de-nouveau-sur-les-risques-de-laisser-les-enfants-gouter-de-l-alcool_8330064.html#xtor=RSS-3-[lestitres]",
+      "category": "societe",
+      "seenAt": "2026-12-16T08:12:30.192Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "66ef4734c2c3": {
+      "title": "Un agent de la police aux frontières américaine inculpé pour le meurtre d'Alex Pretti, tué en janvier à Minneapolis",
+      "url": "https://www.franceinfo.fr/monde/usa/police-de-l-immigration-americaine/un-agent-de-la-police-aux-frontieres-americaine-inculpe-pour-le-meurtre-du-manifestant-anti-ice-alex-pretti-tue-en-janvier-a-minneapolis_8331315.html#xtor=RSS-3-[lestitres]",
+      "category": "societe",
+      "seenAt": "2026-12-16T08:12:30.192Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "c151e4584f23": {
+      "title": "Emmanuel Macron appelle le RN à \"tirer les conclusions\" de l'opposition de la famille de Ginette Kolinka à sa présence à l'hommage national",
+      "url": "https://www.franceinfo.fr/societe/shoah/ginette-kolinka/hommage-national-a-ginette-kolinka-emmanuel-macron-appelle-le-rn-a-tirer-les-conclusions-de-l-opposition-de-la-famille-a-sa-presence_8330961.html#xtor=RSS-3-[lestitres]",
+      "category": "societe",
+      "seenAt": "2026-12-16T08:12:30.192Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "87babe615553": {
+      "title": "Hommage à Ginette Kolinka : l’insistance du RN provoque l’indignation et le malaise",
+      "url": "https://www.lemonde.fr/politique/article/2026/12/16/l-insistance-du-rn-a-se-rendre-a-l-hommage-a-ginette-kolinka-suscite-l-indignation-et-le-malaise-nier-les-valeurs-vehiculees-par-ce-parti-c-est-insulter-l-histoire-insulter-les-morts_6822141_823448.html",
+      "category": "societe",
+      "seenAt": "2026-12-16T08:12:30.192Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "750fd26fc518": {
+      "title": "EN DIRECT, guerre en Ukraine : Volodymyr Zelensky est à Paris pour une réunion de la « coalition antibalistique »",
+      "url": "https://www.lemonde.fr/international/live/2026/12/16/en-direct-guerre-en-ukraine-steve-witkoff-et-jared-kushner-attendus-en-bielorussie-pour-un-nouvel-echange-de-prisonniers-russes-et-ukrainiens_6821338_3210.html",
+      "category": "societe",
+      "seenAt": "2026-12-16T08:12:30.192Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "70ccc6eb4988": {
+      "title": "L’alimentation bio au cours de la période de diversification du nourrisson réduirait le risque d’obésité infantile",
+      "url": "https://www.lemonde.fr/sciences/article/2026/12/16/l-alimentation-bio-au-cours-de-la-periode-de-diversification-du-nourrisson-reduirait-le-risque-d-obesite-infantile_6822157_1650684.html",
+      "category": "societe",
+      "seenAt": "2026-12-16T08:12:30.192Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "9adf8035a59f": {
+      "title": "Cocaïne : l’Europe est submergée par « un tsunami », alerte une agence internationale",
+      "url": "https://www.lemonde.fr/international/article/2026/12/15/l-europe-est-submergee-par-les-effets-d-un-tsunami-de-cocaine-selon-le-rapport-d-une-agence-internationale_6821902_3210.html",
+      "category": "societe",
+      "seenAt": "2026-12-16T08:12:30.192Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "0de2639337fb": {
+      "title": "Au G20, Donald Trump impose ses termes dans l’ombre de Vladimir Poutine",
+      "url": "https://www.liberation.fr/international/amerique/au-g20-donald-trump-impose-ses-termes-dans-lombre-de-vladimir-poutine-20261216_2ZMYI7S5E5G33J7G6P73AJLY7A/",
+      "category": "societe",
+      "seenAt": "2026-12-16T08:12:30.192Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "334ef041c62e": {
+      "title": "EN DIRECT – Hommage à Ginette Kolinka : le RN s’entête, Macron appelle à «l’esprit de décence»",
+      "url": "https://www.liberation.fr/politique/en-direct-hommage-a-ginette-kolinka-le-rn-sentete-macron-appelle-a-lesprit-de-decence-20261216_YIBSGXQTIFH3FOIF47L2W4FQT4/",
+      "category": "societe",
+      "seenAt": "2026-12-16T08:12:30.192Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "c4ea94a848be": {
+      "title": "Michel Wieviorka, sociologue : «La présence du RN à cette cérémonie est en totale contradiction avec ce qu’a été l’existence de Ginette Kolinka»",
+      "url": "https://www.liberation.fr/societe/michel-wieviorka-sociologue-la-presence-du-rn-a-cette-ceremonie-est-en-totale-contradiction-avec-ce-qua-ete-lexistence-de-ginette-kolinka-20261215_LU66ZYUDZVGUTAPV3ZJ7QL2V3A/",
+      "category": "societe",
+      "seenAt": "2026-12-16T08:12:30.192Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "99ce50590e72": {
+      "title": "Pour Imad Rehad, amputé à Gaza et évacué en Jordanie, raconter l’horreur est un devoir",
+      "url": "https://www.liberation.fr/international/moyen-orient/pour-imad-rehad-ampute-a-gaza-et-evacue-en-jordanie-raconter-lhorreur-est-un-devoir-20261216_YEVLGWLE35A3JCNRZZXYVRL37A/",
+      "category": "societe",
+      "seenAt": "2026-12-16T08:12:30.192Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "67a11fa6290a": {
+      "title": "Hommage national : pour Ginette Kolinka comme pour Pengo Bossio Wangi, le dernier mot devrait toujours revenir aux familles",
+      "url": "https://www.liberation.fr/societe/hommage-national-pour-ginette-kolinka-comme-pour-pengo-bossio-wangi-le-dernier-mot-devrait-toujours-revenir-aux-familles-20261215_VV4F4YWHW5DCZHRMSEBJG4QB5U/",
+      "category": "societe",
+      "seenAt": "2026-12-16T08:12:30.192Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "ad6589141964": {
+      "title": "«Carmen, l’oiseau rebelle», un film d’animation de haute envolée",
+      "url": "https://www.liberation.fr/culture/cinema/carmen-loiseau-rebelle-un-film-danimation-de-haute-envolee-20261215_HBPVUZL5R5CDRP5IOQRZGEP3IU/",
+      "category": "societe",
+      "seenAt": "2026-12-16T08:12:30.192Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "40b7416c61eb": {
+      "title": "Présence du RN à l'hommage national à Ginette Kolinka: \"Indécence\"",
+      "url": "https://www.france24.com/fr/%C3%A9missions/dans-la-presse/20261216-pr%C3%A9sence-du-rn-%C3%A0-l-hommage-national-%C3%A0-ginette-kolinka-ind%C3%A9cence",
+      "category": "monde",
+      "seenAt": "2026-12-16T08:12:30.192Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "ba448eb1dae8": {
+      "title": "En Haïti, trois soldats salvadoriens trouvent la mort dans un affrontement avec des gangs",
+      "url": "https://www.france24.com/fr/am%C3%A9riques/20261216-haiti-trois-soldats-salvadoriens-tues-affrontement-gangs",
+      "category": "monde",
+      "seenAt": "2026-12-16T08:12:30.192Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "3d6c7ac1577a": {
+      "title": "Hommage à Ginette Kolinka : malgré le refus de la famille, le RN maintient sa présence",
+      "url": "https://www.france24.com/fr/vid%C3%A9o/20261216-hommage-%C3%A0-ginette-kolinka-malgr%C3%A9-le-refus-de-la-famille-le-rn-maintient-sa-pr%C3%A9sence",
+      "category": "monde",
+      "seenAt": "2026-12-16T08:12:30.192Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "66acaf97e0f4": {
+      "title": "Ukraine-Russie : le plus grand échange de prisonniers depuis le début de la guerre",
+      "url": "https://www.france24.com/fr/vid%C3%A9o/20261216-ukraine-russie-le-plus-grand-%C3%A9change-de-prisonniers-depuis-le-d%C3%A9but-de-la-guerre",
+      "category": "monde",
+      "seenAt": "2026-12-16T08:12:30.192Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "978499d93990": {
+      "title": "La déclaration finale du G20 ne mentionne pas la guerre en Ukraine",
+      "url": "https://www.france24.com/fr/vid%C3%A9o/20261215-la-d%C3%A9claration-finale-du-g20-ne-mentionne-pas-la-guerre-en-ukraine",
+      "category": "monde",
+      "seenAt": "2026-12-16T08:12:30.192Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "26e1bbb119d9": {
+      "title": "Côte d’Ivoire : la mobilisation grandit pour mieux lutter contre les féminicides",
+      "url": "https://www.france24.com/fr/vid%C3%A9o/20261215-c%C3%B4te-d-ivoire-la-mobilisation-grandit-pour-mieux-lutter-contre-les-f%C3%A9minicides",
+      "category": "monde",
+      "seenAt": "2026-12-16T08:12:30.192Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "6940c6c8b1bb": {
+      "title": "Le G20 s’achève sans mention de l’Ukraine, Macron exprime ses regrets",
+      "url": "https://www.france24.com/fr/vid%C3%A9o/20261215-le-g20-s-ach%C3%A8ve-sans-mention-de-l-ukraine-macron-exprime-ses-regrets",
+      "category": "monde",
+      "seenAt": "2026-12-16T08:12:30.192Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "1b4bfee4df4b": {
+      "title": "Ukraine en direct : sept morts dans une attaque de missiles balistiques russes sur Kiev",
+      "url": "https://www.france24.com/fr/europe/20261215-en-direct-ukraine-russie-attaques-missiles-balistiques-kiev-morts-zelensky-poutine",
+      "category": "monde",
+      "seenAt": "2026-12-16T08:12:30.192Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "f6d16432d657": {
+      "title": "Un agent de la police aux frontières inculpé pour le meurtre d’Alex Pretti, en janvier, à Minneapolis",
+      "url": "https://www.lemonde.fr/international/article/2026/12/16/etats-unis-un-agent-de-la-police-aux-frontieres-inculpe-pour-le-meurtre-d-alex-pretti-en-janvier-a-minneapolis_6822028_3210.html",
+      "category": "monde",
+      "seenAt": "2026-12-16T08:12:30.192Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "7c514e92942a": {
+      "title": "G20 de Miami : intelligence artificielle, guerre en Ukraine, soupçons de corruption… Donald Trump balaie de nombreux sujets en clôture du sommet",
+      "url": "https://www.lemonde.fr/international/live/2026/12/16/en-direct-g20-de-miami-intelligence-artificielle-guerre-en-ukraine-soupcons-de-corruption-donald-trump-balaie-de-nombreux-sujets-lors-de-sa-conference-de-presse-de-cloture_6821562_3210.html",
+      "category": "monde",
+      "seenAt": "2026-12-16T08:12:30.192Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "1709c83a6265": {
+      "title": "Un colonel français à la retraite accusé de « banaliser » le génocide de Srebrenica",
+      "url": "https://www.lemonde.fr/international/article/2026/12/15/un-colonel-francais-a-la-retraite-accuse-de-banaliser-le-genocide-de-srebrenica_6821907_3210.html",
+      "category": "monde",
+      "seenAt": "2026-12-16T08:12:30.192Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "07b2353aeb0d": {
+      "title": "Si l'examen du pourvoi en cassation de Marine Le Pen se tient le 4 mars 2027, que peut-il se passer pour la candidate du RN à la présidentielle ?",
+      "url": "https://www.franceinfo.fr/politique/front-national/affaire-des-assistants-fn-au-parlement-europeen/si-l-examen-du-pourvoi-en-cassation-de-marine-le-pen-se-tient-le-4-mars-2027-que-peut-il-se-passer-pour-la-candidate-du-rn-a-la-presidentielle_8325306.html#xtor=RSS-3-[lestitres]",
+      "category": "editos",
+      "seenAt": "2026-12-16T08:12:30.192Z",
+      "status": "used",
+      "usedAt": "2026-12-16T08:12:30.192Z"
     }
   },
   "slots": {
@@ -11033,12 +11281,23 @@
         "topicId": "6ddbb39e7f32",
         "lastError": null
       }
+    },
+    "2026-12-16": {
+      "0": {
+        "attempts": 1,
+        "status": "published",
+        "startedAt": "2026-12-16T08:12:30.192Z",
+        "articleId": "98c9fb6a05be",
+        "publishedAt": "2026-12-16T08:12:30.192Z",
+        "topicId": "07b2353aeb0d",
+        "lastError": null
+      }
     }
   },
   "lastRun": {
-    "at": "2026-12-15T10:12:31.653Z",
-    "runId": "20261215101231-cacd",
-    "published": 2,
+    "at": "2026-12-16T08:12:29.458Z",
+    "runId": "20261216081229-3a6e",
+    "published": 1,
     "stopped": null
   },
   "caricatures": {
