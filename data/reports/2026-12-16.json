@@ -1,8 +1,15 @@
 {
   "date": "2026-12-16",
   "target": 5,
-  "publishedCount": 3,
+  "publishedCount": 4,
   "articles": [
+    {
+      "id": "fd1682423197",
+      "ref": "261216-05",
+      "title": "Démographie : Quatre heures de sommet pour saluer un léger ralentissement de courbe sans savoir quoi en faire",
+      "category": "environnement",
+      "slug": "demographie-quatre-heures-de-sommet-pour-saluer-un-leger"
+    },
     {
       "id": "98c9fb6a05be",
       "ref": "261216-01",
@@ -62,34 +69,39 @@
     {
       "idx": 3,
       "hhmm": "10:40",
-      "attempts": 2,
+      "attempts": 3,
       "status": "failed",
-      "startedAt": "2026-12-16T10:12:43.755Z",
-      "lastError": "gemini_unavailable: Gemini indisponible apres 2 tentatives (504): {\"error\":{\"code\":504,\"message\":\"Deadline expired before operation could complete.\",\"status\":\"DEADLINE_EXCEEDED\"}}"
+      "startedAt": "2026-12-16T10:42:30.920Z",
+      "lastError": "corps_trop_court"
     },
     {
       "idx": 4,
       "hhmm": "11:10",
-      "status": "pending",
-      "attempts": 0
+      "attempts": 1,
+      "status": "published",
+      "startedAt": "2026-12-16T10:43:00.748Z",
+      "articleId": "fd1682423197",
+      "publishedAt": "2026-12-16T10:43:00.748Z",
+      "topicId": "014243fc3d51",
+      "lastError": null
     }
   ],
-  "rejections": 1,
-  "quarantined": 25,
+  "rejections": 2,
+  "quarantined": 26,
   "api": {
-    "calls": 11,
-    "inputTokens": 32461,
-    "outputTokens": 17018,
-    "costUsd": 0.169939,
+    "calls": 19,
+    "inputTokens": 53737,
+    "outputTokens": 29384,
+    "costUsd": 0.29131,
     "dailyCapUsd": 1,
-    "monthCostUsd": 4.180043,
+    "monthCostUsd": 4.301414,
     "monthlyCapUsd": 15
   },
   "paused": false,
   "lastRun": {
-    "at": "2026-12-16T10:12:42.972Z",
-    "runId": "20261216101242-46c6",
-    "published": 0,
-    "stopped": "gemini_unavailable"
+    "at": "2026-12-16T10:42:30.337Z",
+    "runId": "20261216104230-aa6b",
+    "published": 1,
+    "stopped": null
   }
 }

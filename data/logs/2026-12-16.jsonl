@@ -102,3 +102,48 @@
 {"ts":"2026-12-16T10:14:22.774Z","runId":"20261216101242-46c6","level":"warn","event":"gemini.fallback_model","from":"gemini-3.6-flash","to":"gemini-3.8-flash"}
 {"ts":"2026-12-16T10:15:51.795Z","runId":"20261216101242-46c6","level":"warn","event":"gemini.retry","purpose":"generate","status":504,"attempt":1,"delayMs":4078}
 {"ts":"2026-12-16T10:16:04.070Z","runId":"20261216101242-46c6","level":"error","event":"cycle.stopped","reason":"gemini_unavailable","error":"Gemini indisponible apres 2 tentatives (504): {\"error\":{\"code\":504,\"message\":\"Deadline expired before operation could complete.\",\"status\":\"DEADLINE_EXCEEDED\"}}"}
+{"ts":"2026-12-16T10:42:30.349Z","runId":"20261216104230-aa6b","level":"info","event":"cycle.start","date":"2026-12-16","due":["2026-12-16#3","2026-12-16#4"],"remainingToday":2,"dryRun":false}
+{"ts":"2026-12-16T10:42:30.918Z","runId":"20261216104230-aa6b","level":"info","event":"collect.feed_ok","feed":"franceinfo-une","parsed":30,"kept":25}
+{"ts":"2026-12-16T10:42:30.919Z","runId":"20261216104230-aa6b","level":"info","event":"collect.feed_ok","feed":"lemonde-une","parsed":16,"kept":16}
+{"ts":"2026-12-16T10:42:30.919Z","runId":"20261216104230-aa6b","level":"info","event":"collect.feed_ok","feed":"liberation","parsed":20,"kept":20}
+{"ts":"2026-12-16T10:42:30.919Z","runId":"20261216104230-aa6b","level":"warn","event":"collect.feed_failed","feed":"france24","error":"HTTP 403"}
+{"ts":"2026-12-16T10:42:30.919Z","runId":"20261216104230-aa6b","level":"info","event":"collect.feed_ok","feed":"lemonde-politique","parsed":20,"kept":17}
+{"ts":"2026-12-16T10:42:30.919Z","runId":"20261216104230-aa6b","level":"info","event":"collect.feed_ok","feed":"franceinfo-politique","parsed":20,"kept":20}
+{"ts":"2026-12-16T10:42:30.919Z","runId":"20261216104230-aa6b","level":"info","event":"collect.feed_ok","feed":"lemonde-international","parsed":20,"kept":11}
+{"ts":"2026-12-16T10:42:30.919Z","runId":"20261216104230-aa6b","level":"info","event":"collect.feed_ok","feed":"lemonde-eco","parsed":20,"kept":13}
+{"ts":"2026-12-16T10:42:30.919Z","runId":"20261216104230-aa6b","level":"info","event":"collect.feed_ok","feed":"lemonde-pixels","parsed":20,"kept":14}
+{"ts":"2026-12-16T10:42:30.919Z","runId":"20261216104230-aa6b","level":"info","event":"collect.feed_ok","feed":"lemonde-culture","parsed":20,"kept":16}
+{"ts":"2026-12-16T10:42:30.919Z","runId":"20261216104230-aa6b","level":"info","event":"collect.feed_ok","feed":"lemonde-sport","parsed":20,"kept":5}
+{"ts":"2026-12-16T10:42:30.919Z","runId":"20261216104230-aa6b","level":"info","event":"collect.feed_ok","feed":"lemonde-planete","parsed":20,"kept":7}
+{"ts":"2026-12-16T10:42:30.919Z","runId":"20261216104230-aa6b","level":"info","event":"collect.done","items":164}
+{"ts":"2026-12-16T10:42:31.004Z","runId":"20261216104230-aa6b","level":"info","event":"topic.selection","slot":"2026-12-16#3","target":"environnement","candidates":164,"rejected":3,"chosen":"La baisse des naissances a ralenti en France, un possible « point de bascule »","score":5.5}
+{"ts":"2026-12-16T10:42:44.870Z","runId":"20261216104230-aa6b","level":"info","event":"gemini.call","purpose":"generate","model":"gemini-3.6-flash","inputTokens":4696,"outputTokens":2479,"costUsd":0.025637}
+{"ts":"2026-12-16T10:42:44.940Z","runId":"20261216104230-aa6b","level":"warn","event":"validate.deterministic_failed","slot":"2026-12-16#3","attempt":1,"issues":["chapo_trop_long","copie_source"]}
+{"ts":"2026-12-16T10:43:00.637Z","runId":"20261216104230-aa6b","level":"info","event":"gemini.call","purpose":"generate","model":"gemini-3.6-flash","inputTokens":4754,"outputTokens":3188,"costUsd":0.031041}
+{"ts":"2026-12-16T10:43:00.708Z","runId":"20261216104230-aa6b","level":"warn","event":"validate.deterministic_failed","slot":"2026-12-16#3","attempt":2,"issues":["corps_trop_court"]}
+{"ts":"2026-12-16T10:43:00.709Z","runId":"20261216104230-aa6b","level":"warn","event":"slot.quarantined","slot":"2026-12-16#3","reasons":["corps_trop_court"]}
+{"ts":"2026-12-16T10:43:00.748Z","runId":"20261216104230-aa6b","level":"warn","event":"slot.failed","slot":"2026-12-16#3","reason":"corps_trop_court"}
+{"ts":"2026-12-16T10:43:00.824Z","runId":"20261216104230-aa6b","level":"info","event":"topic.selection","slot":"2026-12-16#4","target":"environnement","candidates":164,"rejected":3,"chosen":"La baisse des naissances a ralenti en France, un possible « point de bascule »","score":5.5}
+{"ts":"2026-12-16T10:43:19.350Z","runId":"20261216104230-aa6b","level":"info","event":"gemini.call","purpose":"generate","model":"gemini-3.6-flash","inputTokens":4694,"outputTokens":2791,"costUsd":0.027974}
+{"ts":"2026-12-16T10:43:19.409Z","runId":"20261216104230-aa6b","level":"warn","event":"validate.deterministic_failed","slot":"2026-12-16#4","attempt":1,"issues":["titre_trop_long","copie_source"]}
+{"ts":"2026-12-16T10:44:48.557Z","runId":"20261216104230-aa6b","level":"warn","event":"gemini.retry","purpose":"generate","status":504,"attempt":1,"delayMs":4792}
+{"ts":"2026-12-16T10:45:34.070Z","runId":"20261216104230-aa6b","level":"info","event":"gemini.call","purpose":"generate","model":"gemini-3.6-flash","inputTokens":4752,"outputTokens":2843,"costUsd":0.028451}
+{"ts":"2026-12-16T10:45:38.896Z","runId":"20261216104230-aa6b","level":"info","event":"gemini.call","purpose":"judge","model":"gemini-3.5-flash-lite","inputTokens":827,"outputTokens":56,"costUsd":0.000388}
+{"ts":"2026-12-16T10:45:38.896Z","runId":"20261216104230-aa6b","level":"info","event":"judge.result","slot":"2026-12-16#4","attempt":2,"humor":7,"coherence":9,"risk":0,"issues":[]}
+{"ts":"2026-12-16T10:45:38.905Z","runId":"20261216104230-aa6b","level":"info","event":"publish.ok","slot":"2026-12-16#4","id":"fd1682423197","slug":"demographie-quatre-heures-de-sommet-pour-saluer-un-leger","url":"/articles/demographie-quatre-heures-de-sommet-pour-saluer-un-leger/","attempt":2,"dryRun":false}
+{"ts":"2026-12-16T10:45:39.351Z","runId":"20261216104230-aa6b","level":"info","event":"collect.feed_ok","feed":"franceinfo-une","parsed":30,"kept":25}
+{"ts":"2026-12-16T10:45:39.352Z","runId":"20261216104230-aa6b","level":"info","event":"collect.feed_ok","feed":"lemonde-une","parsed":16,"kept":16}
+{"ts":"2026-12-16T10:45:39.352Z","runId":"20261216104230-aa6b","level":"info","event":"collect.feed_ok","feed":"liberation","parsed":20,"kept":20}
+{"ts":"2026-12-16T10:45:39.352Z","runId":"20261216104230-aa6b","level":"info","event":"collect.feed_ok","feed":"france24","parsed":24,"kept":24}
+{"ts":"2026-12-16T10:45:39.352Z","runId":"20261216104230-aa6b","level":"info","event":"collect.feed_ok","feed":"lemonde-politique","parsed":20,"kept":17}
+{"ts":"2026-12-16T10:45:39.352Z","runId":"20261216104230-aa6b","level":"info","event":"collect.feed_ok","feed":"franceinfo-politique","parsed":20,"kept":20}
+{"ts":"2026-12-16T10:45:39.352Z","runId":"20261216104230-aa6b","level":"info","event":"collect.feed_ok","feed":"lemonde-international","parsed":20,"kept":11}
+{"ts":"2026-12-16T10:45:39.352Z","runId":"20261216104230-aa6b","level":"info","event":"collect.feed_ok","feed":"lemonde-eco","parsed":20,"kept":13}
+{"ts":"2026-12-16T10:45:39.352Z","runId":"20261216104230-aa6b","level":"info","event":"collect.feed_ok","feed":"lemonde-pixels","parsed":20,"kept":14}
+{"ts":"2026-12-16T10:45:39.352Z","runId":"20261216104230-aa6b","level":"info","event":"collect.feed_ok","feed":"lemonde-culture","parsed":20,"kept":16}
+{"ts":"2026-12-16T10:45:39.352Z","runId":"20261216104230-aa6b","level":"info","event":"collect.feed_ok","feed":"lemonde-sport","parsed":20,"kept":5}
+{"ts":"2026-12-16T10:45:39.352Z","runId":"20261216104230-aa6b","level":"info","event":"collect.feed_ok","feed":"lemonde-planete","parsed":20,"kept":7}
+{"ts":"2026-12-16T10:47:08.560Z","runId":"20261216104230-aa6b","level":"warn","event":"gemini.retry","purpose":"caricature","status":504,"attempt":1,"delayMs":4772}
+{"ts":"2026-12-16T10:47:18.054Z","runId":"20261216104230-aa6b","level":"info","event":"gemini.call","purpose":"caricature","model":"gemini-3.6-flash","inputTokens":297,"outputTokens":907,"costUsd":0.007248}
+{"ts":"2026-12-16T10:47:21.857Z","runId":"20261216104230-aa6b","level":"info","event":"gemini.call","purpose":"image_judge","model":"gemini-3.5-flash-lite","inputTokens":1256,"outputTokens":102,"costUsd":0.000632}
+{"ts":"2026-12-16T10:47:21.857Z","runId":"20261216104230-aa6b","level":"warn","event":"image.rejected","slot":"caricature#2026-12-16","problems":["Présence de signatures et textes illisibles en bas de l'image (Apiel Je, 2015 et @Botcctcuelin.)"],"flags":{"person":false,"text":true,"photo":false,"disturbing":false}}

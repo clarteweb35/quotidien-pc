@@ -2307,6 +2307,95 @@
       "judge": null,
       "status": "quarantined",
       "retries": 0
+    },
+    {
+      "id": "c42a0610ed19",
+      "createdAt": "2026-12-16T10:42:30.920Z",
+      "slotKey": "2026-12-16#3",
+      "topic": {
+        "id": "014243fc3d51",
+        "title": "La baisse des naissances a ralenti en France, un possible « point de bascule »",
+        "summary": "Dans son rapport annuel, l’Institut national d’études démographiques relève que la baisse des naissances sur les dix premiers mois de 2026 n’est que de 1,1 % par rapport à 2025, contre 2,6 % en 2025 et 2,8 % en 2024.",
+        "url": "https://www.lemonde.fr/societe/article/2026/12/15/demographie-la-baisse-de-la-natalite-en-recul-en-2026-un-possible-un-point-de-bascule_6821903_3224.html",
+        "publishedAt": "2026-12-15T18:50:04.000Z",
+        "feedId": "lemonde-planete",
+        "sourceName": "Le Monde - Planète",
+        "category": "environnement",
+        "score": 5.5,
+        "kind": "news",
+        "forcedCategory": "environnement"
+      },
+      "article": {
+        "status": "ready_for_review",
+        "rejection_reason": "",
+        "title": "Démographie : Les experts saluent le retour du bébé sauvage dans plusieurs maternités françaises",
+        "chapo": "En observant que la baisse du nombre de nouveau-nés marque le pas cette année, les experts en biodiversité humaine saluent un timide sursaut écologique. Des observateurs armés de jumelles scrutent désormais les berceaux dans les maternités.",
+        "category": "environnement",
+        "tags": [
+          "démographie",
+          "environnement",
+          "biodiversité",
+          "statistiques",
+          "naissance"
+        ],
+        "seo_description": "L'Ined constate une décélération du déclin des naissances en 2026. Des experts en biodiversité installent des affûts pour observer les premiers spécimens.",
+        "angle": "Traiter la légère décélération de la baisse des naissances en France comme la réintroduction réussie d'une espèce protégée en milieu naturel.",
+        "fictional_elements": [
+          "L'Observatoire de la faune berçante",
+          "Les stations d'observation en matériel de camouflage dans les maternités",
+          "Les corridors de tranquillité pour parents"
+        ],
+        "author": "Éva Porée",
+        "image_prompt": "Des observateurs en tenue de camouflage militaire postés discrètement derrière un paravent pastel dans le couloir d'une maternité, observant une poussette vide avec des jumelles.",
+        "image_alt": "Deux observateurs en camouflage regardant une poussette dans le couloir d'une maternité.",
+        "quality_checks": {
+          "facts_verified": true,
+          "fiction_clearly_satirical": true,
+          "no_invented_quotes": true,
+          "no_personal_attack": true,
+          "original_angle": true,
+          "no_known_duplicate": true
+        },
+        "body": [
+          {
+            "kind": "p",
+            "text": "C’est une statistique que les spécialistes de la biodiversité hexagonale n'osaient plus espérer. Après plusieurs années d'érosion continue des naissances, les derniers relevés démographiques font état d'une baisse nettement moins marquée que les deux années précédentes. Un infléchissement aussitôt qualifié de point de bascule par des scientifiques émerveillés devant leurs tableurs."
+          },
+          {
+            "kind": "h2",
+            "text": "Des affûts installés dans les couloirs des maternités"
+          },
+          {
+            "kind": "p",
+            "text": "Pour valider ces données sur le terrain, plusieurs équipes de naturalistes ont déployé des stations d'observation discrètes à proximité des biberonneries. Vêtus de camouflages adaptés aux tons pastel des salles d'accouchement, les chercheurs tentent d’immortaliser le passage des rares spécimens enregistrés cet automne."
+          },
+          {
+            "kind": "p",
+            "text": "Selon les experts de l'écosystème familial, ce ralentissement du déclin pourrait s'expliquer par un retour très localisé de conditions favorables, comme la présence ponctuelle de tétines de première nécessité et l'abondance de couches en promotion dans les grands magasins."
+          },
+          {
+            "kind": "h2",
+            "text": "Création de corridors de tranquillité pour parents"
+          },
+          {
+            "kind": "p",
+            "text": "Afin de consolider ce frémissement, les autorités écologiques préconisent la mise en place d'espaces protégés où le nourrisson pourrait s'épanouir à l'abri des prédateurs naturels que sont le prix des poussettes doubles et la pénurie de places en crèche."
+          },
+          {
+            "kind": "p",
+            "text": "Si le mouvement venait à se confirmer, les spécialistes n'excluent pas de déclarer le berceau français comme zone d'intérêt écologique prioritaire d'ici la fin de la décennie."
+          }
+        ]
+      },
+      "issues": [
+        {
+          "code": "corps_trop_court",
+          "msg": "Corps: 214 mots (minimum 280)"
+        }
+      ],
+      "judge": null,
+      "status": "quarantined",
+      "retries": 0
     }
   ],
   "history": [
@@ -2628,6 +2717,18 @@
       "messages": [
         "Titre: 139 caracteres (maximum 120)",
         "Passage recopie de la source"
+      ]
+    },
+    {
+      "ts": "2026-12-16T10:42:30.920Z",
+      "slot": "2026-12-16#3",
+      "topic": "La baisse des naissances a ralenti en France, un possible « point de bascule »",
+      "stage": "validation",
+      "reasons": [
+        "corps_trop_court"
+      ],
+      "messages": [
+        "Corps: 214 mots (minimum 280)"
       ]
     }
   ]

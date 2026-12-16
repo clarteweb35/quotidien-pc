@@ -5,6 +5,11 @@ Formats : `.jpg`, `.png`, `.webp` · paysage 16:9 conseillé, 1280 px de large m
 
 ## Sans image (40)
 
+### `261216-05` — Démographie : Quatre heures de sommet pour saluer un léger ralentissement de courbe sans savoir quoi en faire
+- Rubrique : environnement
+- Description suggérée : Une grande salle de réunion institutionnelle moderne vue du fond, avec des silhouettes d'experts de dos regardant un écran affichant une courbe presque horizontale.
+- Style conseillé : Illustration éditoriale de presse française, dessin à l'encre et aquarelle sur papier ivoire, trait expressif, palette sobre (noir, ivoire, rouge sombre, touches de couleur douce), composition lisible en format paysage.
+
 ### `261216-03` — Sénat : un texte adopté à l'unanimité déclenche l'ouverture immédiate d'une cellule de crise
 - Rubrique : politique
 - Description suggérée : Un grand hémicycle parlementaire feutré avec des fauteuils en velours rouge, où des sièges dorés sont occupés par des silhouettes de parlementaires vus de dos, observant avec perplexité un tableau d'affichage électronique affichant un résultat parfaitement vert.
@@ -198,11 +203,6 @@ Formats : `.jpg`, `.png`, `.webp` · paysage 16:9 conseillé, 1280 px de large m
 ### `261208-03` — Échéances politiques : la France érige l’annonce de la date de décision au rang de passion nationale
 - Rubrique : societe
 - Description suggérée : Un grand tableau noir au milieu d'une salle municipale vide, sur lequel est inscrite à la craie une date entourée de plusieurs cercles, tandis que des badauds en manteaux d'hiver contemplent l'ardoise dans un silence solennel.
-- Style conseillé : Illustration éditoriale de presse française, dessin à l'encre et aquarelle sur papier ivoire, trait expressif, palette sobre (noir, ivoire, rouge sombre, touches de couleur douce), composition lisible en format paysage.
-
-### `261208-02` — Adaptation climat : le plan à 50 milliards financé par les promesses de 2035
-- Rubrique : environnement
-- Description suggérée : Un immense chèque en carton affichant 50 milliards d'euros posé sur un chevalet vide dans une salle de ministre déserte, style dessin satirique.
 - Style conseillé : Illustration éditoriale de presse française, dessin à l'encre et aquarelle sur papier ivoire, trait expressif, palette sobre (noir, ivoire, rouge sombre, touches de couleur douce), composition lisible en format paysage.
 
 ## Déjà illustrés (0)
