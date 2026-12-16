@@ -5,6 +5,11 @@ Formats : `.jpg`, `.png`, `.webp` · paysage 16:9 conseillé, 1280 px de large m
 
 ## Sans image (40)
 
+### `261216-02` — Réseaux sociaux aux moins de 15 ans : le bilan chiffré du dispositif de contrôle d'âge
+- Rubrique : tech
+- Description suggérée : Un smartphone géant pose sur un bureau administratif recouvert de piles de formulaires en papier et d'une règle graduée en dessin de presse.
+- Style conseillé : Illustration éditoriale de presse française, dessin à l'encre et aquarelle sur papier ivoire, trait expressif, palette sobre (noir, ivoire, rouge sombre, touches de couleur douce), composition lisible en format paysage.
+
 ### `261216-01` — ÉDITO - Pour une présidentielle apaisée, remplaçons le vote par l'examen des délais d'appel
 - Rubrique : editos
 - Description suggérée : Un gigantesque calendrier mural posé dans une salle solennelle, avec une loupe géante braquée sur une date entourée de rouge, dans le style dessin de presse satirique.
@@ -198,11 +203,6 @@ Formats : `.jpg`, `.png`, `.webp` · paysage 16:9 conseillé, 1280 px de large m
 ### `261208-01` — Édito : Cessez de diaboliser les emballages, c'est ce qu'il y a de plus solide dans nos assiettes
 - Rubrique : editos
 - Description suggérée : Dessin de presse satirique montrant une assiette gastronomique dans un restaurant chic, où l'on sert un ruban de carton ondulé et des morceaux de film plastique soigneusement assaisonnés avec des herbes, ambiance élégante, sans personnage visible.
-- Style conseillé : Illustration éditoriale de presse française, dessin à l'encre et aquarelle sur papier ivoire, trait expressif, palette sobre (noir, ivoire, rouge sombre, touches de couleur douce), composition lisible en format paysage.
-
-### `261207-05` — Plan climat à 50 milliards : le gouvernement exige un réchauffement d'au moins 4 °C pour rentabiliser l'investissement
-- Rubrique : politique
-- Description suggérée : Un thermometre geant en verre pose sur un pupitre officiel de ministere, entoure de piles de dossiers administratifs et de graphiques financiers ascendants, dessin de presse.
 - Style conseillé : Illustration éditoriale de presse française, dessin à l'encre et aquarelle sur papier ivoire, trait expressif, palette sobre (noir, ivoire, rouge sombre, touches de couleur douce), composition lisible en format paysage.
 
 ## Déjà illustrés (0)

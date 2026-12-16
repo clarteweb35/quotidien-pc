@@ -9312,6 +9312,38 @@
       "seenAt": "2026-12-16T08:12:30.192Z",
       "status": "used",
       "usedAt": "2026-12-16T08:12:30.192Z"
+    },
+    "38530a1a20e0": {
+      "title": "« L’anthropomorphisation des IA relève d’un choix de conception que l’on peut contester »",
+      "url": "https://www.lemonde.fr/idees/article/2026/12/15/l-anthropomorphisation-des-ia-releve-d-un-choix-de-conception-que-l-on-peut-contester_6821857_3232.html",
+      "category": "tech",
+      "seenAt": "2026-12-16T08:42:36.628Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "53e6016a18af": {
+      "title": "Antonin Bergeaud, économiste : « Avec l’IA, la plus grande menace n’est pas tant la disparition de l’emploi que sa dégradation »",
+      "url": "https://www.lemonde.fr/campus/article/2026/12/15/antonin-bergeaud-economiste-avec-l-ia-la-plus-grande-menace-n-est-pas-tant-la-disparition-de-l-emploi-que-sa-degradation_6821837_4401467.html",
+      "category": "tech",
+      "seenAt": "2026-12-16T08:42:36.628Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "2330a9c5a854": {
+      "title": "« Les “jouets IA” sont, pour les enfants, un parent de substitution, une figure d’attachement artificielle »",
+      "url": "https://www.lemonde.fr/idees/article/2026/12/15/les-jouets-ia-sont-pour-les-enfants-un-parent-de-substitution-une-figure-d-attachement-artificielle_6821790_3232.html",
+      "category": "tech",
+      "seenAt": "2026-12-16T08:42:36.628Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "049e57dbcc71": {
+      "title": "Interdiction des réseaux sociaux aux moins de 15 ans : le nouveau projet de loi sera examiné en janvier à l’Assemblée",
+      "url": "https://www.lemonde.fr/pixels/article/2026/12/15/interdiction-des-reseaux-sociaux-aux-moins-de-15-ans-le-nouveau-projet-de-loi-sera-examine-en-janvier-a-l-assemblee_6821839_4408996.html",
+      "category": "tech",
+      "seenAt": "2026-12-16T08:42:36.628Z",
+      "status": "used",
+      "usedAt": "2026-12-16T08:42:36.628Z"
     }
   },
   "slots": {
@@ -11291,12 +11323,21 @@
         "publishedAt": "2026-12-16T08:12:30.192Z",
         "topicId": "07b2353aeb0d",
         "lastError": null
+      },
+      "1": {
+        "attempts": 1,
+        "status": "published",
+        "startedAt": "2026-12-16T08:42:36.628Z",
+        "articleId": "db6ed2168768",
+        "publishedAt": "2026-12-16T08:42:36.628Z",
+        "topicId": "049e57dbcc71",
+        "lastError": null
       }
     }
   },
   "lastRun": {
-    "at": "2026-12-16T08:12:29.458Z",
-    "runId": "20261216081229-3a6e",
+    "at": "2026-12-16T08:42:36.171Z",
+    "runId": "20261216084236-771f",
     "published": 1,
     "stopped": null
   },

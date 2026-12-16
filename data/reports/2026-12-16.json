@@ -1,7 +1,7 @@
 {
   "date": "2026-12-16",
   "target": 5,
-  "publishedCount": 1,
+  "publishedCount": 2,
   "articles": [
     {
       "id": "98c9fb6a05be",
@@ -9,6 +9,13 @@
       "title": "ÉDITO - Pour une présidentielle apaisée, remplaçons le vote par l'examen des délais d'appel",
       "category": "editos",
       "slug": "edito-pour-une-presidentielle-apaisee-remplacons-le-vote"
+    },
+    {
+      "id": "db6ed2168768",
+      "ref": "261216-02",
+      "title": "Réseaux sociaux aux moins de 15 ans : le bilan chiffré du dispositif de contrôle d'âge",
+      "category": "tech",
+      "slug": "reseaux-sociaux-aux-moins-de-15-ans-le-bilan-chiffre-du"
     }
   ],
   "slots": [
@@ -26,8 +33,13 @@
     {
       "idx": 1,
       "hhmm": "09:40",
-      "status": "pending",
-      "attempts": 0
+      "attempts": 1,
+      "status": "published",
+      "startedAt": "2026-12-16T08:42:36.628Z",
+      "articleId": "db6ed2168768",
+      "publishedAt": "2026-12-16T08:42:36.628Z",
+      "topicId": "049e57dbcc71",
+      "lastError": null
     },
     {
       "idx": 2,
@@ -51,18 +63,18 @@
   "rejections": 0,
   "quarantined": 24,
   "api": {
-    "calls": 2,
-    "inputTokens": 5838,
-    "outputTokens": 2792,
-    "costUsd": 0.028036,
+    "calls": 6,
+    "inputTokens": 12706,
+    "outputTokens": 5425,
+    "costUsd": 0.054806,
     "dailyCapUsd": 1,
-    "monthCostUsd": 4.03814,
+    "monthCostUsd": 4.06491,
     "monthlyCapUsd": 15
   },
   "paused": false,
   "lastRun": {
-    "at": "2026-12-16T08:12:29.458Z",
-    "runId": "20261216081229-3a6e",
+    "at": "2026-12-16T08:42:36.171Z",
+    "runId": "20261216084236-771f",
     "published": 1,
     "stopped": null
   }
