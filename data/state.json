@@ -9344,6 +9344,126 @@
       "seenAt": "2026-12-16T08:42:36.628Z",
       "status": "used",
       "usedAt": "2026-12-16T08:42:36.628Z"
+    },
+    "c456fdcdb896": {
+      "title": "Hommage national à Ginette Kolinka : le grand rabbin de France appelle le RN, qui maintient sa présence, à faire « un pas de retrait »",
+      "url": "https://www.lemonde.fr/politique/article/2026/12/16/hommage-national-a-ginette-kolinka-le-grand-rabbin-de-france-appelle-le-rn-qui-maintient-sa-presence-a-faire-un-pas-de-retrait_6822170_823448.html",
+      "category": "politique",
+      "seenAt": "2026-12-16T09:12:42.899Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "cf054f0f599d": {
+      "title": "Hartmut Rosa : « Le rêve européen reste le meilleur antidote contre la guerre, même si l’Allemagne semble ne pas toujours le comprendre »",
+      "url": "https://www.lemonde.fr/international/article/2026/12/16/hartmut-rosa-le-reve-europeen-reste-le-meilleur-antidote-contre-la-guerre-meme-si-l-allemagne-semble-ne-pas-toujours-le-comprendre_6822156_3210.html",
+      "category": "politique",
+      "seenAt": "2026-12-16T09:12:42.899Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "c879f4b784b9": {
+      "title": "Le RN présent à l'hommage national à Ginette Kolinka, antisémitisme, présidentielle... Le \"8h30 franceinfo\" de Haïm Korsia",
+      "url": "https://www.franceinfo.fr/replay-radio/8h30-fauvelle-dely/le-rn-present-a-l-hommage-national-a-ginette-kolinka-antisemitisme-presidentielle-le-8h30-franceinfo-de-haim-korsia_8310270.html#xtor=RSS-3-%5Bpolitique%5D",
+      "category": "politique",
+      "seenAt": "2026-12-16T09:12:42.899Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "2fa077cfd69c": {
+      "title": "Hommage à Ginette Kolinka : \"Monsieur Macron devrait surtout réfléchir à sa responsabilité directe dans le retour de l'antisémitisme\", répond Jean-Philippe Tanguy au président",
+      "url": "https://www.franceinfo.fr/politique/hommage-a-ginette-kolinka-monsieur-macron-devrait-surtout-reflechir-a-sa-responsabilite-directe-dans-le-retour-de-l-antisemitisme-repond-jean-philippe-tanguy-au-president_8331462.html#xtor=RSS-3-%5Bpolitique%5D",
+      "category": "politique",
+      "seenAt": "2026-12-16T09:12:42.899Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "0f3f38334cfb": {
+      "title": "EDITO. L'instrumentalisation jugée \"indécente\" de l'hommage national à Ginette Kolinka par Marine Le Pen",
+      "url": "https://www.franceinfo.fr/replay-radio/l-edito-politique/edito-l-instrumentalisation-jugee-indecente-de-l-hommage-national-a-ginette-kolinka-par-marine-le-pen_8310312.html#xtor=RSS-3-%5Bpolitique%5D",
+      "category": "politique",
+      "seenAt": "2026-12-16T09:12:42.899Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "438f576b8777": {
+      "title": "Hommage national à Ginette Kolinka : Emmanuel Macron appelle le RN à \"l'esprit de décence\"",
+      "url": "https://www.franceinfo.fr/societe/shoah/ginette-kolinka/hommage-national-a-ginette-kolinka-emmanuel-macron-appelle-le-rn-a-l-esprit-de-decence_8331465.html#xtor=RSS-3-%5Bpolitique%5D",
+      "category": "politique",
+      "seenAt": "2026-12-16T09:12:42.899Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "d16fb137f18e": {
+      "title": "À suivre Loïc de la Mornais : \"J'ai failli perdre mon bébé\", raconte Julie Martinez, élue PS agressée",
+      "url": "https://www.franceinfo.fr/replay-magazine/franceinfo/a-suivre-avec-loic-de-la-mornais/a-suivre-loic-de-la-mornais-j-ai-failli-perdre-mon-bebe-raconte-julie-martinez-elue-ps-agressee_8331432.html#xtor=RSS-3-%5Bpolitique%5D",
+      "category": "politique",
+      "seenAt": "2026-12-16T09:12:42.899Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "9178c451c64c": {
+      "title": "À suivre Loïc de la Mornais : le RN a-t-il sa place à l'hommage à Ginette Kolinka ?",
+      "url": "https://www.franceinfo.fr/replay-magazine/franceinfo/a-suivre-avec-loic-de-la-mornais/a-suivre-loic-de-la-mornais-le-rn-a-t-il-sa-place-a-l-hommage-a-ginette-kolinka_8331372.html#xtor=RSS-3-%5Bpolitique%5D",
+      "category": "politique",
+      "seenAt": "2026-12-16T09:12:42.899Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "3ded1322f4ee": {
+      "title": "Le député RN Julien Odoul associe la gauche à une \"idéologie pédophile\", les députés PS réclament des sanctions",
+      "url": "https://www.franceinfo.fr/politique/front-national/le-depute-rn-julien-odoul-associe-la-gauche-a-une-ideologie-pedophile-les-deputes-ps-reclament-des-sanctions_8330940.html#xtor=RSS-3-%5Bpolitique%5D",
+      "category": "politique",
+      "seenAt": "2026-12-16T09:12:42.899Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "8696a0918b8f": {
+      "title": "Emmanuel Macron appelle le RN à \"tirer les conclusions\" de l'opposition de la famille de Ginette Kolinka à sa présence à l'hommage national",
+      "url": "https://www.franceinfo.fr/societe/shoah/ginette-kolinka/hommage-national-a-ginette-kolinka-emmanuel-macron-appelle-le-rn-a-tirer-les-conclusions-de-l-opposition-de-la-famille-a-sa-presence_8330961.html#xtor=RSS-3-%5Bpolitique%5D",
+      "category": "politique",
+      "seenAt": "2026-12-16T09:12:42.899Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "055f72afa59b": {
+      "title": "\"Ma grossesse est à haut risque\" : l'élue PS violemment agressée, témoigne pour la première fois.",
+      "url": "https://www.franceinfo.fr/politique/ps/ma-grossesse-est-a-haut-risque-l-elue-ps-vi0lemment-agressee-temoigne-pour-la-premiere-fois_8330925.html#xtor=RSS-3-%5Bpolitique%5D",
+      "category": "politique",
+      "seenAt": "2026-12-16T09:12:42.899Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "8c5de76b7700": {
+      "title": "Hommage à Ginette Kolinka : le RN persiste... Les Informés du mardi 15 décembre 2026",
+      "url": "https://www.franceinfo.fr/replay-radio/les-informes-de-france-info/hommage-a-ginette-kolinka-le-rn-persiste-les-informes-du-mardi-15-decembre-2026_8307726.html#xtor=RSS-3-%5Bpolitique%5D",
+      "category": "politique",
+      "seenAt": "2026-12-16T09:12:42.899Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "d78b8958fffb": {
+      "title": "Hommage national à Ginette Kolinka : la présence du RN à la cérémonie embarrasse et divise",
+      "url": "https://www.franceinfo.fr/societe/shoah/ginette-kolinka/hommage-national-a-ginette-kolinka-la-presence-du-rn-a-la-ceremonie-embarrasse-et-divise_8330829.html#xtor=RSS-3-%5Bpolitique%5D",
+      "category": "politique",
+      "seenAt": "2026-12-16T09:12:42.899Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "5f1bbdd92aca": {
+      "title": "Hommage national à Ginette Kolinka : \"Sur le plan moral, on est heurté\", par la présence du RN, estime Violette Spillebout",
+      "url": "https://www.franceinfo.fr/societe/shoah/ginette-kolinka/hommage-national-a-ginette-kolinka-sur-le-plan-moral-on-est-heurte-par-la-presence-du-rn-estime-violette-spillebout_8330772.html#xtor=RSS-3-%5Bpolitique%5D",
+      "category": "politique",
+      "seenAt": "2026-12-16T09:12:42.899Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "0f194010d89f": {
+      "title": "Le Sénat adopte à l’unanimité le projet de loi contre le racisme et l’antisémitisme, malgré des réserves sur sa portée",
+      "url": "https://www.lemonde.fr/politique/article/2026/12/16/le-senat-adopte-a-l-unanimite-le-projet-de-loi-contre-le-racisme-et-l-antisemitisme-malgre-des-reserves-sur-sa-portee_6821929_823448.html",
+      "category": "politique",
+      "seenAt": "2026-12-16T09:12:42.899Z",
+      "status": "used",
+      "usedAt": "2026-12-16T09:12:42.899Z"
     }
   },
   "slots": {
@@ -11332,12 +11452,21 @@
         "publishedAt": "2026-12-16T08:42:36.628Z",
         "topicId": "049e57dbcc71",
         "lastError": null
+      },
+      "2": {
+        "attempts": 1,
+        "status": "published",
+        "startedAt": "2026-12-16T09:12:42.899Z",
+        "articleId": "11b1968c0a35",
+        "publishedAt": "2026-12-16T09:12:42.899Z",
+        "topicId": "0f194010d89f",
+        "lastError": null
       }
     }
   },
   "lastRun": {
-    "at": "2026-12-16T08:42:36.171Z",
-    "runId": "20261216084236-771f",
+    "at": "2026-12-16T09:12:41.849Z",
+    "runId": "20261216091241-a0db",
     "published": 1,
     "stopped": null
   },

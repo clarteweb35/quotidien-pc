@@ -5,6 +5,11 @@ Formats : `.jpg`, `.png`, `.webp` · paysage 16:9 conseillé, 1280 px de large m
 
 ## Sans image (40)
 
+### `261216-03` — Sénat : un texte adopté à l'unanimité déclenche l'ouverture immédiate d'une cellule de crise
+- Rubrique : politique
+- Description suggérée : Un grand hémicycle parlementaire feutré avec des fauteuils en velours rouge, où des sièges dorés sont occupés par des silhouettes de parlementaires vus de dos, observant avec perplexité un tableau d'affichage électronique affichant un résultat parfaitement vert.
+- Style conseillé : Illustration éditoriale de presse française, dessin à l'encre et aquarelle sur papier ivoire, trait expressif, palette sobre (noir, ivoire, rouge sombre, touches de couleur douce), composition lisible en format paysage.
+
 ### `261216-02` — Réseaux sociaux aux moins de 15 ans : le bilan chiffré du dispositif de contrôle d'âge
 - Rubrique : tech
 - Description suggérée : Un smartphone géant pose sur un bureau administratif recouvert de piles de formulaires en papier et d'une règle graduée en dessin de presse.
@@ -198,11 +203,6 @@ Formats : `.jpg`, `.png`, `.webp` · paysage 16:9 conseillé, 1280 px de large m
 ### `261208-02` — Adaptation climat : le plan à 50 milliards financé par les promesses de 2035
 - Rubrique : environnement
 - Description suggérée : Un immense chèque en carton affichant 50 milliards d'euros posé sur un chevalet vide dans une salle de ministre déserte, style dessin satirique.
-- Style conseillé : Illustration éditoriale de presse française, dessin à l'encre et aquarelle sur papier ivoire, trait expressif, palette sobre (noir, ivoire, rouge sombre, touches de couleur douce), composition lisible en format paysage.
-
-### `261208-01` — Édito : Cessez de diaboliser les emballages, c'est ce qu'il y a de plus solide dans nos assiettes
-- Rubrique : editos
-- Description suggérée : Dessin de presse satirique montrant une assiette gastronomique dans un restaurant chic, où l'on sert un ruban de carton ondulé et des morceaux de film plastique soigneusement assaisonnés avec des herbes, ambiance élégante, sans personnage visible.
 - Style conseillé : Illustration éditoriale de presse française, dessin à l'encre et aquarelle sur papier ivoire, trait expressif, palette sobre (noir, ivoire, rouge sombre, touches de couleur douce), composition lisible en format paysage.
 
 ## Déjà illustrés (0)

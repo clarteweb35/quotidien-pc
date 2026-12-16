@@ -40,3 +40,24 @@
 {"ts":"2026-12-16T08:43:00.180Z","runId":"20261216084236-771f","level":"info","event":"gemini.call","purpose":"image_judge","model":"gemini-3.5-flash-lite","inputTokens":1232,"outputTokens":76,"costUsd":0.00056}
 {"ts":"2026-12-16T08:43:00.181Z","runId":"20261216084236-771f","level":"warn","event":"image.rejected","slot":"2026-12-16#1","problems":["presence of a visible apple logo on the device"],"flags":{"person":false,"text":true,"photo":false,"disturbing":false}}
 {"ts":"2026-12-16T08:43:00.192Z","runId":"20261216084236-771f","level":"info","event":"publish.ok","slot":"2026-12-16#1","id":"db6ed2168768","slug":"reseaux-sociaux-aux-moins-de-15-ans-le-bilan-chiffre-du","url":"/articles/reseaux-sociaux-aux-moins-de-15-ans-le-bilan-chiffre-du/","attempt":1,"dryRun":false}
+{"ts":"2026-12-16T09:12:41.877Z","runId":"20261216091241-a0db","level":"info","event":"cycle.start","date":"2026-12-16","due":["2026-12-16#2"],"remainingToday":3,"dryRun":false}
+{"ts":"2026-12-16T09:12:42.897Z","runId":"20261216091241-a0db","level":"info","event":"collect.feed_ok","feed":"franceinfo-une","parsed":28,"kept":25}
+{"ts":"2026-12-16T09:12:42.897Z","runId":"20261216091241-a0db","level":"info","event":"collect.feed_ok","feed":"lemonde-une","parsed":16,"kept":16}
+{"ts":"2026-12-16T09:12:42.897Z","runId":"20261216091241-a0db","level":"info","event":"collect.feed_ok","feed":"liberation","parsed":20,"kept":20}
+{"ts":"2026-12-16T09:12:42.897Z","runId":"20261216091241-a0db","level":"info","event":"collect.feed_ok","feed":"france24","parsed":24,"kept":24}
+{"ts":"2026-12-16T09:12:42.898Z","runId":"20261216091241-a0db","level":"info","event":"collect.feed_ok","feed":"lemonde-politique","parsed":20,"kept":17}
+{"ts":"2026-12-16T09:12:42.898Z","runId":"20261216091241-a0db","level":"info","event":"collect.feed_ok","feed":"franceinfo-politique","parsed":20,"kept":20}
+{"ts":"2026-12-16T09:12:42.898Z","runId":"20261216091241-a0db","level":"info","event":"collect.feed_ok","feed":"lemonde-international","parsed":20,"kept":11}
+{"ts":"2026-12-16T09:12:42.898Z","runId":"20261216091241-a0db","level":"info","event":"collect.feed_ok","feed":"lemonde-eco","parsed":20,"kept":15}
+{"ts":"2026-12-16T09:12:42.898Z","runId":"20261216091241-a0db","level":"info","event":"collect.feed_ok","feed":"lemonde-pixels","parsed":20,"kept":14}
+{"ts":"2026-12-16T09:12:42.898Z","runId":"20261216091241-a0db","level":"info","event":"collect.feed_ok","feed":"lemonde-culture","parsed":20,"kept":16}
+{"ts":"2026-12-16T09:12:42.898Z","runId":"20261216091241-a0db","level":"info","event":"collect.feed_ok","feed":"lemonde-sport","parsed":20,"kept":5}
+{"ts":"2026-12-16T09:12:42.899Z","runId":"20261216091241-a0db","level":"info","event":"collect.feed_ok","feed":"lemonde-planete","parsed":20,"kept":5}
+{"ts":"2026-12-16T09:12:42.899Z","runId":"20261216091241-a0db","level":"info","event":"collect.done","items":188}
+{"ts":"2026-12-16T09:12:43.153Z","runId":"20261216091241-a0db","level":"info","event":"topic.selection","slot":"2026-12-16#2","target":"politique","candidates":188,"rejected":14,"chosen":"Le Sénat adopte à l’unanimité le projet de loi contre le racisme et l’antisémitisme, malgré des réserves sur sa portée","score":8}
+{"ts":"2026-12-16T09:14:04.986Z","runId":"20261216091241-a0db","level":"info","event":"gemini.call","purpose":"generate","model":"gemini-3.6-flash","inputTokens":4698,"outputTokens":2855,"costUsd":0.02846}
+{"ts":"2026-12-16T09:14:05.080Z","runId":"20261216091241-a0db","level":"warn","event":"validate.deterministic_failed","slot":"2026-12-16#2","attempt":1,"issues":["titre_trop_long"]}
+{"ts":"2026-12-16T09:14:17.491Z","runId":"20261216091241-a0db","level":"info","event":"gemini.call","purpose":"generate","model":"gemini-3.6-flash","inputTokens":4748,"outputTokens":2393,"costUsd":0.02507}
+{"ts":"2026-12-16T09:14:18.642Z","runId":"20261216091241-a0db","level":"info","event":"gemini.call","purpose":"judge","model":"gemini-3.5-flash-lite","inputTokens":866,"outputTokens":82,"costUsd":0.000465}
+{"ts":"2026-12-16T09:14:18.642Z","runId":"20261216091241-a0db","level":"info","event":"judge.result","slot":"2026-12-16#2","attempt":2,"humor":7,"coherence":9,"risk":1,"issues":[]}
+{"ts":"2026-12-16T09:14:18.651Z","runId":"20261216091241-a0db","level":"info","event":"publish.ok","slot":"2026-12-16#2","id":"11b1968c0a35","slug":"senat-un-texte-adopte-a-l-unanimite-declenche-l-ouverture","url":"/articles/senat-un-texte-adopte-a-l-unanimite-declenche-l-ouverture/","attempt":2,"dryRun":false}
