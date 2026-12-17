@@ -9828,7 +9828,7 @@
       "title": "« Je ne suis pas un cheval », sur Arte Radio : fessées, gifles, morsures… Témoignages sur les souffrances subies dans l’intimité",
       "url": "https://www.lemonde.fr/culture/article/2026/12/16/je-ne-suis-pas-un-cheval-sur-arte-radio-fessees-gifles-morsures-temoignages-sur-les-souffrances-subies-dans-l-intimite_6822238_3246.html",
       "category": "culture",
-      "seenAt": "2026-12-17T09:42:35.478Z",
+      "seenAt": "2026-12-17T10:12:37.854Z",
       "status": "in_progress"
     }
   },
@@ -11873,16 +11873,16 @@
         "lastError": null
       },
       "3": {
-        "attempts": 1,
+        "attempts": 2,
         "status": "failed",
-        "startedAt": "2026-12-17T09:42:35.478Z",
+        "startedAt": "2026-12-17T10:12:37.854Z",
         "lastError": "gemini_unavailable: Gemini indisponible apres 2 tentatives (503): {\"error\":{\"code\":503,\"message\":\"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\"status\":\"UNAVAILABLE\"}}"
       }
     }
   },
   "lastRun": {
-    "at": "2026-12-17T09:42:34.493Z",
-    "runId": "20261217094234-af74",
+    "at": "2026-12-17T10:12:36.728Z",
+    "runId": "20261217101236-57bc",
     "published": 0,
     "stopped": "gemini_unavailable"
   },
