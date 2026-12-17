@@ -17,3 +17,29 @@
 {"ts":"2026-12-17T08:15:41.197Z","runId":"20261217081236-575f","level":"warn","event":"gemini.fallback_model","from":"gemini-3.6-flash","to":"gemini-3.8-flash"}
 {"ts":"2026-12-17T08:17:09.779Z","runId":"20261217081236-575f","level":"warn","event":"gemini.retry","purpose":"generate","status":504,"attempt":1,"delayMs":4955}
 {"ts":"2026-12-17T08:18:43.334Z","runId":"20261217081236-575f","level":"error","event":"cycle.stopped","reason":"gemini_unavailable","error":"Gemini indisponible apres 2 tentatives (504): {\"error\":{\"code\":504,\"message\":\"Deadline expired before operation could complete.\",\"status\":\"DEADLINE_EXCEEDED\"}}"}
+{"ts":"2026-12-17T08:42:35.784Z","runId":"20261217084235-72cd","level":"info","event":"cycle.start","date":"2026-12-17","due":["2026-12-17#0","2026-12-17#1"],"remainingToday":5,"dryRun":false}
+{"ts":"2026-12-17T08:42:36.417Z","runId":"20261217084235-72cd","level":"info","event":"collect.feed_ok","feed":"franceinfo-une","parsed":36,"kept":25}
+{"ts":"2026-12-17T08:42:36.418Z","runId":"20261217084235-72cd","level":"info","event":"collect.feed_ok","feed":"lemonde-une","parsed":16,"kept":15}
+{"ts":"2026-12-17T08:42:36.418Z","runId":"20261217084235-72cd","level":"info","event":"collect.feed_ok","feed":"liberation","parsed":20,"kept":20}
+{"ts":"2026-12-17T08:42:36.418Z","runId":"20261217084235-72cd","level":"info","event":"collect.feed_ok","feed":"france24","parsed":24,"kept":23}
+{"ts":"2026-12-17T08:42:36.418Z","runId":"20261217084235-72cd","level":"info","event":"collect.feed_ok","feed":"lemonde-politique","parsed":20,"kept":16}
+{"ts":"2026-12-17T08:42:36.418Z","runId":"20261217084235-72cd","level":"info","event":"collect.feed_ok","feed":"franceinfo-politique","parsed":20,"kept":20}
+{"ts":"2026-12-17T08:42:36.419Z","runId":"20261217084235-72cd","level":"info","event":"collect.feed_ok","feed":"lemonde-international","parsed":20,"kept":14}
+{"ts":"2026-12-17T08:42:36.419Z","runId":"20261217084235-72cd","level":"info","event":"collect.feed_ok","feed":"lemonde-eco","parsed":20,"kept":11}
+{"ts":"2026-12-17T08:42:36.419Z","runId":"20261217084235-72cd","level":"info","event":"collect.feed_ok","feed":"lemonde-pixels","parsed":20,"kept":11}
+{"ts":"2026-12-17T08:42:36.419Z","runId":"20261217084235-72cd","level":"info","event":"collect.feed_ok","feed":"lemonde-culture","parsed":20,"kept":11}
+{"ts":"2026-12-17T08:42:36.419Z","runId":"20261217084235-72cd","level":"info","event":"collect.feed_ok","feed":"lemonde-sport","parsed":20,"kept":7}
+{"ts":"2026-12-17T08:42:36.419Z","runId":"20261217084235-72cd","level":"info","event":"collect.feed_ok","feed":"lemonde-planete","parsed":20,"kept":9}
+{"ts":"2026-12-17T08:42:36.419Z","runId":"20261217084235-72cd","level":"info","event":"collect.done","items":182}
+{"ts":"2026-12-17T08:42:36.979Z","runId":"20261217084235-72cd","level":"info","event":"topic.selection","slot":"2026-12-17#0","target":"editos","candidates":182,"rejected":3,"chosen":"Les députés adoptent le projet de loi logement, en assouplissant l’interdiction de louer les passoires thermiques","score":8.5}
+{"ts":"2026-12-17T08:43:26.395Z","runId":"20261217084235-72cd","level":"info","event":"gemini.call","purpose":"generate","model":"gemini-3.6-flash","inputTokens":4825,"outputTokens":2657,"costUsd":0.027165}
+{"ts":"2026-12-17T08:43:31.316Z","runId":"20261217084235-72cd","level":"info","event":"gemini.call","purpose":"judge","model":"gemini-3.5-flash-lite","inputTokens":876,"outputTokens":77,"costUsd":0.000455}
+{"ts":"2026-12-17T08:43:31.316Z","runId":"20261217084235-72cd","level":"info","event":"judge.result","slot":"2026-12-17#0","attempt":1,"humor":8,"coherence":9,"risk":1,"issues":[]}
+{"ts":"2026-12-17T08:43:31.325Z","runId":"20261217084235-72cd","level":"info","event":"publish.ok","slot":"2026-12-17#0","id":"fcc09a2da8ab","slug":"edito-pourquoi-il-faut-encourager-l-isolation-par-le-vide","url":"/articles/edito-pourquoi-il-faut-encourager-l-isolation-par-le-vide/","attempt":1,"dryRun":false}
+{"ts":"2026-12-17T08:43:31.644Z","runId":"20261217084235-72cd","level":"info","event":"topic.selection","slot":"2026-12-17#1","target":"societe","candidates":182,"rejected":0,"chosen":"Interdiction des réseaux sociaux aux moins de 15 ans : Emmanuel Macron veut une entrée en vigueur dès le 1er avril 2027","score":8}
+{"ts":"2026-12-17T08:44:27.550Z","runId":"20261217084235-72cd","level":"info","event":"gemini.call","purpose":"generate","model":"gemini-3.6-flash","inputTokens":4656,"outputTokens":2711,"costUsd":0.027317}
+{"ts":"2026-12-17T08:44:27.643Z","runId":"20261217084235-72cd","level":"warn","event":"validate.deterministic_failed","slot":"2026-12-17#1","attempt":1,"issues":["chapo_trop_long","copie_source"]}
+{"ts":"2026-12-17T08:45:19.004Z","runId":"20261217084235-72cd","level":"info","event":"gemini.call","purpose":"generate","model":"gemini-3.6-flash","inputTokens":4714,"outputTokens":2711,"costUsd":0.027404}
+{"ts":"2026-12-17T08:45:19.089Z","runId":"20261217084235-72cd","level":"warn","event":"validate.deterministic_failed","slot":"2026-12-17#1","attempt":2,"issues":["titre_trop_long"]}
+{"ts":"2026-12-17T08:45:19.090Z","runId":"20261217084235-72cd","level":"warn","event":"slot.quarantined","slot":"2026-12-17#1","reasons":["titre_trop_long"]}
+{"ts":"2026-12-17T08:45:19.098Z","runId":"20261217084235-72cd","level":"warn","event":"slot.failed","slot":"2026-12-17#1","reason":"titre_trop_long"}

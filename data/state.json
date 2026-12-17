@@ -9732,9 +9732,41 @@
     "d1c9071e5a25": {
       "title": "Interdiction des réseaux sociaux aux moins de 15 ans : Emmanuel Macron veut une entrée en vigueur dès le 1er avril 2027",
       "url": "https://www.liberation.fr/economie/economie-numerique/interdiction-des-reseaux-sociaux-aux-moins-de-15-ans-emmanuel-macron-veut-une-entree-en-vigueur-des-le-1er-avril-2027-20261216_4X4UGHZKEJCF7DBNSMPXQ2D5KI/",
+      "category": "societe",
+      "seenAt": "2026-12-17T08:43:31.325Z",
+      "status": "rejected"
+    },
+    "d095ed436aa0": {
+      "title": "\"Le RN n'a pas sa place\" : l'UEJF colle des affiches au siège du parti pour dénoncer sa présence à l'hommage national rendu à Ginette Kolinka",
+      "url": "https://www.franceinfo.fr/societe/shoah/ginette-kolinka/reportage-le-rn-n-a-pas-sa-place-l-uejf-colle-des-affiches-au-siege-du-parti-pour-denoncer-sa-presence-a-l-hommage-national-rendu-a-ginette-kolinka_8332956.html#xtor=RSS-3-[lestitres]",
+      "category": "societe",
+      "seenAt": "2026-12-17T08:42:36.420Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "02db8d655440": {
+      "title": "\"Même les élèves perturbateurs restaient scotchés\" : avant l'hommage national à Ginette Kolinka, des professeurs se souviennent de ses interventions en classe",
+      "url": "https://www.franceinfo.fr/societe/shoah/ginette-kolinka/meme-les-eleves-perturbateurs-restaient-scotches-avant-l-hommage-national-a-ginette-kolinka-des-professeurs-se-souviennent-de-ses-interventions-en-classe_8330115.html#xtor=RSS-3-[lestitres]",
+      "category": "societe",
+      "seenAt": "2026-12-17T08:42:36.420Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "5b8e6be878b0": {
+      "title": "\"Raconter ce qu'elle a dit et ne rien déformer\" : des lycéens marqués par leur rencontre avec Ginette Kolinka",
+      "url": "https://www.franceinfo.fr/societe/shoah/ginette-kolinka/reportage-raconter-ce-qu-elle-a-dit-et-ne-rien-deformer-des-lyceens-marques-par-leur-rencontre-avec-ginette-kolinka_8333028.html#xtor=RSS-3-[lestitres]",
+      "category": "societe",
+      "seenAt": "2026-12-17T08:42:36.420Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "41f6361ac7e4": {
+      "title": "Les députés adoptent le projet de loi logement, en assouplissant l’interdiction de louer les passoires thermiques",
+      "url": "https://www.lemonde.fr/societe/article/2026/12/17/les-deputes-adoptent-le-projet-de-loi-logement-en-assouplissant-l-interdiction-de-louer-les-passoires-thermiques_6822493_3224.html",
       "category": "editos",
-      "seenAt": "2026-12-17T08:12:37.257Z",
-      "status": "in_progress"
+      "seenAt": "2026-12-17T08:42:36.420Z",
+      "status": "used",
+      "usedAt": "2026-12-17T08:42:36.420Z"
     }
   },
   "slots": {
@@ -11751,18 +11783,27 @@
     },
     "2026-12-17": {
       "0": {
+        "attempts": 2,
+        "status": "published",
+        "startedAt": "2026-12-17T08:42:36.420Z",
+        "lastError": null,
+        "articleId": "fcc09a2da8ab",
+        "publishedAt": "2026-12-17T08:42:36.420Z",
+        "topicId": "41f6361ac7e4"
+      },
+      "1": {
         "attempts": 1,
         "status": "failed",
-        "startedAt": "2026-12-17T08:12:37.257Z",
-        "lastError": "gemini_unavailable: Gemini indisponible apres 2 tentatives (504): {\"error\":{\"code\":504,\"message\":\"Deadline expired before operation could complete.\",\"status\":\"DEADLINE_EXCEEDED\"}}"
+        "startedAt": "2026-12-17T08:43:31.325Z",
+        "lastError": "titre_trop_long"
       }
     }
   },
   "lastRun": {
-    "at": "2026-12-17T08:12:36.138Z",
-    "runId": "20261217081236-575f",
-    "published": 0,
-    "stopped": "gemini_unavailable"
+    "at": "2026-12-17T08:42:35.751Z",
+    "runId": "20261217084235-72cd",
+    "published": 1,
+    "stopped": null
   },
   "caricatures": {
     "2026-10-27": {

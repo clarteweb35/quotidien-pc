@@ -2396,6 +2396,95 @@
       "judge": null,
       "status": "quarantined",
       "retries": 0
+    },
+    {
+      "id": "53b563d3267b",
+      "createdAt": "2026-12-17T08:43:31.325Z",
+      "slotKey": "2026-12-17#1",
+      "topic": {
+        "id": "d1c9071e5a25",
+        "title": "Interdiction des réseaux sociaux aux moins de 15 ans : Emmanuel Macron veut une entrée en vigueur dès le 1er avril 2027",
+        "summary": "Le nouveau texte ne prévoit plus une interdiction générale mais cible les plateformes présentant au moins une fonctionnalité jugée addictive. Le projet de loi doit être présenté jeudi 17 décembre en Conseil des ministres.",
+        "url": "https://www.liberation.fr/economie/economie-numerique/interdiction-des-reseaux-sociaux-aux-moins-de-15-ans-emmanuel-macron-veut-une-entree-en-vigueur-des-le-1er-avril-2027-20261216_4X4UGHZKEJCF7DBNSMPXQ2D5KI/",
+        "publishedAt": "2026-12-16T20:59:08.000Z",
+        "feedId": "liberation",
+        "sourceName": "Libération",
+        "category": "societe",
+        "score": 8,
+        "kind": "news",
+        "forcedCategory": "societe"
+      },
+      "article": {
+        "status": "ready_for_review",
+        "rejection_reason": "",
+        "title": "Interdiction des fonctions addictives : les réseaux sociaux remplacent le défilement infini par un délai d'attente administratif",
+        "chapo": "Pour protéger les jeunes des fonctionnalités addictives, le projet de loi prévoit de remplacer le défilement infini par un délai d'attente obligatoire et une validation postale pour chaque mention « j'aime ».",
+        "category": "societe",
+        "tags": [
+          "réseaux sociaux",
+          "addiction",
+          "technologie",
+          "bureaucratie",
+          "adolescents"
+        ],
+        "seo_description": "Le projet de loi sur les fonctionnalités addictives pousse les réseaux sociaux à remplacer le flux d'actualités par des délais administratifs.",
+        "angle": "L'application stricte du retrait des fonctionnalités addictives transforme les plateformes numériques en guichets administratifs sans rafraîchissement automatique.",
+        "fictional_elements": [
+          "Algorithme d'ennui garanti",
+          "Validation postale des mentions j'aime",
+          "Affichage automatique du verbe peindre au subjonctif imparfait"
+        ],
+        "author": "",
+        "image_prompt": "Un smartphone posé sur un bureau en bois affiche à l'écran un grand sablier gris imprimé sur fond blanc, entouré de vieux formulaires papier et d'un stylo à bille.",
+        "image_alt": "Un smartphone sur un bureau affichant un sablier gris au lieu d'une application sociale.",
+        "quality_checks": {
+          "facts_verified": true,
+          "fiction_clearly_satirical": true,
+          "no_invented_quotes": true,
+          "no_personal_attack": true,
+          "original_angle": true,
+          "no_known_duplicate": true
+        },
+        "body": [
+          {
+            "kind": "p",
+            "text": "Présenté en Conseil des ministres, le projet de loi ciblant spécifiquement les fonctionnalités numériques jugées addictives suscite une réorganisation immédiate chez les géants du Web. Afin de respecter la future réglementation sur la protection des mineurs, les ingénieurs des plus grandes plateformes s'emploient à démanteler tout mécanisme susceptible d'éveiller l'intérêt des utilisateurs âgés de moins de 15 ans."
+          },
+          {
+            "kind": "h2",
+            "text": "Un délai de chargement obligatoire entre deux publications"
+          },
+          {
+            "kind": "p",
+            "text": "Parmi les ajustements les plus spectaculaires figure la suppression définitive du défilement infini. Pour consulter un nouveau contenu, les adolescents devront désormais cliquer sur un bouton gris et patienter durant un délai réglementaire de chargement fixé à plusieurs minutes. Cette pause obligatoire sera meublée par l'affichage d'un sablier fixe et d'un rappel institutionnel incitant à la contemplation des paysages."
+          },
+          {
+            "kind": "p",
+            "text": "Le système de notifications instantanées cède également la place à un compte-rendu hebdomadaire distribué sous pli fermé. Les appréciations immédiates sont tout aussi encadrées : chaque validation d'un contenu nécessite désormais la rédaction d'une note explicative d'au moins trois lignes motivant l'intérêt culturel ou technique du document visualisé."
+          },
+          {
+            "kind": "h2",
+            "text": "Des téléphones programmés pour s'éteindre en cas de divertissement"
+          },
+          {
+            "kind": "p",
+            "text": "Dans le cadre de cet effort de sobriété, un système d'interruption préventive a été mis au point par les concepteurs de logiciels. Dès qu'une séquence vidéo risque de déclencher un visionnage consécutif ou une émotion trop vive, l'écran de l'appareil s'assombrit automatiquement pour présenter la conjugaison complète de verbes irréguliers sur fond neutre."
+          },
+          {
+            "kind": "p",
+            "text": "Les concepteurs assurent que ces dispositions permettront de transformer l'usage des smartphones en un exercice de patience parfaitement conforme aux normes administratives. Les premiers essais révèlent une baisse drastique du temps d'écran chez les jeunes testeurs, la grande majorité ayant préféré poser son téléphone pour regarder fixement un mur."
+          }
+        ]
+      },
+      "issues": [
+        {
+          "code": "titre_trop_long",
+          "msg": "Titre: 128 caracteres (maximum 120)"
+        }
+      ],
+      "judge": null,
+      "status": "quarantined",
+      "retries": 0
     }
   ],
   "history": [
@@ -2729,6 +2818,18 @@
       ],
       "messages": [
         "Corps: 214 mots (minimum 280)"
+      ]
+    },
+    {
+      "ts": "2026-12-17T08:43:31.325Z",
+      "slot": "2026-12-17#1",
+      "topic": "Interdiction des réseaux sociaux aux moins de 15 ans : Emmanuel Macron veut une entrée en vigueur dès le 1er avril 2027",
+      "stage": "validation",
+      "reasons": [
+        "titre_trop_long"
+      ],
+      "messages": [
+        "Titre: 128 caracteres (maximum 120)"
       ]
     }
   ]

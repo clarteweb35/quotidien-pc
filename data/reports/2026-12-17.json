@@ -1,22 +1,35 @@
 {
   "date": "2026-12-17",
   "target": 5,
-  "publishedCount": 0,
-  "articles": [],
+  "publishedCount": 1,
+  "articles": [
+    {
+      "id": "fcc09a2da8ab",
+      "ref": "261217-01",
+      "title": "ÉDITO - Pourquoi il faut encourager l’isolation par le vide et les passoires thermiques",
+      "category": "editos",
+      "slug": "edito-pourquoi-il-faut-encourager-l-isolation-par-le-vide"
+    }
+  ],
   "slots": [
     {
       "idx": 0,
       "hhmm": "09:10",
-      "attempts": 1,
-      "status": "failed",
-      "startedAt": "2026-12-17T08:12:37.257Z",
-      "lastError": "gemini_unavailable: Gemini indisponible apres 2 tentatives (504): {\"error\":{\"code\":504,\"message\":\"Deadline expired before operation could complete.\",\"status\":\"DEADLINE_EXCEEDED\"}}"
+      "attempts": 2,
+      "status": "published",
+      "startedAt": "2026-12-17T08:42:36.420Z",
+      "lastError": null,
+      "articleId": "fcc09a2da8ab",
+      "publishedAt": "2026-12-17T08:42:36.420Z",
+      "topicId": "41f6361ac7e4"
     },
     {
       "idx": 1,
       "hhmm": "09:40",
-      "status": "pending",
-      "attempts": 0
+      "attempts": 1,
+      "status": "failed",
+      "startedAt": "2026-12-17T08:43:31.325Z",
+      "lastError": "titre_trop_long"
     },
     {
       "idx": 2,
@@ -37,22 +50,22 @@
       "attempts": 0
     }
   ],
-  "rejections": 0,
-  "quarantined": 26,
+  "rejections": 1,
+  "quarantined": 27,
   "api": {
-    "calls": 0,
-    "inputTokens": 0,
-    "outputTokens": 0,
-    "costUsd": 0,
+    "calls": 4,
+    "inputTokens": 15071,
+    "outputTokens": 8156,
+    "costUsd": 0.082341,
     "dailyCapUsd": 1,
-    "monthCostUsd": 4.307202,
+    "monthCostUsd": 4.389543,
     "monthlyCapUsd": 15
   },
   "paused": false,
   "lastRun": {
-    "at": "2026-12-17T08:12:36.138Z",
-    "runId": "20261217081236-575f",
-    "published": 0,
-    "stopped": "gemini_unavailable"
+    "at": "2026-12-17T08:42:35.751Z",
+    "runId": "20261217084235-72cd",
+    "published": 1,
+    "stopped": null
   }
 }

@@ -5,6 +5,11 @@ Formats : `.jpg`, `.png`, `.webp` · paysage 16:9 conseillé, 1280 px de large m
 
 ## Sans image (40)
 
+### `261217-01` — ÉDITO - Pourquoi il faut encourager l’isolation par le vide et les passoires thermiques
+- Rubrique : editos
+- Description suggérée : Dessin de presse montrant un appartement ancien vu en coupe avec du vent qui traverse le salon de part en part pendant qu'un bonhomme de neige est assis dans un fauteuil devant une fenêtre ouverte.
+- Style conseillé : Illustration éditoriale de presse française, dessin à l'encre et aquarelle sur papier ivoire, trait expressif, palette sobre (noir, ivoire, rouge sombre, touches de couleur douce), composition lisible en format paysage.
+
 ### `261216-05` — Démographie : Quatre heures de sommet pour saluer un léger ralentissement de courbe sans savoir quoi en faire
 - Rubrique : environnement
 - Description suggérée : Une grande salle de réunion institutionnelle moderne vue du fond, avec des silhouettes d'experts de dos regardant un écran affichant une courbe presque horizontale.
@@ -198,11 +203,6 @@ Formats : `.jpg`, `.png`, `.webp` · paysage 16:9 conseillé, 1280 px de large m
 ### `261209-01` — Édito : Si le pétrole baisse pendant une crise au Moyen-Orient, où va le respect des traditions ?
 - Rubrique : editos
 - Description suggérée : Un automobiliste de dos en costume élégant perplexe devant un totem de station-service dont les prix baissent de manière inattendue, style dessin de presse.
-- Style conseillé : Illustration éditoriale de presse française, dessin à l'encre et aquarelle sur papier ivoire, trait expressif, palette sobre (noir, ivoire, rouge sombre, touches de couleur douce), composition lisible en format paysage.
-
-### `261208-03` — Échéances politiques : la France érige l’annonce de la date de décision au rang de passion nationale
-- Rubrique : societe
-- Description suggérée : Un grand tableau noir au milieu d'une salle municipale vide, sur lequel est inscrite à la craie une date entourée de plusieurs cercles, tandis que des badauds en manteaux d'hiver contemplent l'ardoise dans un silence solennel.
 - Style conseillé : Illustration éditoriale de presse française, dessin à l'encre et aquarelle sur papier ivoire, trait expressif, palette sobre (noir, ivoire, rouge sombre, touches de couleur douce), composition lisible en format paysage.
 
 ## Déjà illustrés (0)
