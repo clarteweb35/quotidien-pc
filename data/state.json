@@ -9885,6 +9885,14 @@
       "seenAt": "2026-12-17T11:12:32.846Z",
       "status": "used",
       "usedAt": "2026-12-17T11:12:32.846Z"
+    },
+    "f940030b468a": {
+      "title": "JOJ Dakar 2026 : des centaines de collaborateurs du COJOJ réclament leurs salaires",
+      "url": "https://www.france24.com/fr/vid%C3%A9o/20261217-joj-dakar-2026-des-centaines-de-collaborateurs-du-cojoj-r%C3%A9clament-leurs-salaires",
+      "category": "monde",
+      "seenAt": "2026-12-17T11:35:06.963Z",
+      "status": "used",
+      "usedAt": "2026-12-17T11:35:06.963Z"
     }
   },
   "slots": {
@@ -12202,9 +12210,9 @@
       "lastError": null
     },
     "2026-12-17": {
-      "status": "failed",
-      "attempts": 2,
-      "lastError": "consigne_image_personne_reelle"
+      "status": "published",
+      "attempts": 3,
+      "lastError": null
     }
   }
 }

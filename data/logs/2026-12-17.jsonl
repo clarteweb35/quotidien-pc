@@ -187,3 +187,21 @@
 {"ts":"2026-12-17T11:13:51.937Z","runId":"20261217111231-7f23","level":"warn","event":"gemini.retry","purpose":"caricature","status":503,"attempt":1,"delayMs":4286}
 {"ts":"2026-12-17T11:15:12.514Z","runId":"20261217111231-7f23","level":"info","event":"gemini.call","purpose":"caricature","model":"gemini-3.8-flash","inputTokens":299,"outputTokens":1031,"costUsd":0.008181}
 {"ts":"2026-12-17T11:15:12.520Z","runId":"20261217111231-7f23","level":"warn","event":"caricature.refused","date":"2026-12-17","reason":"consigne_image_personne_reelle"}
+{"ts":"2026-12-17T11:35:06.962Z","runId":"20261217113506-abdc","level":"info","event":"cycle.start","date":"2026-12-17","due":[],"remainingToday":1,"dryRun":false}
+{"ts":"2026-12-17T11:35:08.013Z","runId":"20261217113506-abdc","level":"info","event":"collect.feed_ok","feed":"franceinfo-une","parsed":34,"kept":25}
+{"ts":"2026-12-17T11:35:08.013Z","runId":"20261217113506-abdc","level":"info","event":"collect.feed_ok","feed":"lemonde-une","parsed":16,"kept":16}
+{"ts":"2026-12-17T11:35:08.013Z","runId":"20261217113506-abdc","level":"info","event":"collect.feed_ok","feed":"liberation","parsed":20,"kept":20}
+{"ts":"2026-12-17T11:35:08.013Z","runId":"20261217113506-abdc","level":"info","event":"collect.feed_ok","feed":"france24","parsed":24,"kept":23}
+{"ts":"2026-12-17T11:35:08.014Z","runId":"20261217113506-abdc","level":"info","event":"collect.feed_ok","feed":"lemonde-politique","parsed":20,"kept":17}
+{"ts":"2026-12-17T11:35:08.014Z","runId":"20261217113506-abdc","level":"info","event":"collect.feed_ok","feed":"franceinfo-politique","parsed":20,"kept":20}
+{"ts":"2026-12-17T11:35:08.014Z","runId":"20261217113506-abdc","level":"info","event":"collect.feed_ok","feed":"lemonde-international","parsed":20,"kept":12}
+{"ts":"2026-12-17T11:35:08.014Z","runId":"20261217113506-abdc","level":"info","event":"collect.feed_ok","feed":"lemonde-eco","parsed":20,"kept":12}
+{"ts":"2026-12-17T11:35:08.014Z","runId":"20261217113506-abdc","level":"info","event":"collect.feed_ok","feed":"lemonde-pixels","parsed":20,"kept":12}
+{"ts":"2026-12-17T11:35:08.014Z","runId":"20261217113506-abdc","level":"info","event":"collect.feed_ok","feed":"lemonde-culture","parsed":20,"kept":11}
+{"ts":"2026-12-17T11:35:08.014Z","runId":"20261217113506-abdc","level":"info","event":"collect.feed_ok","feed":"lemonde-sport","parsed":20,"kept":7}
+{"ts":"2026-12-17T11:35:08.014Z","runId":"20261217113506-abdc","level":"info","event":"collect.feed_ok","feed":"lemonde-planete","parsed":20,"kept":12}
+{"ts":"2026-12-17T11:36:37.147Z","runId":"20261217113506-abdc","level":"warn","event":"gemini.retry","purpose":"caricature","status":504,"attempt":1,"delayMs":4795}
+{"ts":"2026-12-17T11:37:24.272Z","runId":"20261217113506-abdc","level":"info","event":"gemini.call","purpose":"caricature","model":"gemini-3.6-flash","inputTokens":287,"outputTokens":1170,"costUsd":0.009206}
+{"ts":"2026-12-17T11:37:30.624Z","runId":"20261217113506-abdc","level":"info","event":"gemini.call","purpose":"image_judge","model":"gemini-3.5-flash-lite","inputTokens":1259,"outputTokens":60,"costUsd":0.000528}
+{"ts":"2026-12-17T11:37:30.625Z","runId":"20261217113506-abdc","level":"info","event":"image.ok","slot":"caricature#2026-12-17","bytes":53778,"costUsd":0}
+{"ts":"2026-12-17T11:37:30.633Z","runId":"20261217113506-abdc","level":"info","event":"caricature.ok","date":"2026-12-17","titre":"La médaille du bénévole"}
