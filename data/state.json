@@ -1,46 +1,6 @@
 {
   "version": 1,
   "topics": {
-    "c994a205b4da": {
-      "title": "Addiction des jeunes aux écrans : en Corée du Sud, la lutte s'organise",
-      "url": "https://www.france24.com/fr/%C3%A9missions/focus/20261104-addiction-des-jeunes-aux-%C3%A9crans-en-cor%C3%A9e-du-sud-la-lutte-s-organise",
-      "category": "monde",
-      "seenAt": "2026-11-04T12:54:37.398Z",
-      "status": "excluded",
-      "reason": "sensitive"
-    },
-    "79e8a3d1353b": {
-      "title": "Midterms 2026 : l'électorat états-unien a décidé de dire \"non à la guerre\"",
-      "url": "https://www.france24.com/fr/vid%C3%A9o/20261104-midterms-2026-l-%C3%A9lectorat-%C3%A9tats-unien-a-d%C3%A9cid%C3%A9-de-dire-non-%C3%A0-la-guerre",
-      "category": "monde",
-      "seenAt": "2026-11-04T12:54:37.398Z",
-      "status": "excluded",
-      "reason": "sensitive"
-    },
-    "5d1f0477c184": {
-      "title": "Midterms 2026 : au lendemain du scrutin, la menace d’une reprise de la guerre américaine contre l’Iran",
-      "url": "https://www.lemonde.fr/international/article/2026/11/04/midterms-2026-au-lendemain-du-scrutin-la-menace-d-une-reprise-de-la-guerre-americaine-contre-l-iran_6806138_3210.html",
-      "category": "monde",
-      "seenAt": "2026-11-04T12:54:37.398Z",
-      "status": "excluded",
-      "reason": "sensitive"
-    },
-    "6c8df82911b6": {
-      "title": "Midterms 2026 : James Talarico, le démocrate chrétien qui déclenche un séisme politique au Texas",
-      "url": "https://www.lemonde.fr/international/article/2026/11/04/midterms-2026-james-talarico-le-democrate-chretien-qui-declenche-un-seisme-politique-au-texas_6806123_3210.html",
-      "category": "monde",
-      "seenAt": "2026-11-04T12:54:37.398Z",
-      "status": "excluded",
-      "reason": "sensitive"
-    },
-    "556d4ce1d6e7": {
-      "title": "Midterms : le jour du vote, Trump met fin à l'aide sécuritaire en Israël",
-      "url": "https://www.france24.com/fr/vid%C3%A9o/20261104-midterms-le-jour-du-vote-trump-met-fin-%C3%A0-l-aide-s%C3%A9curitaire-en-isra%C3%ABl",
-      "category": "monde",
-      "seenAt": "2026-11-04T12:54:37.398Z",
-      "status": "used",
-      "usedAt": "2026-11-04T12:54:37.398Z"
-    },
     "1443ae8b2674": {
       "title": "Guerre en Ukraine : \"il y a maintenant de l'espoir, puisqu'il existe cet équilibre des forces\"",
       "url": "https://www.france24.com/fr/vid%C3%A9o/20261105-guerre-en-ukraine-il-y-a-maintenant-de-l-espoir-puisqu-il-existe-cet-%C3%A9quilibre-des-forces",
@@ -9496,6 +9456,285 @@
       "seenAt": "2026-12-16T11:12:36.241Z",
       "status": "used",
       "usedAt": "2026-12-16T11:12:36.241Z"
+    },
+    "9618787b0487": {
+      "title": "\"Le RN lui vole cet adieu à la nation\", déplore un des petits-fils de Ginette Kolinka, qui n'assistera pas à la cérémonie d'hommage",
+      "url": "https://www.franceinfo.fr/societe/shoah/ginette-kolinka/hommage-a-ginette-kolinka-le-rn-lui-vole-cet-adieu-a-la-nation-un-des-petits-fils-n-assistera-pas-a-la-ceremonie_8333055.html#xtor=RSS-3-[lestitres]",
+      "category": "societe",
+      "seenAt": "2026-12-17T08:12:37.257Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "ace922cff2ec": {
+      "title": "Dans le Var, trois personnes blessées par des tirs policiers après un refus d'obtempérer",
+      "url": "https://www.franceinfo.fr/faits-divers/police/dans-le-var-trois-personnes-blessees-par-des-tirs-policiers-apres-un-refus-d-obtemperer_8333091.html#xtor=RSS-3-[lestitres]",
+      "category": "societe",
+      "seenAt": "2026-12-17T08:12:37.257Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "caf090257229": {
+      "title": "\"Les jeunes générations doivent savoir\" : à Moscou, la guerre en Ukraine s'affiche",
+      "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/les-jeunes-generations-doivent-savoir-a-moscou-la-guerre-en-ukraine-s-affiche_7968122.html#xtor=RSS-3-[lestitres]",
+      "category": "societe",
+      "seenAt": "2026-12-17T08:12:37.257Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "935ee17470bc": {
+      "title": "Les hôpitaux français se préparent à l'arrivée de patients en cas de conflit à l'Est de l'Europe",
+      "url": "https://www.franceinfo.fr/sante/hopital/les-hopitaux-francais-se-preparent-a-l-arrivee-de-patients-en-cas-de-conflit-a-l-est-de-l-europe_8333085.html#xtor=RSS-3-[lestitres]",
+      "category": "societe",
+      "seenAt": "2026-12-17T08:12:37.257Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "f92735f22e7f": {
+      "title": "Hommage national à Ginette Kolinka : suivez la cérémonie consacrée à la survivante de la Shoah à partir de 11h30 aux Invalides",
+      "url": "https://www.franceinfo.fr/societe/shoah/ginette-kolinka/direct-hommage-national-a-ginette-kolinka-suivez-la-ceremonie-consacree-a-la-survivante-de-la-shoah-a-partir-de-11h30-aux-invalides_8331504.html#xtor=RSS-3-[lestitres]",
+      "category": "societe",
+      "seenAt": "2026-12-17T08:12:37.257Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "8013881f0d26": {
+      "title": "\"On distribue et c'est le bonheur\" : le Secours populaire offre des cadeaux dans les quartiers défavorisés de Marseille",
+      "url": "https://www.franceinfo.fr/economie/inflation/reportage-on-distribue-et-c-est-le-bonheur-le-secours-populaire-offre-des-cadeaux-dans-les-quartiers-defavorises-de-marseille_8332620.html#xtor=RSS-3-[lestitres]",
+      "category": "societe",
+      "seenAt": "2026-12-17T08:12:37.257Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "8d1736ba7b26": {
+      "title": "\"J'ai vécu avec la peur au ventre, sans vacances, ni sorties\" : pour les victimes des airbags Takata, l'accord d'indemnisation avec Stellantis est loin du compte",
+      "url": "https://france3-regions.franceinfo.fr/provence-alpes-cote-d-azur/bouches-du-rhone/marseille/temoignages-airbags-defectueux-takata-j-ai-vecu-avec-la-peur-au-ventre-sans-vacances-ni-sorties-l-accord-d-indemnisation-avec-stellantis-loin-du-compte-pour-les-victimes-3467195.html#xtor=RSS-3-[lestitres]",
+      "category": "societe",
+      "seenAt": "2026-12-17T08:12:37.257Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "58050585a266": {
+      "title": "Guerre en Ukraine : comment l'armée russe piège des ressortissants étrangers pour les envoyer au front",
+      "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/guerre-en-ukraine-comment-l-armee-russe-piege-des-ressortissants-etrangers-pour-les-envoyer-au-front_8333115.html#xtor=RSS-3-[lestitres]",
+      "category": "societe",
+      "seenAt": "2026-12-17T08:12:37.257Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "8815aec5845c": {
+      "title": "\"Ce serait un aveu d'illégitimité républicaine\" : pourquoi Marine Le Pen et le RN n'entendent pas s'effacer de l'hommage à Ginette Kolinka, contre l'avis de la famille",
+      "url": "https://www.franceinfo.fr/politique/front-national/ce-serait-un-aveu-d-illegitimite-republicaine-pourquoi-marine-le-pen-et-le-rn-n-entendent-pas-s-effacer-de-l-hommage-a-ginette-kolinka-contre-l-avis-de-la-famille_8332452.html#xtor=RSS-3-[lestitres]",
+      "category": "societe",
+      "seenAt": "2026-12-17T08:12:37.257Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "5738b738224e": {
+      "title": "EN DIRECT, hommage national à Ginette Kolinka, rescapée de la Shoah : la famille sera présente, malgré la présence du RN",
+      "url": "https://www.lemonde.fr/societe/live/2026/12/17/en-direct-hommage-national-a-ginette-kolinka-rescapee-de-la-shoah-les-dernieres-informations-sur-la-ceremonie-aux-invalides_6822513_3224.html",
+      "category": "societe",
+      "seenAt": "2026-12-17T08:12:37.257Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "eff5acf20ee4": {
+      "title": "EN DIRECT, guerre en Ukraine : les Etats-Unis démentent exercer des pressions sur Kiev pour obtenir des concessions territoriales",
+      "url": "https://www.lemonde.fr/international/live/2026/12/17/en-direct-guerre-en-ukraine-nous-preservons-notre-unite-se-felicite-volodymyr-zelensky-apres-le-sommet-de-l-union-europeenne_6821338_3210.html",
+      "category": "societe",
+      "seenAt": "2026-12-17T08:12:37.257Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "2a2754f5065c": {
+      "title": "Mobilisations sociales : la Ligue des droits de l’homme tente de faire le difficile recensement des victimes de violences policières",
+      "url": "https://www.lemonde.fr/societe/article/2026/12/17/violences-policieres-la-ligue-des-droits-de-l-homme-tente-de-faire-le-difficile-recensement-des-blesses-des-mobilisations-sociales_6822507_3224.html",
+      "category": "societe",
+      "seenAt": "2026-12-17T08:12:37.257Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "c675e364736a": {
+      "title": "Pierre Palmade sort du silence avec « un énorme besoin » de demander pardon aux victimes de l’accident de 2023",
+      "url": "https://www.lemonde.fr/societe/article/2026/12/16/pierre-palmade-sort-du-silence-avec-un-enorme-besoin-de-demander-pardon-aux-victimes-de-l-accident-de-2023_6822260_3224.html",
+      "category": "societe",
+      "seenAt": "2026-12-17T08:12:37.257Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "edc0bc7b7b69": {
+      "title": "Double meurtre en Seine-et-Marne : un homme, fils et frère des victimes, mis en examen et écroué",
+      "url": "https://www.lemonde.fr/societe/article/2026/12/17/double-meurtre-en-seine-et-marne-un-homme-fils-et-frere-des-victimes-mis-en-examen-et-ecroue_6822285_3224.html",
+      "category": "societe",
+      "seenAt": "2026-12-17T08:12:37.257Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "ecd2d4bbf845": {
+      "title": "EN DIRECT – Présence du RN à l’hommage à Ginette Kolinka : «Je trouve très dur d’aller contre sa volonté», regrette son petit-fils Roman qui n’ira pas à la cérémonie",
+      "url": "https://www.liberation.fr/politique/elections/en-direct-presidentielle-2027-lunion-des-etudiants-juifs-de-france-diffuse-des-paroles-de-ginette-kolinka-sur-la-facade-du-siege-du-rn-20261217_BASXQVSA5NGD5KSPM2PVICSATU/",
+      "category": "societe",
+      "seenAt": "2026-12-17T08:12:37.257Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "158ec556ae04": {
+      "title": "Affaire Epstein : Donald Trump bloque in extremis une loi pour plus de transparence",
+      "url": "https://www.liberation.fr/international/amerique/affaire-epstein-donald-trump-bloque-in-extremis-une-loi-pour-plus-de-transparence-20261217_VJN5XAKQMRAV3IWCD2XGUUPXWA/",
+      "category": "societe",
+      "seenAt": "2026-12-17T08:12:37.257Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "956b6d034ccd": {
+      "title": "Guerre en Ukraine : «Le temps viendra où Moscou souffrira tout autant que Kyiv»",
+      "url": "https://www.liberation.fr/international/europe/guerre-en-ukraine-le-temps-viendra-ou-moscou-souffrira-tout-autant-que-kyiv-20261216_4JB4AZVSTVDX5E6R26KSXISKD4/",
+      "category": "societe",
+      "seenAt": "2026-12-17T08:12:37.257Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "fb32fdcbef9b": {
+      "title": "Le manuscrit de «la Disparition» de Perec entre à la BNF",
+      "url": "https://www.liberation.fr/culture/livres/le-manuscrit-de-la-disparition-de-perec-entre-a-la-bnf-20261217_KODUYZZQERE3VEFNQNQYIWSXNQ/",
+      "category": "societe",
+      "seenAt": "2026-12-17T08:12:37.257Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "3675356ea055": {
+      "title": "Lettre à Ginette Kolinka : «Vous avez fait de nous des passeurs de mémoire»",
+      "url": "https://www.liberation.fr/idees-et-debats/tribunes/lettre-a-ginette-kolinka-vous-avez-fait-de-nous-des-passeurs-de-memoire-20261217_TTUGYPMWYRDT7M7X5HUNN5PJQA/",
+      "category": "societe",
+      "seenAt": "2026-12-17T08:12:37.257Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "c42e585b2ef9": {
+      "title": "Meurtre d’Angela Rostas, femme rom enceinte de sept mois (2/3) : de la Roumanie à la Haute-Savoie, la quête discrète d’une vie meilleure",
+      "url": "https://www.liberation.fr/societe/police-justice/meurtre-dangela-rostas-femme-rom-enceinte-de-sept-mois-23-de-la-roumanie-a-la-haute-savoie-la-quete-discrete-dune-vie-meilleure-20261217_6DXTMROVBZEUXEDRKNMA6TJ4CQ/",
+      "category": "societe",
+      "seenAt": "2026-12-17T08:12:37.257Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "5c1dfe24a396": {
+      "title": "Procès des meurtres de deux retraités dans la Sarthe : Stéphanie Valès condamnée à 27 ans de réclusion criminelle, Alexandre Pacouret à 20 ans",
+      "url": "https://www.liberation.fr/societe/police-justice/proces-des-meurtres-de-deux-retraites-dans-la-sarthe-stephanie-vales-condamnee-a-27-ans-de-reclusion-criminelle-alexandre-pacouret-a-20-ans-20261216_FUKJOAUETBHRTNSWIF3J4WD6AI/",
+      "category": "societe",
+      "seenAt": "2026-12-17T08:12:37.257Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "fb01a942aa7a": {
+      "title": "Emmanuel Macron préside la cérémonie d'hommage à Ginette Kolinka, en présence du RN",
+      "url": "https://www.france24.com/fr/france/20261217-emmanuel-macron-pr%C3%A9side-la-c%C3%A9r%C3%A9monie-d-hommage-%C3%A0-ginette-kolinka-en-pr%C3%A9sence-du-rn",
+      "category": "monde",
+      "seenAt": "2026-12-17T08:12:37.257Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "caae0dd17c47": {
+      "title": "Essais nucléaires en Algérie : Abdelmadjid Tebboune relance la France sur les indemnisations",
+      "url": "https://www.france24.com/fr/france/20261217-algerie-essais-nucleaires-abdelmadjid-tebboune-relance-france-indemnisations-decontamination",
+      "category": "monde",
+      "seenAt": "2026-12-17T08:12:37.257Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "ca96b6212eeb": {
+      "title": "Le Canada implique l'Iran dans des tirs contre la communauté juive et un consulat américain",
+      "url": "https://www.france24.com/fr/am%C3%A9riques/20261216-canada-implique-iran-tirs-contre-communaute-juive-un-consulat-americain",
+      "category": "monde",
+      "seenAt": "2026-12-17T08:12:37.257Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "283b043a35f7": {
+      "title": "G20 : Donald Trump a-t-il insulté Emmanuel Macron et humilié Andy Burnham ?",
+      "url": "https://www.france24.com/fr/%C3%A9missions/info-ou-intox/20261216-g20-donald-trump-a-t-il-insult%C3%A9-emmanuel-macron-et-humili%C3%A9-andy-burnham",
+      "category": "monde",
+      "seenAt": "2026-12-17T08:12:37.257Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "e96a34759738": {
+      "title": "🔴 Syrie : quatre Casques bleus népalais tués dans une frappe \"accidentelle\" israélienne sur une position de l'ONU",
+      "url": "https://www.france24.com/fr/moyen-orient/20261216-en-syrie-deux-casques-bleus-n%C3%A9palais-tu%C3%A9s-dans-une-frappe-accidentelle-isra%C3%A9lienne",
+      "category": "monde",
+      "seenAt": "2026-12-17T08:12:37.257Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "ffedf28f92ff": {
+      "title": "Guerre hybride : l'arme de Moscou ?",
+      "url": "https://www.france24.com/fr/%C3%A9missions/le-d%C3%A9bat/20261216-guerre-hybride-l-arme-de-moscou",
+      "category": "monde",
+      "seenAt": "2026-12-17T08:12:37.257Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "731d6fafc430": {
+      "title": "Turquie : la famille d’un journaliste assassiné en 2007 demande la réouverture de l’enquête",
+      "url": "https://www.lemonde.fr/international/article/2026/12/17/turquie-la-famille-d-un-journaliste-assassine-en-2007-demande-la-reouverture-de-l-enquete_6822509_3210.html",
+      "category": "monde",
+      "seenAt": "2026-12-17T08:12:37.257Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "7e007e4b75d3": {
+      "title": "Guerre en Ukraine : un sommet européen express pour faire bloc derrière Volodymyr Zelensky",
+      "url": "https://www.lemonde.fr/international/article/2026/12/17/guerre-en-ukraine-un-sommet-europeen-express-pour-faire-bloc-derriere-volodymyr-zelensky_6822498_3210.html",
+      "category": "monde",
+      "seenAt": "2026-12-17T08:12:37.257Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "0cc0b221fdea": {
+      "title": "Le président algérien relance la France sur l’indemnisation des victimes des essais nucléaires",
+      "url": "https://www.lemonde.fr/afrique/article/2026/12/17/le-president-algerien-relance-la-france-sur-l-indemnisation-des-victimes-des-essais-nucleaires_6822391_3212.html",
+      "category": "monde",
+      "seenAt": "2026-12-17T08:12:37.257Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "bbddc3bdd64c": {
+      "title": "Au Soudan du Sud, des combats violents font plusieurs morts et provoquent des déplacements de population",
+      "url": "https://www.lemonde.fr/afrique/article/2026/12/17/au-soudan-du-sud-des-combats-violents-font-plusieurs-morts-et-provoquent-des-deplacements-de-population_6822292_3212.html",
+      "category": "monde",
+      "seenAt": "2026-12-17T08:12:37.257Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "c3c6a436a062": {
+      "title": "« Salut, si vous lisez ces lignes, je ne suis plus » : en Ukraine, des militaires rédigent des lettres posthumes pour dire adieu à leurs proches",
+      "url": "https://www.lemonde.fr/international/article/2026/12/16/salut-si-vous-lisez-ces-lignes-je-ne-suis-plus-en-ukraine-des-militaires-redigent-des-lettres-posthumes-pour-dire-adieu-a-leurs-proches_6822267_3210.html",
+      "category": "monde",
+      "seenAt": "2026-12-17T08:12:37.257Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "d14c9c0b400c": {
+      "title": "Guerre en Ukraine : tout comprendre au projet de défense antibalistique « Freyja »",
+      "url": "https://www.lemonde.fr/international/video/2026/12/16/guerre-en-ukraine-tout-comprendre-au-projet-de-defense-antibalistique-freyja_6822265_3210.html",
+      "category": "monde",
+      "seenAt": "2026-12-17T08:12:37.257Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "1f83e53e845c": {
+      "title": "A l’occasion des 25 ans de la disparition de Léopold Sédar Senghor, retour sur les multiples facettes d’un poète",
+      "url": "https://www.lemonde.fr/livres/article/2026/12/16/a-l-occasion-des-25-ans-de-la-disparition-de-leopold-sedar-senghor-retour-sur-les-multiples-facettes-d-un-poete_6822259_3260.html",
+      "category": "monde",
+      "seenAt": "2026-12-17T08:12:37.257Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "d1c9071e5a25": {
+      "title": "Interdiction des réseaux sociaux aux moins de 15 ans : Emmanuel Macron veut une entrée en vigueur dès le 1er avril 2027",
+      "url": "https://www.liberation.fr/economie/economie-numerique/interdiction-des-reseaux-sociaux-aux-moins-de-15-ans-emmanuel-macron-veut-une-entree-en-vigueur-des-le-1er-avril-2027-20261216_4X4UGHZKEJCF7DBNSMPXQ2D5KI/",
+      "category": "editos",
+      "seenAt": "2026-12-17T08:12:37.257Z",
+      "status": "in_progress"
     }
   },
   "slots": {
@@ -11509,13 +11748,21 @@
         "topicId": "014243fc3d51",
         "lastError": null
       }
+    },
+    "2026-12-17": {
+      "0": {
+        "attempts": 1,
+        "status": "failed",
+        "startedAt": "2026-12-17T08:12:37.257Z",
+        "lastError": "gemini_unavailable: Gemini indisponible apres 2 tentatives (504): {\"error\":{\"code\":504,\"message\":\"Deadline expired before operation could complete.\",\"status\":\"DEADLINE_EXCEEDED\"}}"
+      }
     }
   },
   "lastRun": {
-    "at": "2026-12-16T10:42:30.337Z",
-    "runId": "20261216104230-aa6b",
-    "published": 1,
-    "stopped": null
+    "at": "2026-12-17T08:12:36.138Z",
+    "runId": "20261217081236-575f",
+    "published": 0,
+    "stopped": "gemini_unavailable"
   },
   "caricatures": {
     "2026-10-27": {

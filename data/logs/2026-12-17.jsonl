@@ -1,0 +1,19 @@
+{"ts":"2026-12-17T08:12:36.378Z","runId":"20261217081236-575f","level":"info","event":"cycle.start","date":"2026-12-17","due":["2026-12-17#0"],"remainingToday":5,"dryRun":false}
+{"ts":"2026-12-17T08:12:37.255Z","runId":"20261217081236-575f","level":"info","event":"collect.feed_ok","feed":"franceinfo-une","parsed":32,"kept":25}
+{"ts":"2026-12-17T08:12:37.255Z","runId":"20261217081236-575f","level":"info","event":"collect.feed_ok","feed":"lemonde-une","parsed":16,"kept":16}
+{"ts":"2026-12-17T08:12:37.255Z","runId":"20261217081236-575f","level":"info","event":"collect.feed_ok","feed":"liberation","parsed":20,"kept":20}
+{"ts":"2026-12-17T08:12:37.256Z","runId":"20261217081236-575f","level":"info","event":"collect.feed_ok","feed":"france24","parsed":24,"kept":23}
+{"ts":"2026-12-17T08:12:37.256Z","runId":"20261217081236-575f","level":"info","event":"collect.feed_ok","feed":"lemonde-politique","parsed":20,"kept":16}
+{"ts":"2026-12-17T08:12:37.256Z","runId":"20261217081236-575f","level":"info","event":"collect.feed_ok","feed":"franceinfo-politique","parsed":20,"kept":20}
+{"ts":"2026-12-17T08:12:37.256Z","runId":"20261217081236-575f","level":"info","event":"collect.feed_ok","feed":"lemonde-international","parsed":20,"kept":15}
+{"ts":"2026-12-17T08:12:37.256Z","runId":"20261217081236-575f","level":"info","event":"collect.feed_ok","feed":"lemonde-eco","parsed":20,"kept":9}
+{"ts":"2026-12-17T08:12:37.256Z","runId":"20261217081236-575f","level":"info","event":"collect.feed_ok","feed":"lemonde-pixels","parsed":20,"kept":11}
+{"ts":"2026-12-17T08:12:37.256Z","runId":"20261217081236-575f","level":"info","event":"collect.feed_ok","feed":"lemonde-culture","parsed":20,"kept":11}
+{"ts":"2026-12-17T08:12:37.256Z","runId":"20261217081236-575f","level":"info","event":"collect.feed_ok","feed":"lemonde-sport","parsed":20,"kept":7}
+{"ts":"2026-12-17T08:12:37.256Z","runId":"20261217081236-575f","level":"info","event":"collect.feed_ok","feed":"lemonde-planete","parsed":20,"kept":9}
+{"ts":"2026-12-17T08:12:37.256Z","runId":"20261217081236-575f","level":"info","event":"collect.done","items":182}
+{"ts":"2026-12-17T08:12:37.768Z","runId":"20261217081236-575f","level":"info","event":"topic.selection","slot":"2026-12-17#0","target":"editos","candidates":182,"rejected":34,"chosen":"Interdiction des réseaux sociaux aux moins de 15 ans : Emmanuel Macron veut une entrée en vigueur dès le 1er avril 2027","score":8}
+{"ts":"2026-12-17T08:14:07.102Z","runId":"20261217081236-575f","level":"warn","event":"gemini.retry","purpose":"generate","status":504,"attempt":1,"delayMs":4986}
+{"ts":"2026-12-17T08:15:41.197Z","runId":"20261217081236-575f","level":"warn","event":"gemini.fallback_model","from":"gemini-3.6-flash","to":"gemini-3.8-flash"}
+{"ts":"2026-12-17T08:17:09.779Z","runId":"20261217081236-575f","level":"warn","event":"gemini.retry","purpose":"generate","status":504,"attempt":1,"delayMs":4955}
+{"ts":"2026-12-17T08:18:43.334Z","runId":"20261217081236-575f","level":"error","event":"cycle.stopped","reason":"gemini_unavailable","error":"Gemini indisponible apres 2 tentatives (504): {\"error\":{\"code\":504,\"message\":\"Deadline expired before operation could complete.\",\"status\":\"DEADLINE_EXCEEDED\"}}"}
