@@ -207,3 +207,5 @@
 {"ts":"2026-12-17T11:37:30.633Z","runId":"20261217113506-abdc","level":"info","event":"caricature.ok","date":"2026-12-17","titre":"La médaille du bénévole"}
 {"ts":"2026-12-17T11:42:29.067Z","runId":"20261217114229-11d8","level":"info","event":"cycle.start","date":"2026-12-17","due":[],"remainingToday":1,"dryRun":false}
 {"ts":"2026-12-17T17:19:30.355Z","runId":"20261217171930-4e8d","level":"info","event":"cycle.start","date":"2026-12-17","due":[],"remainingToday":1,"dryRun":false}
+{"ts":"2026-12-17T21:27:55.093Z","runId":"20261217212755-b8a9","level":"warn","event":"cycle.slots_abandoned","count":1}
+{"ts":"2026-12-17T21:27:55.094Z","runId":"20261217212755-b8a9","level":"info","event":"cycle.start","date":"2026-12-17","due":[],"remainingToday":1,"dryRun":false}
