@@ -1,7 +1,7 @@
 {
   "date": "2026-12-17",
   "target": 5,
-  "publishedCount": 1,
+  "publishedCount": 3,
   "articles": [
     {
       "id": "fcc09a2da8ab",
@@ -9,6 +9,20 @@
       "title": "ÉDITO - Pourquoi il faut encourager l’isolation par le vide et les passoires thermiques",
       "category": "editos",
       "slug": "edito-pourquoi-il-faut-encourager-l-isolation-par-le-vide"
+    },
+    {
+      "id": "5c81b2968c32",
+      "ref": "261217-03",
+      "title": "Le PSG active un plan d'urgence pour faire entrer un nouveau trophée dans son armoire",
+      "category": "sport",
+      "slug": "le-psg-active-un-plan-d-urgence-pour-faire-entrer-un"
+    },
+    {
+      "id": "edb60ae8091f",
+      "ref": "261217-02",
+      "title": "Société : Une étude scientifique confirme que le mois de mars tombe chaque année juste avant avril",
+      "category": "societe",
+      "slug": "societe-une-etude-scientifique-confirme-que-le-mois-de-mars"
     }
   ],
   "slots": [
@@ -26,16 +40,24 @@
     {
       "idx": 1,
       "hhmm": "09:40",
-      "attempts": 1,
-      "status": "failed",
-      "startedAt": "2026-12-17T08:43:31.325Z",
-      "lastError": "titre_trop_long"
+      "attempts": 2,
+      "status": "published",
+      "startedAt": "2026-12-17T09:12:29.948Z",
+      "lastError": null,
+      "articleId": "edb60ae8091f",
+      "publishedAt": "2026-12-17T09:12:29.948Z",
+      "topicId": "f497f0b9660d"
     },
     {
       "idx": 2,
       "hhmm": "10:10",
-      "status": "pending",
-      "attempts": 0
+      "attempts": 1,
+      "status": "published",
+      "startedAt": "2026-12-17T09:17:46.416Z",
+      "articleId": "5c81b2968c32",
+      "publishedAt": "2026-12-17T09:17:46.416Z",
+      "topicId": "e327aa171814",
+      "lastError": null
     },
     {
       "idx": 3,
@@ -53,19 +75,19 @@
   "rejections": 1,
   "quarantined": 27,
   "api": {
-    "calls": 4,
-    "inputTokens": 15071,
-    "outputTokens": 8156,
-    "costUsd": 0.082341,
+    "calls": 12,
+    "inputTokens": 36746,
+    "outputTokens": 18625,
+    "costUsd": 0.188872,
     "dailyCapUsd": 1,
-    "monthCostUsd": 4.389543,
+    "monthCostUsd": 4.496074,
     "monthlyCapUsd": 15
   },
   "paused": false,
   "lastRun": {
-    "at": "2026-12-17T08:42:35.751Z",
-    "runId": "20261217084235-72cd",
-    "published": 1,
+    "at": "2026-12-17T09:12:29.398Z",
+    "runId": "20261217091229-2c3f",
+    "published": 2,
     "stopped": null
   }
 }

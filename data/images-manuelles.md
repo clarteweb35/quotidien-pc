@@ -5,6 +5,16 @@ Formats : `.jpg`, `.png`, `.webp` · paysage 16:9 conseillé, 1280 px de large m
 
 ## Sans image (40)
 
+### `261217-03` — Le PSG active un plan d'urgence pour faire entrer un nouveau trophée dans son armoire
+- Rubrique : sport
+- Description suggérée : Un employé en blouse grise mesurant avec un double mètre un imposant trophée doré posé sur une étagère métallique surchargée, ambiance bureau d'archives poussiéreux.
+- Style conseillé : Illustration éditoriale de presse française, dessin à l'encre et aquarelle sur papier ivoire, trait expressif, palette sobre (noir, ivoire, rouge sombre, touches de couleur douce), composition lisible en format paysage.
+
+### `261217-02` — Société : Une étude scientifique confirme que le mois de mars tombe chaque année juste avant avril
+- Rubrique : societe
+- Description suggérée : Dessin de presse montrant un immense calendrier mural accroché dans un laboratoire, devant lequel deux chercheurs vus de dos prennent des notes avec des loupes et des tasses de café.
+- Style conseillé : Illustration éditoriale de presse française, dessin à l'encre et aquarelle sur papier ivoire, trait expressif, palette sobre (noir, ivoire, rouge sombre, touches de couleur douce), composition lisible en format paysage.
+
 ### `261217-01` — ÉDITO - Pourquoi il faut encourager l’isolation par le vide et les passoires thermiques
 - Rubrique : editos
 - Description suggérée : Dessin de presse montrant un appartement ancien vu en coupe avec du vent qui traverse le salon de part en part pendant qu'un bonhomme de neige est assis dans un fauteuil devant une fenêtre ouverte.
@@ -193,16 +203,6 @@ Formats : `.jpg`, `.png`, `.webp` · paysage 16:9 conseillé, 1280 px de large m
 ### `261209-03` — Cinéma d’auteur : Face aux films impressionnistes, un collectif exige des panneaux pour repérer les « deux mondes »
 - Rubrique : culture
 - Description suggérée : Dessin de presse montrant des spectateurs perplexes vus de dos dans une salle de cinéma sombre, observant un écran géant où apparaissent deux grandes portes mystérieuses entourées d'un feu de circulation clignotant.
-- Style conseillé : Illustration éditoriale de presse française, dessin à l'encre et aquarelle sur papier ivoire, trait expressif, palette sobre (noir, ivoire, rouge sombre, touches de couleur douce), composition lisible en format paysage.
-
-### `261209-02` — Badminton : la Fédération instaure la conférence de presse en « langue de bois synchronisée » avant les finales
-- Rubrique : sport
-- Description suggérée : Dans une salle de presse sportive lumineuse, une silhouette de sélectionneur s'exprime devant un micro face à des journalistes vus de dos, à côté d'un tableau tactique entièrement vierge. Style dessin de presse satirique.
-- Style conseillé : Illustration éditoriale de presse française, dessin à l'encre et aquarelle sur papier ivoire, trait expressif, palette sobre (noir, ivoire, rouge sombre, touches de couleur douce), composition lisible en format paysage.
-
-### `261209-01` — Édito : Si le pétrole baisse pendant une crise au Moyen-Orient, où va le respect des traditions ?
-- Rubrique : editos
-- Description suggérée : Un automobiliste de dos en costume élégant perplexe devant un totem de station-service dont les prix baissent de manière inattendue, style dessin de presse.
 - Style conseillé : Illustration éditoriale de presse française, dessin à l'encre et aquarelle sur papier ivoire, trait expressif, palette sobre (noir, ivoire, rouge sombre, touches de couleur douce), composition lisible en format paysage.
 
 ## Déjà illustrés (0)

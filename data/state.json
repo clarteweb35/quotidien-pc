@@ -9767,6 +9767,54 @@
       "seenAt": "2026-12-17T08:42:36.420Z",
       "status": "used",
       "usedAt": "2026-12-17T08:42:36.420Z"
+    },
+    "a38b5a652d36": {
+      "title": "Hommage à Ginette Kolinka : la présence du RN malgré l'opposition de la famille est \"totalement indigne\", réagit Éric Dupond-Moretti",
+      "url": "https://www.franceinfo.fr/societe/shoah/ginette-kolinka/hommage-a-ginette-kolinka-la-presence-du-rn-malgre-l-opposition-de-la-famille-est-totalement-indigne-reagit-eric-dupond-moretti_8333112.html#xtor=RSS-3-[lestitres]",
+      "category": "societe",
+      "seenAt": "2026-12-17T09:12:29.948Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "919a6a86e69b": {
+      "title": "Marcelin Pleynet, écrivain aussi secret que prolifique, est mort",
+      "url": "https://www.lemonde.fr/disparitions/article/2026/12/17/marcelin-pleynet-ecrivain-aussi-secret-que-prolifique-est-mort_6822517_3382.html",
+      "category": "societe",
+      "seenAt": "2026-12-17T09:12:29.948Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "8cec650a47eb": {
+      "title": "Syrie : quatre soldats de l’ONU tués dans une frappe israélienne, l’armée plaide «l’accident»",
+      "url": "https://www.liberation.fr/international/moyen-orient/syrie-deux-soldats-de-lonu-tues-dans-une-frappe-israelienne-larmee-plaide-laccident-20261216_VWO2E3SDJZDZBOPRE4WKYWWO2Q/",
+      "category": "societe",
+      "seenAt": "2026-12-17T09:12:29.948Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "03c5fc0ce6c5": {
+      "title": "Var : deux personnes grièvement blessées par des tirs de la police après un refus d’obtempérer",
+      "url": "https://www.liberation.fr/societe/police-justice/var-deux-personnes-grievement-blessees-par-des-tirs-de-la-police-apres-un-refus-dobtemperer-20261217_J4P3JDCUIJCADB2NE5JKWSKCOI/",
+      "category": "societe",
+      "seenAt": "2026-12-17T09:12:29.948Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "f497f0b9660d": {
+      "title": "Présidentielle 2027 : Jean-Luc Mélenchon se dit \"très surpris par le calendrier\" judiciaire de Marine Le Pen, après le rejet des QPC par la Cour de cassation",
+      "url": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-jean-luc-melenchon-se-dit-tres-surpris-par-le-calendrier-judiciaire-de-marine-le-pen-apres-le-rejet-des-qpc-par-la-cour-de-cassation_8332929.html#xtor=RSS-3-[lestitres]",
+      "category": "societe",
+      "seenAt": "2026-12-17T09:12:29.948Z",
+      "status": "used",
+      "usedAt": "2026-12-17T09:12:29.948Z"
+    },
+    "e327aa171814": {
+      "title": "Le PSG remporte sa deuxième Coupe intercontinentale et étoffe un peu plus sa collection de trophées",
+      "url": "https://www.lemonde.fr/sport/article/2026/12/16/le-psg-remporte-sa-deuxieme-coupe-intercontinentale-et-etoffe-un-peu-plus-sa-collection-de-trophees_6822270_3242.html",
+      "category": "sport",
+      "seenAt": "2026-12-17T09:17:46.416Z",
+      "status": "used",
+      "usedAt": "2026-12-17T09:17:46.416Z"
     }
   },
   "slots": {
@@ -11792,17 +11840,29 @@
         "topicId": "41f6361ac7e4"
       },
       "1": {
+        "attempts": 2,
+        "status": "published",
+        "startedAt": "2026-12-17T09:12:29.948Z",
+        "lastError": null,
+        "articleId": "edb60ae8091f",
+        "publishedAt": "2026-12-17T09:12:29.948Z",
+        "topicId": "f497f0b9660d"
+      },
+      "2": {
         "attempts": 1,
-        "status": "failed",
-        "startedAt": "2026-12-17T08:43:31.325Z",
-        "lastError": "titre_trop_long"
+        "status": "published",
+        "startedAt": "2026-12-17T09:17:46.416Z",
+        "articleId": "5c81b2968c32",
+        "publishedAt": "2026-12-17T09:17:46.416Z",
+        "topicId": "e327aa171814",
+        "lastError": null
       }
     }
   },
   "lastRun": {
-    "at": "2026-12-17T08:42:35.751Z",
-    "runId": "20261217084235-72cd",
-    "published": 1,
+    "at": "2026-12-17T09:12:29.398Z",
+    "runId": "20261217091229-2c3f",
+    "published": 2,
     "stopped": null
   },
   "caricatures": {
