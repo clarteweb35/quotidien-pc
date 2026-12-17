@@ -1,8 +1,15 @@
 {
   "date": "2026-12-17",
   "target": 5,
-  "publishedCount": 3,
+  "publishedCount": 4,
   "articles": [
+    {
+      "id": "98881386a2bb",
+      "ref": "261217-05",
+      "title": "Archives Adèle Hugo et Netflix : le bilan chiffré très rigoureux des 4 812 cliffhangers détectés dans son journal",
+      "category": "culture",
+      "slug": "archives-adele-hugo-et-netflix-le-bilan-chiffre-tres"
+    },
     {
       "id": "fcc09a2da8ab",
       "ref": "261217-01",
@@ -70,26 +77,31 @@
     {
       "idx": 4,
       "hhmm": "11:10",
-      "status": "pending",
-      "attempts": 0
+      "attempts": 1,
+      "status": "published",
+      "startedAt": "2026-12-17T11:12:32.846Z",
+      "articleId": "98881386a2bb",
+      "publishedAt": "2026-12-17T11:12:32.846Z",
+      "topicId": "c092e650a963",
+      "lastError": null
     }
   ],
   "rejections": 1,
   "quarantined": 27,
   "api": {
-    "calls": 12,
-    "inputTokens": 36746,
-    "outputTokens": 18625,
-    "costUsd": 0.188872,
+    "calls": 15,
+    "inputTokens": 42597,
+    "outputTokens": 22522,
+    "costUsd": 0.225516,
     "dailyCapUsd": 1,
-    "monthCostUsd": 4.496074,
+    "monthCostUsd": 4.532718,
     "monthlyCapUsd": 15
   },
   "paused": false,
   "lastRun": {
-    "at": "2026-12-17T10:42:38.440Z",
-    "runId": "20261217104238-21ec",
-    "published": 0,
-    "stopped": "gemini_unavailable"
+    "at": "2026-12-17T11:12:31.763Z",
+    "runId": "20261217111231-7f23",
+    "published": 1,
+    "stopped": null
   }
 }

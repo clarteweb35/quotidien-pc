@@ -9877,6 +9877,14 @@
       "seenAt": "2026-12-17T10:47:24.764Z",
       "status": "excluded",
       "reason": "sensitive"
+    },
+    "c092e650a963": {
+      "title": "Patrimoine : le fonds Adèle Hugo sort de l’ombre, avec l’aide de Netflix",
+      "url": "https://www.lemonde.fr/culture/article/2026/12/17/patrimoine-le-fonds-adele-hugo-sort-de-l-ombre-avec-l-aide-de-netflix_6822531_3246.html",
+      "category": "culture",
+      "seenAt": "2026-12-17T11:12:32.846Z",
+      "status": "used",
+      "usedAt": "2026-12-17T11:12:32.846Z"
     }
   },
   "slots": {
@@ -11924,14 +11932,23 @@
         "status": "failed",
         "startedAt": "2026-12-17T10:42:39.213Z",
         "lastError": "gemini_unavailable: Gemini indisponible apres 2 tentatives (504): {\"error\":{\"code\":504,\"message\":\"Deadline expired before operation could complete.\",\"status\":\"DEADLINE_EXCEEDED\"}}"
+      },
+      "4": {
+        "attempts": 1,
+        "status": "published",
+        "startedAt": "2026-12-17T11:12:32.846Z",
+        "articleId": "98881386a2bb",
+        "publishedAt": "2026-12-17T11:12:32.846Z",
+        "topicId": "c092e650a963",
+        "lastError": null
       }
     }
   },
   "lastRun": {
-    "at": "2026-12-17T10:42:38.440Z",
-    "runId": "20261217104238-21ec",
-    "published": 0,
-    "stopped": "gemini_unavailable"
+    "at": "2026-12-17T11:12:31.763Z",
+    "runId": "20261217111231-7f23",
+    "published": 1,
+    "stopped": null
   },
   "caricatures": {
     "2026-10-27": {
@@ -12186,8 +12203,8 @@
     },
     "2026-12-17": {
       "status": "failed",
-      "attempts": 1,
-      "lastError": "UnavailableError: Gemini indisponible apres 2 tentatives (504): {\"error\":{\"code\":504,\"message\":\"Deadline expired before operation could complete.\",\"status\":\"DEADLINE_EXCEEDED\"}}"
+      "attempts": 2,
+      "lastError": "consigne_image_personne_reelle"
     }
   }
 }

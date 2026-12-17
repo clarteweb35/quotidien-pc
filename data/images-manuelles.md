@@ -5,6 +5,11 @@ Formats : `.jpg`, `.png`, `.webp` · paysage 16:9 conseillé, 1280 px de large m
 
 ## Sans image (40)
 
+### `261217-05` — Archives Adèle Hugo et Netflix : le bilan chiffré très rigoureux des 4 812 cliffhangers détectés dans son journal
+- Rubrique : culture
+- Description suggérée : Un vieux cahier manuscrit du XIXe siècle ouvert sur une table en bois à côté d'un chronomètre numérique et d'un curseur de lecture rouge, dans une ambiance de bibliothèque obscure.
+- Style conseillé : Illustration éditoriale de presse française, dessin à l'encre et aquarelle sur papier ivoire, trait expressif, palette sobre (noir, ivoire, rouge sombre, touches de couleur douce), composition lisible en format paysage.
+
 ### `261217-03` — Le PSG active un plan d'urgence pour faire entrer un nouveau trophée dans son armoire
 - Rubrique : sport
 - Description suggérée : Un employé en blouse grise mesurant avec un double mètre un imposant trophée doré posé sur une étagère métallique surchargée, ambiance bureau d'archives poussiéreux.
@@ -198,11 +203,6 @@ Formats : `.jpg`, `.png`, `.webp` · paysage 16:9 conseillé, 1280 px de large m
 ### `261209-04` — Bulle de l’IA : Bercy déploie un protocole de protection contre les projections en cas d’éclatement
 - Rubrique : economie
 - Description suggérée : Des ordinateurs de bourse alignés dans un bureau moderne avec d'immenses bulles de savon transparentes qui flottent entre les écrans, style dessin de presse.
-- Style conseillé : Illustration éditoriale de presse française, dessin à l'encre et aquarelle sur papier ivoire, trait expressif, palette sobre (noir, ivoire, rouge sombre, touches de couleur douce), composition lisible en format paysage.
-
-### `261209-03` — Cinéma d’auteur : Face aux films impressionnistes, un collectif exige des panneaux pour repérer les « deux mondes »
-- Rubrique : culture
-- Description suggérée : Dessin de presse montrant des spectateurs perplexes vus de dos dans une salle de cinéma sombre, observant un écran géant où apparaissent deux grandes portes mystérieuses entourées d'un feu de circulation clignotant.
 - Style conseillé : Illustration éditoriale de presse française, dessin à l'encre et aquarelle sur papier ivoire, trait expressif, palette sobre (noir, ivoire, rouge sombre, touches de couleur douce), composition lisible en format paysage.
 
 ## Déjà illustrés (0)
