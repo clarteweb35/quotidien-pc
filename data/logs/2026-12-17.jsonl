@@ -116,3 +116,38 @@
 {"ts":"2026-12-17T10:12:44.613Z","runId":"20261217101236-57bc","level":"warn","event":"gemini.fallback_model","from":"gemini-3.6-flash","to":"gemini-3.8-flash"}
 {"ts":"2026-12-17T10:14:14.756Z","runId":"20261217101236-57bc","level":"warn","event":"gemini.retry","purpose":"generate","status":504,"attempt":1,"delayMs":4634}
 {"ts":"2026-12-17T10:15:47.992Z","runId":"20261217101236-57bc","level":"error","event":"cycle.stopped","reason":"gemini_unavailable","error":"Gemini indisponible apres 2 tentatives (503): {\"error\":{\"code\":503,\"message\":\"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\"status\":\"UNAVAILABLE\"}}"}
+{"ts":"2026-12-17T10:42:38.468Z","runId":"20261217104238-21ec","level":"info","event":"cycle.start","date":"2026-12-17","due":["2026-12-17#3","2026-12-17#4"],"remainingToday":2,"dryRun":false}
+{"ts":"2026-12-17T10:42:39.210Z","runId":"20261217104238-21ec","level":"info","event":"collect.feed_ok","feed":"franceinfo-une","parsed":36,"kept":25}
+{"ts":"2026-12-17T10:42:39.211Z","runId":"20261217104238-21ec","level":"info","event":"collect.feed_ok","feed":"lemonde-une","parsed":16,"kept":15}
+{"ts":"2026-12-17T10:42:39.211Z","runId":"20261217104238-21ec","level":"info","event":"collect.feed_ok","feed":"liberation","parsed":20,"kept":20}
+{"ts":"2026-12-17T10:42:39.211Z","runId":"20261217104238-21ec","level":"info","event":"collect.feed_ok","feed":"france24","parsed":24,"kept":23}
+{"ts":"2026-12-17T10:42:39.211Z","runId":"20261217104238-21ec","level":"info","event":"collect.feed_ok","feed":"lemonde-politique","parsed":20,"kept":18}
+{"ts":"2026-12-17T10:42:39.211Z","runId":"20261217104238-21ec","level":"info","event":"collect.feed_ok","feed":"franceinfo-politique","parsed":20,"kept":20}
+{"ts":"2026-12-17T10:42:39.211Z","runId":"20261217104238-21ec","level":"info","event":"collect.feed_ok","feed":"lemonde-international","parsed":20,"kept":11}
+{"ts":"2026-12-17T10:42:39.211Z","runId":"20261217104238-21ec","level":"info","event":"collect.feed_ok","feed":"lemonde-eco","parsed":20,"kept":13}
+{"ts":"2026-12-17T10:42:39.212Z","runId":"20261217104238-21ec","level":"info","event":"collect.feed_ok","feed":"lemonde-pixels","parsed":20,"kept":11}
+{"ts":"2026-12-17T10:42:39.212Z","runId":"20261217104238-21ec","level":"info","event":"collect.feed_ok","feed":"lemonde-culture","parsed":20,"kept":11}
+{"ts":"2026-12-17T10:42:39.212Z","runId":"20261217104238-21ec","level":"info","event":"collect.feed_ok","feed":"lemonde-sport","parsed":20,"kept":7}
+{"ts":"2026-12-17T10:42:39.212Z","runId":"20261217104238-21ec","level":"info","event":"collect.feed_ok","feed":"lemonde-planete","parsed":20,"kept":10}
+{"ts":"2026-12-17T10:42:39.212Z","runId":"20261217104238-21ec","level":"info","event":"collect.done","items":184}
+{"ts":"2026-12-17T10:42:39.350Z","runId":"20261217104238-21ec","level":"info","event":"topic.selection","slot":"2026-12-17#3","target":"culture","candidates":184,"rejected":8,"chosen":"Au Théâtre de la Bastille, à Paris, « El corazon de Ester » ou la drague folle d’Alberto Cortes","score":3.5}
+{"ts":"2026-12-17T10:42:49.411Z","runId":"20261217104238-21ec","level":"warn","event":"gemini.retry","purpose":"generate","status":503,"attempt":1,"delayMs":4233}
+{"ts":"2026-12-17T10:44:22.744Z","runId":"20261217104238-21ec","level":"warn","event":"gemini.fallback_model","from":"gemini-3.6-flash","to":"gemini-3.8-flash"}
+{"ts":"2026-12-17T10:45:51.363Z","runId":"20261217104238-21ec","level":"warn","event":"gemini.retry","purpose":"generate","status":504,"attempt":1,"delayMs":4356}
+{"ts":"2026-12-17T10:47:24.755Z","runId":"20261217104238-21ec","level":"error","event":"cycle.stopped","reason":"gemini_unavailable","error":"Gemini indisponible apres 2 tentatives (504): {\"error\":{\"code\":504,\"message\":\"Deadline expired before operation could complete.\",\"status\":\"DEADLINE_EXCEEDED\"}}"}
+{"ts":"2026-12-17T10:47:25.080Z","runId":"20261217104238-21ec","level":"info","event":"collect.feed_ok","feed":"franceinfo-une","parsed":38,"kept":25}
+{"ts":"2026-12-17T10:47:25.080Z","runId":"20261217104238-21ec","level":"info","event":"collect.feed_ok","feed":"lemonde-une","parsed":16,"kept":15}
+{"ts":"2026-12-17T10:47:25.080Z","runId":"20261217104238-21ec","level":"info","event":"collect.feed_ok","feed":"liberation","parsed":20,"kept":20}
+{"ts":"2026-12-17T10:47:25.080Z","runId":"20261217104238-21ec","level":"info","event":"collect.feed_ok","feed":"france24","parsed":24,"kept":23}
+{"ts":"2026-12-17T10:47:25.080Z","runId":"20261217104238-21ec","level":"info","event":"collect.feed_ok","feed":"lemonde-politique","parsed":20,"kept":18}
+{"ts":"2026-12-17T10:47:25.080Z","runId":"20261217104238-21ec","level":"info","event":"collect.feed_ok","feed":"franceinfo-politique","parsed":20,"kept":20}
+{"ts":"2026-12-17T10:47:25.081Z","runId":"20261217104238-21ec","level":"info","event":"collect.feed_ok","feed":"lemonde-international","parsed":20,"kept":11}
+{"ts":"2026-12-17T10:47:25.081Z","runId":"20261217104238-21ec","level":"info","event":"collect.feed_ok","feed":"lemonde-eco","parsed":20,"kept":13}
+{"ts":"2026-12-17T10:47:25.081Z","runId":"20261217104238-21ec","level":"info","event":"collect.feed_ok","feed":"lemonde-pixels","parsed":20,"kept":11}
+{"ts":"2026-12-17T10:47:25.081Z","runId":"20261217104238-21ec","level":"info","event":"collect.feed_ok","feed":"lemonde-culture","parsed":20,"kept":11}
+{"ts":"2026-12-17T10:47:25.081Z","runId":"20261217104238-21ec","level":"info","event":"collect.feed_ok","feed":"lemonde-sport","parsed":20,"kept":7}
+{"ts":"2026-12-17T10:47:25.081Z","runId":"20261217104238-21ec","level":"info","event":"collect.feed_ok","feed":"lemonde-planete","parsed":20,"kept":10}
+{"ts":"2026-12-17T10:48:54.223Z","runId":"20261217104238-21ec","level":"warn","event":"gemini.retry","purpose":"caricature","status":504,"attempt":1,"delayMs":4250}
+{"ts":"2026-12-17T10:50:28.030Z","runId":"20261217104238-21ec","level":"warn","event":"caricature.fallback_model","from":"gemini-3.6-flash","to":"gemini-3.8-flash"}
+{"ts":"2026-12-17T10:50:29.470Z","runId":"20261217104238-21ec","level":"warn","event":"gemini.retry","purpose":"caricature","status":503,"attempt":1,"delayMs":4039}
+{"ts":"2026-12-17T10:52:02.545Z","runId":"20261217104238-21ec","level":"warn","event":"caricature.error","date":"2026-12-17","error":"Gemini indisponible apres 2 tentatives (504): {\"error\":{\"code\":504,\"message\":\"Deadline expired before operation could complete.\",\"status\":\"DEADLINE_EXCEEDED\"}}"}

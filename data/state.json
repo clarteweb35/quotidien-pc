@@ -9830,6 +9830,53 @@
       "category": "culture",
       "seenAt": "2026-12-17T10:12:37.854Z",
       "status": "in_progress"
+    },
+    "b67e6380d0a1": {
+      "title": "Au Théâtre de la Bastille, à Paris, « El corazon de Ester » ou la drague folle d’Alberto Cortes",
+      "url": "https://www.lemonde.fr/culture/article/2026/12/16/au-theatre-de-la-bastille-a-paris-el-corazon-de-ester-ou-la-drague-folle-d-alberto-cortes_6822215_3246.html",
+      "category": "culture",
+      "seenAt": "2026-12-17T10:42:39.213Z",
+      "status": "in_progress"
+    },
+    "d1c6c8cf037a": {
+      "title": "Le RN présent à l'hommage à Ginette Kolinka : \"Ils seront là, je n'y serai pas\" (Roman Kolinka)",
+      "url": "https://www.france24.com/fr/vid%C3%A9o/20261217-le-rn-pr%C3%A9sent-%C3%A0-l-hommage-%C3%A0-ginette-kolinka-ils-seront-l%C3%A0-je-n-y-serai-pas-roman-kolinka",
+      "category": "monde",
+      "seenAt": "2026-12-17T10:47:24.764Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "74e36b5c24e7": {
+      "title": "🔴 En direct : suivez la cérémonie d'hommage à Ginette Kolinka aux Invalides",
+      "url": "https://www.france24.com/fr/france/20261217-en-direct-suivez-hommage-national-ginette-kolinka-invalides-shoah-survivante-rn-polemique",
+      "category": "monde",
+      "seenAt": "2026-12-17T10:47:24.764Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "8209b4a0442d": {
+      "title": "Sondage en Russie : pour ou contre l'utilisation d'armes nucléaires en Ukraine ?",
+      "url": "https://www.france24.com/fr/%C3%A9missions/dans-la-presse/20261217-sondage-en-russie-pour-ou-contre-l-utilisation-d-armes-nucl%C3%A9aires-en-ukraine",
+      "category": "monde",
+      "seenAt": "2026-12-17T10:47:24.764Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "aa0a160a8efe": {
+      "title": "En direct : Zelensky rencontre les dirigeants de l'UE après avoir accusé Trump de \"prendre le parti de la Russie\"",
+      "url": "https://www.france24.com/fr/europe/20261217-en-direct-la-russie-affirme-avoir-frapp%C3%A9-un-navire-transportant-une-cargaison-militaire-en-mer-noire",
+      "category": "monde",
+      "seenAt": "2026-12-17T10:47:24.764Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "be4128adcf71": {
+      "title": "EN DIRECT, guerre en Ukraine : la Russie accuse les pays européens de mener une « guerre hybride » contre Moscou",
+      "url": "https://www.lemonde.fr/international/live/2026/12/17/en-direct-guerre-en-ukraine-la-russie-accuse-les-pays-europeens-de-mener-une-guerre-hybride-contre-moscou_6821338_3210.html",
+      "category": "monde",
+      "seenAt": "2026-12-17T10:47:24.764Z",
+      "status": "excluded",
+      "reason": "sensitive"
     }
   },
   "slots": {
@@ -11873,16 +11920,16 @@
         "lastError": null
       },
       "3": {
-        "attempts": 2,
+        "attempts": 3,
         "status": "failed",
-        "startedAt": "2026-12-17T10:12:37.854Z",
-        "lastError": "gemini_unavailable: Gemini indisponible apres 2 tentatives (503): {\"error\":{\"code\":503,\"message\":\"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\"status\":\"UNAVAILABLE\"}}"
+        "startedAt": "2026-12-17T10:42:39.213Z",
+        "lastError": "gemini_unavailable: Gemini indisponible apres 2 tentatives (504): {\"error\":{\"code\":504,\"message\":\"Deadline expired before operation could complete.\",\"status\":\"DEADLINE_EXCEEDED\"}}"
       }
     }
   },
   "lastRun": {
-    "at": "2026-12-17T10:12:36.728Z",
-    "runId": "20261217101236-57bc",
+    "at": "2026-12-17T10:42:38.440Z",
+    "runId": "20261217104238-21ec",
     "published": 0,
     "stopped": "gemini_unavailable"
   },
@@ -12136,6 +12183,11 @@
       "status": "published",
       "attempts": 2,
       "lastError": null
+    },
+    "2026-12-17": {
+      "status": "failed",
+      "attempts": 1,
+      "lastError": "UnavailableError: Gemini indisponible apres 2 tentatives (504): {\"error\":{\"code\":504,\"message\":\"Deadline expired before operation could complete.\",\"status\":\"DEADLINE_EXCEEDED\"}}"
     }
   }
 }
