@@ -9815,6 +9815,21 @@
       "seenAt": "2026-12-17T09:17:46.416Z",
       "status": "used",
       "usedAt": "2026-12-17T09:17:46.416Z"
+    },
+    "b3b5e5496865": {
+      "title": "Avec « La bola negra », le cri d’amour de Javier Ambrossi et Javier Calvo : « Nous voulions montrer qu’un grand film de guerre pouvait être gay »",
+      "url": "https://www.lemonde.fr/m-le-mag/article/2026/12/16/avec-la-bola-negra-le-cri-d-amour-de-javier-ambrossi-et-javier-calvo-nous-voulions-montrer-qu-un-grand-film-de-guerre-pouvait-etre-gay_6818764_4500056.html",
+      "category": "culture",
+      "seenAt": "2026-12-17T09:42:35.478Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "91403c538fa8": {
+      "title": "« Je ne suis pas un cheval », sur Arte Radio : fessées, gifles, morsures… Témoignages sur les souffrances subies dans l’intimité",
+      "url": "https://www.lemonde.fr/culture/article/2026/12/16/je-ne-suis-pas-un-cheval-sur-arte-radio-fessees-gifles-morsures-temoignages-sur-les-souffrances-subies-dans-l-intimite_6822238_3246.html",
+      "category": "culture",
+      "seenAt": "2026-12-17T09:42:35.478Z",
+      "status": "in_progress"
     }
   },
   "slots": {
@@ -11856,14 +11871,20 @@
         "publishedAt": "2026-12-17T09:17:46.416Z",
         "topicId": "e327aa171814",
         "lastError": null
+      },
+      "3": {
+        "attempts": 1,
+        "status": "failed",
+        "startedAt": "2026-12-17T09:42:35.478Z",
+        "lastError": "gemini_unavailable: Gemini indisponible apres 2 tentatives (503): {\"error\":{\"code\":503,\"message\":\"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\"status\":\"UNAVAILABLE\"}}"
       }
     }
   },
   "lastRun": {
-    "at": "2026-12-17T09:12:29.398Z",
-    "runId": "20261217091229-2c3f",
-    "published": 2,
-    "stopped": null
+    "at": "2026-12-17T09:42:34.493Z",
+    "runId": "20261217094234-af74",
+    "published": 0,
+    "stopped": "gemini_unavailable"
   },
   "caricatures": {
     "2026-10-27": {
