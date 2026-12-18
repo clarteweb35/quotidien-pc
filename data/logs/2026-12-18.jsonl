@@ -153,3 +153,21 @@
 {"ts":"2026-12-18T10:47:13.517Z","runId":"20261218104229-9977","level":"info","event":"gemini.call","purpose":"caricature","model":"gemini-3.6-flash","inputTokens":309,"outputTokens":1079,"costUsd":0.008556}
 {"ts":"2026-12-18T10:47:20.003Z","runId":"20261218104229-9977","level":"info","event":"gemini.call","purpose":"image_judge","model":"gemini-3.5-flash-lite","inputTokens":1271,"outputTokens":85,"costUsd":0.000594}
 {"ts":"2026-12-18T10:47:20.003Z","runId":"20261218104229-9977","level":"warn","event":"image.rejected","slot":"caricature#2026-12-18","problems":["presence of signatures or numbers in the corners","some faces resemble real political figures"],"flags":{"person":true,"text":true,"photo":false,"disturbing":false}}
+{"ts":"2026-12-18T11:08:57.248Z","runId":"20261218110857-d46f","level":"info","event":"cycle.start","date":"2026-12-18","due":[],"remainingToday":0,"dryRun":false}
+{"ts":"2026-12-18T11:08:58.204Z","runId":"20261218110857-d46f","level":"info","event":"collect.feed_ok","feed":"franceinfo-une","parsed":31,"kept":25}
+{"ts":"2026-12-18T11:08:58.204Z","runId":"20261218110857-d46f","level":"info","event":"collect.feed_ok","feed":"lemonde-une","parsed":16,"kept":15}
+{"ts":"2026-12-18T11:08:58.204Z","runId":"20261218110857-d46f","level":"info","event":"collect.feed_ok","feed":"liberation","parsed":20,"kept":19}
+{"ts":"2026-12-18T11:08:58.204Z","runId":"20261218110857-d46f","level":"info","event":"collect.feed_ok","feed":"france24","parsed":24,"kept":24}
+{"ts":"2026-12-18T11:08:58.204Z","runId":"20261218110857-d46f","level":"info","event":"collect.feed_ok","feed":"lemonde-politique","parsed":20,"kept":17}
+{"ts":"2026-12-18T11:08:58.204Z","runId":"20261218110857-d46f","level":"info","event":"collect.feed_ok","feed":"franceinfo-politique","parsed":19,"kept":19}
+{"ts":"2026-12-18T11:08:58.205Z","runId":"20261218110857-d46f","level":"info","event":"collect.feed_ok","feed":"lemonde-international","parsed":20,"kept":15}
+{"ts":"2026-12-18T11:08:58.205Z","runId":"20261218110857-d46f","level":"info","event":"collect.feed_ok","feed":"lemonde-eco","parsed":20,"kept":13}
+{"ts":"2026-12-18T11:08:58.205Z","runId":"20261218110857-d46f","level":"info","event":"collect.feed_ok","feed":"lemonde-pixels","parsed":20,"kept":11}
+{"ts":"2026-12-18T11:08:58.205Z","runId":"20261218110857-d46f","level":"info","event":"collect.feed_ok","feed":"lemonde-culture","parsed":20,"kept":14}
+{"ts":"2026-12-18T11:08:58.205Z","runId":"20261218110857-d46f","level":"info","event":"collect.feed_ok","feed":"lemonde-sport","parsed":20,"kept":3}
+{"ts":"2026-12-18T11:08:58.205Z","runId":"20261218110857-d46f","level":"info","event":"collect.feed_ok","feed":"lemonde-planete","parsed":20,"kept":5}
+{"ts":"2026-12-18T11:10:16.756Z","runId":"20261218110857-d46f","level":"info","event":"gemini.call","purpose":"caricature","model":"gemini-3.6-flash","inputTokens":309,"outputTokens":1222,"costUsd":0.009629}
+{"ts":"2026-12-18T11:10:20.998Z","runId":"20261218110857-d46f","level":"warn","event":"gemini.retry","purpose":"image_judge","status":503,"attempt":1,"delayMs":4603}
+{"ts":"2026-12-18T11:10:26.773Z","runId":"20261218110857-d46f","level":"info","event":"gemini.call","purpose":"image_judge","model":"gemini-3.5-flash-lite","inputTokens":1257,"outputTokens":60,"costUsd":0.000527}
+{"ts":"2026-12-18T11:10:26.773Z","runId":"20261218110857-d46f","level":"info","event":"image.ok","slot":"caricature#2026-12-18","bytes":137816,"costUsd":0}
+{"ts":"2026-12-18T11:10:26.783Z","runId":"20261218110857-d46f","level":"info","event":"caricature.ok","date":"2026-12-18","titre":"La chaise vacante"}
