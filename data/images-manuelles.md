@@ -5,6 +5,11 @@ Formats : `.jpg`, `.png`, `.webp` · paysage 16:9 conseillé, 1280 px de large m
 
 ## Sans image (40)
 
+### `261218-01` — ÉDITO - 120 % de dette publique : enfin un score qui dépasse la moyenne !
+- Rubrique : editos
+- Description suggérée : Un éditorialiste d'âge mûr en costume élégant pointe avec fierté un grand graphique en forme de camembert débordant largement de son cadre, style dessin de presse.
+- Style conseillé : Illustration éditoriale de presse française, dessin à l'encre et aquarelle sur papier ivoire, trait expressif, palette sobre (noir, ivoire, rouge sombre, touches de couleur douce), composition lisible en format paysage.
+
 ### `261217-05` — Archives Adèle Hugo et Netflix : le bilan chiffré très rigoureux des 4 812 cliffhangers détectés dans son journal
 - Rubrique : culture
 - Description suggérée : Un vieux cahier manuscrit du XIXe siècle ouvert sur une table en bois à côté d'un chronomètre numérique et d'un curseur de lecture rouge, dans une ambiance de bibliothèque obscure.
@@ -198,11 +203,6 @@ Formats : `.jpg`, `.png`, `.webp` · paysage 16:9 conseillé, 1280 px de large m
 ### `261209-05` — Diplomatie : Un rapport chiffré classe les rumeurs mondiales selon leur temps de clarification
 - Rubrique : monde
 - Description suggérée : Un bureaucrate de dos devant un immense tableau noir couvert de pourcentages et de flèches entremêlées, au milieu d'une salle de conférence internationale vide.
-- Style conseillé : Illustration éditoriale de presse française, dessin à l'encre et aquarelle sur papier ivoire, trait expressif, palette sobre (noir, ivoire, rouge sombre, touches de couleur douce), composition lisible en format paysage.
-
-### `261209-04` — Bulle de l’IA : Bercy déploie un protocole de protection contre les projections en cas d’éclatement
-- Rubrique : economie
-- Description suggérée : Des ordinateurs de bourse alignés dans un bureau moderne avec d'immenses bulles de savon transparentes qui flottent entre les écrans, style dessin de presse.
 - Style conseillé : Illustration éditoriale de presse française, dessin à l'encre et aquarelle sur papier ivoire, trait expressif, palette sobre (noir, ivoire, rouge sombre, touches de couleur douce), composition lisible en format paysage.
 
 ## Déjà illustrés (0)

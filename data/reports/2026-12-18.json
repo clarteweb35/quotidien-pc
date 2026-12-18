@@ -1,14 +1,27 @@
 {
   "date": "2026-12-18",
   "target": 5,
-  "publishedCount": 0,
-  "articles": [],
+  "publishedCount": 1,
+  "articles": [
+    {
+      "id": "27a22b9995aa",
+      "ref": "261218-01",
+      "title": "ÉDITO - 120 % de dette publique : enfin un score qui dépasse la moyenne !",
+      "category": "editos",
+      "slug": "edito-120-de-dette-publique-enfin-un-score-qui-depasse-la"
+    }
+  ],
   "slots": [
     {
       "idx": 0,
       "hhmm": "09:10",
-      "status": "pending",
-      "attempts": 0
+      "attempts": 1,
+      "status": "published",
+      "startedAt": "2026-12-18T08:12:34.375Z",
+      "articleId": "27a22b9995aa",
+      "publishedAt": "2026-12-18T08:12:34.375Z",
+      "topicId": "9b00bc1fc76c",
+      "lastError": null
     },
     {
       "idx": 1,
@@ -38,18 +51,18 @@
   "rejections": 0,
   "quarantined": 27,
   "api": {
-    "calls": 0,
-    "inputTokens": 0,
-    "outputTokens": 0,
-    "costUsd": 0,
+    "calls": 2,
+    "inputTokens": 5783,
+    "outputTokens": 2640,
+    "costUsd": 0.026916,
     "dailyCapUsd": 1,
-    "monthCostUsd": 4.542452,
+    "monthCostUsd": 4.569368,
     "monthlyCapUsd": 15
   },
   "paused": false,
   "lastRun": {
-    "at": "2026-12-17T11:12:31.763Z",
-    "runId": "20261217111231-7f23",
+    "at": "2026-12-18T08:12:33.896Z",
+    "runId": "20261218081233-39c1",
     "published": 1,
     "stopped": null
   }
