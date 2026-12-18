@@ -10074,8 +10074,8 @@
       "title": "IA : Anthropic publie des pistes de découvertes en biologie moléculaire et prévoit jusqu’à 100 millions de dollars pour aider des chercheurs à les tester",
       "url": "https://www.lemonde.fr/pixels/article/2026/12/18/ia-anthropic-publie-des-pistes-de-decouvertes-en-biologie-moleculaire-et-offre-jusqu-a-100-millions-de-dollars-pour-des-chercheurs-prets-a-les-tester_6822689_4408996.html",
       "category": "tech",
-      "seenAt": "2026-12-18T09:44:23.577Z",
-      "status": "rejected"
+      "seenAt": "2026-12-18T10:12:38.600Z",
+      "status": "in_progress"
     }
   },
   "slots": {
@@ -12163,18 +12163,18 @@
         "topicId": "6ec4a92e12a7"
       },
       "3": {
-        "attempts": 1,
+        "attempts": 2,
         "status": "failed",
-        "startedAt": "2026-12-18T09:44:23.577Z",
-        "lastError": "copie_source"
+        "startedAt": "2026-12-18T10:12:38.600Z",
+        "lastError": "gemini_unavailable: Gemini indisponible apres 2 tentatives (504): {\"error\":{\"code\":504,\"message\":\"Deadline expired before operation could complete.\",\"status\":\"DEADLINE_EXCEEDED\"}}"
       }
     }
   },
   "lastRun": {
-    "at": "2026-12-18T09:42:42.656Z",
-    "runId": "20261218094242-1798",
-    "published": 1,
-    "stopped": null
+    "at": "2026-12-18T10:12:37.969Z",
+    "runId": "20261218101237-cc31",
+    "published": 0,
+    "stopped": "gemini_unavailable"
   },
   "caricatures": {
     "2026-10-27": {
