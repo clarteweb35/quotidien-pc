@@ -2578,6 +2578,102 @@
       "judge": null,
       "status": "quarantined",
       "retries": 0
+    },
+    {
+      "id": "8de4d2030b63",
+      "createdAt": "2026-12-18T09:44:23.577Z",
+      "slotKey": "2026-12-18#3",
+      "topic": {
+        "id": "43cafd2c86c7",
+        "title": "IA : Anthropic publie des pistes de découvertes en biologie moléculaire et prévoit jusqu’à 100 millions de dollars pour aider des chercheurs à les tester",
+        "summary": "La start-up californienne a présenté, jeudi, 270 « conjectures », et prévoit d’attribuer aux chercheurs qui souhaitent les tester une bourse de 120 000 dollars en numéraire, assortie de 100 000 dollars en crédits d’utilisation de son intelligence artificielle.",
+        "url": "https://www.lemonde.fr/pixels/article/2026/12/18/ia-anthropic-publie-des-pistes-de-decouvertes-en-biologie-moleculaire-et-offre-jusqu-a-100-millions-de-dollars-pour-des-chercheurs-prets-a-les-tester_6822689_4408996.html",
+        "publishedAt": "2026-12-18T02:14:12.000Z",
+        "feedId": "lemonde-pixels",
+        "sourceName": "Le Monde - Pixels",
+        "category": "tech",
+        "score": 7,
+        "kind": "news",
+        "forcedCategory": "tech"
+      },
+      "article": {
+        "status": "ready_for_review",
+        "rejection_reason": "",
+        "title": "Recherche : une IA génère 270 théories biologiques et paie des humains pour vérifier si elle n'a pas dit de bêtises",
+        "chapo": "En distribuant des bourses et des crédits de calcul pour vérifier 270 hypothèses générées par son intelligence artificielle, une entreprise américaine inaugure l'ère du chercheur devenu simple exécutant de devinettes algorithmiques.",
+        "category": "tech",
+        "tags": [
+          "intelligence artificielle",
+          "recherche scientifique",
+          "biologie",
+          "silicon valley",
+          "tech"
+        ],
+        "seo_description": "Une entreprise tech confie à des chercheurs humains le soin de tester en laboratoire 270 théories biologiques produites par son intelligence artificielle.",
+        "angle": "L'automatisation inversée où l'IA produit des hypothèses à la chaîne et délègue aux chercheurs la corvée des travaux pratiques.",
+        "fictional_elements": [
+          "La conjecture numéro 142 impliquant du code binaire en laboratoire",
+          "Le projet d'extension à l'ensemble des universités pour corriger la syntaxe des algorithmes"
+        ],
+        "author": "Léon Algorithme",
+        "image_prompt": "Un chercheur en blouse blanche devant une paillasse de laboratoire remplie de pipettes et d'eprouvettes, lisant attentivement une feuille d'instructions sortie d'une grande imprimante reliée a un serveur informatique gigantesque.",
+        "image_alt": "Un scientifique en blouse blanche lisant une feuille de consignes sortie d'un processeur géant dans un laboratoire.",
+        "quality_checks": {
+          "facts_verified": true,
+          "fiction_clearly_satirical": true,
+          "no_invented_quotes": true,
+          "no_personal_attack": true,
+          "original_angle": true,
+          "no_known_duplicate": true
+        },
+        "body": [
+          {
+            "kind": "p",
+            "text": "C'est une révolution discrète mais décisive dans les laboratoires de biologie moléculaire. Désormais, ce n'est plus l'esprit humain qui passe des années à concevoir une hypothèse avant d'utiliser la puissance informatique pour la valider. Une société de la Silicon Valley a retourné le sablier scientifique en publiant 270 conjectures rédigées par son modèle d'intelligence artificielle, tout en proposant de rémunérer les chercheurs en viande et en os chargés de vérifier si ces propositions relèvent du génie ou du pur délire numérique."
+          },
+          {
+            "kind": "h2",
+            "text": "La paillasse au service du processeur"
+          },
+          {
+            "kind": "p",
+            "text": "Le principe d'un tel dispositif repose sur une répartition des tâches d'une rationalité imparable. D'un côté, un algorithme fonctionnant sur des milliers de puces électroniques produit en quelques secondes des prédictions complexes sur le repliement des protéines ou les réactions cellulaires. De l'autre, des chercheurs en blouse blanche sont invités à manipuler des pipettes pendant dix-huit mois pour confirmer si le processeur avait raison ou s'il s'agissait simplement d'une hallucination provoquée par la digestion frénétique de trois millions de thèses numérisées."
+          },
+          {
+            "kind": "p",
+            "text": "Pour encourager les équipes à devenir les bras armés de ses serveurs, la start-up américaine distribue des allocations individuelles de 120 000 dollars en numéraire, obligatoirement assorties de 100 000 dollars en crédits d'utilisation de son propre outil. Une mécanique ingénieuse qui permet à la recherche fondamentale d'acheter du temps de calcul pour comprendre des phrases générées par le système même qu'elle est en train d'alimenter."
+          },
+          {
+            "kind": "h2",
+            "text": "Un forfait devinette et tubes à essai"
+          },
+          {
+            "kind": "p",
+            "text": "Dans les centres de recherche, la perspective de devenir l'assistant de vérification d'un serveur distant suscite un enthousiasme mesuré. Plusieurs équipes préparent déjà leurs dossiers de candidature pour tester la conjecture numéro 142, selon laquelle une molécule inconnue pourrait stabiliser les membranes cellulaires si l'on prend soin de la chauffer à une température très précise tout en lui administrant des données binaires."
+          },
+          {
+            "kind": "p",
+            "text": "Si la méthode porte ses fruits, l'industrie technologique envisage déjà d'étendre le concept à d'autres disciplines de la connaissance. Des milliers de lignes de spéculations théoriques pourraient ainsi être soumises chaque matin aux universités mondiales, qui n'auraient plus qu'à mobiliser leurs doctorants pour séparer les découvertes du siècle des coquilles de syntaxe."
+          },
+          {
+            "kind": "h2",
+            "text": "Des résultats attendus par le serveur"
+          },
+          {
+            "kind": "p",
+            "text": "À terme, cette inversion du travail scientifique pose la question du rôle de l'observateur. Si une découverte majeure devait être confirmée sur le terrain par des biologistes à partir d'une intuition algorithmique, la paternité intellectuelle poserait un cas d'école. En attendant les premiers résultats, les chercheurs s'apprêtent à passer leur week-end au laboratoire pour s'assurer que leur logiciel préféré ne s'est pas simplement moqué d'eux."
+          }
+        ]
+      },
+      "issues": [
+        {
+          "code": "copie_source",
+          "msg": "Passage recopie de la source"
+        }
+      ],
+      "judge": null,
+      "status": "quarantined",
+      "retries": 0
     }
   ],
   "history": [
@@ -2935,6 +3031,18 @@
       ],
       "messages": [
         "Corps: 269 mots (minimum 280)"
+      ]
+    },
+    {
+      "ts": "2026-12-18T09:44:23.577Z",
+      "slot": "2026-12-18#3",
+      "topic": "IA : Anthropic publie des pistes de découvertes en biologie moléculaire et prévoit jusqu’à 100 millions de dollars pour aider des chercheurs à les tester",
+      "stage": "validation",
+      "reasons": [
+        "copie_source"
+      ],
+      "messages": [
+        "Passage recopie de la source"
       ]
     }
   ]

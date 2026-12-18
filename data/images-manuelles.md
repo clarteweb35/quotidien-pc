@@ -5,6 +5,11 @@ Formats : `.jpg`, `.png`, `.webp` · paysage 16:9 conseillé, 1280 px de large m
 
 ## Sans image (40)
 
+### `261218-03` — Justice : l'invalidation des chefs d'opposition consacrée comme modèle de gestion de la charge des greffes
+- Rubrique : monde
+- Description suggérée : Un grand bureau administratif garni de hautes piles de dossiers juridiques de couleur bleue avec un tampon en bois posé sur la table, style dessin de presse.
+- Style conseillé : Illustration éditoriale de presse française, dessin à l'encre et aquarelle sur papier ivoire, trait expressif, palette sobre (noir, ivoire, rouge sombre, touches de couleur douce), composition lisible en format paysage.
+
 ### `261218-02` — Souveraineté numérique : la France inaugure son premier serveur d’IA 100 % artisanal à Roubaix
 - Rubrique : economie
 - Description suggérée : Un serveur informatique artisanal posé au centre d'un petit atelier nordiste, refroidi par un petit ventilateur de bureau oscillant, ambiance dessin de presse.
@@ -198,11 +203,6 @@ Formats : `.jpg`, `.png`, `.webp` · paysage 16:9 conseillé, 1280 px de large m
 ### `261210-02` — Plan national de cybersécurité : 500 entreprises réunies pour valider le principe du mot de passe complexe
 - Rubrique : tech
 - Description suggérée : Un bureau d'entreprise sombre avec un écran d'ordinateur géant affichant un bouclier numérique, entièrement recouvert de post-it jaunes annotés. Style dessin de presse satirique.
-- Style conseillé : Illustration éditoriale de presse française, dessin à l'encre et aquarelle sur papier ivoire, trait expressif, palette sobre (noir, ivoire, rouge sombre, touches de couleur douce), composition lisible en format paysage.
-
-### `261210-01` — Édito : Surcharger le Samu par intelligence artificielle est la moindre des politesses technologiques
-- Rubrique : editos
-- Description suggérée : Un smartphone pose sur une table de bureau composant de lui-meme un numero sur un ecran lumineux, style dessin de presse satirique.
 - Style conseillé : Illustration éditoriale de presse française, dessin à l'encre et aquarelle sur papier ivoire, trait expressif, palette sobre (noir, ivoire, rouge sombre, touches de couleur douce), composition lisible en format paysage.
 
 ## Déjà illustrés (0)
