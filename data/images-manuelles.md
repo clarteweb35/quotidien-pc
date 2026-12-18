@@ -5,6 +5,16 @@ Formats : `.jpg`, `.png`, `.webp` · paysage 16:9 conseillé, 1280 px de large m
 
 ## Sans image (40)
 
+### `261218-05` — Présidentielle 2027 : l’alignement des dates sur le calendrier officiel élevé au rang de crise majeure
+- Rubrique : politique
+- Description suggérée : Un grand calendrier mural suspendu entre deux palmiers sous le soleil des Antilles, avec une loupe géante orientée vers le mois de mai. Style dessin de presse, sans texte ni visage reconnaissable.
+- Style conseillé : Illustration éditoriale de presse française, dessin à l'encre et aquarelle sur papier ivoire, trait expressif, palette sobre (noir, ivoire, rouge sombre, touches de couleur douce), composition lisible en format paysage.
+
+### `261218-04` — Santé : Les IA de diagnostic désormais soumises à deux ans de tests cliniques contre un comprimé de sucre
+- Rubrique : tech
+- Description suggérée : Un ordinateur serveur posé dans un lit d'hôpital sous une couverture bleue, avec un stéthoscope posé sur son boîtier en métal et un thermomètre glissé dans une prise USB, style dessin de presse.
+- Style conseillé : Illustration éditoriale de presse française, dessin à l'encre et aquarelle sur papier ivoire, trait expressif, palette sobre (noir, ivoire, rouge sombre, touches de couleur douce), composition lisible en format paysage.
+
 ### `261218-03` — Justice : l'invalidation des chefs d'opposition consacrée comme modèle de gestion de la charge des greffes
 - Rubrique : monde
 - Description suggérée : Un grand bureau administratif garni de hautes piles de dossiers juridiques de couleur bleue avec un tampon en bois posé sur la table, style dessin de presse.
@@ -193,16 +203,6 @@ Formats : `.jpg`, `.png`, `.webp` · paysage 16:9 conseillé, 1280 px de large m
 ### `261210-04` — Rénovation énergétique : le gouvernement supprime les petits travaux pour se concentrer sur l'isolation des cathédrales
 - Rubrique : environnement
 - Description suggérée : Un pavillon de banlieue français recouvert d'un immense cadenas géant et entièrement emballé dans du papier plastique sous vide, avec une petite pancarte plantée dans le jardin.
-- Style conseillé : Illustration éditoriale de presse française, dessin à l'encre et aquarelle sur papier ivoire, trait expressif, palette sobre (noir, ivoire, rouge sombre, touches de couleur douce), composition lisible en format paysage.
-
-### `261210-03` — Présidentielle 2027 : les partis contraints de nommer leurs propres peluches officielles pour riposter à l'IA
-- Rubrique : politique
-- Description suggérée : Un bureau de campagne électorale solennel avec une peluche assise au bout d'une grande table de réunion en bois verni devant des micros de presse, style dessin de presse satirique.
-- Style conseillé : Illustration éditoriale de presse française, dessin à l'encre et aquarelle sur papier ivoire, trait expressif, palette sobre (noir, ivoire, rouge sombre, touches de couleur douce), composition lisible en format paysage.
-
-### `261210-02` — Plan national de cybersécurité : 500 entreprises réunies pour valider le principe du mot de passe complexe
-- Rubrique : tech
-- Description suggérée : Un bureau d'entreprise sombre avec un écran d'ordinateur géant affichant un bouclier numérique, entièrement recouvert de post-it jaunes annotés. Style dessin de presse satirique.
 - Style conseillé : Illustration éditoriale de presse française, dessin à l'encre et aquarelle sur papier ivoire, trait expressif, palette sobre (noir, ivoire, rouge sombre, touches de couleur douce), composition lisible en format paysage.
 
 ## Déjà illustrés (0)

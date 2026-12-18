@@ -110,3 +110,46 @@
 {"ts":"2026-12-18T10:14:13.986Z","runId":"20261218101237-cc31","level":"warn","event":"gemini.fallback_model","from":"gemini-3.6-flash","to":"gemini-3.8-flash"}
 {"ts":"2026-12-18T10:15:42.721Z","runId":"20261218101237-cc31","level":"warn","event":"gemini.retry","purpose":"generate","status":504,"attempt":1,"delayMs":4070}
 {"ts":"2026-12-18T10:15:51.645Z","runId":"20261218101237-cc31","level":"error","event":"cycle.stopped","reason":"gemini_unavailable","error":"Gemini indisponible apres 2 tentatives (504): {\"error\":{\"code\":504,\"message\":\"Deadline expired before operation could complete.\",\"status\":\"DEADLINE_EXCEEDED\"}}"}
+{"ts":"2026-12-18T10:42:29.511Z","runId":"20261218104229-9977","level":"info","event":"cycle.start","date":"2026-12-18","due":["2026-12-18#3","2026-12-18#4"],"remainingToday":2,"dryRun":false}
+{"ts":"2026-12-18T10:42:30.300Z","runId":"20261218104229-9977","level":"info","event":"collect.feed_ok","feed":"franceinfo-une","parsed":31,"kept":25}
+{"ts":"2026-12-18T10:42:30.300Z","runId":"20261218104229-9977","level":"info","event":"collect.feed_ok","feed":"lemonde-une","parsed":16,"kept":15}
+{"ts":"2026-12-18T10:42:30.300Z","runId":"20261218104229-9977","level":"info","event":"collect.feed_ok","feed":"liberation","parsed":20,"kept":19}
+{"ts":"2026-12-18T10:42:30.301Z","runId":"20261218104229-9977","level":"info","event":"collect.feed_ok","feed":"france24","parsed":24,"kept":24}
+{"ts":"2026-12-18T10:42:30.301Z","runId":"20261218104229-9977","level":"info","event":"collect.feed_ok","feed":"lemonde-politique","parsed":20,"kept":16}
+{"ts":"2026-12-18T10:42:30.301Z","runId":"20261218104229-9977","level":"info","event":"collect.feed_ok","feed":"franceinfo-politique","parsed":19,"kept":19}
+{"ts":"2026-12-18T10:42:30.301Z","runId":"20261218104229-9977","level":"info","event":"collect.feed_ok","feed":"lemonde-international","parsed":20,"kept":16}
+{"ts":"2026-12-18T10:42:30.301Z","runId":"20261218104229-9977","level":"info","event":"collect.feed_ok","feed":"lemonde-eco","parsed":20,"kept":13}
+{"ts":"2026-12-18T10:42:30.301Z","runId":"20261218104229-9977","level":"info","event":"collect.feed_ok","feed":"lemonde-pixels","parsed":20,"kept":11}
+{"ts":"2026-12-18T10:42:30.301Z","runId":"20261218104229-9977","level":"info","event":"collect.feed_ok","feed":"lemonde-culture","parsed":20,"kept":13}
+{"ts":"2026-12-18T10:42:30.301Z","runId":"20261218104229-9977","level":"info","event":"collect.feed_ok","feed":"lemonde-sport","parsed":20,"kept":3}
+{"ts":"2026-12-18T10:42:30.301Z","runId":"20261218104229-9977","level":"info","event":"collect.feed_ok","feed":"lemonde-planete","parsed":20,"kept":5}
+{"ts":"2026-12-18T10:42:30.301Z","runId":"20261218104229-9977","level":"info","event":"collect.done","items":179}
+{"ts":"2026-12-18T10:42:30.394Z","runId":"20261218104229-9977","level":"info","event":"topic.selection","slot":"2026-12-18#3","target":"tech","candidates":179,"rejected":1,"chosen":"« Les exigences de preuve s’appliquent à tous les produits de santé, et il n’y a aucune raison d’en dispenser l’IA et les outils numériques destinés aux soins »","score":7.5}
+{"ts":"2026-12-18T10:43:22.587Z","runId":"20261218104229-9977","level":"info","event":"gemini.call","purpose":"generate","model":"gemini-3.6-flash","inputTokens":4667,"outputTokens":3367,"costUsd":0.032253}
+{"ts":"2026-12-18T10:43:22.667Z","runId":"20261218104229-9977","level":"warn","event":"validate.deterministic_failed","slot":"2026-12-18#3","attempt":1,"issues":["titre_trop_long","chapo_trop_long"]}
+{"ts":"2026-12-18T10:44:11.397Z","runId":"20261218104229-9977","level":"info","event":"gemini.call","purpose":"generate","model":"gemini-3.6-flash","inputTokens":4734,"outputTokens":2761,"costUsd":0.027809}
+{"ts":"2026-12-18T10:44:12.104Z","runId":"20261218104229-9977","level":"warn","event":"gemini.retry","purpose":"judge","status":503,"attempt":1,"delayMs":4046}
+{"ts":"2026-12-18T10:44:17.465Z","runId":"20261218104229-9977","level":"info","event":"gemini.call","purpose":"judge","model":"gemini-3.5-flash-lite","inputTokens":879,"outputTokens":56,"costUsd":0.000404}
+{"ts":"2026-12-18T10:44:17.466Z","runId":"20261218104229-9977","level":"info","event":"judge.result","slot":"2026-12-18#3","attempt":2,"humor":8,"coherence":9,"risk":0,"issues":[]}
+{"ts":"2026-12-18T10:44:17.474Z","runId":"20261218104229-9977","level":"info","event":"publish.ok","slot":"2026-12-18#3","id":"f25817ad4913","slug":"sante-les-ia-de-diagnostic-desormais-soumises-a-deux-ans-de","url":"/articles/sante-les-ia-de-diagnostic-desormais-soumises-a-deux-ans-de/","attempt":2,"dryRun":false}
+{"ts":"2026-12-18T10:44:17.704Z","runId":"20261218104229-9977","level":"info","event":"topic.selection","slot":"2026-12-18#4","target":"politique","candidates":179,"rejected":3,"chosen":"Présidentielle 2027 : en Guadeloupe, Jean-Luc Mélenchon soigne les préoccupations locales et s’inquiète d’une élection « menacée de chaos »","score":7.5}
+{"ts":"2026-12-18T10:45:46.787Z","runId":"20261218104229-9977","level":"warn","event":"gemini.retry","purpose":"generate","status":504,"attempt":1,"delayMs":4178}
+{"ts":"2026-12-18T10:46:34.617Z","runId":"20261218104229-9977","level":"info","event":"gemini.call","purpose":"generate","model":"gemini-3.6-flash","inputTokens":4673,"outputTokens":2463,"costUsd":0.025482}
+{"ts":"2026-12-18T10:46:35.657Z","runId":"20261218104229-9977","level":"info","event":"gemini.call","purpose":"judge","model":"gemini-3.5-flash-lite","inputTokens":966,"outputTokens":77,"costUsd":0.000482}
+{"ts":"2026-12-18T10:46:35.657Z","runId":"20261218104229-9977","level":"info","event":"judge.result","slot":"2026-12-18#4","attempt":1,"humor":7,"coherence":8,"risk":1,"issues":[]}
+{"ts":"2026-12-18T10:46:35.664Z","runId":"20261218104229-9977","level":"info","event":"publish.ok","slot":"2026-12-18#4","id":"69e005e75cf5","slug":"presidentielle-2027-l-alignement-des-dates-sur-le","url":"/articles/presidentielle-2027-l-alignement-des-dates-sur-le/","attempt":1,"dryRun":false}
+{"ts":"2026-12-18T10:46:36.129Z","runId":"20261218104229-9977","level":"info","event":"collect.feed_ok","feed":"franceinfo-une","parsed":31,"kept":25}
+{"ts":"2026-12-18T10:46:36.129Z","runId":"20261218104229-9977","level":"info","event":"collect.feed_ok","feed":"lemonde-une","parsed":16,"kept":15}
+{"ts":"2026-12-18T10:46:36.129Z","runId":"20261218104229-9977","level":"info","event":"collect.feed_ok","feed":"liberation","parsed":20,"kept":19}
+{"ts":"2026-12-18T10:46:36.129Z","runId":"20261218104229-9977","level":"info","event":"collect.feed_ok","feed":"france24","parsed":24,"kept":24}
+{"ts":"2026-12-18T10:46:36.129Z","runId":"20261218104229-9977","level":"info","event":"collect.feed_ok","feed":"lemonde-politique","parsed":20,"kept":16}
+{"ts":"2026-12-18T10:46:36.129Z","runId":"20261218104229-9977","level":"info","event":"collect.feed_ok","feed":"franceinfo-politique","parsed":19,"kept":19}
+{"ts":"2026-12-18T10:46:36.130Z","runId":"20261218104229-9977","level":"info","event":"collect.feed_ok","feed":"lemonde-international","parsed":20,"kept":16}
+{"ts":"2026-12-18T10:46:36.130Z","runId":"20261218104229-9977","level":"info","event":"collect.feed_ok","feed":"lemonde-eco","parsed":20,"kept":13}
+{"ts":"2026-12-18T10:46:36.130Z","runId":"20261218104229-9977","level":"info","event":"collect.feed_ok","feed":"lemonde-pixels","parsed":20,"kept":11}
+{"ts":"2026-12-18T10:46:36.130Z","runId":"20261218104229-9977","level":"info","event":"collect.feed_ok","feed":"lemonde-culture","parsed":20,"kept":13}
+{"ts":"2026-12-18T10:46:36.130Z","runId":"20261218104229-9977","level":"info","event":"collect.feed_ok","feed":"lemonde-sport","parsed":20,"kept":3}
+{"ts":"2026-12-18T10:46:36.130Z","runId":"20261218104229-9977","level":"info","event":"collect.feed_ok","feed":"lemonde-planete","parsed":20,"kept":5}
+{"ts":"2026-12-18T10:47:13.517Z","runId":"20261218104229-9977","level":"info","event":"gemini.call","purpose":"caricature","model":"gemini-3.6-flash","inputTokens":309,"outputTokens":1079,"costUsd":0.008556}
+{"ts":"2026-12-18T10:47:20.003Z","runId":"20261218104229-9977","level":"info","event":"gemini.call","purpose":"image_judge","model":"gemini-3.5-flash-lite","inputTokens":1271,"outputTokens":85,"costUsd":0.000594}
+{"ts":"2026-12-18T10:47:20.003Z","runId":"20261218104229-9977","level":"warn","event":"image.rejected","slot":"caricature#2026-12-18","problems":["presence of signatures or numbers in the corners","some faces resemble real political figures"],"flags":{"person":true,"text":true,"photo":false,"disturbing":false}}

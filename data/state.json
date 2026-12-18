@@ -10076,6 +10076,70 @@
       "category": "tech",
       "seenAt": "2026-12-18T10:12:38.600Z",
       "status": "in_progress"
+    },
+    "ff05da93ddde": {
+      "title": "« Les exigences de preuve s’appliquent à tous les produits de santé, et il n’y a aucune raison d’en dispenser l’IA et les outils numériques destinés aux soins »",
+      "url": "https://www.lemonde.fr/sciences/article/2026/12/18/les-exigences-de-preuve-s-appliquent-a-tous-les-produits-de-sante-et-il-n-y-a-aucune-raison-d-en-dispenser-l-ia-et-les-outils-numeriques-destines-aux-soins_6822808_1650684.html",
+      "category": "tech",
+      "seenAt": "2026-12-18T10:42:30.302Z",
+      "status": "used",
+      "usedAt": "2026-12-18T10:42:30.302Z"
+    },
+    "961945c6286b": {
+      "title": "Engrais et soja : les angles morts de la « souveraineté » agricole française",
+      "url": "https://www.lemonde.fr/economie/article/2026/12/18/engrais-et-soja-les-angles-morts-de-la-souverainete-agricole-francaise_6822772_3234.html",
+      "category": "politique",
+      "seenAt": "2026-12-18T10:44:17.474Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "395d26bd4d0e": {
+      "title": "Le documentariste Serge Moati est mort à 80 ans",
+      "url": "https://www.franceinfo.fr/culture/tv/le-documentariste-serge-moati-est-mort-a-80-ans_8334162.html#xtor=RSS-3-%5Bpolitique%5D",
+      "category": "politique",
+      "seenAt": "2026-12-18T10:44:17.474Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "c5ab6543a520": {
+      "title": "Olivier Becht, candidat à la présidentielle, appelle à de \"ne jamais laisser s'éteindre la flamme du combat contre l'antisémitisme\"",
+      "url": "https://www.franceinfo.fr/replay-magazine/franceinfo/avant-le-20h/olivier-becht-candidat-a-la-presidentielle-appelle-a-de-ne-jamais-laisser-s-eteindre-la-flamme-du-combat-contre-l-antisemitisme_8334066.html#xtor=RSS-3-%5Bpolitique%5D",
+      "category": "politique",
+      "seenAt": "2026-12-18T10:44:17.474Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "e2fe34ac12f8": {
+      "title": "Présidentielle 2027 : en Guadeloupe, Jean-Luc Mélenchon soigne les préoccupations locales et s’inquiète d’une élection « menacée de chaos »",
+      "url": "https://www.lemonde.fr/politique/article/2026/12/18/presidentielle-2027-en-guadeloupe-jean-luc-melenchon-soigne-les-preoccupations-locales-et-s-inquiete-d-une-election-menacee-de-chaos_6822793_823448.html",
+      "category": "politique",
+      "seenAt": "2026-12-18T10:44:17.474Z",
+      "status": "used",
+      "usedAt": "2026-12-18T10:44:17.474Z"
+    },
+    "c12bdb95b33b": {
+      "title": "L'actu en dessin : au G20 de Miami, Trump penche sérieusement pour Poutine",
+      "url": "https://www.france24.com/fr/am%C3%A9riques/20261218-actu-en-dessin-g20-miami-trump-penche-s%C3%A9rieusement-pour-poutine",
+      "category": "monde",
+      "seenAt": "2026-12-18T10:46:35.671Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "53dc19b55978": {
+      "title": "Le chanteur et compositeur William Sheller est mort à 80 ans",
+      "url": "https://www.france24.com/fr/culture/20261218-le-chanteur-et-compositeur-william-sheller-est-mort-%C3%A0-80-ans",
+      "category": "monde",
+      "seenAt": "2026-12-18T10:46:35.671Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "fae977fd2638": {
+      "title": "Succession d’Antonio Guterres à l’ONU : une alarmante impasse",
+      "url": "https://www.lemonde.fr/idees/article/2026/12/18/succession-d-antonio-guterres-a-l-onu-une-alarmante-impasse_6822801_3232.html",
+      "category": "monde",
+      "seenAt": "2026-12-18T10:46:35.671Z",
+      "status": "excluded",
+      "reason": "sensitive"
     }
   },
   "slots": {
@@ -12163,18 +12227,30 @@
         "topicId": "6ec4a92e12a7"
       },
       "3": {
-        "attempts": 2,
-        "status": "failed",
-        "startedAt": "2026-12-18T10:12:38.600Z",
-        "lastError": "gemini_unavailable: Gemini indisponible apres 2 tentatives (504): {\"error\":{\"code\":504,\"message\":\"Deadline expired before operation could complete.\",\"status\":\"DEADLINE_EXCEEDED\"}}"
+        "attempts": 3,
+        "status": "published",
+        "startedAt": "2026-12-18T10:42:30.302Z",
+        "lastError": null,
+        "articleId": "f25817ad4913",
+        "publishedAt": "2026-12-18T10:42:30.302Z",
+        "topicId": "ff05da93ddde"
+      },
+      "4": {
+        "attempts": 1,
+        "status": "published",
+        "startedAt": "2026-12-18T10:44:17.474Z",
+        "articleId": "69e005e75cf5",
+        "publishedAt": "2026-12-18T10:44:17.474Z",
+        "topicId": "e2fe34ac12f8",
+        "lastError": null
       }
     }
   },
   "lastRun": {
-    "at": "2026-12-18T10:12:37.969Z",
-    "runId": "20261218101237-cc31",
-    "published": 0,
-    "stopped": "gemini_unavailable"
+    "at": "2026-12-18T10:42:29.484Z",
+    "runId": "20261218104229-9977",
+    "published": 2,
+    "stopped": null
   },
   "caricatures": {
     "2026-10-27": {
@@ -12431,6 +12507,11 @@
       "status": "published",
       "attempts": 3,
       "lastError": null
+    },
+    "2026-12-18": {
+      "status": "failed",
+      "attempts": 1,
+      "lastError": "image_indisponible"
     }
   }
 }

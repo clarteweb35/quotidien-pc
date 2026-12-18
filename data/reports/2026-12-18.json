@@ -1,7 +1,7 @@
 {
   "date": "2026-12-18",
   "target": 5,
-  "publishedCount": 3,
+  "publishedCount": 5,
   "articles": [
     {
       "id": "27a22b9995aa",
@@ -16,6 +16,20 @@
       "title": "Justice : l'invalidation des chefs d'opposition consacrée comme modèle de gestion de la charge des greffes",
       "category": "monde",
       "slug": "justice-l-invalidation-des-chefs-d-opposition-consacree"
+    },
+    {
+      "id": "69e005e75cf5",
+      "ref": "261218-05",
+      "title": "Présidentielle 2027 : l’alignement des dates sur le calendrier officiel élevé au rang de crise majeure",
+      "category": "politique",
+      "slug": "presidentielle-2027-l-alignement-des-dates-sur-le"
+    },
+    {
+      "id": "f25817ad4913",
+      "ref": "261218-04",
+      "title": "Santé : Les IA de diagnostic désormais soumises à deux ans de tests cliniques contre un comprimé de sucre",
+      "category": "tech",
+      "slug": "sante-les-ia-de-diagnostic-desormais-soumises-a-deux-ans-de"
     },
     {
       "id": "ce579454b3ec",
@@ -62,34 +76,42 @@
     {
       "idx": 3,
       "hhmm": "10:40",
-      "attempts": 2,
-      "status": "failed",
-      "startedAt": "2026-12-18T10:12:38.600Z",
-      "lastError": "gemini_unavailable: Gemini indisponible apres 2 tentatives (504): {\"error\":{\"code\":504,\"message\":\"Deadline expired before operation could complete.\",\"status\":\"DEADLINE_EXCEEDED\"}}"
+      "attempts": 3,
+      "status": "published",
+      "startedAt": "2026-12-18T10:42:30.302Z",
+      "lastError": null,
+      "articleId": "f25817ad4913",
+      "publishedAt": "2026-12-18T10:42:30.302Z",
+      "topicId": "ff05da93ddde"
     },
     {
       "idx": 4,
       "hhmm": "11:10",
-      "status": "pending",
-      "attempts": 0
+      "attempts": 1,
+      "status": "published",
+      "startedAt": "2026-12-18T10:44:17.474Z",
+      "articleId": "69e005e75cf5",
+      "publishedAt": "2026-12-18T10:44:17.474Z",
+      "topicId": "e2fe34ac12f8",
+      "lastError": null
     }
   ],
   "rejections": 2,
   "quarantined": 29,
   "api": {
-    "calls": 14,
-    "inputTokens": 46587,
-    "outputTokens": 25544,
-    "costUsd": 0.254759,
+    "calls": 22,
+    "inputTokens": 64086,
+    "outputTokens": 35432,
+    "costUsd": 0.350339,
     "dailyCapUsd": 1,
-    "monthCostUsd": 4.797211,
+    "monthCostUsd": 4.892791,
     "monthlyCapUsd": 15
   },
   "paused": false,
   "lastRun": {
-    "at": "2026-12-18T10:12:37.969Z",
-    "runId": "20261218101237-cc31",
-    "published": 0,
-    "stopped": "gemini_unavailable"
+    "at": "2026-12-18T10:42:29.484Z",
+    "runId": "20261218104229-9977",
+    "published": 2,
+    "stopped": null
   }
 }
