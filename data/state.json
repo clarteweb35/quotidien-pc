@@ -9997,6 +9997,14 @@
       "seenAt": "2026-12-18T08:12:34.375Z",
       "status": "used",
       "usedAt": "2026-12-18T08:12:34.375Z"
+    },
+    "e032f8d3c561": {
+      "title": "Octave Klaba, fondateur d’OVHcloud : « On n’a pas d’autre choix que de maîtriser nos technologies en Europe »",
+      "url": "https://www.lemonde.fr/economie/article/2026/12/18/octave-klaba-fondateur-d-ovhcloud-on-n-a-pas-d-autre-choix-que-de-maitriser-nos-technologies-en-europe_6822782_3234.html",
+      "category": "economie",
+      "seenAt": "2026-12-18T08:42:37.936Z",
+      "status": "used",
+      "usedAt": "2026-12-18T08:42:37.936Z"
     }
   },
   "slots": {
@@ -12064,12 +12072,21 @@
         "publishedAt": "2026-12-18T08:12:34.375Z",
         "topicId": "9b00bc1fc76c",
         "lastError": null
+      },
+      "1": {
+        "attempts": 1,
+        "status": "published",
+        "startedAt": "2026-12-18T08:42:37.936Z",
+        "articleId": "ce579454b3ec",
+        "publishedAt": "2026-12-18T08:42:37.936Z",
+        "topicId": "e032f8d3c561",
+        "lastError": null
       }
     }
   },
   "lastRun": {
-    "at": "2026-12-18T08:12:33.896Z",
-    "runId": "20261218081233-39c1",
+    "at": "2026-12-18T08:42:37.363Z",
+    "runId": "20261218084237-83c1",
     "published": 1,
     "stopped": null
   },

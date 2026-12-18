@@ -18,3 +18,26 @@
 {"ts":"2026-12-18T08:13:22.965Z","runId":"20261218081233-39c1","level":"info","event":"gemini.call","purpose":"judge","model":"gemini-3.5-flash-lite","inputTokens":957,"outputTokens":82,"costUsd":0.000492}
 {"ts":"2026-12-18T08:13:22.965Z","runId":"20261218081233-39c1","level":"info","event":"judge.result","slot":"2026-12-18#0","attempt":1,"humor":7,"coherence":9,"risk":1,"issues":[]}
 {"ts":"2026-12-18T08:13:22.972Z","runId":"20261218081233-39c1","level":"info","event":"publish.ok","slot":"2026-12-18#0","id":"27a22b9995aa","slug":"edito-120-de-dette-publique-enfin-un-score-qui-depasse-la","url":"/articles/edito-120-de-dette-publique-enfin-un-score-qui-depasse-la/","attempt":1,"dryRun":false}
+{"ts":"2026-12-18T08:42:37.380Z","runId":"20261218084237-83c1","level":"info","event":"cycle.start","date":"2026-12-18","due":["2026-12-18#1"],"remainingToday":4,"dryRun":false}
+{"ts":"2026-12-18T08:42:37.933Z","runId":"20261218084237-83c1","level":"info","event":"collect.feed_ok","feed":"franceinfo-une","parsed":32,"kept":25}
+{"ts":"2026-12-18T08:42:37.934Z","runId":"20261218084237-83c1","level":"info","event":"collect.feed_ok","feed":"lemonde-une","parsed":16,"kept":16}
+{"ts":"2026-12-18T08:42:37.934Z","runId":"20261218084237-83c1","level":"info","event":"collect.feed_ok","feed":"liberation","parsed":20,"kept":20}
+{"ts":"2026-12-18T08:42:37.934Z","runId":"20261218084237-83c1","level":"info","event":"collect.feed_ok","feed":"france24","parsed":24,"kept":24}
+{"ts":"2026-12-18T08:42:37.934Z","runId":"20261218084237-83c1","level":"info","event":"collect.feed_ok","feed":"lemonde-politique","parsed":20,"kept":15}
+{"ts":"2026-12-18T08:42:37.934Z","runId":"20261218084237-83c1","level":"info","event":"collect.feed_ok","feed":"franceinfo-politique","parsed":19,"kept":19}
+{"ts":"2026-12-18T08:42:37.934Z","runId":"20261218084237-83c1","level":"info","event":"collect.feed_ok","feed":"lemonde-international","parsed":20,"kept":14}
+{"ts":"2026-12-18T08:42:37.934Z","runId":"20261218084237-83c1","level":"info","event":"collect.feed_ok","feed":"lemonde-eco","parsed":20,"kept":12}
+{"ts":"2026-12-18T08:42:37.935Z","runId":"20261218084237-83c1","level":"info","event":"collect.feed_ok","feed":"lemonde-pixels","parsed":20,"kept":9}
+{"ts":"2026-12-18T08:42:37.935Z","runId":"20261218084237-83c1","level":"info","event":"collect.feed_ok","feed":"lemonde-culture","parsed":20,"kept":12}
+{"ts":"2026-12-18T08:42:37.935Z","runId":"20261218084237-83c1","level":"info","event":"collect.feed_ok","feed":"lemonde-sport","parsed":20,"kept":3}
+{"ts":"2026-12-18T08:42:37.935Z","runId":"20261218084237-83c1","level":"info","event":"collect.feed_ok","feed":"lemonde-planete","parsed":20,"kept":6}
+{"ts":"2026-12-18T08:42:37.935Z","runId":"20261218084237-83c1","level":"info","event":"collect.done","items":175}
+{"ts":"2026-12-18T08:42:38.103Z","runId":"20261218084237-83c1","level":"info","event":"topic.selection","slot":"2026-12-18#1","target":"economie","candidates":175,"rejected":0,"chosen":"Octave Klaba, fondateur d’OVHcloud : « On n’a pas d’autre choix que de maîtriser nos technologies en Europe »","score":6}
+{"ts":"2026-12-18T08:43:19.998Z","runId":"20261218084237-83c1","level":"info","event":"gemini.call","purpose":"generate","model":"gemini-3.6-flash","inputTokens":4671,"outputTokens":2249,"costUsd":0.023874}
+{"ts":"2026-12-18T08:43:20.096Z","runId":"20261218084237-83c1","level":"warn","event":"validate.deterministic_failed","slot":"2026-12-18#1","attempt":1,"issues":["titre_trop_long","chapo_trop_long"]}
+{"ts":"2026-12-18T08:44:08.094Z","runId":"20261218084237-83c1","level":"info","event":"gemini.call","purpose":"generate","model":"gemini-3.6-flash","inputTokens":4738,"outputTokens":3384,"costUsd":0.032487}
+{"ts":"2026-12-18T08:44:08.966Z","runId":"20261218084237-83c1","level":"info","event":"gemini.call","purpose":"judge","model":"gemini-3.5-flash-lite","inputTokens":961,"outputTokens":90,"costUsd":0.000513}
+{"ts":"2026-12-18T08:44:08.967Z","runId":"20261218084237-83c1","level":"info","event":"judge.result","slot":"2026-12-18#1","attempt":2,"humor":8,"coherence":9,"risk":1,"issues":[]}
+{"ts":"2026-12-18T08:44:14.016Z","runId":"20261218084237-83c1","level":"info","event":"gemini.call","purpose":"image_judge","model":"gemini-3.5-flash-lite","inputTokens":1236,"outputTokens":91,"costUsd":0.000598}
+{"ts":"2026-12-18T08:44:14.016Z","runId":"20261218084237-83c1","level":"warn","event":"image.rejected","slot":"2026-12-18#1","problems":["Présence de texte lisible ou semi-lisible (signature en bas à droite et marquage sur le boîtier)."],"flags":{"person":false,"text":true,"photo":false,"disturbing":false}}
+{"ts":"2026-12-18T08:44:14.025Z","runId":"20261218084237-83c1","level":"info","event":"publish.ok","slot":"2026-12-18#1","id":"ce579454b3ec","slug":"souverainete-numerique-la-france-inaugure-son-premier","url":"/articles/souverainete-numerique-la-france-inaugure-son-premier/","attempt":2,"dryRun":false}

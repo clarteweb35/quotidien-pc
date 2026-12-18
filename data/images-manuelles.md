@@ -5,6 +5,11 @@ Formats : `.jpg`, `.png`, `.webp` · paysage 16:9 conseillé, 1280 px de large m
 
 ## Sans image (40)
 
+### `261218-02` — Souveraineté numérique : la France inaugure son premier serveur d’IA 100 % artisanal à Roubaix
+- Rubrique : economie
+- Description suggérée : Un serveur informatique artisanal posé au centre d'un petit atelier nordiste, refroidi par un petit ventilateur de bureau oscillant, ambiance dessin de presse.
+- Style conseillé : Illustration éditoriale de presse française, dessin à l'encre et aquarelle sur papier ivoire, trait expressif, palette sobre (noir, ivoire, rouge sombre, touches de couleur douce), composition lisible en format paysage.
+
 ### `261218-01` — ÉDITO - 120 % de dette publique : enfin un score qui dépasse la moyenne !
 - Rubrique : editos
 - Description suggérée : Un éditorialiste d'âge mûr en costume élégant pointe avec fierté un grand graphique en forme de camembert débordant largement de son cadre, style dessin de presse.
@@ -198,11 +203,6 @@ Formats : `.jpg`, `.png`, `.webp` · paysage 16:9 conseillé, 1280 px de large m
 ### `261210-01` — Édito : Surcharger le Samu par intelligence artificielle est la moindre des politesses technologiques
 - Rubrique : editos
 - Description suggérée : Un smartphone pose sur une table de bureau composant de lui-meme un numero sur un ecran lumineux, style dessin de presse satirique.
-- Style conseillé : Illustration éditoriale de presse française, dessin à l'encre et aquarelle sur papier ivoire, trait expressif, palette sobre (noir, ivoire, rouge sombre, touches de couleur douce), composition lisible en format paysage.
-
-### `261209-05` — Diplomatie : Un rapport chiffré classe les rumeurs mondiales selon leur temps de clarification
-- Rubrique : monde
-- Description suggérée : Un bureaucrate de dos devant un immense tableau noir couvert de pourcentages et de flèches entremêlées, au milieu d'une salle de conférence internationale vide.
 - Style conseillé : Illustration éditoriale de presse française, dessin à l'encre et aquarelle sur papier ivoire, trait expressif, palette sobre (noir, ivoire, rouge sombre, touches de couleur douce), composition lisible en format paysage.
 
 ## Déjà illustrés (0)

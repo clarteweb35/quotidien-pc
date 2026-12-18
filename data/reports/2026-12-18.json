@@ -1,7 +1,7 @@
 {
   "date": "2026-12-18",
   "target": 5,
-  "publishedCount": 1,
+  "publishedCount": 2,
   "articles": [
     {
       "id": "27a22b9995aa",
@@ -9,6 +9,13 @@
       "title": "ÉDITO - 120 % de dette publique : enfin un score qui dépasse la moyenne !",
       "category": "editos",
       "slug": "edito-120-de-dette-publique-enfin-un-score-qui-depasse-la"
+    },
+    {
+      "id": "ce579454b3ec",
+      "ref": "261218-02",
+      "title": "Souveraineté numérique : la France inaugure son premier serveur d’IA 100 % artisanal à Roubaix",
+      "category": "economie",
+      "slug": "souverainete-numerique-la-france-inaugure-son-premier"
     }
   ],
   "slots": [
@@ -26,8 +33,13 @@
     {
       "idx": 1,
       "hhmm": "09:40",
-      "status": "pending",
-      "attempts": 0
+      "attempts": 1,
+      "status": "published",
+      "startedAt": "2026-12-18T08:42:37.936Z",
+      "articleId": "ce579454b3ec",
+      "publishedAt": "2026-12-18T08:42:37.936Z",
+      "topicId": "e032f8d3c561",
+      "lastError": null
     },
     {
       "idx": 2,
@@ -51,18 +63,18 @@
   "rejections": 0,
   "quarantined": 27,
   "api": {
-    "calls": 2,
-    "inputTokens": 5783,
-    "outputTokens": 2640,
-    "costUsd": 0.026916,
+    "calls": 7,
+    "inputTokens": 17389,
+    "outputTokens": 8454,
+    "costUsd": 0.084388,
     "dailyCapUsd": 1,
-    "monthCostUsd": 4.569368,
+    "monthCostUsd": 4.62684,
     "monthlyCapUsd": 15
   },
   "paused": false,
   "lastRun": {
-    "at": "2026-12-18T08:12:33.896Z",
-    "runId": "20261218081233-39c1",
+    "at": "2026-12-18T08:42:37.363Z",
+    "runId": "20261218084237-83c1",
     "published": 1,
     "stopped": null
   }
