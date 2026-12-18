@@ -41,3 +41,25 @@
 {"ts":"2026-12-18T08:44:14.016Z","runId":"20261218084237-83c1","level":"info","event":"gemini.call","purpose":"image_judge","model":"gemini-3.5-flash-lite","inputTokens":1236,"outputTokens":91,"costUsd":0.000598}
 {"ts":"2026-12-18T08:44:14.016Z","runId":"20261218084237-83c1","level":"warn","event":"image.rejected","slot":"2026-12-18#1","problems":["Présence de texte lisible ou semi-lisible (signature en bas à droite et marquage sur le boîtier)."],"flags":{"person":false,"text":true,"photo":false,"disturbing":false}}
 {"ts":"2026-12-18T08:44:14.025Z","runId":"20261218084237-83c1","level":"info","event":"publish.ok","slot":"2026-12-18#1","id":"ce579454b3ec","slug":"souverainete-numerique-la-france-inaugure-son-premier","url":"/articles/souverainete-numerique-la-france-inaugure-son-premier/","attempt":2,"dryRun":false}
+{"ts":"2026-12-18T09:12:29.741Z","runId":"20261218091229-fd5e","level":"info","event":"cycle.start","date":"2026-12-18","due":["2026-12-18#2"],"remainingToday":3,"dryRun":false}
+{"ts":"2026-12-18T09:12:30.438Z","runId":"20261218091229-fd5e","level":"info","event":"collect.feed_ok","feed":"franceinfo-une","parsed":30,"kept":25}
+{"ts":"2026-12-18T09:12:30.439Z","runId":"20261218091229-fd5e","level":"info","event":"collect.feed_ok","feed":"lemonde-une","parsed":16,"kept":16}
+{"ts":"2026-12-18T09:12:30.439Z","runId":"20261218091229-fd5e","level":"info","event":"collect.feed_ok","feed":"liberation","parsed":20,"kept":20}
+{"ts":"2026-12-18T09:12:30.439Z","runId":"20261218091229-fd5e","level":"info","event":"collect.feed_ok","feed":"france24","parsed":24,"kept":24}
+{"ts":"2026-12-18T09:12:30.439Z","runId":"20261218091229-fd5e","level":"info","event":"collect.feed_ok","feed":"lemonde-politique","parsed":20,"kept":16}
+{"ts":"2026-12-18T09:12:30.439Z","runId":"20261218091229-fd5e","level":"info","event":"collect.feed_ok","feed":"franceinfo-politique","parsed":19,"kept":19}
+{"ts":"2026-12-18T09:12:30.439Z","runId":"20261218091229-fd5e","level":"info","event":"collect.feed_ok","feed":"lemonde-international","parsed":20,"kept":15}
+{"ts":"2026-12-18T09:12:30.439Z","runId":"20261218091229-fd5e","level":"info","event":"collect.feed_ok","feed":"lemonde-eco","parsed":20,"kept":12}
+{"ts":"2026-12-18T09:12:30.439Z","runId":"20261218091229-fd5e","level":"info","event":"collect.feed_ok","feed":"lemonde-pixels","parsed":20,"kept":10}
+{"ts":"2026-12-18T09:12:30.439Z","runId":"20261218091229-fd5e","level":"info","event":"collect.feed_ok","feed":"lemonde-culture","parsed":20,"kept":12}
+{"ts":"2026-12-18T09:12:30.440Z","runId":"20261218091229-fd5e","level":"info","event":"collect.feed_ok","feed":"lemonde-sport","parsed":20,"kept":3}
+{"ts":"2026-12-18T09:12:30.440Z","runId":"20261218091229-fd5e","level":"info","event":"collect.feed_ok","feed":"lemonde-planete","parsed":20,"kept":6}
+{"ts":"2026-12-18T09:12:30.440Z","runId":"20261218091229-fd5e","level":"info","event":"collect.done","items":178}
+{"ts":"2026-12-18T09:12:30.677Z","runId":"20261218091229-fd5e","level":"info","event":"topic.selection","slot":"2026-12-18#2","target":"monde","candidates":178,"rejected":1,"chosen":"Côte d'Ivoire : la justice invalide l'élection de Thiam, à la tête du principal parti d'opposition","score":5.5}
+{"ts":"2026-12-18T09:13:59.772Z","runId":"20261218091229-fd5e","level":"warn","event":"gemini.retry","purpose":"generate","status":504,"attempt":1,"delayMs":4114}
+{"ts":"2026-12-18T09:14:55.827Z","runId":"20261218091229-fd5e","level":"info","event":"gemini.call","purpose":"generate","model":"gemini-3.6-flash","inputTokens":4689,"outputTokens":3257,"costUsd":0.031461}
+{"ts":"2026-12-18T09:14:55.911Z","runId":"20261218091229-fd5e","level":"warn","event":"validate.deterministic_failed","slot":"2026-12-18#2","attempt":1,"issues":["chapo_trop_long"]}
+{"ts":"2026-12-18T09:15:18.900Z","runId":"20261218091229-fd5e","level":"info","event":"gemini.call","purpose":"generate","model":"gemini-3.6-flash","inputTokens":4739,"outputTokens":2442,"costUsd":0.025424}
+{"ts":"2026-12-18T09:15:18.967Z","runId":"20261218091229-fd5e","level":"warn","event":"validate.deterministic_failed","slot":"2026-12-18#2","attempt":2,"issues":["corps_trop_court"]}
+{"ts":"2026-12-18T09:15:18.967Z","runId":"20261218091229-fd5e","level":"warn","event":"slot.quarantined","slot":"2026-12-18#2","reasons":["corps_trop_court"]}
+{"ts":"2026-12-18T09:15:18.974Z","runId":"20261218091229-fd5e","level":"warn","event":"slot.failed","slot":"2026-12-18#2","reason":"corps_trop_court"}

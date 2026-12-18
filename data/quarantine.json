@@ -2485,6 +2485,99 @@
       "judge": null,
       "status": "quarantined",
       "retries": 0
+    },
+    {
+      "id": "1b05e3a9a596",
+      "createdAt": "2026-12-18T09:12:30.440Z",
+      "slotKey": "2026-12-18#2",
+      "topic": {
+        "id": "6ec4a92e12a7",
+        "title": "Côte d'Ivoire : la justice invalide l'élection de Thiam, à la tête du principal parti d'opposition",
+        "summary": "La justice ivoirienne a annulé jeudi l'élection du banquier international Tidjane Thiam à la tête du PDCI, le principal parti d'opposition en Côte d'Ivoire, et ordonné la désignation d'un chef par intérim. Un nouveau coup dur pour l'opposition, régulièrement visée par des procédures judiciaires. Les avocats de Tidjane Thiam ont annoncé leur intention de faire appel.",
+        "url": "https://www.france24.com/fr/afrique/20261217-c%C3%B4te-ivoire-justice-invalide-%C3%A9lection-thiam-t%C3%AAte-principal-parti-opposition",
+        "publishedAt": "2026-12-17T20:41:06.000Z",
+        "feedId": "france24",
+        "sourceName": "France 24",
+        "category": "monde",
+        "score": 5.5,
+        "kind": "news",
+        "forcedCategory": "monde"
+      },
+      "article": {
+        "status": "ready_for_review",
+        "rejection_reason": "",
+        "title": "Justice internationale : Un reportage solennel sur le rythme impeccable des invalidations judiciaires",
+        "chapo": "À Abidjan, l'invalidation judiciaire d’un chef de parti a donné lieu à une cérémonie protocolaire d'une sobriété exemplaire, rythmée par l'archivage méthodique de trois cents tampons de bureau.",
+        "category": "monde",
+        "tags": [
+          "côte d'ivoire",
+          "justice",
+          "opposition",
+          "diplomatie",
+          "procédure"
+        ],
+        "seo_description": "La justice ivoirienne invalide une élection d'opposition dans le calme absolu et le respect strict des procédures d'archivage.",
+        "angle": "Un reportage solennel décrivant l'invalidation d'un dirigeant politique comme un rituel administratif d'une précision fascinante.",
+        "fictional_elements": [
+          "La cérémonie d'archivage méthodique des tampons rouges",
+          "Le protocole de désignation provisoire par vacance instantanée",
+          "La mesure au millimètre du séchage de l'encre judiciaire"
+        ],
+        "author": "Pierre Ailleurs",
+        "image_prompt": "Un grand bureau en bois vernis dans une salle d'audience solennelle avec une pile de dossiers administratifs estampillés d'un tampon rouge, vus de trois-quarts, sans visage visible.",
+        "image_alt": "Une pile de dossiers administratifs avec des tampons rouges dans une salle solennelle.",
+        "quality_checks": {
+          "facts_verified": true,
+          "fiction_clearly_satirical": true,
+          "no_invented_quotes": true,
+          "no_personal_attack": true,
+          "original_angle": true,
+          "no_known_duplicate": true
+        },
+        "body": [
+          {
+            "kind": "p",
+            "text": "Dans la grande tradition des décisions judiciaires qui viennent remettre de l'ordre dans les organigrammes trop enthousiastes, l'invalidation d'une élection à la tête d'un grand parti d'opposition s'est déroulée dans une atmosphère de recueillement administratif exemplaire."
+          },
+          {
+            "kind": "p",
+            "text": "Les experts de la vie politique continentale ont salué le soin particulier apporté au tempo de la décision. Rien n'a été laissé au hasard : du martèlement du marteau de l'audience jusqu'à l'alignement parfait des paraphes au bas des actes d'annulation, la séance a offert un spectacle de rigueur institutionnelle particulièrement apaisant."
+          },
+          {
+            "kind": "h2",
+            "text": "Une précision horlogère dans le tamponnage"
+          },
+          {
+            "kind": "p",
+            "text": "Le cœur du cérémonial repose sur une technique bien rodée. Lorsqu'une élection est invalidée, il convient d'abord de produire un silence respectueux, suivi immédiatement du crissement de plusieurs dizaines de stylos bille enregistrant la vacance du poste."
+          },
+          {
+            "kind": "p",
+            "text": "Les observateurs attentifs ont pu remarquer l'efficacité avec laquelle l'ordonnance désignant une direction par intérim a été intégrée au dossier. Le processus permet ainsi de vider un siège exécutif en un temps record, tout en garantissant que le siège restera parfaitement dépoussiéré en attendant la prochaine convocation."
+          },
+          {
+            "kind": "h2",
+            "text": "Le charme discret des voies de recours"
+          },
+          {
+            "kind": "p",
+            "text": "Face à cette mécanique d'une correction irréprochable, l'annonce d'un appel par les conseils juridiques du dirigeant déchu fait elle aussi partie intégrante du décorum. Ce geste codifié apporte la touche d'animation nécessaire pour alimenter les commissions de suivi jusqu'au trimestre suivant."
+          },
+          {
+            "kind": "p",
+            "text": "Tout est ainsi réuni pour que le fonctionnement des institutions conserve ce mouvement perpétuel si cher aux observateurs : des nominations validées le lundi, annulées le jeudi, et remises à l'étude le vendredi matin autour d'une pile de chemises en carton flambant neuves."
+          }
+        ]
+      },
+      "issues": [
+        {
+          "code": "corps_trop_court",
+          "msg": "Corps: 269 mots (minimum 280)"
+        }
+      ],
+      "judge": null,
+      "status": "quarantined",
+      "retries": 0
     }
   ],
   "history": [
@@ -2830,6 +2923,18 @@
       ],
       "messages": [
         "Titre: 128 caracteres (maximum 120)"
+      ]
+    },
+    {
+      "ts": "2026-12-18T09:12:30.440Z",
+      "slot": "2026-12-18#2",
+      "topic": "Côte d'Ivoire : la justice invalide l'élection de Thiam, à la tête du principal parti d'opposition",
+      "stage": "validation",
+      "reasons": [
+        "corps_trop_court"
+      ],
+      "messages": [
+        "Corps: 269 mots (minimum 280)"
       ]
     }
   ]

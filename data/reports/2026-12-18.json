@@ -44,8 +44,10 @@
     {
       "idx": 2,
       "hhmm": "10:10",
-      "status": "pending",
-      "attempts": 0
+      "attempts": 1,
+      "status": "failed",
+      "startedAt": "2026-12-18T09:12:30.440Z",
+      "lastError": "corps_trop_court"
     },
     {
       "idx": 3,
@@ -60,22 +62,22 @@
       "attempts": 0
     }
   ],
-  "rejections": 0,
-  "quarantined": 27,
+  "rejections": 1,
+  "quarantined": 28,
   "api": {
-    "calls": 7,
-    "inputTokens": 17389,
-    "outputTokens": 8454,
-    "costUsd": 0.084388,
+    "calls": 9,
+    "inputTokens": 26817,
+    "outputTokens": 14153,
+    "costUsd": 0.141273,
     "dailyCapUsd": 1,
-    "monthCostUsd": 4.62684,
+    "monthCostUsd": 4.683725,
     "monthlyCapUsd": 15
   },
   "paused": false,
   "lastRun": {
-    "at": "2026-12-18T08:42:37.363Z",
-    "runId": "20261218084237-83c1",
-    "published": 1,
+    "at": "2026-12-18T09:12:29.721Z",
+    "runId": "20261218091229-fd5e",
+    "published": 0,
     "stopped": null
   }
 }
