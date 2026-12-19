@@ -115,3 +115,4 @@
 {"ts":"2026-12-19T10:15:56.640Z","runId":"20261219101233-5ee8","level":"info","event":"gemini.call","purpose":"judge","model":"gemini-3.5-flash-lite","inputTokens":997,"outputTokens":97,"costUsd":0.000542}
 {"ts":"2026-12-19T10:15:56.641Z","runId":"20261219101233-5ee8","level":"info","event":"judge.result","slot":"2026-12-19#4","attempt":1,"humor":7,"coherence":9,"risk":1,"issues":[]}
 {"ts":"2026-12-19T10:15:56.649Z","runId":"20261219101233-5ee8","level":"info","event":"publish.ok","slot":"2026-12-19#4","id":"9a976cd0b942","slug":"recyclage-pop-l-institut-des-flux-sonores-chiffre-a-19-ans","url":"/articles/recyclage-pop-l-institut-des-flux-sonores-chiffre-a-19-ans/","attempt":1,"dryRun":false}
+{"ts":"2026-12-19T10:38:31.628Z","runId":"20261219103831-97fc","level":"info","event":"cycle.start","date":"2026-12-19","due":[],"remainingToday":0,"dryRun":false}
