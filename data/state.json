@@ -10316,6 +10316,30 @@
       "seenAt": "2026-12-19T08:12:55.058Z",
       "status": "used",
       "usedAt": "2026-12-19T08:12:55.058Z"
+    },
+    "ac8d7017ceb7": {
+      "title": "Au Bangladesh, de mystérieuses morts en série parmi les employés d’une centrale nucléaire du géant russe Rosatom",
+      "url": "https://www.lemonde.fr/international/article/2026/12/18/au-bangladesh-de-mysterieuses-morts-en-serie-frappent-des-employes-d-une-centrale-nucleaire-du-geant-russe-rosatom_6822819_3210.html",
+      "category": "environnement",
+      "seenAt": "2026-12-19T08:42:38.295Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "020f3026807c": {
+      "title": "« J’ai un peu lâché, mais pas complètement » : dans le Limousin, une ferme offre aux paysans épuisés une journée de répit",
+      "url": "https://www.lemonde.fr/m-perso/article/2026/12/18/j-ai-un-peu-lache-mais-pas-completement-dans-le-limousin-une-ferme-offre-aux-paysans-epuises-une-journee-de-repit_6822765_4497916.html",
+      "category": "environnement",
+      "seenAt": "2026-12-19T08:42:38.295Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "536631d14fbb": {
+      "title": "Vinci, Bouygues et Eiffage chargés par EDF de construire les six premiers réacteurs nucléaires de nouvelle génération",
+      "url": "https://www.lemonde.fr/planete/article/2026/12/18/vinci-bouygues-et-eiffage-charges-par-edf-de-construire-les-six-premiers-reacteurs-nucleaires-de-nouvelle-generation_6822878_3244.html",
+      "category": "environnement",
+      "seenAt": "2026-12-19T08:42:38.295Z",
+      "status": "used",
+      "usedAt": "2026-12-19T08:42:38.295Z"
     }
   },
   "slots": {
@@ -12430,12 +12454,21 @@
         "publishedAt": "2026-12-19T08:12:55.058Z",
         "topicId": "67247c05fb7a",
         "lastError": null
+      },
+      "1": {
+        "attempts": 1,
+        "status": "published",
+        "startedAt": "2026-12-19T08:42:38.295Z",
+        "articleId": "ad7560ad7d17",
+        "publishedAt": "2026-12-19T08:42:38.295Z",
+        "topicId": "536631d14fbb",
+        "lastError": null
       }
     }
   },
   "lastRun": {
-    "at": "2026-12-19T08:12:53.968Z",
-    "runId": "20261219081253-a13f",
+    "at": "2026-12-19T08:42:37.331Z",
+    "runId": "20261219084237-3dfc",
     "published": 1,
     "stopped": null
   },

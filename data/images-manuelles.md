@@ -5,6 +5,11 @@ Formats : `.jpg`, `.png`, `.webp` · paysage 16:9 conseillé, 1280 px de large m
 
 ## Sans image (40)
 
+### `261219-02` — Nucléaire : les six futurs réacteurs EPR2 livrés avec option ravalement et plots de chantier jusqu'en 2043
+- Rubrique : environnement
+- Description suggérée : Un chantier immense avec des cônes de signalisation orange et blancs alignés à perte de vue devant la silhouette imposante d'un dôme en béton gris sous un ciel nuageux.
+- Style conseillé : Illustration éditoriale de presse française, dessin à l'encre et aquarelle sur papier ivoire, trait expressif, palette sobre (noir, ivoire, rouge sombre, touches de couleur douce), composition lisible en format paysage.
+
 ### `261219-01` — ÉDITO - Face aux théorèmes inventés par l’IA, le rigoureux bilan des 94 % d’inconnues inutiles
 - Rubrique : editos
 - Description suggérée : Un bureau en acajou encombré d'un boulier traditionnel poussiéreux, d'un tableau noir couvert de gribouillages absurdes et d'une vieille calculatrice de poche, vus dans une ambiance solennelle feutrée.
@@ -198,11 +203,6 @@ Formats : `.jpg`, `.png`, `.webp` · paysage 16:9 conseillé, 1280 px de large m
 ### `261211-01` — Édito : N’abîmons pas la magie de Noël avec des considérations d’épuisement ou de pouvoir d’achat
 - Rubrique : editos
 - Description suggérée : Dessin satirique d'une silhouette vue de dos croulant sous une pile monumentale de paquets cadeaux illuminés, au pied d'un sapin garni d'étiquettes de prix géantes, ambiance festive et absurde.
-- Style conseillé : Illustration éditoriale de presse française, dessin à l'encre et aquarelle sur papier ivoire, trait expressif, palette sobre (noir, ivoire, rouge sombre, touches de couleur douce), composition lisible en format paysage.
-
-### `261210-05` — Chauffage : Le Conseil de famille s’accorde sur une hausse de 3,9 % des pulls sans toucher au thermostat
-- Rubrique : societe
-- Description suggérée : Des membres d'une famille vus de dos autour d'un radiateur en fonte dans un salon, portant chacun plusieurs pulls et des couvertures sur les épaules, style dessin de presse.
 - Style conseillé : Illustration éditoriale de presse française, dessin à l'encre et aquarelle sur papier ivoire, trait expressif, palette sobre (noir, ivoire, rouge sombre, touches de couleur douce), composition lisible en format paysage.
 
 ## Déjà illustrés (0)
