@@ -5,6 +5,11 @@ Formats : `.jpg`, `.png`, `.webp` · paysage 16:9 conseillé, 1280 px de large m
 
 ## Sans image (40)
 
+### `261219-03` — Société : Pour favoriser la concurrence, une commune met aux enchères les autorisations de circuler en règle
+- Rubrique : societe
+- Description suggérée : Dessin de presse représentant des piétons en file d'attente devant un portique de sécurité avec des écrans lumineux affichant le cours boursier variable du droit de passer au vert.
+- Style conseillé : Illustration éditoriale de presse française, dessin à l'encre et aquarelle sur papier ivoire, trait expressif, palette sobre (noir, ivoire, rouge sombre, touches de couleur douce), composition lisible en format paysage.
+
 ### `261219-02` — Nucléaire : les six futurs réacteurs EPR2 livrés avec option ravalement et plots de chantier jusqu'en 2043
 - Rubrique : environnement
 - Description suggérée : Un chantier immense avec des cônes de signalisation orange et blancs alignés à perte de vue devant la silhouette imposante d'un dôme en béton gris sous un ciel nuageux.
@@ -198,11 +203,6 @@ Formats : `.jpg`, `.png`, `.webp` · paysage 16:9 conseillé, 1280 px de large m
 ### `261211-02` — Avenir du football français : les dirigeants adoptent la stratégie de l'espoir très fort
 - Rubrique : sport
 - Description suggérée : Une grande table de réunion ovale entourée de fauteuils en cuir vides avec des micros posés sur un tapis vert synthétique imitant un terrain de football.
-- Style conseillé : Illustration éditoriale de presse française, dessin à l'encre et aquarelle sur papier ivoire, trait expressif, palette sobre (noir, ivoire, rouge sombre, touches de couleur douce), composition lisible en format paysage.
-
-### `261211-01` — Édito : N’abîmons pas la magie de Noël avec des considérations d’épuisement ou de pouvoir d’achat
-- Rubrique : editos
-- Description suggérée : Dessin satirique d'une silhouette vue de dos croulant sous une pile monumentale de paquets cadeaux illuminés, au pied d'un sapin garni d'étiquettes de prix géantes, ambiance festive et absurde.
 - Style conseillé : Illustration éditoriale de presse française, dessin à l'encre et aquarelle sur papier ivoire, trait expressif, palette sobre (noir, ivoire, rouge sombre, touches de couleur douce), composition lisible en format paysage.
 
 ## Déjà illustrés (0)

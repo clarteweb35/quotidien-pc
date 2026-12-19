@@ -1,7 +1,7 @@
 {
   "date": "2026-12-19",
   "target": 5,
-  "publishedCount": 2,
+  "publishedCount": 3,
   "articles": [
     {
       "id": "739555d036e4",
@@ -16,6 +16,13 @@
       "title": "Nucléaire : les six futurs réacteurs EPR2 livrés avec option ravalement et plots de chantier jusqu'en 2043",
       "category": "environnement",
       "slug": "nucleaire-les-six-futurs-reacteurs-epr2-livres-avec-option"
+    },
+    {
+      "id": "9e88b9cd340b",
+      "ref": "261219-03",
+      "title": "Société : Pour favoriser la concurrence, une commune met aux enchères les autorisations de circuler en règle",
+      "category": "societe",
+      "slug": "societe-pour-favoriser-la-concurrence-une-commune-met-aux"
     }
   ],
   "slots": [
@@ -44,8 +51,13 @@
     {
       "idx": 2,
       "hhmm": "10:10",
-      "status": "pending",
-      "attempts": 0
+      "attempts": 1,
+      "status": "published",
+      "startedAt": "2026-12-19T09:12:36.075Z",
+      "articleId": "9e88b9cd340b",
+      "publishedAt": "2026-12-19T09:12:36.075Z",
+      "topicId": "0fe30066c527",
+      "lastError": null
     },
     {
       "idx": 3,
@@ -63,18 +75,18 @@
   "rejections": 0,
   "quarantined": 29,
   "api": {
-    "calls": 8,
-    "inputTokens": 22120,
-    "outputTokens": 10037,
-    "costUsd": 0.103673,
+    "calls": 10,
+    "inputTokens": 27730,
+    "outputTokens": 12380,
+    "costUsd": 0.12806,
     "dailyCapUsd": 1,
-    "monthCostUsd": 5.00662,
+    "monthCostUsd": 5.031007,
     "monthlyCapUsd": 15
   },
   "paused": false,
   "lastRun": {
-    "at": "2026-12-19T08:42:37.331Z",
-    "runId": "20261219084237-3dfc",
+    "at": "2026-12-19T09:12:35.149Z",
+    "runId": "20261219091235-c66d",
     "published": 1,
     "stopped": null
   }

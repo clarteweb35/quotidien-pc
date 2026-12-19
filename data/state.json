@@ -10340,6 +10340,14 @@
       "seenAt": "2026-12-19T08:42:38.295Z",
       "status": "used",
       "usedAt": "2026-12-19T08:42:38.295Z"
+    },
+    "0fe30066c527": {
+      "title": "Présidentielle 2027 : David Lisnard, la tentation d’un libéralisme autoritaire",
+      "url": "https://www.lemonde.fr/politique/article/2026/12/19/pourfendeur-des-normes-defenseur-de-l-ordre-populiste-intermittent-de-quel-liberalisme-david-lisnard-est-il-le-nom_6823282_823448.html",
+      "category": "societe",
+      "seenAt": "2026-12-19T09:12:36.075Z",
+      "status": "used",
+      "usedAt": "2026-12-19T09:12:36.075Z"
     }
   },
   "slots": {
@@ -12463,12 +12471,21 @@
         "publishedAt": "2026-12-19T08:42:38.295Z",
         "topicId": "536631d14fbb",
         "lastError": null
+      },
+      "2": {
+        "attempts": 1,
+        "status": "published",
+        "startedAt": "2026-12-19T09:12:36.075Z",
+        "articleId": "9e88b9cd340b",
+        "publishedAt": "2026-12-19T09:12:36.075Z",
+        "topicId": "0fe30066c527",
+        "lastError": null
       }
     }
   },
   "lastRun": {
-    "at": "2026-12-19T08:42:37.331Z",
-    "runId": "20261219084237-3dfc",
+    "at": "2026-12-19T09:12:35.149Z",
+    "runId": "20261219091235-c66d",
     "published": 1,
     "stopped": null
   },

@@ -51,3 +51,22 @@
 {"ts":"2026-12-19T08:49:02.365Z","runId":"20261219084237-3dfc","level":"info","event":"gemini.call","purpose":"image_judge","model":"gemini-3.5-flash-lite","inputTokens":1248,"outputTokens":60,"costUsd":0.000524}
 {"ts":"2026-12-19T08:49:02.366Z","runId":"20261219084237-3dfc","level":"info","event":"image.ok","slot":"2026-12-19#1","bytes":46982,"costUsd":0}
 {"ts":"2026-12-19T08:49:02.377Z","runId":"20261219084237-3dfc","level":"info","event":"publish.ok","slot":"2026-12-19#1","id":"ad7560ad7d17","slug":"nucleaire-les-six-futurs-reacteurs-epr2-livres-avec-option","url":"/articles/nucleaire-les-six-futurs-reacteurs-epr2-livres-avec-option/","attempt":2,"dryRun":false}
+{"ts":"2026-12-19T09:12:35.186Z","runId":"20261219091235-c66d","level":"info","event":"cycle.start","date":"2026-12-19","due":["2026-12-19#2"],"remainingToday":3,"dryRun":false}
+{"ts":"2026-12-19T09:12:36.074Z","runId":"20261219091235-c66d","level":"info","event":"collect.feed_ok","feed":"franceinfo-une","parsed":29,"kept":25}
+{"ts":"2026-12-19T09:12:36.074Z","runId":"20261219091235-c66d","level":"info","event":"collect.feed_ok","feed":"lemonde-une","parsed":16,"kept":16}
+{"ts":"2026-12-19T09:12:36.074Z","runId":"20261219091235-c66d","level":"info","event":"collect.feed_ok","feed":"liberation","parsed":20,"kept":18}
+{"ts":"2026-12-19T09:12:36.074Z","runId":"20261219091235-c66d","level":"info","event":"collect.feed_ok","feed":"france24","parsed":24,"kept":24}
+{"ts":"2026-12-19T09:12:36.074Z","runId":"20261219091235-c66d","level":"info","event":"collect.feed_ok","feed":"lemonde-politique","parsed":20,"kept":16}
+{"ts":"2026-12-19T09:12:36.074Z","runId":"20261219091235-c66d","level":"info","event":"collect.feed_ok","feed":"franceinfo-politique","parsed":20,"kept":20}
+{"ts":"2026-12-19T09:12:36.074Z","runId":"20261219091235-c66d","level":"info","event":"collect.feed_ok","feed":"lemonde-international","parsed":20,"kept":14}
+{"ts":"2026-12-19T09:12:36.074Z","runId":"20261219091235-c66d","level":"info","event":"collect.feed_ok","feed":"lemonde-eco","parsed":20,"kept":12}
+{"ts":"2026-12-19T09:12:36.074Z","runId":"20261219091235-c66d","level":"info","event":"collect.feed_ok","feed":"lemonde-pixels","parsed":20,"kept":4}
+{"ts":"2026-12-19T09:12:36.074Z","runId":"20261219091235-c66d","level":"info","event":"collect.feed_ok","feed":"lemonde-culture","parsed":20,"kept":19}
+{"ts":"2026-12-19T09:12:36.074Z","runId":"20261219091235-c66d","level":"info","event":"collect.feed_ok","feed":"lemonde-sport","parsed":20,"kept":4}
+{"ts":"2026-12-19T09:12:36.074Z","runId":"20261219091235-c66d","level":"info","event":"collect.feed_ok","feed":"lemonde-planete","parsed":20,"kept":9}
+{"ts":"2026-12-19T09:12:36.074Z","runId":"20261219091235-c66d","level":"info","event":"collect.done","items":181}
+{"ts":"2026-12-19T09:12:36.469Z","runId":"20261219091235-c66d","level":"info","event":"topic.selection","slot":"2026-12-19#2","target":"societe","candidates":181,"rejected":0,"chosen":"Présidentielle 2027 : David Lisnard, la tentation d’un libéralisme autoritaire","score":7.5}
+{"ts":"2026-12-19T09:13:14.183Z","runId":"20261219091235-c66d","level":"info","event":"gemini.call","purpose":"generate","model":"gemini-3.6-flash","inputTokens":4684,"outputTokens":2245,"costUsd":0.023864}
+{"ts":"2026-12-19T09:13:15.196Z","runId":"20261219091235-c66d","level":"info","event":"gemini.call","purpose":"judge","model":"gemini-3.5-flash-lite","inputTokens":926,"outputTokens":98,"costUsd":0.000523}
+{"ts":"2026-12-19T09:13:15.196Z","runId":"20261219091235-c66d","level":"info","event":"judge.result","slot":"2026-12-19#2","attempt":1,"humor":7,"coherence":9,"risk":1,"issues":[]}
+{"ts":"2026-12-19T09:13:15.204Z","runId":"20261219091235-c66d","level":"info","event":"publish.ok","slot":"2026-12-19#2","id":"9e88b9cd340b","slug":"societe-pour-favoriser-la-concurrence-une-commune-met-aux","url":"/articles/societe-pour-favoriser-la-concurrence-une-commune-met-aux/","attempt":1,"dryRun":false}
