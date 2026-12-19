@@ -10350,11 +10350,52 @@
       "usedAt": "2026-12-19T09:12:36.075Z"
     },
     "1a868cef5e88": {
-      "title": "Euro de handball : victorieuses héroïques des favorites norvégiennes, les Bleues se qualifient pour la finale",
+      "title": "Euro de handball : les Bleues, dans un chaos parfait, détrônent les favorites norvégiennes, et retrouvent la finale",
       "url": "https://www.lemonde.fr/sport/article/2026/12/19/euro-de-handball-victorieuses-heroiques-des-favorites-norvegiennes-les-bleues-se-qualifient-pour-la-finale_6822985_3242.html",
       "category": "sport",
-      "seenAt": "2026-12-19T09:42:39.597Z",
-      "status": "in_progress"
+      "seenAt": "2026-12-19T10:12:34.322Z",
+      "status": "used",
+      "usedAt": "2026-12-19T10:12:34.322Z"
+    },
+    "b8ca33087523": {
+      "title": "La mort du chanteur William Sheller, maître du conditionnel et du vouvoiement",
+      "url": "https://www.lemonde.fr/disparitions/article/2026/12/19/la-mort-du-chanteur-william-sheller-maitre-du-conditionnel-et-du-vouvoiement_6823216_3382.html",
+      "category": "culture",
+      "seenAt": "2026-12-19T10:13:50.299Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "f682784248ed": {
+      "title": "Les joyaux de la Couronne d’Autriche, cachés depuis un siècle, enfin exposés au Canada",
+      "url": "https://www.lemonde.fr/culture/article/2026/12/18/les-joyaux-de-la-couronne-d-autriche-caches-depuis-un-siecle-enfin-exposes-au-canada_6822828_3246.html",
+      "category": "culture",
+      "seenAt": "2026-12-19T10:13:50.299Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "b3d849758f59": {
+      "title": "Mort de William Sheller : retrouvez les images marquantes de sa carrière de chanteur et compositeur",
+      "url": "https://www.lemonde.fr/disparitions/video/2026/12/18/mort-de-william-sheller-retrouvez-les-images-marquantes-de-sa-carriere-de-chanteur-et-compositeur_6822814_3382.html",
+      "category": "culture",
+      "seenAt": "2026-12-19T10:13:50.299Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "bbcbacc5bd94": {
+      "title": "William Sheller, chanteur et compositeur à l’éclectisme délicat, est mort à l’âge de 80 ans",
+      "url": "https://www.lemonde.fr/disparitions/article/2026/12/18/william-sheller-chanteur-et-compositeur-a-l-electisme-raisonne-est-mort-a-l-age-de-80-ans_6822797_3382.html",
+      "category": "culture",
+      "seenAt": "2026-12-19T10:13:50.299Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "01358011e720": {
+      "title": "Un apéro avec le chanteur Christophe Willem : « Cette voix qui avait toujours été un complexe, c’était ce qui plaisait aux gens »",
+      "url": "https://www.lemonde.fr/m-perso/article/2026/12/18/un-apero-avec-le-chanteur-christophe-willem-cette-voix-qui-avait-toujours-ete-un-complexe-c-etait-ce-qui-plaisait-aux-gens_6822866_4497916.html",
+      "category": "culture",
+      "seenAt": "2026-12-19T10:13:50.299Z",
+      "status": "used",
+      "usedAt": "2026-12-19T10:13:50.299Z"
     }
   },
   "slots": {
@@ -12489,18 +12530,30 @@
         "lastError": null
       },
       "3": {
+        "attempts": 2,
+        "status": "published",
+        "startedAt": "2026-12-19T10:12:34.322Z",
+        "lastError": null,
+        "articleId": "3591c8d77056",
+        "publishedAt": "2026-12-19T10:12:34.322Z",
+        "topicId": "1a868cef5e88"
+      },
+      "4": {
         "attempts": 1,
-        "status": "failed",
-        "startedAt": "2026-12-19T09:42:39.597Z",
-        "lastError": "gemini_unavailable: Gemini indisponible apres 2 tentatives (504): {\"error\":{\"code\":504,\"message\":\"Deadline expired before operation could complete.\",\"status\":\"DEADLINE_EXCEEDED\"}}"
+        "status": "published",
+        "startedAt": "2026-12-19T10:13:50.299Z",
+        "articleId": "9a976cd0b942",
+        "publishedAt": "2026-12-19T10:13:50.299Z",
+        "topicId": "01358011e720",
+        "lastError": null
       }
     }
   },
   "lastRun": {
-    "at": "2026-12-19T09:42:38.807Z",
-    "runId": "20261219094238-6681",
-    "published": 0,
-    "stopped": "gemini_unavailable"
+    "at": "2026-12-19T10:12:33.775Z",
+    "runId": "20261219101233-5ee8",
+    "published": 2,
+    "stopped": null
   },
   "caricatures": {
     "2026-10-27": {

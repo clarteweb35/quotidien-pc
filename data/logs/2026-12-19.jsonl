@@ -89,3 +89,29 @@
 {"ts":"2026-12-19T09:45:42.882Z","runId":"20261219094238-6681","level":"warn","event":"gemini.fallback_model","from":"gemini-3.6-flash","to":"gemini-3.8-flash"}
 {"ts":"2026-12-19T09:47:11.546Z","runId":"20261219094238-6681","level":"warn","event":"gemini.retry","purpose":"generate","status":504,"attempt":1,"delayMs":4949}
 {"ts":"2026-12-19T09:48:45.279Z","runId":"20261219094238-6681","level":"error","event":"cycle.stopped","reason":"gemini_unavailable","error":"Gemini indisponible apres 2 tentatives (504): {\"error\":{\"code\":504,\"message\":\"Deadline expired before operation could complete.\",\"status\":\"DEADLINE_EXCEEDED\"}}"}
+{"ts":"2026-12-19T10:12:33.805Z","runId":"20261219101233-5ee8","level":"info","event":"cycle.start","date":"2026-12-19","due":["2026-12-19#3","2026-12-19#4"],"remainingToday":2,"dryRun":false}
+{"ts":"2026-12-19T10:12:34.320Z","runId":"20261219101233-5ee8","level":"info","event":"collect.feed_ok","feed":"franceinfo-une","parsed":27,"kept":25}
+{"ts":"2026-12-19T10:12:34.320Z","runId":"20261219101233-5ee8","level":"info","event":"collect.feed_ok","feed":"lemonde-une","parsed":16,"kept":16}
+{"ts":"2026-12-19T10:12:34.320Z","runId":"20261219101233-5ee8","level":"info","event":"collect.feed_ok","feed":"liberation","parsed":20,"kept":19}
+{"ts":"2026-12-19T10:12:34.320Z","runId":"20261219101233-5ee8","level":"info","event":"collect.feed_ok","feed":"france24","parsed":24,"kept":24}
+{"ts":"2026-12-19T10:12:34.321Z","runId":"20261219101233-5ee8","level":"info","event":"collect.feed_ok","feed":"lemonde-politique","parsed":20,"kept":16}
+{"ts":"2026-12-19T10:12:34.321Z","runId":"20261219101233-5ee8","level":"info","event":"collect.feed_ok","feed":"franceinfo-politique","parsed":20,"kept":20}
+{"ts":"2026-12-19T10:12:34.321Z","runId":"20261219101233-5ee8","level":"info","event":"collect.feed_ok","feed":"lemonde-international","parsed":20,"kept":14}
+{"ts":"2026-12-19T10:12:34.321Z","runId":"20261219101233-5ee8","level":"info","event":"collect.feed_ok","feed":"lemonde-eco","parsed":20,"kept":11}
+{"ts":"2026-12-19T10:12:34.321Z","runId":"20261219101233-5ee8","level":"info","event":"collect.feed_ok","feed":"lemonde-pixels","parsed":20,"kept":4}
+{"ts":"2026-12-19T10:12:34.321Z","runId":"20261219101233-5ee8","level":"info","event":"collect.feed_ok","feed":"lemonde-culture","parsed":20,"kept":19}
+{"ts":"2026-12-19T10:12:34.321Z","runId":"20261219101233-5ee8","level":"info","event":"collect.feed_ok","feed":"lemonde-sport","parsed":20,"kept":4}
+{"ts":"2026-12-19T10:12:34.321Z","runId":"20261219101233-5ee8","level":"info","event":"collect.feed_ok","feed":"lemonde-planete","parsed":20,"kept":9}
+{"ts":"2026-12-19T10:12:34.321Z","runId":"20261219101233-5ee8","level":"info","event":"collect.done","items":181}
+{"ts":"2026-12-19T10:12:34.387Z","runId":"20261219101233-5ee8","level":"info","event":"topic.selection","slot":"2026-12-19#3","target":"sport","candidates":181,"rejected":2,"chosen":"Euro de handball : les Bleues, dans un chaos parfait, détrônent les favorites norvégiennes, et retrouvent la finale","score":3.5}
+{"ts":"2026-12-19T10:13:49.391Z","runId":"20261219101233-5ee8","level":"info","event":"gemini.call","purpose":"generate","model":"gemini-3.6-flash","inputTokens":4659,"outputTokens":2298,"costUsd":0.024224}
+{"ts":"2026-12-19T10:13:50.289Z","runId":"20261219101233-5ee8","level":"info","event":"gemini.call","purpose":"judge","model":"gemini-3.5-flash-lite","inputTokens":918,"outputTokens":56,"costUsd":0.000415}
+{"ts":"2026-12-19T10:13:50.290Z","runId":"20261219101233-5ee8","level":"info","event":"judge.result","slot":"2026-12-19#3","attempt":1,"humor":7,"coherence":9,"risk":0,"issues":[]}
+{"ts":"2026-12-19T10:13:50.299Z","runId":"20261219101233-5ee8","level":"info","event":"publish.ok","slot":"2026-12-19#3","id":"3591c8d77056","slug":"euro-de-handball-le-centre-du-chaos-applique-valide-la","url":"/articles/euro-de-handball-le-centre-du-chaos-applique-valide-la/","attempt":1,"dryRun":false}
+{"ts":"2026-12-19T10:13:50.444Z","runId":"20261219101233-5ee8","level":"info","event":"topic.selection","slot":"2026-12-19#4","target":"culture","candidates":181,"rejected":13,"chosen":"Un apéro avec le chanteur Christophe Willem : « Cette voix qui avait toujours été un complexe, c’était ce qui plaisait aux gens »","score":4.5}
+{"ts":"2026-12-19T10:15:20.123Z","runId":"20261219101233-5ee8","level":"warn","event":"gemini.retry","purpose":"generate","status":504,"attempt":1,"delayMs":4947}
+{"ts":"2026-12-19T10:15:26.422Z","runId":"20261219101233-5ee8","level":"warn","event":"gemini.fallback_model","from":"gemini-3.6-flash","to":"gemini-3.8-flash"}
+{"ts":"2026-12-19T10:15:52.557Z","runId":"20261219101233-5ee8","level":"info","event":"gemini.call","purpose":"generate","model":"gemini-3.8-flash","inputTokens":4686,"outputTokens":2176,"costUsd":0.023349}
+{"ts":"2026-12-19T10:15:56.640Z","runId":"20261219101233-5ee8","level":"info","event":"gemini.call","purpose":"judge","model":"gemini-3.5-flash-lite","inputTokens":997,"outputTokens":97,"costUsd":0.000542}
+{"ts":"2026-12-19T10:15:56.641Z","runId":"20261219101233-5ee8","level":"info","event":"judge.result","slot":"2026-12-19#4","attempt":1,"humor":7,"coherence":9,"risk":1,"issues":[]}
+{"ts":"2026-12-19T10:15:56.649Z","runId":"20261219101233-5ee8","level":"info","event":"publish.ok","slot":"2026-12-19#4","id":"9a976cd0b942","slug":"recyclage-pop-l-institut-des-flux-sonores-chiffre-a-19-ans","url":"/articles/recyclage-pop-l-institut-des-flux-sonores-chiffre-a-19-ans/","attempt":1,"dryRun":false}

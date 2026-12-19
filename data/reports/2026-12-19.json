@@ -1,7 +1,7 @@
 {
   "date": "2026-12-19",
   "target": 5,
-  "publishedCount": 3,
+  "publishedCount": 5,
   "articles": [
     {
       "id": "739555d036e4",
@@ -11,11 +11,25 @@
       "slug": "edito-face-aux-theoremes-inventes-par-l-ia-le-rigoureux"
     },
     {
+      "id": "3591c8d77056",
+      "ref": "261219-04",
+      "title": "Euro de handball : Le Centre du chaos appliqué valide la qualification des Bleues comme « modèle de désordre certifié »",
+      "category": "sport",
+      "slug": "euro-de-handball-le-centre-du-chaos-applique-valide-la"
+    },
+    {
       "id": "ad7560ad7d17",
       "ref": "261219-02",
       "title": "Nucléaire : les six futurs réacteurs EPR2 livrés avec option ravalement et plots de chantier jusqu'en 2043",
       "category": "environnement",
       "slug": "nucleaire-les-six-futurs-reacteurs-epr2-livres-avec-option"
+    },
+    {
+      "id": "9a976cd0b942",
+      "ref": "261219-05",
+      "title": "Recyclage pop : l'Institut des flux sonores chiffre à 19 ans et demi le délai d'absorption d'un refrain par la jeunesse",
+      "category": "culture",
+      "slug": "recyclage-pop-l-institut-des-flux-sonores-chiffre-a-19-ans"
     },
     {
       "id": "9e88b9cd340b",
@@ -62,34 +76,42 @@
     {
       "idx": 3,
       "hhmm": "10:40",
-      "attempts": 1,
-      "status": "failed",
-      "startedAt": "2026-12-19T09:42:39.597Z",
-      "lastError": "gemini_unavailable: Gemini indisponible apres 2 tentatives (504): {\"error\":{\"code\":504,\"message\":\"Deadline expired before operation could complete.\",\"status\":\"DEADLINE_EXCEEDED\"}}"
+      "attempts": 2,
+      "status": "published",
+      "startedAt": "2026-12-19T10:12:34.322Z",
+      "lastError": null,
+      "articleId": "3591c8d77056",
+      "publishedAt": "2026-12-19T10:12:34.322Z",
+      "topicId": "1a868cef5e88"
     },
     {
       "idx": 4,
       "hhmm": "11:10",
-      "status": "pending",
-      "attempts": 0
+      "attempts": 1,
+      "status": "published",
+      "startedAt": "2026-12-19T10:13:50.299Z",
+      "articleId": "9a976cd0b942",
+      "publishedAt": "2026-12-19T10:13:50.299Z",
+      "topicId": "01358011e720",
+      "lastError": null
     }
   ],
   "rejections": 0,
   "quarantined": 29,
   "api": {
-    "calls": 10,
-    "inputTokens": 27730,
-    "outputTokens": 12380,
-    "costUsd": 0.12806,
+    "calls": 14,
+    "inputTokens": 38990,
+    "outputTokens": 17007,
+    "costUsd": 0.17659,
     "dailyCapUsd": 1,
-    "monthCostUsd": 5.031007,
+    "monthCostUsd": 5.079537,
     "monthlyCapUsd": 15
   },
   "paused": false,
   "lastRun": {
-    "at": "2026-12-19T09:42:38.807Z",
-    "runId": "20261219094238-6681",
-    "published": 0,
-    "stopped": "gemini_unavailable"
+    "at": "2026-12-19T10:12:33.775Z",
+    "runId": "20261219101233-5ee8",
+    "published": 2,
+    "stopped": null
   }
 }

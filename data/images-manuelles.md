@@ -5,6 +5,16 @@ Formats : `.jpg`, `.png`, `.webp` · paysage 16:9 conseillé, 1280 px de large m
 
 ## Sans image (40)
 
+### `261219-05` — Recyclage pop : l'Institut des flux sonores chiffre à 19 ans et demi le délai d'absorption d'un refrain par la jeunesse
+- Rubrique : culture
+- Description suggérée : Un vieux disque compact brillant pose sur un socle dans une vitrine de musee moderne, tandis que des silhouettes d'adolescents vus de dos le filment avec leurs smartphones verticaux dans une salle d'exposition epuree.
+- Style conseillé : Illustration éditoriale de presse française, dessin à l'encre et aquarelle sur papier ivoire, trait expressif, palette sobre (noir, ivoire, rouge sombre, touches de couleur douce), composition lisible en format paysage.
+
+### `261219-04` — Euro de handball : Le Centre du chaos appliqué valide la qualification des Bleues comme « modèle de désordre certifié »
+- Rubrique : sport
+- Description suggérée : Un tableau noir de vestiaire sportif recouvert d'un gribouillage inextricable de flèches rouges et bleues s'entrecroisant dans tous les sens, observé de dos par des joueuses de handball perplexes.
+- Style conseillé : Illustration éditoriale de presse française, dessin à l'encre et aquarelle sur papier ivoire, trait expressif, palette sobre (noir, ivoire, rouge sombre, touches de couleur douce), composition lisible en format paysage.
+
 ### `261219-03` — Société : Pour favoriser la concurrence, une commune met aux enchères les autorisations de circuler en règle
 - Rubrique : societe
 - Description suggérée : Dessin de presse représentant des piétons en file d'attente devant un portique de sécurité avec des écrans lumineux affichant le cours boursier variable du droit de passer au vert.
@@ -193,16 +203,6 @@ Formats : `.jpg`, `.png`, `.webp` · paysage 16:9 conseillé, 1280 px de large m
 ### `261211-04` — EDF valide le financement de six réacteurs EPR2 et lance des études pour en étudier dix-sept autres d'ici mardi
 - Rubrique : economie
 - Description suggérée : Un immense bureau administratif baigné par une lumière grise, rempli de tours de classeurs empilés jusqu'au plafond avec une petite maquette plastique de centrale nucléaire posée au sommet.
-- Style conseillé : Illustration éditoriale de presse française, dessin à l'encre et aquarelle sur papier ivoire, trait expressif, palette sobre (noir, ivoire, rouge sombre, touches de couleur douce), composition lisible en format paysage.
-
-### `261211-03` — De Dieppe à Paris, le bilan chiffré très rigoureux de la tournée d'un cabaret travesti
-- Rubrique : culture
-- Description suggérée : Un camion de tournée garé devant un grand bâtiment parisien en verre et acier, avec des malles de costumes entrouvertes d'où dépassent des plumes colorées et des guirlandes brillantes, dessin de presse.
-- Style conseillé : Illustration éditoriale de presse française, dessin à l'encre et aquarelle sur papier ivoire, trait expressif, palette sobre (noir, ivoire, rouge sombre, touches de couleur douce), composition lisible en format paysage.
-
-### `261211-02` — Avenir du football français : les dirigeants adoptent la stratégie de l'espoir très fort
-- Rubrique : sport
-- Description suggérée : Une grande table de réunion ovale entourée de fauteuils en cuir vides avec des micros posés sur un tapis vert synthétique imitant un terrain de football.
 - Style conseillé : Illustration éditoriale de presse française, dessin à l'encre et aquarelle sur papier ivoire, trait expressif, palette sobre (noir, ivoire, rouge sombre, touches de couleur douce), composition lisible en format paysage.
 
 ## Déjà illustrés (0)
