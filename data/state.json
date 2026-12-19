@@ -10348,6 +10348,13 @@
       "seenAt": "2026-12-19T09:12:36.075Z",
       "status": "used",
       "usedAt": "2026-12-19T09:12:36.075Z"
+    },
+    "1a868cef5e88": {
+      "title": "Euro de handball : victorieuses héroïques des favorites norvégiennes, les Bleues se qualifient pour la finale",
+      "url": "https://www.lemonde.fr/sport/article/2026/12/19/euro-de-handball-victorieuses-heroiques-des-favorites-norvegiennes-les-bleues-se-qualifient-pour-la-finale_6822985_3242.html",
+      "category": "sport",
+      "seenAt": "2026-12-19T09:42:39.597Z",
+      "status": "in_progress"
     }
   },
   "slots": {
@@ -12480,14 +12487,20 @@
         "publishedAt": "2026-12-19T09:12:36.075Z",
         "topicId": "0fe30066c527",
         "lastError": null
+      },
+      "3": {
+        "attempts": 1,
+        "status": "failed",
+        "startedAt": "2026-12-19T09:42:39.597Z",
+        "lastError": "gemini_unavailable: Gemini indisponible apres 2 tentatives (504): {\"error\":{\"code\":504,\"message\":\"Deadline expired before operation could complete.\",\"status\":\"DEADLINE_EXCEEDED\"}}"
       }
     }
   },
   "lastRun": {
-    "at": "2026-12-19T09:12:35.149Z",
-    "runId": "20261219091235-c66d",
-    "published": 1,
-    "stopped": null
+    "at": "2026-12-19T09:42:38.807Z",
+    "runId": "20261219094238-6681",
+    "published": 0,
+    "stopped": "gemini_unavailable"
   },
   "caricatures": {
     "2026-10-27": {
