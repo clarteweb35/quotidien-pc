@@ -116,3 +116,20 @@
 {"ts":"2026-12-19T10:15:56.641Z","runId":"20261219101233-5ee8","level":"info","event":"judge.result","slot":"2026-12-19#4","attempt":1,"humor":7,"coherence":9,"risk":1,"issues":[]}
 {"ts":"2026-12-19T10:15:56.649Z","runId":"20261219101233-5ee8","level":"info","event":"publish.ok","slot":"2026-12-19#4","id":"9a976cd0b942","slug":"recyclage-pop-l-institut-des-flux-sonores-chiffre-a-19-ans","url":"/articles/recyclage-pop-l-institut-des-flux-sonores-chiffre-a-19-ans/","attempt":1,"dryRun":false}
 {"ts":"2026-12-19T10:38:31.628Z","runId":"20261219103831-97fc","level":"info","event":"cycle.start","date":"2026-12-19","due":[],"remainingToday":0,"dryRun":false}
+{"ts":"2026-12-19T10:42:42.301Z","runId":"20261219104242-908e","level":"info","event":"cycle.start","date":"2026-12-19","due":[],"remainingToday":0,"dryRun":false}
+{"ts":"2026-12-19T10:42:43.088Z","runId":"20261219104242-908e","level":"info","event":"collect.feed_ok","feed":"franceinfo-une","parsed":28,"kept":25}
+{"ts":"2026-12-19T10:42:43.088Z","runId":"20261219104242-908e","level":"info","event":"collect.feed_ok","feed":"lemonde-une","parsed":16,"kept":16}
+{"ts":"2026-12-19T10:42:43.088Z","runId":"20261219104242-908e","level":"info","event":"collect.feed_ok","feed":"liberation","parsed":20,"kept":19}
+{"ts":"2026-12-19T10:42:43.088Z","runId":"20261219104242-908e","level":"info","event":"collect.feed_ok","feed":"france24","parsed":24,"kept":24}
+{"ts":"2026-12-19T10:42:43.088Z","runId":"20261219104242-908e","level":"info","event":"collect.feed_ok","feed":"lemonde-politique","parsed":20,"kept":15}
+{"ts":"2026-12-19T10:42:43.088Z","runId":"20261219104242-908e","level":"info","event":"collect.feed_ok","feed":"franceinfo-politique","parsed":20,"kept":20}
+{"ts":"2026-12-19T10:42:43.088Z","runId":"20261219104242-908e","level":"info","event":"collect.feed_ok","feed":"lemonde-international","parsed":20,"kept":16}
+{"ts":"2026-12-19T10:42:43.088Z","runId":"20261219104242-908e","level":"info","event":"collect.feed_ok","feed":"lemonde-eco","parsed":20,"kept":10}
+{"ts":"2026-12-19T10:42:43.088Z","runId":"20261219104242-908e","level":"info","event":"collect.feed_ok","feed":"lemonde-pixels","parsed":20,"kept":4}
+{"ts":"2026-12-19T10:42:43.088Z","runId":"20261219104242-908e","level":"info","event":"collect.feed_ok","feed":"lemonde-culture","parsed":20,"kept":19}
+{"ts":"2026-12-19T10:42:43.089Z","runId":"20261219104242-908e","level":"info","event":"collect.feed_ok","feed":"lemonde-sport","parsed":20,"kept":4}
+{"ts":"2026-12-19T10:42:43.089Z","runId":"20261219104242-908e","level":"info","event":"collect.feed_ok","feed":"lemonde-planete","parsed":20,"kept":10}
+{"ts":"2026-12-19T10:44:08.490Z","runId":"20261219104242-908e","level":"info","event":"gemini.call","purpose":"caricature","model":"gemini-3.6-flash","inputTokens":289,"outputTokens":1547,"costUsd":0.012036}
+{"ts":"2026-12-19T10:44:11.991Z","runId":"20261219104242-908e","level":"info","event":"gemini.call","purpose":"image_judge","model":"gemini-3.5-flash-lite","inputTokens":1262,"outputTokens":60,"costUsd":0.000529}
+{"ts":"2026-12-19T10:44:11.991Z","runId":"20261219104242-908e","level":"info","event":"image.ok","slot":"caricature#2026-12-19","bytes":114018,"costUsd":0}
+{"ts":"2026-12-19T10:44:11.998Z","runId":"20261219104242-908e","level":"info","event":"caricature.ok","date":"2026-12-19","titre":"Tempête dans un verre d'épice"}
