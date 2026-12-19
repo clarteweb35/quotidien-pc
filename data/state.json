@@ -10100,6 +10100,222 @@
       "seenAt": "2026-12-18T11:08:57.250Z",
       "status": "used",
       "usedAt": "2026-12-18T11:08:57.250Z"
+    },
+    "33c638a67a72": {
+      "title": "Un séisme de magnitude 4 ressenti dans la nuit près de Pau",
+      "url": "https://www.franceinfo.fr/environnement/catastrophes-naturelles/seismes/un-seisme-de-magnitude-4-ressenti-dans-la-nuit-pres-de-pau_8336208.html#xtor=RSS-3-[lestitres]",
+      "category": "societe",
+      "seenAt": "2026-12-19T08:12:55.058Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "3b900203b8ec": {
+      "title": "Des pluies liées au phénomène El Niño font 11 morts et 12 disparus en Equateur",
+      "url": "https://www.franceinfo.fr/environnement/crise-climatique/el-nino/des-pluies-liees-au-phenomene-el-nino-font-11-morts-et-12-disparus-en-equateur_8336202.html#xtor=RSS-3-[lestitres]",
+      "category": "societe",
+      "seenAt": "2026-12-19T08:12:55.058Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "ff7a35fd1ab4": {
+      "title": "Près d'un an après sa dernière titularisation, Lucas Chevalier retrouve les buts du PSG en Coupe de France contre La Saint-Pierre de Milizac",
+      "url": "https://www.franceinfo.fr/sports/foot/coupe-de-france/pres-d-un-an-apres-sa-derniere-titularisation-lucas-chevalier-retrouve-les-buts-du-psg-en-coupe-de-france-contre-la-saint-pierre-de-milizac_8335119.html#xtor=RSS-3-[lestitres]",
+      "category": "societe",
+      "seenAt": "2026-12-19T08:12:55.058Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "d3e2c678c228": {
+      "title": "Luigi Mangione condamné à 35 ans de prison pour le meurtre d'un patron d'assurance santé américain en pleine rue à New York en 2024",
+      "url": "https://www.franceinfo.fr/faits-divers/justice-proces/luigi-mangione-condamne-a-35-ans-de-prison-pour-le-meurtre-d-un-patron-d-assurance-sante-americain-en-pleine-rue-a-new-york-en-2024_8335845.html#xtor=RSS-3-[lestitres]",
+      "category": "societe",
+      "seenAt": "2026-12-19T08:12:55.058Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "3b806410f206": {
+      "title": "Ce que l'on sait de la disparition du Français Luka Gaugein à la sortie d'une boîte de nuit en Allemagne",
+      "url": "https://www.franceinfo.fr/faits-divers/ce-que-l-on-sait-de-la-disparition-du-francais-luka-gaugein-a-la-sortie-d-une-boite-de-nuit-en-allemagne_8335122.html#xtor=RSS-3-[lestitres]",
+      "category": "societe",
+      "seenAt": "2026-12-19T08:12:55.058Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "c59d3220067a": {
+      "title": "A Créteil, un troisième procès en un an et la fin d’un calvaire pour Milly, victime d’un viol en réunion",
+      "url": "https://www.lemonde.fr/societe/article/2026/12/19/a-creteil-un-troisieme-proces-en-un-an-et-la-fin-d-un-calvaire-pour-milly-victime-d-un-viol-en-reunion_6823316_3224.html",
+      "category": "societe",
+      "seenAt": "2026-12-19T08:12:55.058Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "fe7a7f6acb03": {
+      "title": "Etats-Unis : Luigi Mangione condamné à trente-cinq ans de prison dans l’affaire du meurtre du patron d’UnitedHealthcare, à New York, en 2024",
+      "url": "https://www.lemonde.fr/international/article/2026/12/18/etats-unis-luigi-mangione-condamne-a-trente-cinq-ans-de-prison-dans-l-affaire-du-meurtre-du-patron-d-unitedhealthcare-a-new-york-en-2024_6822898_3210.html",
+      "category": "societe",
+      "seenAt": "2026-12-19T08:12:55.058Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "56a59c23a56f": {
+      "title": "EN DIRECT, guerre en Ukraine : les attaques russes menées sur Zaporijia vendredi soir font un mort",
+      "url": "https://www.lemonde.fr/international/live/2026/12/19/en-direct-guerre-en-ukraine-le-point-sur-la-situation_6821338_3210.html",
+      "category": "societe",
+      "seenAt": "2026-12-19T08:12:55.058Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "5adaf7041d5b": {
+      "title": "Lycéen éborgné par un tir de LBD à Tours : comment la police locale a créé l’improbable scénario du choc avec un horodateur",
+      "url": "https://www.liberation.fr/societe/police-justice/lyceen-eborgne-par-un-tir-de-lbd-a-tours-comment-la-police-locale-a-cree-limprobable-scenario-du-choc-avec-un-horodateur-20261219_5XPJ32TZ2ZGD5DMXWWDNMNFPB4/",
+      "category": "societe",
+      "seenAt": "2026-12-19T08:12:55.058Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "a3023bc16d66": {
+      "title": "Meurtre d’un patron d’assurance à New York : Luigi Mangione condamné à 35 ans de prison",
+      "url": "https://www.liberation.fr/international/amerique/meurtre-dun-patron-dassurance-a-new-york-luigi-mangione-fixe-sur-sa-peine-vendredi-20261217_SDPGTZAF2ZHDZP4466FC3BCKNU/",
+      "category": "societe",
+      "seenAt": "2026-12-19T08:12:55.058Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "b3e99bb5c036": {
+      "title": "Affaire Crépol : la circonstance aggravante de racisme contre «la race blanche et la nation française» retenue par la justice",
+      "url": "https://www.liberation.fr/societe/police-justice/meurtre-de-thomas-perotto-a-crepol-la-circonstance-aggravante-de-racisme-contre-la-race-blanche-et-la-nation-francaise-retenue-par-la-justice-20261218_36IUROV7RBBW7GXLPA3V77KALI/",
+      "category": "societe",
+      "seenAt": "2026-12-19T08:12:55.058Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "f79f0cd8affb": {
+      "title": "Mort de William Sheller, chanteur en solitaire",
+      "url": "https://www.liberation.fr/culture/musique/mort-de-william-sheller-chanteur-en-solitaire-20261218_EKQ44VT6NZB7DIMQZSGGX37DEE/",
+      "category": "societe",
+      "seenAt": "2026-12-19T08:12:55.058Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "a94fc1295d98": {
+      "title": "Plusieurs morts et disparus en Équateur, après les pluies et crues liées au phénomène El Niño",
+      "url": "https://www.france24.com/fr/am%C3%A9riques/20261219-plusieurs-morts-et-disparus-en-%C3%A9quateur-apr%C3%A8s-les-pluies-et-crues-li%C3%A9es-au-ph%C3%A9nom%C3%A8ne-el-ni%C3%B1o",
+      "category": "monde",
+      "seenAt": "2026-12-19T08:12:55.058Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "b541c33a10f1": {
+      "title": "Mamane et Michel Gohou : le pouvoir du rire en Afrique, entre satire et solidarité",
+      "url": "https://www.france24.com/fr/vid%C3%A9o/20261218-mamane-et-michel-gohou-le-pouvoir-du-rire-en-afrique-entre-satire-et-solidarit%C3%A9",
+      "category": "monde",
+      "seenAt": "2026-12-19T08:12:55.058Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "0bd4276a25da": {
+      "title": "États-Unis : Luigi Mangione condamné à 35 ans de prison pour le meurtre d'un patron d'assurance",
+      "url": "https://www.france24.com/fr/am%C3%A9riques/20261218-%C3%A9tats-unis-luigi-mangione-condamn%C3%A9-35-ans-prison-pour-meurtre-patron-assurance",
+      "category": "monde",
+      "seenAt": "2026-12-19T08:12:55.058Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "0791aa4ea707": {
+      "title": "Affaire Epstein : les victimes peuvent désormais poursuivre le ministère de la Justice",
+      "url": "https://www.france24.com/fr/am%C3%A9riques/20261218-affaire-epstein-victimes-peuvent-d%C3%A9sormais-poursuivre-minist%C3%A8re-justice-%C3%A9tats-unis",
+      "category": "monde",
+      "seenAt": "2026-12-19T08:12:55.058Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "bdce38b013ff": {
+      "title": "Des faux portraits des suspects du meurtre de Valentin Rey relayés en masse par l’extrême droite",
+      "url": "https://www.france24.com/fr/france/20261218-faux-portraits-suspects-meurtre-valentin-rey-relay%C3%A9s-en-masse-par-extr%C3%AAme-droite",
+      "category": "monde",
+      "seenAt": "2026-12-19T08:12:55.058Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "eb61bf3fdfc0": {
+      "title": "Nathalie Loiseau : \"Nous ne sommes pas en guerre, mais nous ne sommes plus en paix !\"",
+      "url": "https://www.france24.com/fr/%C3%A9missions/ici-l-europe/20261218-nathalie-loiseau-nous-ne-sommes-pas-en-guerre-mais-nous-ne-sommes-plus-en-paix",
+      "category": "monde",
+      "seenAt": "2026-12-19T08:12:55.058Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "edb97f8b952d": {
+      "title": "États-Unis : émotion aux obsèques du cuisinier chinois tué dans le métro de New York",
+      "url": "https://www.france24.com/fr/vid%C3%A9o/20261218-%C3%A9tats-unis-%C3%A9motion-aux-obs%C3%A8ques-du-cuisinier-chinois-tu%C3%A9-dans-le-m%C3%A9tro-de-new-york",
+      "category": "monde",
+      "seenAt": "2026-12-19T08:12:55.058Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "ee4b55a848c9": {
+      "title": "Débris de drones, hérissons antichars, carcasses de dauphins, nids de flamants roses abandonnés… Au cœur du parc national des limans de Touzly, les ravages de la guerre en Ukraine",
+      "url": "https://www.lemonde.fr/m-le-mag/article/2026/12/19/debris-de-drones-herissons-antichars-carcasses-de-dauphins-nids-de-flamants-roses-abandonnes-au-c-ur-du-parc-national-des-limans-de-touzly-les-ravages-de-la-guerre-en-ukraine_6823389_4500055.html",
+      "category": "monde",
+      "seenAt": "2026-12-19T08:12:55.058Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "77d117d75005": {
+      "title": "Au Pérou, une coulée de boue fait au moins 21 morts dans un village de montagne",
+      "url": "https://www.lemonde.fr/international/article/2026/12/19/au-perou-une-coulee-de-boue-fait-au-moins-21-morts_6823117_3210.html",
+      "category": "monde",
+      "seenAt": "2026-12-19T08:12:55.058Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "4f2e73c31dc5": {
+      "title": "Des centaines de personnes réunies pour les obsèques du cuisinier chinois tué dans le métro de New York",
+      "url": "https://www.lemonde.fr/international/article/2026/12/18/des-centaines-de-personnes-reunies-pour-les-obseques-du-cuisinier-chinois-tue-dans-le-metro-de-new-york_6822889_3210.html",
+      "category": "monde",
+      "seenAt": "2026-12-19T08:12:55.058Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "02d456b4d730": {
+      "title": "Dans le détroit d’Ormuz, au moins 200 attaques contre des navires commerciaux depuis le début de la guerre",
+      "url": "https://www.lemonde.fr/international/article/2026/12/18/dans-le-detroit-d-ormuz-au-moins-200-attaques-contre-des-navires-commerciaux-depuis-le-debut-de-la-guerre_6822884_3210.html",
+      "category": "monde",
+      "seenAt": "2026-12-19T08:12:55.058Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "b5bc1f8bc4eb": {
+      "title": "VIDEO New York : qui était Jacky Liang, le chef tué par trois adolescents dans le métro ?",
+      "url": "https://www.lemonde.fr/international/video/2026/12/18/new-york-qui-etait-jacky-liang-le-chef-tue-par-trois-adolescents-dans-le-metro_6822879_3210.html",
+      "category": "monde",
+      "seenAt": "2026-12-19T08:12:55.058Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "5638fedba6e2": {
+      "title": "Dans « Le Visage du capital », Laurent Binet relate sans temps mort le procès Lafarge",
+      "url": "https://www.lemonde.fr/idees/article/2026/12/18/dans-le-visage-du-capital-laurent-binet-relate-sans-temps-mort-le-proces-lafarge_6822875_3232.html",
+      "category": "monde",
+      "seenAt": "2026-12-19T08:12:55.058Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "cad6deedaaf4": {
+      "title": "Attentat de la rue Copernic : le Canada refuse d’extrader en France Hassan Diab, condamné à perpétuité en 2023 : « On a le coupable et on ne veut pas qu’il paie pour ses actes ? »",
+      "url": "https://www.lemonde.fr/societe/article/2026/12/18/attentat-de-la-rue-copernic-le-canada-refuse-d-extrader-en-france-hassan-diab-condamne-a-perpetuite-en-2023-on-a-le-coupable-et-on-ne-veut-pas-qu-il-paie-pour-ses-actes_6822871_3224.html",
+      "category": "monde",
+      "seenAt": "2026-12-19T08:12:55.058Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "67247c05fb7a": {
+      "title": "Après l’invention par l’IA d’une théorie pour résoudre un problème, les mathématiques de nouveau bousculées",
+      "url": "https://www.liberation.fr/sciences/technologie-innovation/apres-linvention-par-lia-dune-theorie-pour-resoudre-un-probleme-les-mathematiques-de-nouveau-bousculees-20261218_PBP2T2T6YVHSJHPYIBPYRYG4MA/",
+      "category": "editos",
+      "seenAt": "2026-12-19T08:12:55.058Z",
+      "status": "used",
+      "usedAt": "2026-12-19T08:12:55.058Z"
     }
   },
   "slots": {
@@ -12204,12 +12420,23 @@
         "topicId": "e2fe34ac12f8",
         "lastError": null
       }
+    },
+    "2026-12-19": {
+      "0": {
+        "attempts": 1,
+        "status": "published",
+        "startedAt": "2026-12-19T08:12:55.058Z",
+        "articleId": "739555d036e4",
+        "publishedAt": "2026-12-19T08:12:55.058Z",
+        "topicId": "67247c05fb7a",
+        "lastError": null
+      }
     }
   },
   "lastRun": {
-    "at": "2026-12-18T10:42:29.484Z",
-    "runId": "20261218104229-9977",
-    "published": 2,
+    "at": "2026-12-19T08:12:53.968Z",
+    "runId": "20261219081253-a13f",
+    "published": 1,
     "stopped": null
   },
   "caricatures": {

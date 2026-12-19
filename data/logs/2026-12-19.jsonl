@@ -1,1 +1,27 @@
 {"ts":"2026-12-19T00:20:20.431Z","runId":"20261219002019-426e","level":"info","event":"cycle.start","date":"2026-12-19","due":[],"remainingToday":5,"dryRun":false}
+{"ts":"2026-12-19T08:12:54.368Z","runId":"20261219081253-a13f","level":"info","event":"cycle.start","date":"2026-12-19","due":["2026-12-19#0"],"remainingToday":5,"dryRun":false}
+{"ts":"2026-12-19T08:12:55.056Z","runId":"20261219081253-a13f","level":"info","event":"collect.feed_ok","feed":"franceinfo-une","parsed":29,"kept":25}
+{"ts":"2026-12-19T08:12:55.057Z","runId":"20261219081253-a13f","level":"info","event":"collect.feed_ok","feed":"lemonde-une","parsed":16,"kept":16}
+{"ts":"2026-12-19T08:12:55.057Z","runId":"20261219081253-a13f","level":"info","event":"collect.feed_ok","feed":"liberation","parsed":20,"kept":18}
+{"ts":"2026-12-19T08:12:55.057Z","runId":"20261219081253-a13f","level":"info","event":"collect.feed_ok","feed":"france24","parsed":24,"kept":24}
+{"ts":"2026-12-19T08:12:55.057Z","runId":"20261219081253-a13f","level":"info","event":"collect.feed_ok","feed":"lemonde-politique","parsed":20,"kept":14}
+{"ts":"2026-12-19T08:12:55.057Z","runId":"20261219081253-a13f","level":"info","event":"collect.feed_ok","feed":"franceinfo-politique","parsed":20,"kept":20}
+{"ts":"2026-12-19T08:12:55.057Z","runId":"20261219081253-a13f","level":"info","event":"collect.feed_ok","feed":"lemonde-international","parsed":20,"kept":17}
+{"ts":"2026-12-19T08:12:55.057Z","runId":"20261219081253-a13f","level":"info","event":"collect.feed_ok","feed":"lemonde-eco","parsed":20,"kept":15}
+{"ts":"2026-12-19T08:12:55.057Z","runId":"20261219081253-a13f","level":"info","event":"collect.feed_ok","feed":"lemonde-pixels","parsed":20,"kept":4}
+{"ts":"2026-12-19T08:12:55.057Z","runId":"20261219081253-a13f","level":"info","event":"collect.feed_ok","feed":"lemonde-culture","parsed":20,"kept":19}
+{"ts":"2026-12-19T08:12:55.057Z","runId":"20261219081253-a13f","level":"info","event":"collect.feed_ok","feed":"lemonde-sport","parsed":20,"kept":3}
+{"ts":"2026-12-19T08:12:55.057Z","runId":"20261219081253-a13f","level":"info","event":"collect.feed_ok","feed":"lemonde-planete","parsed":20,"kept":8}
+{"ts":"2026-12-19T08:12:55.057Z","runId":"20261219081253-a13f","level":"info","event":"collect.done","items":183}
+{"ts":"2026-12-19T08:12:55.599Z","runId":"20261219081253-a13f","level":"info","event":"topic.selection","slot":"2026-12-19#0","target":"editos","candidates":183,"rejected":27,"chosen":"Après l’invention par l’IA d’une théorie pour résoudre un problème, les mathématiques de nouveau bousculées","score":8}
+{"ts":"2026-12-19T08:12:56.059Z","runId":"20261219081253-a13f","level":"warn","event":"gemini.retry","purpose":"generate","status":503,"attempt":1,"delayMs":4799}
+{"ts":"2026-12-19T08:13:01.287Z","runId":"20261219081253-a13f","level":"warn","event":"gemini.fallback_model","from":"gemini-3.6-flash","to":"gemini-3.8-flash"}
+{"ts":"2026-12-19T08:14:26.614Z","runId":"20261219081253-a13f","level":"info","event":"gemini.call","purpose":"generate","model":"gemini-3.8-flash","inputTokens":4776,"outputTokens":2689,"costUsd":0.027332}
+{"ts":"2026-12-19T08:14:26.689Z","runId":"20261219081253-a13f","level":"warn","event":"validate.deterministic_failed","slot":"2026-12-19#0","attempt":1,"issues":["chapo_trop_long"]}
+{"ts":"2026-12-19T08:14:26.914Z","runId":"20261219081253-a13f","level":"warn","event":"gemini.retry","purpose":"generate","status":503,"attempt":1,"delayMs":4727}
+{"ts":"2026-12-19T08:16:00.242Z","runId":"20261219081253-a13f","level":"warn","event":"gemini.fallback_model","from":"gemini-3.6-flash","to":"gemini-3.8-flash"}
+{"ts":"2026-12-19T08:16:01.597Z","runId":"20261219081253-a13f","level":"warn","event":"gemini.retry","purpose":"generate","status":503,"attempt":1,"delayMs":4315}
+{"ts":"2026-12-19T08:17:18.548Z","runId":"20261219081253-a13f","level":"info","event":"gemini.call","purpose":"generate","model":"gemini-3.8-flash","inputTokens":4826,"outputTokens":1860,"costUsd":0.021189}
+{"ts":"2026-12-19T08:17:19.180Z","runId":"20261219081253-a13f","level":"info","event":"gemini.call","purpose":"judge","model":"gemini-3.5-flash-lite","inputTokens":1045,"outputTokens":56,"costUsd":0.000454}
+{"ts":"2026-12-19T08:17:19.180Z","runId":"20261219081253-a13f","level":"info","event":"judge.result","slot":"2026-12-19#0","attempt":2,"humor":7,"coherence":9,"risk":0,"issues":[]}
+{"ts":"2026-12-19T08:17:19.188Z","runId":"20261219081253-a13f","level":"info","event":"publish.ok","slot":"2026-12-19#0","id":"739555d036e4","slug":"edito-face-aux-theoremes-inventes-par-l-ia-le-rigoureux","url":"/articles/edito-face-aux-theoremes-inventes-par-l-ia-le-rigoureux/","attempt":2,"dryRun":false}

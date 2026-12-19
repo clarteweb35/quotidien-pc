@@ -1,14 +1,27 @@
 {
   "date": "2026-12-19",
   "target": 5,
-  "publishedCount": 0,
-  "articles": [],
+  "publishedCount": 1,
+  "articles": [
+    {
+      "id": "739555d036e4",
+      "ref": "261219-01",
+      "title": "ÉDITO - Face aux théorèmes inventés par l’IA, le rigoureux bilan des 94 % d’inconnues inutiles",
+      "category": "editos",
+      "slug": "edito-face-aux-theoremes-inventes-par-l-ia-le-rigoureux"
+    }
+  ],
   "slots": [
     {
       "idx": 0,
       "hhmm": "09:10",
-      "status": "pending",
-      "attempts": 0
+      "attempts": 1,
+      "status": "published",
+      "startedAt": "2026-12-19T08:12:55.058Z",
+      "articleId": "739555d036e4",
+      "publishedAt": "2026-12-19T08:12:55.058Z",
+      "topicId": "67247c05fb7a",
+      "lastError": null
     },
     {
       "idx": 1,
@@ -38,19 +51,19 @@
   "rejections": 0,
   "quarantined": 29,
   "api": {
-    "calls": 0,
-    "inputTokens": 0,
-    "outputTokens": 0,
-    "costUsd": 0,
+    "calls": 3,
+    "inputTokens": 10647,
+    "outputTokens": 4605,
+    "costUsd": 0.048975,
     "dailyCapUsd": 1,
-    "monthCostUsd": 4.902947,
+    "monthCostUsd": 4.951922,
     "monthlyCapUsd": 15
   },
   "paused": false,
   "lastRun": {
-    "at": "2026-12-18T10:42:29.484Z",
-    "runId": "20261218104229-9977",
-    "published": 2,
+    "at": "2026-12-19T08:12:53.968Z",
+    "runId": "20261219081253-a13f",
+    "published": 1,
     "stopped": null
   }
 }

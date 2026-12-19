@@ -5,6 +5,11 @@ Formats : `.jpg`, `.png`, `.webp` · paysage 16:9 conseillé, 1280 px de large m
 
 ## Sans image (40)
 
+### `261219-01` — ÉDITO - Face aux théorèmes inventés par l’IA, le rigoureux bilan des 94 % d’inconnues inutiles
+- Rubrique : editos
+- Description suggérée : Un bureau en acajou encombré d'un boulier traditionnel poussiéreux, d'un tableau noir couvert de gribouillages absurdes et d'une vieille calculatrice de poche, vus dans une ambiance solennelle feutrée.
+- Style conseillé : Illustration éditoriale de presse française, dessin à l'encre et aquarelle sur papier ivoire, trait expressif, palette sobre (noir, ivoire, rouge sombre, touches de couleur douce), composition lisible en format paysage.
+
 ### `261218-05` — Présidentielle 2027 : l’alignement des dates sur le calendrier officiel élevé au rang de crise majeure
 - Rubrique : politique
 - Description suggérée : Un grand calendrier mural suspendu entre deux palmiers sous le soleil des Antilles, avec une loupe géante orientée vers le mois de mai. Style dessin de presse, sans texte ni visage reconnaissable.
@@ -198,11 +203,6 @@ Formats : `.jpg`, `.png`, `.webp` · paysage 16:9 conseillé, 1280 px de large m
 ### `261210-05` — Chauffage : Le Conseil de famille s’accorde sur une hausse de 3,9 % des pulls sans toucher au thermostat
 - Rubrique : societe
 - Description suggérée : Des membres d'une famille vus de dos autour d'un radiateur en fonte dans un salon, portant chacun plusieurs pulls et des couvertures sur les épaules, style dessin de presse.
-- Style conseillé : Illustration éditoriale de presse française, dessin à l'encre et aquarelle sur papier ivoire, trait expressif, palette sobre (noir, ivoire, rouge sombre, touches de couleur douce), composition lisible en format paysage.
-
-### `261210-04` — Rénovation énergétique : le gouvernement supprime les petits travaux pour se concentrer sur l'isolation des cathédrales
-- Rubrique : environnement
-- Description suggérée : Un pavillon de banlieue français recouvert d'un immense cadenas géant et entièrement emballé dans du papier plastique sous vide, avec une petite pancarte plantée dans le jardin.
 - Style conseillé : Illustration éditoriale de presse française, dessin à l'encre et aquarelle sur papier ivoire, trait expressif, palette sobre (noir, ivoire, rouge sombre, touches de couleur douce), composition lisible en format paysage.
 
 ## Déjà illustrés (0)
