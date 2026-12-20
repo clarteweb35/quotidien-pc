@@ -2674,6 +2674,95 @@
       "judge": null,
       "status": "quarantined",
       "retries": 0
+    },
+    {
+      "id": "8c94a246c730",
+      "createdAt": "2026-12-20T08:42:39.694Z",
+      "slotKey": "2026-12-20#1",
+      "topic": {
+        "id": "d9c45d098e18",
+        "title": "« En instrumentalisant la peur d’une crise de la dette, les rentiers réclament, et obtiennent, un rendement plus élevé sur les titres souverains »",
+        "summary": "Trente-deux économistes, parmi lesquels Thomas Lagoarde-Ségot, Léo Malherbe et Alban Mathieu, expliquent, dans une tribune au « Monde », que l’endettement de la France doit moins nous inquiéter que la crainte irrationnelle qu’il suscite.",
+        "url": "https://www.lemonde.fr/idees/article/2026/12/20/en-instrumentalisant-la-peur-d-une-crise-de-la-dette-les-rentiers-reclament-et-obtiennent-un-rendement-plus-eleve-sur-les-titres-souverains_6823717_3232.html",
+        "publishedAt": "2026-12-20T08:00:07.000Z",
+        "feedId": "lemonde-eco",
+        "sourceName": "Le Monde - Économie",
+        "category": "economie",
+        "score": 4,
+        "kind": "news",
+        "forcedCategory": "economie"
+      },
+      "article": {
+        "status": "ready_for_review",
+        "rejection_reason": "",
+        "title": "Finances : Bercy crée un numéro vert pour rassurer les marchés pris d'angoisse",
+        "chapo": "Face aux inquiétudes irrationnelles des investisseurs sur la dette souveraine, le ministère de l'Économie déploie des conseillers psychologiques et une hotline dédiée au calme budgétaire.",
+        "category": "economie",
+        "tags": [
+          "dette publique",
+          "marchés financiers",
+          "bercy",
+          "économie",
+          "numéro vert"
+        ],
+        "seo_description": "Face aux inquiétudes sur la dette, Bercy installe une cellule d'écoute téléphonique pour calmer les marchés financiers.",
+        "angle": "Bercy lance un dispositif de soutien psychologique pour apaiser les peurs irrationnelles des spéculateurs de la dette.",
+        "fictional_elements": [
+          "La cellule d'écoute Dette Apaisée",
+          "Les séances de sophrologie pour investisseurs obligataires",
+          "Les attestations de sérénité signées à l'encre bleue"
+        ],
+        "author": "Jean Fond",
+        "image_prompt": "Un bureau ministériel solennel où des conseillers en casque téléphonique parlent doucement à un écran affichant des courbes boursières oscillantes, ambiance feutrée et institutionnelle.",
+        "image_alt": "Des conseillers ministériels en casque audio face à des écrans de courbes financières dans un bureau élégant.",
+        "quality_checks": {
+          "facts_verified": true,
+          "fiction_clearly_satirical": true,
+          "no_invented_quotes": true,
+          "no_personal_attack": true,
+          "original_angle": true,
+          "no_known_duplicate": true
+        },
+        "body": [
+          {
+            "kind": "p",
+            "text": "Le ministère de l’Économie et des Finances a franchi une étape décisive dans la gestion de la dette souveraine. Constatant que la hausse des taux d’intérêt découlait principalement d’une crise d’angoisse collective des détenteurs d'obligations, Bercy a annoncé l'ouverture immédiate d'une plateforme d'écoute téléphonique baptisée Dette Apaisée."
+          },
+          {
+            "kind": "h2",
+            "text": "Des séances de respiration guidée pour investisseurs stressés"
+          },
+          {
+            "kind": "p",
+            "text": "Accessible sept jours sur sept, ce service gratuit permet à tout investisseur pris d'une bouffée de chaleur à la lecture d'une courbe budgétaire d'échanger avec un conseiller formé aux techniques de relaxation institutionnelle. L'objectif est simple : faire redescendre la pression avant que l'anxiété ne se traduise par une demande de rendement supplémentaire."
+          },
+          {
+            "kind": "p",
+            "text": "Selon les premiers retours des équipes d'animation, la méthode repose sur des principes simples de réassurance verbale. Les opérateurs rappellent doucement au téléphone que l'État français existe depuis plus d'un millénaire et que ses bureaux restent ouverts aux heures habituelles de bureau."
+          },
+          {
+            "kind": "h2",
+            "text": "Une tisane et des garanties morales"
+          },
+          {
+            "kind": "p",
+            "text": "Le dispositif prévoit également l'envoi de brochures d'apaisement comprenant des graphiques peints à l'aquarelle et des exercices de sophrologie appliqués aux titres à dix ans. Un espace de tchat en ligne propose des phrases apaisantes générées à la demande, rappelant par exemple que chaque échéance de remboursement est entourée de toute la bienveillance de l'administration."
+          },
+          {
+            "kind": "p",
+            "text": "Si le calme peine à revenir sur les salles de marché, des cellules d'intervention rapide pourront délivrer des attestations de sérénité signées à l'encre bleue. Bercy espère ainsi ramener le climat financier à une température émotionnelle plus conforme aux nécessités du Trésor public."
+          }
+        ]
+      },
+      "issues": [
+        {
+          "code": "corps_trop_court",
+          "msg": "Corps: 254 mots (minimum 280)"
+        }
+      ],
+      "judge": null,
+      "status": "quarantined",
+      "retries": 0
     }
   ],
   "history": [
@@ -3043,6 +3132,18 @@
       ],
       "messages": [
         "Passage recopie de la source"
+      ]
+    },
+    {
+      "ts": "2026-12-20T08:42:39.694Z",
+      "slot": "2026-12-20#1",
+      "topic": "« En instrumentalisant la peur d’une crise de la dette, les rentiers réclament, et obtiennent, un rendement plus élevé sur les titres souverains »",
+      "stage": "validation",
+      "reasons": [
+        "corps_trop_court"
+      ],
+      "messages": [
+        "Corps: 254 mots (minimum 280)"
       ]
     }
   ]

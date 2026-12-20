@@ -17,3 +17,24 @@
 {"ts":"2026-12-20T08:13:27.565Z","runId":"20261220081252-66c3","level":"info","event":"gemini.call","purpose":"judge","model":"gemini-3.5-flash-lite","inputTokens":978,"outputTokens":89,"costUsd":0.000516}
 {"ts":"2026-12-20T08:13:27.565Z","runId":"20261220081252-66c3","level":"info","event":"judge.result","slot":"2026-12-20#0","attempt":1,"humor":7,"coherence":8,"risk":1,"issues":[]}
 {"ts":"2026-12-20T08:13:27.572Z","runId":"20261220081252-66c3","level":"info","event":"publish.ok","slot":"2026-12-20#0","id":"defebd542966","slug":"edito-casseurs-payeurs-pourquoi-il-faut-etendre-la-facture","url":"/articles/edito-casseurs-payeurs-pourquoi-il-faut-etendre-la-facture/","attempt":1,"dryRun":false}
+{"ts":"2026-12-20T08:42:39.106Z","runId":"20261220084238-ce85","level":"info","event":"cycle.start","date":"2026-12-20","due":["2026-12-20#1"],"remainingToday":4,"dryRun":false}
+{"ts":"2026-12-20T08:42:39.691Z","runId":"20261220084238-ce85","level":"info","event":"collect.feed_ok","feed":"franceinfo-une","parsed":29,"kept":25}
+{"ts":"2026-12-20T08:42:39.692Z","runId":"20261220084238-ce85","level":"info","event":"collect.feed_ok","feed":"lemonde-une","parsed":16,"kept":15}
+{"ts":"2026-12-20T08:42:39.692Z","runId":"20261220084238-ce85","level":"info","event":"collect.feed_ok","feed":"liberation","parsed":20,"kept":19}
+{"ts":"2026-12-20T08:42:39.692Z","runId":"20261220084238-ce85","level":"info","event":"collect.feed_ok","feed":"france24","parsed":24,"kept":23}
+{"ts":"2026-12-20T08:42:39.692Z","runId":"20261220084238-ce85","level":"info","event":"collect.feed_ok","feed":"lemonde-politique","parsed":20,"kept":17}
+{"ts":"2026-12-20T08:42:39.692Z","runId":"20261220084238-ce85","level":"info","event":"collect.feed_ok","feed":"franceinfo-politique","parsed":20,"kept":15}
+{"ts":"2026-12-20T08:42:39.692Z","runId":"20261220084238-ce85","level":"info","event":"collect.feed_ok","feed":"lemonde-international","parsed":20,"kept":14}
+{"ts":"2026-12-20T08:42:39.692Z","runId":"20261220084238-ce85","level":"info","event":"collect.feed_ok","feed":"lemonde-eco","parsed":20,"kept":12}
+{"ts":"2026-12-20T08:42:39.693Z","runId":"20261220084238-ce85","level":"info","event":"collect.feed_ok","feed":"lemonde-pixels","parsed":20,"kept":4}
+{"ts":"2026-12-20T08:42:39.693Z","runId":"20261220084238-ce85","level":"info","event":"collect.feed_ok","feed":"lemonde-culture","parsed":20,"kept":12}
+{"ts":"2026-12-20T08:42:39.693Z","runId":"20261220084238-ce85","level":"info","event":"collect.feed_ok","feed":"lemonde-sport","parsed":20,"kept":4}
+{"ts":"2026-12-20T08:42:39.693Z","runId":"20261220084238-ce85","level":"info","event":"collect.feed_ok","feed":"lemonde-planete","parsed":20,"kept":2}
+{"ts":"2026-12-20T08:42:39.693Z","runId":"20261220084238-ce85","level":"info","event":"collect.done","items":162}
+{"ts":"2026-12-20T08:42:39.864Z","runId":"20261220084238-ce85","level":"info","event":"topic.selection","slot":"2026-12-20#1","target":"economie","candidates":162,"rejected":7,"chosen":"« En instrumentalisant la peur d’une crise de la dette, les rentiers réclament, et obtiennent, un rendement plus élevé sur les titres souverains »","score":4}
+{"ts":"2026-12-20T08:43:08.237Z","runId":"20261220084238-ce85","level":"info","event":"gemini.call","purpose":"generate","model":"gemini-3.6-flash","inputTokens":4683,"outputTokens":3035,"costUsd":0.029787}
+{"ts":"2026-12-20T08:43:08.342Z","runId":"20261220084238-ce85","level":"warn","event":"validate.deterministic_failed","slot":"2026-12-20#1","attempt":1,"issues":["titre_trop_long"]}
+{"ts":"2026-12-20T08:43:31.862Z","runId":"20261220084238-ce85","level":"info","event":"gemini.call","purpose":"generate","model":"gemini-3.6-flash","inputTokens":4733,"outputTokens":2340,"costUsd":0.02465}
+{"ts":"2026-12-20T08:43:31.943Z","runId":"20261220084238-ce85","level":"warn","event":"validate.deterministic_failed","slot":"2026-12-20#1","attempt":2,"issues":["corps_trop_court"]}
+{"ts":"2026-12-20T08:43:31.943Z","runId":"20261220084238-ce85","level":"warn","event":"slot.quarantined","slot":"2026-12-20#1","reasons":["corps_trop_court"]}
+{"ts":"2026-12-20T08:43:31.952Z","runId":"20261220084238-ce85","level":"warn","event":"slot.failed","slot":"2026-12-20#1","reason":"corps_trop_court"}

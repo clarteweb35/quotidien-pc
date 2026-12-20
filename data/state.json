@@ -10596,6 +10596,13 @@
       "seenAt": "2026-12-20T08:12:53.075Z",
       "status": "used",
       "usedAt": "2026-12-20T08:12:53.075Z"
+    },
+    "d9c45d098e18": {
+      "title": "« En instrumentalisant la peur d’une crise de la dette, les rentiers réclament, et obtiennent, un rendement plus élevé sur les titres souverains »",
+      "url": "https://www.lemonde.fr/idees/article/2026/12/20/en-instrumentalisant-la-peur-d-une-crise-de-la-dette-les-rentiers-reclament-et-obtiennent-un-rendement-plus-eleve-sur-les-titres-souverains_6823717_3232.html",
+      "category": "economie",
+      "seenAt": "2026-12-20T08:42:39.694Z",
+      "status": "rejected"
     }
   },
   "slots": {
@@ -12757,13 +12764,19 @@
         "publishedAt": "2026-12-20T08:12:53.075Z",
         "topicId": "d723f1f0e94f",
         "lastError": null
+      },
+      "1": {
+        "attempts": 1,
+        "status": "failed",
+        "startedAt": "2026-12-20T08:42:39.694Z",
+        "lastError": "corps_trop_court"
       }
     }
   },
   "lastRun": {
-    "at": "2026-12-20T08:12:52.454Z",
-    "runId": "20261220081252-66c3",
-    "published": 1,
+    "at": "2026-12-20T08:42:38.601Z",
+    "runId": "20261220084238-ce85",
+    "published": 0,
     "stopped": null
   },
   "caricatures": {
