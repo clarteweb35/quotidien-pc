@@ -10601,8 +10601,41 @@
       "title": "« En instrumentalisant la peur d’une crise de la dette, les rentiers réclament, et obtiennent, un rendement plus élevé sur les titres souverains »",
       "url": "https://www.lemonde.fr/idees/article/2026/12/20/en-instrumentalisant-la-peur-d-une-crise-de-la-dette-les-rentiers-reclament-et-obtiennent-un-rendement-plus-eleve-sur-les-titres-souverains_6823717_3232.html",
       "category": "economie",
-      "seenAt": "2026-12-20T09:12:35.670Z",
-      "status": "in_progress"
+      "seenAt": "2026-12-20T09:42:35.249Z",
+      "status": "used",
+      "usedAt": "2026-12-20T09:42:35.249Z"
+    },
+    "cae36a9b84e3": {
+      "title": "Ukraine en direct : au moins quatre morts dans des frappes russes à Zaporijjia",
+      "url": "https://www.france24.com/fr/europe/20261220-le-pont-de-crimee-de-nouveau-cible-par-une-attaque-ukrainienne-selon-moscou-guerre-ukraine-russie",
+      "category": "monde",
+      "seenAt": "2026-12-20T09:44:44.925Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "8cf569140fd3": {
+      "title": "En Israël, une manifestation pro-Netanyahu dégénère en affrontements avec la police",
+      "url": "https://www.france24.com/fr/moyen-orient/20261219-en-isra%C3%ABl-une-manifestation-pro-netanyahu-d%C3%A9g%C3%A9n%C3%A8re-en-affrontements-avec-la-police",
+      "category": "monde",
+      "seenAt": "2026-12-20T09:44:44.925Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "ce16907a7db9": {
+      "title": "Israël : Gadi Eisenkot appelle l’opposition à se montrer « responsable » après une mobilisation violente contre son gouvernement lancée par Benyamin Nétanyahou",
+      "url": "https://www.lemonde.fr/international/article/2026/12/20/israel-gadi-eisenkot-appelle-l-opposition-a-se-montrer-responsable-apres-une-mobilisation-violente-contre-son-gouvernement-lancee-par-benyamin-netanyahou_6823728_3210.html",
+      "category": "monde",
+      "seenAt": "2026-12-20T09:44:44.925Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "27a5a78df373": {
+      "title": "Les renseignements américains attribuent aux services secrets russes les explosions meurtrières dans une usine serbe, selon le « New York Times »",
+      "url": "https://www.lemonde.fr/international/article/2026/12/19/les-renseignements-americains-attribuent-aux-services-secrets-russes-les-explosions-meurtrieres-dans-une-usine-serbe-selon-le-new-york-times_6823446_3210.html",
+      "category": "monde",
+      "seenAt": "2026-12-20T09:44:44.925Z",
+      "status": "excluded",
+      "reason": "refused_by_model"
     }
   },
   "slots": {
@@ -12766,18 +12799,27 @@
         "lastError": null
       },
       "1": {
-        "attempts": 2,
+        "attempts": 3,
+        "status": "published",
+        "startedAt": "2026-12-20T09:42:35.249Z",
+        "lastError": null,
+        "articleId": "8c94a246c730",
+        "publishedAt": "2026-12-20T09:42:35.249Z",
+        "topicId": "d9c45d098e18"
+      },
+      "2": {
+        "attempts": 1,
         "status": "failed",
-        "startedAt": "2026-12-20T09:12:35.670Z",
-        "lastError": "gemini_unavailable: Gemini indisponible apres 2 tentatives (503): {\"error\":{\"code\":503,\"message\":\"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\"status\":\"UNAVAILABLE\"}}"
+        "startedAt": "2026-12-20T09:44:44.925Z",
+        "lastError": "sujet_refuse_par_le_modele"
       }
     }
   },
   "lastRun": {
-    "at": "2026-12-20T09:12:35.214Z",
-    "runId": "20261220091235-b57d",
-    "published": 0,
-    "stopped": "gemini_unavailable"
+    "at": "2026-12-20T09:42:34.715Z",
+    "runId": "20261220094234-825f",
+    "published": 1,
+    "stopped": null
   },
   "caricatures": {
     "2026-10-27": {

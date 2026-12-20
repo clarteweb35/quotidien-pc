@@ -5,6 +5,11 @@ Formats : `.jpg`, `.png`, `.webp` · paysage 16:9 conseillé, 1280 px de large m
 
 ## Sans image (40)
 
+### `261220-02` — Titres souverains : une étude financière d'une extrême rigueur confirme que la peur rapporte plus que la sérénité
+- Rubrique : economie
+- Description suggérée : Un investisseur en costume sombre devant un écran boursier géant à La Défense prenant sa propre tension avec un appareil médical, style dessin de presse.
+- Style conseillé : Illustration éditoriale de presse française, dessin à l'encre et aquarelle sur papier ivoire, trait expressif, palette sobre (noir, ivoire, rouge sombre, touches de couleur douce), composition lisible en format paysage.
+
 ### `261220-01` — ÉDITO - « Casseurs-payeurs » : pourquoi il faut étendre la facture au moindre usager du quotidien
 - Rubrique : editos
 - Description suggérée : Dessin humoristique montrant un piéton ordinaire marchant dans la rue à qui un guichetier en costume tend une longue addition pour l usure du trottoir.
@@ -198,11 +203,6 @@ Formats : `.jpg`, `.png`, `.webp` · paysage 16:9 conseillé, 1280 px de large m
 ### `261212-01` — Édito : Pourquoi les candidats « totalement neufs » sont bien meilleurs quand ils ont 30 ans de carrière
 - Rubrique : editos
 - Description suggérée : Un dessin de presse montrant un grand panneau électoral vintage dépoussiéré au plumeau dans un bureau, style caricature.
-- Style conseillé : Illustration éditoriale de presse française, dessin à l'encre et aquarelle sur papier ivoire, trait expressif, palette sobre (noir, ivoire, rouge sombre, touches de couleur douce), composition lisible en format paysage.
-
-### `261211-05` — Bourse de New York : Les casques bleus déployés à Wall Street après une baisse traumatisante de 1,2 % du Dow Jones
-- Rubrique : monde
-- Description suggérée : Une vue d'ensemble d'une grande rue financière bordée de bâtiments imposants avec des écrans lumineux affichant des courbes rouges, tandis que des secouristes en gilet fluo apportent des tasses de thé chaud à des silhouettes en costume sombre vues de dos.
 - Style conseillé : Illustration éditoriale de presse française, dessin à l'encre et aquarelle sur papier ivoire, trait expressif, palette sobre (noir, ivoire, rouge sombre, touches de couleur douce), composition lisible en format paysage.
 
 ## Déjà illustrés (0)

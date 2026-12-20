@@ -57,3 +57,29 @@
 {"ts":"2026-12-20T09:12:43.990Z","runId":"20261220091235-b57d","level":"warn","event":"gemini.fallback_model","from":"gemini-3.6-flash","to":"gemini-3.8-flash"}
 {"ts":"2026-12-20T09:12:47.687Z","runId":"20261220091235-b57d","level":"warn","event":"gemini.retry","purpose":"generate","status":503,"attempt":1,"delayMs":4792}
 {"ts":"2026-12-20T09:12:54.377Z","runId":"20261220091235-b57d","level":"error","event":"cycle.stopped","reason":"gemini_unavailable","error":"Gemini indisponible apres 2 tentatives (503): {\"error\":{\"code\":503,\"message\":\"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\"status\":\"UNAVAILABLE\"}}"}
+{"ts":"2026-12-20T09:42:34.747Z","runId":"20261220094234-825f","level":"info","event":"cycle.start","date":"2026-12-20","due":["2026-12-20#1","2026-12-20#2"],"remainingToday":4,"dryRun":false}
+{"ts":"2026-12-20T09:42:35.247Z","runId":"20261220094234-825f","level":"info","event":"collect.feed_ok","feed":"franceinfo-une","parsed":29,"kept":25}
+{"ts":"2026-12-20T09:42:35.247Z","runId":"20261220094234-825f","level":"info","event":"collect.feed_ok","feed":"lemonde-une","parsed":16,"kept":16}
+{"ts":"2026-12-20T09:42:35.247Z","runId":"20261220094234-825f","level":"info","event":"collect.feed_ok","feed":"liberation","parsed":20,"kept":19}
+{"ts":"2026-12-20T09:42:35.248Z","runId":"20261220094234-825f","level":"info","event":"collect.feed_ok","feed":"france24","parsed":24,"kept":23}
+{"ts":"2026-12-20T09:42:35.248Z","runId":"20261220094234-825f","level":"info","event":"collect.feed_ok","feed":"lemonde-politique","parsed":20,"kept":17}
+{"ts":"2026-12-20T09:42:35.248Z","runId":"20261220094234-825f","level":"info","event":"collect.feed_ok","feed":"franceinfo-politique","parsed":20,"kept":16}
+{"ts":"2026-12-20T09:42:35.248Z","runId":"20261220094234-825f","level":"info","event":"collect.feed_ok","feed":"lemonde-international","parsed":20,"kept":15}
+{"ts":"2026-12-20T09:42:35.248Z","runId":"20261220094234-825f","level":"info","event":"collect.feed_ok","feed":"lemonde-eco","parsed":20,"kept":13}
+{"ts":"2026-12-20T09:42:35.248Z","runId":"20261220094234-825f","level":"info","event":"collect.feed_ok","feed":"lemonde-pixels","parsed":20,"kept":3}
+{"ts":"2026-12-20T09:42:35.248Z","runId":"20261220094234-825f","level":"info","event":"collect.feed_ok","feed":"lemonde-culture","parsed":20,"kept":12}
+{"ts":"2026-12-20T09:42:35.248Z","runId":"20261220094234-825f","level":"info","event":"collect.feed_ok","feed":"lemonde-sport","parsed":20,"kept":4}
+{"ts":"2026-12-20T09:42:35.248Z","runId":"20261220094234-825f","level":"info","event":"collect.feed_ok","feed":"lemonde-planete","parsed":20,"kept":3}
+{"ts":"2026-12-20T09:42:35.248Z","runId":"20261220094234-825f","level":"info","event":"collect.done","items":166}
+{"ts":"2026-12-20T09:42:35.426Z","runId":"20261220094234-825f","level":"info","event":"topic.selection","slot":"2026-12-20#1","target":"economie","candidates":166,"rejected":8,"chosen":"« En instrumentalisant la peur d’une crise de la dette, les rentiers réclament, et obtiennent, un rendement plus élevé sur les titres souverains »","score":4}
+{"ts":"2026-12-20T09:44:04.515Z","runId":"20261220094234-825f","level":"warn","event":"gemini.retry","purpose":"generate","status":504,"attempt":1,"delayMs":4772}
+{"ts":"2026-12-20T09:44:38.341Z","runId":"20261220094234-825f","level":"info","event":"gemini.call","purpose":"generate","model":"gemini-3.6-flash","inputTokens":4688,"outputTokens":3435,"costUsd":0.032795}
+{"ts":"2026-12-20T09:44:39.345Z","runId":"20261220094234-825f","level":"info","event":"gemini.call","purpose":"judge","model":"gemini-3.5-flash-lite","inputTokens":985,"outputTokens":76,"costUsd":0.000486}
+{"ts":"2026-12-20T09:44:39.345Z","runId":"20261220094234-825f","level":"info","event":"judge.result","slot":"2026-12-20#1","attempt":1,"humor":7,"coherence":9,"risk":1,"issues":[]}
+{"ts":"2026-12-20T09:44:44.915Z","runId":"20261220094234-825f","level":"info","event":"gemini.call","purpose":"image_judge","model":"gemini-3.5-flash-lite","inputTokens":1235,"outputTokens":80,"costUsd":0.000571}
+{"ts":"2026-12-20T09:44:44.915Z","runId":"20261220094234-825f","level":"warn","event":"image.rejected","slot":"2026-12-20#1","problems":["Présence de texte illisible ou inventé sur l'écran"],"flags":{"person":false,"text":true,"photo":false,"disturbing":false}}
+{"ts":"2026-12-20T09:44:44.925Z","runId":"20261220094234-825f","level":"info","event":"publish.ok","slot":"2026-12-20#1","id":"8c94a246c730","slug":"titres-souverains-une-etude-financiere-d-une-extreme","url":"/articles/titres-souverains-une-etude-financiere-d-une-extreme/","attempt":1,"dryRun":false}
+{"ts":"2026-12-20T09:44:45.128Z","runId":"20261220094234-825f","level":"info","event":"topic.selection","slot":"2026-12-20#2","target":"monde","candidates":166,"rejected":8,"chosen":"Les renseignements américains attribuent aux services secrets russes les explosions meurtrières dans une usine serbe, selon le « New York Times »","score":4.5}
+{"ts":"2026-12-20T09:45:05.551Z","runId":"20261220094234-825f","level":"info","event":"gemini.call","purpose":"generate","model":"gemini-3.6-flash","inputTokens":4670,"outputTokens":1551,"costUsd":0.018638}
+{"ts":"2026-12-20T09:45:05.551Z","runId":"20261220094234-825f","level":"warn","event":"generate.refused","slot":"2026-12-20#2","reason":"Le sujet traite d'un événement tragique impliquant des pertes humaines (explosions meurtrières), ce qui entre dans la catégorie des drames et catastrophes proscrits par la charte éditoriale du journal"}
+{"ts":"2026-12-20T09:45:05.560Z","runId":"20261220094234-825f","level":"warn","event":"slot.failed","slot":"2026-12-20#2","reason":"sujet_refuse_par_le_modele"}
