@@ -10601,8 +10601,8 @@
       "title": "« En instrumentalisant la peur d’une crise de la dette, les rentiers réclament, et obtiennent, un rendement plus élevé sur les titres souverains »",
       "url": "https://www.lemonde.fr/idees/article/2026/12/20/en-instrumentalisant-la-peur-d-une-crise-de-la-dette-les-rentiers-reclament-et-obtiennent-un-rendement-plus-eleve-sur-les-titres-souverains_6823717_3232.html",
       "category": "economie",
-      "seenAt": "2026-12-20T08:42:39.694Z",
-      "status": "rejected"
+      "seenAt": "2026-12-20T09:12:35.670Z",
+      "status": "in_progress"
     }
   },
   "slots": {
@@ -12766,18 +12766,18 @@
         "lastError": null
       },
       "1": {
-        "attempts": 1,
+        "attempts": 2,
         "status": "failed",
-        "startedAt": "2026-12-20T08:42:39.694Z",
-        "lastError": "corps_trop_court"
+        "startedAt": "2026-12-20T09:12:35.670Z",
+        "lastError": "gemini_unavailable: Gemini indisponible apres 2 tentatives (503): {\"error\":{\"code\":503,\"message\":\"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\"status\":\"UNAVAILABLE\"}}"
       }
     }
   },
   "lastRun": {
-    "at": "2026-12-20T08:42:38.601Z",
-    "runId": "20261220084238-ce85",
+    "at": "2026-12-20T09:12:35.214Z",
+    "runId": "20261220091235-b57d",
     "published": 0,
-    "stopped": null
+    "stopped": "gemini_unavailable"
   },
   "caricatures": {
     "2026-10-27": {
