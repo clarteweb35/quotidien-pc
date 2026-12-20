@@ -1,14 +1,28 @@
 {
   "date": "2026-12-20",
   "target": 5,
-  "publishedCount": 2,
+  "publishedCount": 4,
   "articles": [
+    {
+      "id": "429e123ab8e8",
+      "ref": "261220-03",
+      "title": "Diplomatie : Le protocole suggère d'inscrire les manifestations d'opposition à l'agenda officiel des dirigeants",
+      "category": "monde",
+      "slug": "diplomatie-le-protocole-suggere-d-inscrire-les"
+    },
     {
       "id": "defebd542966",
       "ref": "261220-01",
       "title": "ÉDITO - « Casseurs-payeurs » : pourquoi il faut étendre la facture au moindre usager du quotidien",
       "category": "editos",
       "slug": "edito-casseurs-payeurs-pourquoi-il-faut-etendre-la-facture"
+    },
+    {
+      "id": "b1394a9c8494",
+      "ref": "261220-04",
+      "title": "Mathématiques : une IA contrainte d'attendre l'apéro du CNRS pour faire valider la fin d'une équation",
+      "category": "tech",
+      "slug": "mathematiques-une-ia-contrainte-d-attendre-l-apero-du-cnrs"
     },
     {
       "id": "8c94a246c730",
@@ -44,16 +58,24 @@
     {
       "idx": 2,
       "hhmm": "10:10",
-      "attempts": 1,
-      "status": "failed",
-      "startedAt": "2026-12-20T09:44:44.925Z",
-      "lastError": "sujet_refuse_par_le_modele"
+      "attempts": 2,
+      "status": "published",
+      "startedAt": "2026-12-20T10:12:36.426Z",
+      "lastError": null,
+      "articleId": "429e123ab8e8",
+      "publishedAt": "2026-12-20T10:12:36.426Z",
+      "topicId": "d07833cefc36"
     },
     {
       "idx": 3,
       "hhmm": "10:40",
-      "status": "pending",
-      "attempts": 0
+      "attempts": 1,
+      "status": "published",
+      "startedAt": "2026-12-20T10:13:25.778Z",
+      "articleId": "b1394a9c8494",
+      "publishedAt": "2026-12-20T10:13:25.778Z",
+      "topicId": "4b41ae0edbee",
+      "lastError": null
     },
     {
       "idx": 4,
@@ -65,19 +87,19 @@
   "rejections": 2,
   "quarantined": 30,
   "api": {
-    "calls": 9,
-    "inputTokens": 26755,
-    "outputTokens": 13563,
-    "costUsd": 0.136795,
+    "calls": 14,
+    "inputTokens": 42707,
+    "outputTokens": 22368,
+    "costUsd": 0.223608,
     "dailyCapUsd": 1,
-    "monthCostUsd": 5.228897,
+    "monthCostUsd": 5.31571,
     "monthlyCapUsd": 15
   },
   "paused": false,
   "lastRun": {
-    "at": "2026-12-20T09:42:34.715Z",
-    "runId": "20261220094234-825f",
-    "published": 1,
+    "at": "2026-12-20T10:12:35.142Z",
+    "runId": "20261220101235-8881",
+    "published": 2,
     "stopped": null
   }
 }

@@ -5,6 +5,16 @@ Formats : `.jpg`, `.png`, `.webp` · paysage 16:9 conseillé, 1280 px de large m
 
 ## Sans image (40)
 
+### `261220-04` — Mathématiques : une IA contrainte d'attendre l'apéro du CNRS pour faire valider la fin d'une équation
+- Rubrique : tech
+- Description suggérée : Un robot en métal assis poliment sur une chaise pliante dans la salle de pause d'un laboratoire universitaire français, attendant au milieu de tasses à café et de tableaux noirs couverts de formules.
+- Style conseillé : Illustration éditoriale de presse française, dessin à l'encre et aquarelle sur papier ivoire, trait expressif, palette sobre (noir, ivoire, rouge sombre, touches de couleur douce), composition lisible en format paysage.
+
+### `261220-03` — Diplomatie : Le protocole suggère d'inscrire les manifestations d'opposition à l'agenda officiel des dirigeants
+- Rubrique : monde
+- Description suggérée : Dessin de presse montrant une foule de manifestants en costume cravate portant des pancartes imprimées de tampons administratifs, vus de dos sur une grand-place.
+- Style conseillé : Illustration éditoriale de presse française, dessin à l'encre et aquarelle sur papier ivoire, trait expressif, palette sobre (noir, ivoire, rouge sombre, touches de couleur douce), composition lisible en format paysage.
+
 ### `261220-02` — Titres souverains : une étude financière d'une extrême rigueur confirme que la peur rapporte plus que la sérénité
 - Rubrique : economie
 - Description suggérée : Un investisseur en costume sombre devant un écran boursier géant à La Défense prenant sa propre tension avec un appareil médical, style dessin de presse.
@@ -193,16 +203,6 @@ Formats : `.jpg`, `.png`, `.webp` · paysage 16:9 conseillé, 1280 px de large m
 ### `261212-03` — Budget 2027 : l’Assemblée nationale invente le concept d’« opposition d’abstention passionnée »
 - Rubrique : politique
 - Description suggérée : Un hémicycle parlementaire désert vu de haut, où une seule silhouette de député vue de dos pose son menton dans sa main sur un pupitre vide, dans un style dessin de presse satirique.
-- Style conseillé : Illustration éditoriale de presse française, dessin à l'encre et aquarelle sur papier ivoire, trait expressif, palette sobre (noir, ivoire, rouge sombre, touches de couleur douce), composition lisible en format paysage.
-
-### `261212-02` — Une étude à 12 millions d’euros confirme que les jeunes craignent l’IA mais l’utilisent quand même
-- Rubrique : tech
-- Description suggérée : Un groupe d'étudiants vus de dos dans une bibliothèque, fixant des écrans d'ordinateurs portables avec des expressions perplexes, style dessin de presse
-- Style conseillé : Illustration éditoriale de presse française, dessin à l'encre et aquarelle sur papier ivoire, trait expressif, palette sobre (noir, ivoire, rouge sombre, touches de couleur douce), composition lisible en format paysage.
-
-### `261212-01` — Édito : Pourquoi les candidats « totalement neufs » sont bien meilleurs quand ils ont 30 ans de carrière
-- Rubrique : editos
-- Description suggérée : Un dessin de presse montrant un grand panneau électoral vintage dépoussiéré au plumeau dans un bureau, style caricature.
 - Style conseillé : Illustration éditoriale de presse française, dessin à l'encre et aquarelle sur papier ivoire, trait expressif, palette sobre (noir, ivoire, rouge sombre, touches de couleur douce), composition lisible en format paysage.
 
 ## Déjà illustrés (0)
