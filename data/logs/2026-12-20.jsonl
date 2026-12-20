@@ -147,3 +147,4 @@
 {"ts":"2026-12-20T10:47:05.255Z","runId":"20261220104233-5c58","level":"info","event":"gemini.call","purpose":"image_judge","model":"gemini-3.5-flash-lite","inputTokens":1251,"outputTokens":60,"costUsd":0.000525}
 {"ts":"2026-12-20T10:47:05.255Z","runId":"20261220104233-5c58","level":"info","event":"image.ok","slot":"caricature#2026-12-20","bytes":67490,"costUsd":0}
 {"ts":"2026-12-20T10:47:05.263Z","runId":"20261220104233-5c58","level":"info","event":"caricature.ok","date":"2026-12-20","titre":"Le grand virage"}
+{"ts":"2026-12-20T10:49:34.741Z","runId":"20261220104934-35c3","level":"info","event":"cycle.start","date":"2026-12-20","due":[],"remainingToday":0,"dryRun":false}
