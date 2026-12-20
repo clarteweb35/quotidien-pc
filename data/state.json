@@ -1,118 +1,6 @@
 {
   "version": 1,
   "topics": {
-    "2e1d74f3c0bc": {
-      "title": "Derrière la vitrine de la Route du rhum, la Guadeloupe peine à s’imposer dans la course au large",
-      "url": "https://www.lemonde.fr/sport/article/2026/11/07/derriere-la-vitrine-de-la-route-du-rhum-la-guadeloupe-peine-a-s-imposer-dans-la-course-au-large_6808249_3242.html",
-      "category": "sport",
-      "seenAt": "2026-11-07T11:39:02.626Z",
-      "status": "used",
-      "usedAt": "2026-11-07T11:39:02.626Z"
-    },
-    "bf4043b1f037": {
-      "title": "Le cinéaste chilien Sebastian Lelio, oscarisé pour « Une femme fantastique », est mort à 52 ans",
-      "url": "https://www.lemonde.fr/disparitions/article/2026/11/06/le-cineaste-chilien-sebastian-lelio-oscarise-pour-une-femme-fantastique-est-mort-a-52-ans_6807860_3382.html",
-      "category": "culture",
-      "seenAt": "2026-11-07T11:39:43.460Z",
-      "status": "excluded",
-      "reason": "sensitive"
-    },
-    "bd05ddc848e8": {
-      "title": "« Possible Love », de Lee Chang-dong, sur Netflix : la lutte des classes, des deux côtés du miroir",
-      "url": "https://www.lemonde.fr/culture/article/2026/11/06/possible-love-de-lee-chang-dong-sur-netflix-la-lutte-des-classes-des-deux-cotes-du-miroir_6807812_3246.html",
-      "category": "culture",
-      "seenAt": "2026-11-07T11:39:43.460Z",
-      "status": "excluded",
-      "reason": "sensitive"
-    },
-    "839fbe700800": {
-      "title": "L’artiste Fred Forest annonce sa propre mort à 93 ans",
-      "url": "https://www.lemonde.fr/disparitions/article/2026/11/06/l-artiste-fred-forest-annonce-sa-propre-mort-a-93-ans_6807797_3382.html",
-      "category": "culture",
-      "seenAt": "2026-11-07T11:39:43.460Z",
-      "status": "excluded",
-      "reason": "sensitive"
-    },
-    "cb2cc115cac1": {
-      "title": "Cambriolages des musées Lalique et de Montans : quatre personnes mises en examen",
-      "url": "https://www.lemonde.fr/culture/article/2026/11/06/cambriolages-des-musees-lalique-et-de-montans-quatre-personnes-mises-en-examen_6807866_3246.html",
-      "category": "culture",
-      "seenAt": "2026-11-07T11:39:43.460Z",
-      "status": "used",
-      "usedAt": "2026-11-07T11:39:43.460Z"
-    },
-    "973c0c250e68": {
-      "title": "Attentat raciste de Trappes : obsèques de Pengo Bossio Wangi samedi à Guyancourt",
-      "url": "https://www.france24.com/fr/france/20261107-attentat-racisme-trappes-obs%C3%A8ques-pengo-bossio-wangi-samedi-guyancourt",
-      "category": "monde",
-      "seenAt": "2026-11-07T11:40:17.918Z",
-      "status": "excluded",
-      "reason": "sensitive"
-    },
-    "10d841d88582": {
-      "title": "Guerre en Ukraine : le combat quotidien de Daryna pour \"trouver l'équilibre entre vivre et survivre\"",
-      "url": "https://www.france24.com/fr/europe/20261107-guerre-ukraine-combat-quotidien-daryna-trouver-%C3%A9quilibre-entre-vivre-survivre-kiev-russie",
-      "category": "monde",
-      "seenAt": "2026-11-07T11:40:17.918Z",
-      "status": "excluded",
-      "reason": "sensitive"
-    },
-    "a91f1547a7d3": {
-      "title": "Tournée d'Assimi Goïta dans l'AES : la lutte contre le terrorisme au cœur des échanges",
-      "url": "https://www.france24.com/fr/%C3%A9missions/journal-de-l-afrique/20261106-tourn%C3%A9e-d-assimi-go%C3%AFta-dans-l-aes-la-lutte-contre-le-terrorisme-au-c%C5%93ur-des-%C3%A9changes",
-      "category": "monde",
-      "seenAt": "2026-11-07T11:40:17.918Z",
-      "status": "excluded",
-      "reason": "sensitive"
-    },
-    "bfc6aae83737": {
-      "title": "Assimi Goïta dans l'AES : la lutte contre le terrorisme au cœur des échanges",
-      "url": "https://www.france24.com/fr/vid%C3%A9o/20261106-le-journal-de-l-afrique",
-      "category": "monde",
-      "seenAt": "2026-11-07T11:40:17.918Z",
-      "status": "excluded",
-      "reason": "sensitive"
-    },
-    "7102713bada7": {
-      "title": "Résultats des Midterms, conséquences sur la politique étrangère US et mobilisation sociale en France",
-      "url": "https://www.france24.com/fr/%C3%A9missions/une-semaine-dans-le-monde/20261106-r%C3%A9sultats-des-midterms-cons%C3%A9quences-sur-la-politique-%C3%A9trang%C3%A8re-us-et-mobilisation-sociale-en-france",
-      "category": "monde",
-      "seenAt": "2026-11-07T11:40:17.918Z",
-      "status": "excluded",
-      "reason": "sensitive"
-    },
-    "e2e80a812e50": {
-      "title": "Au Guatemala, un député et trois policiers tués dans une attaque armée",
-      "url": "https://www.lemonde.fr/international/article/2026/11/07/au-guatemala-un-depute-et-trois-policiers-tues-dans-une-attaque-armee_6808245_3210.html",
-      "category": "monde",
-      "seenAt": "2026-11-07T11:40:17.918Z",
-      "status": "excluded",
-      "reason": "sensitive"
-    },
-    "cc43178ce81d": {
-      "title": "Midterms 2026 : les démocrates lancés à l’assaut du budget du Pentagone et de la guerre contre l’Iran",
-      "url": "https://www.lemonde.fr/international/article/2026/11/07/midterms-2026-les-democrates-lances-a-l-assaut-du-budget-du-pentagone-et-de-la-guerre-contre-l-iran_6808203_3210.html",
-      "category": "monde",
-      "seenAt": "2026-11-07T11:40:17.918Z",
-      "status": "excluded",
-      "reason": "sensitive"
-    },
-    "54c7148a46e1": {
-      "title": "Le néolibéralisme est-il mort ? Vie et métamorphoses de la doctrine qui a façonné le monde contemporain",
-      "url": "https://www.lemonde.fr/idees/article/2026/11/07/le-neoliberalisme-est-il-mort-vie-et-metamorphoses-de-la-doctrine-qui-a-faconne-le-monde-contemporain_6808201_3232.html",
-      "category": "monde",
-      "seenAt": "2026-11-07T11:40:17.918Z",
-      "status": "excluded",
-      "reason": "sensitive"
-    },
-    "0f3f88b4101e": {
-      "title": "Voyage de Léon XIV en Amérique latine : en Uruguay, le pape évoque sa maladie pour défendre des soins « accessibles à chacun »",
-      "url": "https://www.lemonde.fr/international/article/2026/11/06/voyage-de-leon-xiv-en-amerique-latine-en-uruguay-le-pape-evoque-sa-maladie-pour-defendre-des-soins-accessibles-a-chacun_6807867_3210.html",
-      "category": "monde",
-      "seenAt": "2026-11-07T11:40:17.918Z",
-      "status": "excluded",
-      "reason": "sensitive"
-    },
     "4dbe75f7d9be": {
       "title": "L’urine, nouvelle ressource : « On veut s’engager dans la révolution du pipi utile »",
       "url": "https://www.lemonde.fr/m-perso/article/2026/11/08/l-urine-nouvelle-ressource-on-veut-s-engager-dans-la-revolution-du-pipi-utile_6808399_4497916.html",
@@ -10452,6 +10340,262 @@
       "seenAt": "2026-12-19T10:42:42.302Z",
       "status": "used",
       "usedAt": "2026-12-19T10:42:42.302Z"
+    },
+    "e56b81e99a87": {
+      "title": "Comment sont pris en charge les prisonniers de guerre ukrainiens de retour de captivité en Russie ?",
+      "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/comment-sont-pris-en-charge-les-prisonniers-de-guerre-ukrainiens-de-retour-de-captivite-en-russie_8334780.html#xtor=RSS-3-[lestitres]",
+      "category": "societe",
+      "seenAt": "2026-12-20T08:12:53.075Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "23a7dc707c88": {
+      "title": "Une manifestation pro-Nétanyahou dégénère en Israël, 29 policiers blessés",
+      "url": "https://www.franceinfo.fr/monde/israel/une-manifestation-pro-netanyahou-degenere-en-israel-29-policiers-blesses_8337204.html#xtor=RSS-3-[lestitres]",
+      "category": "societe",
+      "seenAt": "2026-12-20T08:12:53.075Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "72ed22689cef": {
+      "title": "Battue organisée, information judiciaire ouverte… Où en sont les recherches pour retrouver Luka Gaugein, jeune Alsacien disparu après une sortie en boîte de nuit en Allemagne ?",
+      "url": "https://www.franceinfo.fr/faits-divers/battue-organisee-information-judiciaire-ouverte-ou-en-sont-les-recherches-pour-retrouver-luka-gaugein-jeune-alsacien-disparu-apres-une-sortie-en-boite-de-nuit-en-allemagne_8336541.html#xtor=RSS-3-[lestitres]",
+      "category": "societe",
+      "seenAt": "2026-12-20T08:12:53.075Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "4d95010e72c8": {
+      "title": "\"La situation est catastrophique\" : les pluies torrentielles causées par le phénomène El Niño ravagent l'ouest de l'Equateur",
+      "url": "https://www.franceinfo.fr/environnement/crise-climatique/el-nino/en-images-la-situation-est-catastrophique-les-pluies-torrentielles-causees-par-le-phenomene-el-nino-ravagent-l-ouest-de-l-equateur_8336571.html#xtor=RSS-3-[lestitres]",
+      "category": "societe",
+      "seenAt": "2026-12-20T08:12:53.075Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "46f87fb5eff4": {
+      "title": "Le dessinateur François Walthéry, créateur de \"Natacha\" et figure majeure de l’histoire du Journal \"Spirou\", est mort à l'âge de 80 ans",
+      "url": "https://www.franceinfo.fr/culture/bd/le-dessinateur-francois-walthery-createur-de-natacha-et-figure-majeure-de-l-histoire-du-journal-spirou-est-mort-a-l-age-de-80-ans_8336715.html#xtor=RSS-3-[lestitres]",
+      "category": "societe",
+      "seenAt": "2026-12-20T08:12:53.075Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "0f5a8e87e95a": {
+      "title": "EN DIRECT, guerre en Ukraine : le pont de Crimée de nouveau attaqué par l’armée ukrainienne, selon les autorités russes",
+      "url": "https://www.lemonde.fr/international/live/2026/12/20/en-direct-guerre-en-ukraine-les-attaques-de-drones-contre-trois-navires-marchands-en-mer-noire-attribuees-a-la-russie-continue-de-susciter-des-reactions_6823647_3210.html",
+      "category": "societe",
+      "seenAt": "2026-12-20T08:12:53.075Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "e920f9dc7a62": {
+      "title": "Pourquoi les joies du sexe restent-elles cachées sous les draps ?",
+      "url": "https://www.lemonde.fr/intimites/article/2026/12/18/pourquoi-les-joies-du-sexe-restent-elles-cachees-sous-les-draps_6822892_6190330.html",
+      "category": "societe",
+      "seenAt": "2026-12-20T08:12:53.075Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "56ca4ba41c3c": {
+      "title": "Cuba met en garde contre une intervention américaine, promettant « l’enfer sur terre pour tout envahisseur »",
+      "url": "https://www.lemonde.fr/international/article/2026/12/19/cuba-met-en-garde-contre-une-intervention-americaine-promettant-l-enfer-sur-terre-pour-tout-envahisseur_6823448_3210.html",
+      "category": "societe",
+      "seenAt": "2026-12-20T08:12:53.075Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "235565c4e10c": {
+      "title": "La Jordanie exécute neuf condamnés à mort pour terrorisme",
+      "url": "https://www.lemonde.fr/international/article/2026/12/20/la-jordanie-execute-neuf-condamnes-a-mort-pour-terrorisme_6823714_3210.html",
+      "category": "societe",
+      "seenAt": "2026-12-20T08:12:53.075Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "248a9f56aa9a": {
+      "title": "A Gaza, plusieurs membres d’une même famille tués par un bombardement israélien",
+      "url": "https://www.lemonde.fr/international/article/2026/12/19/a-gaza-plusieurs-membres-d-une-meme-famille-tues-par-un-bombardement-israelien_6823413_3210.html",
+      "category": "societe",
+      "seenAt": "2026-12-20T08:12:53.075Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "61f5b2ecff68": {
+      "title": "François Walthéry, auteur de bande dessinée et père de « Natacha », est mort",
+      "url": "https://www.lemonde.fr/disparitions/article/2026/12/19/francois-walthery-auteur-de-bande-dessinee-et-pere-de-natacha-est-mort_6823441_3382.html",
+      "category": "societe",
+      "seenAt": "2026-12-20T08:12:53.075Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "9acb921e8975": {
+      "title": "Explosion d’une usine de munitions en Serbie : la Russie pointée du doigt par le renseignement américain, selon «le New York Times»",
+      "url": "https://www.liberation.fr/international/europe/explosion-en-serbie-le-renseignement-americain-pointe-du-doigt-la-russie-selon-le-new-york-times-20261220_3BPVPGYJCFG2VJAJFHCVVKSVCM/",
+      "category": "societe",
+      "seenAt": "2026-12-20T08:12:53.075Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "dbdce170c29e": {
+      "title": "Scènes de chaos en Israël lors d’une manifestation pro-Nétanyahou qui dégénère",
+      "url": "https://www.liberation.fr/international/moyen-orient/scenes-de-chaos-en-israel-lors-dune-manifestation-pro-netanyahou-qui-degenere-20261220_MU2K7LO4NJBLJKFXCQH4V4G5KE/",
+      "category": "societe",
+      "seenAt": "2026-12-20T08:12:53.075Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "ac32f822f660": {
+      "title": "«Je n’ai pas vu un tel niveau de danger depuis la Seconde Guerre mondiale» : la marine marchande frappée par les crises géopolitiques",
+      "url": "https://www.liberation.fr/international/je-nai-pas-vu-un-tel-niveau-de-danger-depuis-la-seconde-guerre-mondiale-la-marine-marchande-frappee-par-les-crises-geopolitiques-20261220_W6NMXYZNDNA7HONQ4ROFIKIYHY/",
+      "category": "societe",
+      "seenAt": "2026-12-20T08:12:53.075Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "c2e610b0a662": {
+      "title": "«L’Escalier du Strudlhof», l’ascension forte d’Heimito von Doderer",
+      "url": "https://www.liberation.fr/culture/livres/lescalier-du-strudlhof-lascension-forte-dheimito-von-doderer-20261219_IKIPFV4EDJABTGSDDLCNDVZKAA/",
+      "category": "societe",
+      "seenAt": "2026-12-20T08:12:53.075Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "f0789b232f02": {
+      "title": "Meurtre d’Angela Rostas, femme rom enceinte de sept mois (3/3) : des confidences des chasseurs à leur arrestation, trois mois d’omerta ravageuse",
+      "url": "https://www.liberation.fr/societe/police-justice/meurtre-dangela-rostas-femme-rom-enceinte-de-sept-mois-33-des-confidences-des-chasseurs-a-leur-arrestation-trois-mois-domerta-ravageuse-20261219_AUAJ5TSBFVDGVJ6RDZUNBTHZIU/",
+      "category": "societe",
+      "seenAt": "2026-12-20T08:12:53.075Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "fce209c82efe": {
+      "title": "Comment j’ai dû expliquer à mon fils de 10 ans que «GTA VI» n’était pas encore pour lui",
+      "url": "https://www.liberation.fr/lifestyle/parentalites/comment-jai-explique-a-mon-fils-de-10-ans-que-gta-vi-netait-pas-encore-pour-lui-20261219_KJYWRP2ESRBVTFLJAOY2QSGL6I/",
+      "category": "societe",
+      "seenAt": "2026-12-20T08:12:53.075Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "15890bb6619d": {
+      "title": "Au «Canard enchaîné», une société des journalistes créée après des années de guerre intestine",
+      "url": "https://www.liberation.fr/economie/medias/au-canard-enchaine-une-societe-des-journalistes-creee-apres-des-annees-de-guerre-intestine-20261219_UGB6GWWR7BBSPA3JM2GRX6MMLM/",
+      "category": "societe",
+      "seenAt": "2026-12-20T08:12:53.075Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "1261c80a9326": {
+      "title": "À Kharkiv, le collectif Some People fait revivre la culture malgré la guerre",
+      "url": "https://www.france24.com/fr/europe/20261220-kharkiv-some-people-culture-guerre-ukraine",
+      "category": "monde",
+      "seenAt": "2026-12-20T08:12:53.075Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "85851b371345": {
+      "title": "L'Ukraine rave encore : \"On voulait montrer cette soif de vivre\" en Ukraine",
+      "url": "https://www.france24.com/fr/vid%C3%A9o/20261219-l-ukraine-rave-encore-on-voulait-montrer-cette-soif-de-vivre-en-ukraine",
+      "category": "monde",
+      "seenAt": "2026-12-20T08:12:53.075Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "2dab590daa29": {
+      "title": "Poutine défend sa guerre au G20, hommage à Ginette Kolinka, premiers pas d'Eisenkot en Israël",
+      "url": "https://www.france24.com/fr/%C3%A9missions/une-semaine-dans-le-monde/20261219-poutine-d%C3%A9fend-sa-guerre-au-g20-hommage-%C3%A0-ginette-kolinka-premiers-pas-d-eisenkot-en-isra%C3%ABl",
+      "category": "monde",
+      "seenAt": "2026-12-20T08:12:53.075Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "653d198f79c6": {
+      "title": "Le Népal réclame \"des comptes\" à Israël après la mort de quatre Casques bleus népalais en Syrie",
+      "url": "https://www.france24.com/fr/moyen-orient/20261219-le-n%C3%A9pal-r%C3%A9clame-des-comptes-%C3%A0-isra%C3%ABl-apr%C3%A8s-la-mort-de-quatre-casques-bleus-n%C3%A9palais-en-syrie",
+      "category": "monde",
+      "seenAt": "2026-12-20T08:12:53.075Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "5f5bb9e2f219": {
+      "title": "Gaza : plusieurs morts, dont des enfants, dans de nouvelles frappes israéliennes",
+      "url": "https://www.france24.com/fr/vid%C3%A9o/20261219-gaza-plusieurs-morts-dont-des-enfants-dans-de-nouvelles-frappes-isra%C3%A9liennes",
+      "category": "monde",
+      "seenAt": "2026-12-20T08:12:53.075Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "6ba4ded14ba8": {
+      "title": "Gaza : sous les bombes israéliennes, les habitants affrontent aussi les inondations",
+      "url": "https://www.france24.com/fr/vid%C3%A9o/20261219-gaza-sous-les-bombes-isra%C3%A9liennes-les-habitants-affrontent-aussi-les-inondations",
+      "category": "monde",
+      "seenAt": "2026-12-20T08:12:53.075Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "39c29ef47079": {
+      "title": "Dans l’espace, l’accélération de la « guerre des étoiles » : « Tout le monde montre ses muscles »",
+      "url": "https://www.lemonde.fr/international/article/2026/12/20/dans-l-espace-l-acceleration-de-la-guerre-des-etoiles-tout-le-monde-montre-ses-muscles_6823687_3210.html",
+      "category": "monde",
+      "seenAt": "2026-12-20T08:12:53.075Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "5ca910570a0c": {
+      "title": "Israël : violents heurts entre manifestants et policiers à Tel-Aviv lors d’une mobilisation lancée par Benyamin Nétanyahou contre le gouvernement Eisenkot",
+      "url": "https://www.lemonde.fr/international/article/2026/12/19/israel-des-milliers-de-manifestants-defilent-a-tel-aviv-a-l-appel-de-netanyahou-contre-le-gouvernement-eisenkot_6823447_3210.html",
+      "category": "monde",
+      "seenAt": "2026-12-20T08:12:53.075Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "3d0f2ed4eb01": {
+      "title": "Guerre en Ukraine : après l’attaque de navires marchands en mer Noire, l’UE prépare un « protocole d’urgence ». Retrouvez les informations du 13 au 19 décembre.",
+      "url": "https://www.lemonde.fr/international/live/2026/12/19/en-direct-guerre-en-ukraine-apres-l-attaque-de-navires-marchands-en-mer-noire-l-ue-prepare-un-protocole-d-urgence_6821338_3210.html",
+      "category": "monde",
+      "seenAt": "2026-12-20T08:12:53.075Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "d66843b93b4a": {
+      "title": "La Roumanie accuse la Russie d’attaques de drones en mer Noire, l’UE condamne « ces actions irresponsables »",
+      "url": "https://www.lemonde.fr/international/article/2026/12/19/la-roumanie-accuse-la-russie-d-attaques-de-drones-en-mer-noire-l-ue-condamne-ces-actions-irresponsables_6823436_3210.html",
+      "category": "monde",
+      "seenAt": "2026-12-20T08:12:53.075Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "98246c23d6c8": {
+      "title": "Au Liban, l’épreuve de force entre le Hezbollah et les autorités ravive les fractures de la société : « Pourquoi jouer la carte de la rue ? »",
+      "url": "https://www.lemonde.fr/international/article/2026/12/19/au-liban-l-epreuve-de-force-entre-le-hezbollah-et-les-autorites-ravive-les-fractures-de-la-societe-pourquoi-jouer-la-carte-de-la-rue_6823423_3210.html",
+      "category": "monde",
+      "seenAt": "2026-12-20T08:12:53.075Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "6dca69d0ec1b": {
+      "title": "A Lampedusa, deux nouveaux corps retrouvés après le naufrage d’un canot contre les rochers de l’île, portant le bilan à 19 morts",
+      "url": "https://www.lemonde.fr/international/article/2026/12/19/a-lampedusa-deux-nouveaux-corps-retrouves-apres-le-naufrage-d-un-canot-contre-les-rochers-de-l-ile-portant-le-bilan-a-17-morts_6823417_3210.html",
+      "category": "monde",
+      "seenAt": "2026-12-20T08:12:53.075Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "8121bff9a9d2": {
+      "title": "A Berlin, dix ans après l’attentat contre un marché de Noël, Friedrich Merz rend hommage aux victimes",
+      "url": "https://www.lemonde.fr/international/article/2026/12/19/a-berlin-dix-ans-apres-l-attentat-contre-un-marche-de-noel-friedrich-merz-rend-hommage-aux-victimes_6823414_3210.html",
+      "category": "monde",
+      "seenAt": "2026-12-20T08:12:53.075Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "d723f1f0e94f": {
+      "title": "Le projet de loi \"casseurs-payeurs\" examiné en février à l'Assemblée, annonce Sébastien Lecornu",
+      "url": "https://www.franceinfo.fr/societe/loi-anti-casseurs/le-projet-de-loi-casseurs-payeurs-examine-en-fevrier-a-l-assemblee-annonce-sebastien-lecornu_8337210.html#xtor=RSS-3-[lestitres]",
+      "category": "editos",
+      "seenAt": "2026-12-20T08:12:53.075Z",
+      "status": "used",
+      "usedAt": "2026-12-20T08:12:53.075Z"
     }
   },
   "slots": {
@@ -12603,12 +12747,23 @@
         "topicId": "01358011e720",
         "lastError": null
       }
+    },
+    "2026-12-20": {
+      "0": {
+        "attempts": 1,
+        "status": "published",
+        "startedAt": "2026-12-20T08:12:53.075Z",
+        "articleId": "defebd542966",
+        "publishedAt": "2026-12-20T08:12:53.075Z",
+        "topicId": "d723f1f0e94f",
+        "lastError": null
+      }
     }
   },
   "lastRun": {
-    "at": "2026-12-19T10:12:33.775Z",
-    "runId": "20261219101233-5ee8",
-    "published": 2,
+    "at": "2026-12-20T08:12:52.454Z",
+    "runId": "20261220081252-66c3",
+    "published": 1,
     "stopped": null
   },
   "caricatures": {

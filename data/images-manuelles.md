@@ -5,6 +5,11 @@ Formats : `.jpg`, `.png`, `.webp` · paysage 16:9 conseillé, 1280 px de large m
 
 ## Sans image (40)
 
+### `261220-01` — ÉDITO - « Casseurs-payeurs » : pourquoi il faut étendre la facture au moindre usager du quotidien
+- Rubrique : editos
+- Description suggérée : Dessin humoristique montrant un piéton ordinaire marchant dans la rue à qui un guichetier en costume tend une longue addition pour l usure du trottoir.
+- Style conseillé : Illustration éditoriale de presse française, dessin à l'encre et aquarelle sur papier ivoire, trait expressif, palette sobre (noir, ivoire, rouge sombre, touches de couleur douce), composition lisible en format paysage.
+
 ### `261219-05` — Recyclage pop : l'Institut des flux sonores chiffre à 19 ans et demi le délai d'absorption d'un refrain par la jeunesse
 - Rubrique : culture
 - Description suggérée : Un vieux disque compact brillant pose sur un socle dans une vitrine de musee moderne, tandis que des silhouettes d'adolescents vus de dos le filment avec leurs smartphones verticaux dans une salle d'exposition epuree.
@@ -198,11 +203,6 @@ Formats : `.jpg`, `.png`, `.webp` · paysage 16:9 conseillé, 1280 px de large m
 ### `261211-05` — Bourse de New York : Les casques bleus déployés à Wall Street après une baisse traumatisante de 1,2 % du Dow Jones
 - Rubrique : monde
 - Description suggérée : Une vue d'ensemble d'une grande rue financière bordée de bâtiments imposants avec des écrans lumineux affichant des courbes rouges, tandis que des secouristes en gilet fluo apportent des tasses de thé chaud à des silhouettes en costume sombre vues de dos.
-- Style conseillé : Illustration éditoriale de presse française, dessin à l'encre et aquarelle sur papier ivoire, trait expressif, palette sobre (noir, ivoire, rouge sombre, touches de couleur douce), composition lisible en format paysage.
-
-### `261211-04` — EDF valide le financement de six réacteurs EPR2 et lance des études pour en étudier dix-sept autres d'ici mardi
-- Rubrique : economie
-- Description suggérée : Un immense bureau administratif baigné par une lumière grise, rempli de tours de classeurs empilés jusqu'au plafond avec une petite maquette plastique de centrale nucléaire posée au sommet.
 - Style conseillé : Illustration éditoriale de presse française, dessin à l'encre et aquarelle sur papier ivoire, trait expressif, palette sobre (noir, ivoire, rouge sombre, touches de couleur douce), composition lisible en format paysage.
 
 ## Déjà illustrés (0)
