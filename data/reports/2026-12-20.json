@@ -1,7 +1,7 @@
 {
   "date": "2026-12-20",
   "target": 5,
-  "publishedCount": 4,
+  "publishedCount": 5,
   "articles": [
     {
       "id": "429e123ab8e8",
@@ -23,6 +23,13 @@
       "title": "Mathématiques : une IA contrainte d'attendre l'apéro du CNRS pour faire valider la fin d'une équation",
       "category": "tech",
       "slug": "mathematiques-une-ia-contrainte-d-attendre-l-apero-du-cnrs"
+    },
+    {
+      "id": "d2d318b7b7e1",
+      "ref": "261220-05",
+      "title": "Présidentielle 2027 : 140 journalistes convoqués pour assister au refus solennel d’éteindre un radiateur",
+      "category": "politique",
+      "slug": "presidentielle-2027-140-journalistes-convoques-pour"
     },
     {
       "id": "8c94a246c730",
@@ -80,26 +87,31 @@
     {
       "idx": 4,
       "hhmm": "11:10",
-      "status": "pending",
-      "attempts": 0
+      "attempts": 1,
+      "status": "published",
+      "startedAt": "2026-12-20T10:42:33.966Z",
+      "articleId": "d2d318b7b7e1",
+      "publishedAt": "2026-12-20T10:42:33.966Z",
+      "topicId": "db3982926e38",
+      "lastError": null
     }
   ],
   "rejections": 2,
   "quarantined": 30,
   "api": {
-    "calls": 14,
-    "inputTokens": 42707,
-    "outputTokens": 22368,
-    "costUsd": 0.223608,
+    "calls": 19,
+    "inputTokens": 50006,
+    "outputTokens": 25781,
+    "costUsd": 0.256633,
     "dailyCapUsd": 1,
-    "monthCostUsd": 5.31571,
+    "monthCostUsd": 5.348735,
     "monthlyCapUsd": 15
   },
   "paused": false,
   "lastRun": {
-    "at": "2026-12-20T10:12:35.142Z",
-    "runId": "20261220101235-8881",
-    "published": 2,
+    "at": "2026-12-20T10:42:33.055Z",
+    "runId": "20261220104233-5c58",
+    "published": 1,
     "stopped": null
   }
 }

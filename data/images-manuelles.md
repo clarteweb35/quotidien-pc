@@ -5,6 +5,11 @@ Formats : `.jpg`, `.png`, `.webp` · paysage 16:9 conseillé, 1280 px de large m
 
 ## Sans image (40)
 
+### `261220-05` — Présidentielle 2027 : 140 journalistes convoqués pour assister au refus solennel d’éteindre un radiateur
+- Rubrique : politique
+- Description suggérée : Un pupitre politique solennel dressé dans une salle des fêtes municipale devant un vieux radiateur électrique blanc, un micro sur pied et des rangées de chaises vides, ambiance théâtrale et froide.
+- Style conseillé : Illustration éditoriale de presse française, dessin à l'encre et aquarelle sur papier ivoire, trait expressif, palette sobre (noir, ivoire, rouge sombre, touches de couleur douce), composition lisible en format paysage.
+
 ### `261220-04` — Mathématiques : une IA contrainte d'attendre l'apéro du CNRS pour faire valider la fin d'une équation
 - Rubrique : tech
 - Description suggérée : Un robot en métal assis poliment sur une chaise pliante dans la salle de pause d'un laboratoire universitaire français, attendant au milieu de tasses à café et de tableaux noirs couverts de formules.
@@ -198,11 +203,6 @@ Formats : `.jpg`, `.png`, `.webp` · paysage 16:9 conseillé, 1280 px de large m
 ### `261212-04` — Gestion de l’eau : le sommet d’Abou Dhabi valide l'idée d'organiser une réunion de cadrage
 - Rubrique : environnement
 - Description suggérée : Un grand salon de conférence diplomatique vide avec une immense table en verre, au centre de laquelle repose un unique verre vide posé sur un volumineux classeur fermé, style dessin de presse satirique.
-- Style conseillé : Illustration éditoriale de presse française, dessin à l'encre et aquarelle sur papier ivoire, trait expressif, palette sobre (noir, ivoire, rouge sombre, touches de couleur douce), composition lisible en format paysage.
-
-### `261212-03` — Budget 2027 : l’Assemblée nationale invente le concept d’« opposition d’abstention passionnée »
-- Rubrique : politique
-- Description suggérée : Un hémicycle parlementaire désert vu de haut, où une seule silhouette de député vue de dos pose son menton dans sa main sur un pupitre vide, dans un style dessin de presse satirique.
 - Style conseillé : Illustration éditoriale de presse française, dessin à l'encre et aquarelle sur papier ivoire, trait expressif, palette sobre (noir, ivoire, rouge sombre, touches de couleur douce), composition lisible en format paysage.
 
 ## Déjà illustrés (0)
