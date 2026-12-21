@@ -195,3 +195,22 @@
 {"ts":"2026-12-21T11:46:06.995Z","runId":"20261221114244-942c","level":"warn","event":"gemini.fallback_model","from":"gemini-3.6-flash","to":"gemini-3.8-flash"}
 {"ts":"2026-12-21T11:47:36.627Z","runId":"20261221114244-942c","level":"warn","event":"gemini.retry","purpose":"generate","status":504,"attempt":1,"delayMs":4943}
 {"ts":"2026-12-21T11:49:11.120Z","runId":"20261221114244-942c","level":"error","event":"cycle.stopped","reason":"gemini_unavailable","error":"Gemini indisponible apres 2 tentatives (503): {\"error\":{\"code\":503,\"message\":\"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\"status\":\"UNAVAILABLE\"}}"}
+{"ts":"2026-12-21T12:51:20.880Z","runId":"20261221125120-a0ec","level":"info","event":"cycle.start","date":"2026-12-21","due":["2026-12-21#4"],"remainingToday":2,"dryRun":false}
+{"ts":"2026-12-21T12:51:21.659Z","runId":"20261221125120-a0ec","level":"info","event":"collect.feed_ok","feed":"franceinfo-une","parsed":27,"kept":25}
+{"ts":"2026-12-21T12:51:21.659Z","runId":"20261221125120-a0ec","level":"info","event":"collect.feed_ok","feed":"lemonde-une","parsed":16,"kept":16}
+{"ts":"2026-12-21T12:51:21.659Z","runId":"20261221125120-a0ec","level":"info","event":"collect.feed_ok","feed":"liberation","parsed":20,"kept":20}
+{"ts":"2026-12-21T12:51:21.659Z","runId":"20261221125120-a0ec","level":"info","event":"collect.feed_ok","feed":"france24","parsed":24,"kept":22}
+{"ts":"2026-12-21T12:51:21.659Z","runId":"20261221125120-a0ec","level":"info","event":"collect.feed_ok","feed":"lemonde-politique","parsed":20,"kept":17}
+{"ts":"2026-12-21T12:51:21.659Z","runId":"20261221125120-a0ec","level":"info","event":"collect.feed_ok","feed":"franceinfo-politique","parsed":19,"kept":19}
+{"ts":"2026-12-21T12:51:21.659Z","runId":"20261221125120-a0ec","level":"info","event":"collect.feed_ok","feed":"lemonde-international","parsed":20,"kept":12}
+{"ts":"2026-12-21T12:51:21.659Z","runId":"20261221125120-a0ec","level":"info","event":"collect.feed_ok","feed":"lemonde-eco","parsed":20,"kept":12}
+{"ts":"2026-12-21T12:51:21.660Z","runId":"20261221125120-a0ec","level":"info","event":"collect.feed_ok","feed":"lemonde-pixels","parsed":20,"kept":4}
+{"ts":"2026-12-21T12:51:21.660Z","runId":"20261221125120-a0ec","level":"info","event":"collect.feed_ok","feed":"lemonde-culture","parsed":20,"kept":9}
+{"ts":"2026-12-21T12:51:21.660Z","runId":"20261221125120-a0ec","level":"info","event":"collect.feed_ok","feed":"lemonde-sport","parsed":20,"kept":8}
+{"ts":"2026-12-21T12:51:21.660Z","runId":"20261221125120-a0ec","level":"info","event":"collect.feed_ok","feed":"lemonde-planete","parsed":20,"kept":6}
+{"ts":"2026-12-21T12:51:21.660Z","runId":"20261221125120-a0ec","level":"info","event":"collect.done","items":170}
+{"ts":"2026-12-21T12:51:21.748Z","runId":"20261221125120-a0ec","level":"info","event":"topic.selection","slot":"2026-12-21#4","target":"sport","candidates":170,"rejected":3,"chosen":"Le sacre des « Etouffeuses » : les Françaises de nouveau reines d’Europe du handball","score":4.5}
+{"ts":"2026-12-21T12:51:23.012Z","runId":"20261221125120-a0ec","level":"warn","event":"gemini.retry","purpose":"generate","status":503,"attempt":1,"delayMs":4142}
+{"ts":"2026-12-21T12:51:27.735Z","runId":"20261221125120-a0ec","level":"warn","event":"gemini.fallback_model","from":"gemini-3.6-flash","to":"gemini-3.8-flash"}
+{"ts":"2026-12-21T12:51:29.184Z","runId":"20261221125120-a0ec","level":"warn","event":"gemini.retry","purpose":"generate","status":503,"attempt":1,"delayMs":4371}
+{"ts":"2026-12-21T12:51:36.578Z","runId":"20261221125120-a0ec","level":"error","event":"cycle.stopped","reason":"gemini_unavailable","error":"Gemini indisponible apres 2 tentatives (503): {\"error\":{\"code\":503,\"message\":\"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\"status\":\"UNAVAILABLE\"}}"}
