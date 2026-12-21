@@ -1,8 +1,15 @@
 {
   "date": "2026-12-21",
   "target": 5,
-  "publishedCount": 2,
+  "publishedCount": 3,
   "articles": [
+    {
+      "id": "d13d00695407",
+      "ref": "261221-04",
+      "title": "Bouton anti-musique par IA : trois heures de séminaire pour convenir que le son reste globalement sonore",
+      "category": "societe",
+      "slug": "bouton-anti-musique-par-ia-trois-heures-de-seminaire-pour"
+    },
     {
       "id": "fc382ba4759b",
       "ref": "261221-03",
@@ -52,33 +59,38 @@
     {
       "idx": 3,
       "hhmm": "10:40",
-      "attempts": 1,
-      "status": "failed",
-      "startedAt": "2026-12-21T11:14:00.160Z",
-      "lastError": "gemini_unavailable: Gemini indisponible apres 2 tentatives (503): {\"error\":{\"code\":503,\"message\":\"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\"status\":\"UNAVAILABLE\"}}"
+      "attempts": 2,
+      "status": "published",
+      "startedAt": "2026-12-21T11:42:45.069Z",
+      "lastError": null,
+      "articleId": "d13d00695407",
+      "publishedAt": "2026-12-21T11:42:45.069Z",
+      "topicId": "36c5819fb9bb"
     },
     {
       "idx": 4,
       "hhmm": "11:10",
-      "status": "pending",
-      "attempts": 0
+      "attempts": 1,
+      "status": "failed",
+      "startedAt": "2026-12-21T11:45:18.441Z",
+      "lastError": "gemini_unavailable: Gemini indisponible apres 2 tentatives (503): {\"error\":{\"code\":503,\"message\":\"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\"status\":\"UNAVAILABLE\"}}"
     }
   ],
   "rejections": 0,
   "quarantined": 30,
   "api": {
-    "calls": 8,
-    "inputTokens": 17946,
-    "outputTokens": 8402,
-    "costUsd": 0.084912,
+    "calls": 11,
+    "inputTokens": 28335,
+    "outputTokens": 11969,
+    "costUsd": 0.125736,
     "dailyCapUsd": 1,
-    "monthCostUsd": 5.433647,
+    "monthCostUsd": 5.474471,
     "monthlyCapUsd": 15
   },
   "paused": false,
   "lastRun": {
-    "at": "2026-12-21T11:12:37.967Z",
-    "runId": "20261221111237-4138",
+    "at": "2026-12-21T11:42:44.667Z",
+    "runId": "20261221114244-942c",
     "published": 1,
     "stopped": "gemini_unavailable"
   }

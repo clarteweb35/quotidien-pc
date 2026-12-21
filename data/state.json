@@ -11048,7 +11048,23 @@
       "title": "L'option pour \"exclure totalement la musique générée par IA\" est désormais disponible sur l'application Deezer",
       "url": "https://www.franceinfo.fr/internet/intelligence-artificielle/l-option-pour-exclure-totalement-la-musique-generee-par-ia-est-desormais-disponible-sur-l-application-deezer_8338505.html#xtor=RSS-3-[lestitres]",
       "category": "societe",
-      "seenAt": "2026-12-21T11:14:00.160Z",
+      "seenAt": "2026-12-21T11:42:45.069Z",
+      "status": "used",
+      "usedAt": "2026-12-21T11:42:45.069Z"
+    },
+    "05855e2ab264": {
+      "title": "Mort de Mohamed Mounir, icône engagée de la pop égyptienne, à l’âge de 72 ans",
+      "url": "https://www.lemonde.fr/disparitions/article/2026/12/21/mort-de-mohamed-mounir-icone-engagee-de-la-pop-egyptienne-a-l-age-de-72-ans_6824072_3382.html",
+      "category": "societe",
+      "seenAt": "2026-12-21T11:42:45.069Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "ada7d07ecf46": {
+      "title": "Le sacre des « Etouffeuses » : les Françaises de nouveau reines d’Europe du handball",
+      "url": "https://www.lemonde.fr/sport/article/2026/12/20/le-sacre-des-etouffeuses-les-francaises-a-nouveau-reines-d-europe-du-handball_6823788_3242.html",
+      "category": "sport",
+      "seenAt": "2026-12-21T11:45:18.441Z",
       "status": "in_progress"
     }
   },
@@ -13275,16 +13291,25 @@
         "topicId": "55e66132895c"
       },
       "3": {
+        "attempts": 2,
+        "status": "published",
+        "startedAt": "2026-12-21T11:42:45.069Z",
+        "lastError": null,
+        "articleId": "d13d00695407",
+        "publishedAt": "2026-12-21T11:42:45.069Z",
+        "topicId": "36c5819fb9bb"
+      },
+      "4": {
         "attempts": 1,
         "status": "failed",
-        "startedAt": "2026-12-21T11:14:00.160Z",
+        "startedAt": "2026-12-21T11:45:18.441Z",
         "lastError": "gemini_unavailable: Gemini indisponible apres 2 tentatives (503): {\"error\":{\"code\":503,\"message\":\"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\"status\":\"UNAVAILABLE\"}}"
       }
     }
   },
   "lastRun": {
-    "at": "2026-12-21T11:12:37.967Z",
-    "runId": "20261221111237-4138",
+    "at": "2026-12-21T11:42:44.667Z",
+    "runId": "20261221114244-942c",
     "published": 1,
     "stopped": "gemini_unavailable"
   },
