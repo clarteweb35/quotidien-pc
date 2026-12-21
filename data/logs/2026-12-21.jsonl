@@ -100,3 +100,41 @@
 {"ts":"2026-12-21T10:13:30.913Z","runId":"20261221101240-567c","level":"warn","event":"gemini.fallback_model","from":"gemini-3.6-flash","to":"gemini-3.8-flash"}
 {"ts":"2026-12-21T10:14:08.355Z","runId":"20261221101240-567c","level":"warn","event":"gemini.retry","purpose":"generate","status":503,"attempt":1,"delayMs":4839}
 {"ts":"2026-12-21T10:15:40.738Z","runId":"20261221101240-567c","level":"error","event":"cycle.stopped","reason":"gemini_unavailable","error":"Gemini indisponible apres 2 tentatives (503): {\"error\":{\"code\":503,\"message\":\"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\"status\":\"UNAVAILABLE\"}}"}
+{"ts":"2026-12-21T10:42:51.691Z","runId":"20261221104251-daf5","level":"info","event":"cycle.start","date":"2026-12-21","due":["2026-12-21#2","2026-12-21#3"],"remainingToday":4,"dryRun":false}
+{"ts":"2026-12-21T10:42:51.903Z","runId":"20261221104251-daf5","level":"info","event":"collect.feed_ok","feed":"franceinfo-une","parsed":27,"kept":25}
+{"ts":"2026-12-21T10:42:51.903Z","runId":"20261221104251-daf5","level":"info","event":"collect.feed_ok","feed":"lemonde-une","parsed":16,"kept":16}
+{"ts":"2026-12-21T10:42:51.903Z","runId":"20261221104251-daf5","level":"info","event":"collect.feed_ok","feed":"liberation","parsed":20,"kept":20}
+{"ts":"2026-12-21T10:42:51.903Z","runId":"20261221104251-daf5","level":"info","event":"collect.feed_ok","feed":"france24","parsed":24,"kept":22}
+{"ts":"2026-12-21T10:42:51.903Z","runId":"20261221104251-daf5","level":"info","event":"collect.feed_ok","feed":"lemonde-politique","parsed":20,"kept":16}
+{"ts":"2026-12-21T10:42:51.903Z","runId":"20261221104251-daf5","level":"info","event":"collect.feed_ok","feed":"franceinfo-politique","parsed":19,"kept":19}
+{"ts":"2026-12-21T10:42:51.903Z","runId":"20261221104251-daf5","level":"info","event":"collect.feed_ok","feed":"lemonde-international","parsed":20,"kept":11}
+{"ts":"2026-12-21T10:42:51.903Z","runId":"20261221104251-daf5","level":"info","event":"collect.feed_ok","feed":"lemonde-eco","parsed":20,"kept":11}
+{"ts":"2026-12-21T10:42:51.903Z","runId":"20261221104251-daf5","level":"info","event":"collect.feed_ok","feed":"lemonde-pixels","parsed":20,"kept":4}
+{"ts":"2026-12-21T10:42:51.904Z","runId":"20261221104251-daf5","level":"info","event":"collect.feed_ok","feed":"lemonde-culture","parsed":20,"kept":9}
+{"ts":"2026-12-21T10:42:51.904Z","runId":"20261221104251-daf5","level":"info","event":"collect.feed_ok","feed":"lemonde-sport","parsed":20,"kept":7}
+{"ts":"2026-12-21T10:42:51.904Z","runId":"20261221104251-daf5","level":"info","event":"collect.feed_ok","feed":"lemonde-planete","parsed":20,"kept":5}
+{"ts":"2026-12-21T10:42:51.904Z","runId":"20261221104251-daf5","level":"info","event":"collect.done","items":165}
+{"ts":"2026-12-21T10:42:51.959Z","runId":"20261221104251-daf5","level":"info","event":"topic.selection","slot":"2026-12-21#2","target":"environnement","candidates":165,"rejected":1,"chosen":"Tunnel Lyon-Turin : une étude alerte sur l’impact du chantier concernant les eaux souterraines en Maurienne","score":5}
+{"ts":"2026-12-21T10:43:12.444Z","runId":"20261221104251-daf5","level":"warn","event":"gemini.retry","purpose":"generate","status":503,"attempt":1,"delayMs":4501}
+{"ts":"2026-12-21T10:43:17.363Z","runId":"20261221104251-daf5","level":"warn","event":"gemini.fallback_model","from":"gemini-3.6-flash","to":"gemini-3.8-flash"}
+{"ts":"2026-12-21T10:44:47.069Z","runId":"20261221104251-daf5","level":"warn","event":"gemini.retry","purpose":"generate","status":504,"attempt":1,"delayMs":4838}
+{"ts":"2026-12-21T10:46:20.571Z","runId":"20261221104251-daf5","level":"error","event":"cycle.stopped","reason":"gemini_unavailable","error":"Gemini indisponible apres 2 tentatives (503): {\"error\":{\"code\":503,\"message\":\"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\"status\":\"UNAVAILABLE\"}}"}
+{"ts":"2026-12-21T10:46:20.884Z","runId":"20261221104251-daf5","level":"info","event":"collect.feed_ok","feed":"franceinfo-une","parsed":27,"kept":25}
+{"ts":"2026-12-21T10:46:20.885Z","runId":"20261221104251-daf5","level":"info","event":"collect.feed_ok","feed":"lemonde-une","parsed":16,"kept":16}
+{"ts":"2026-12-21T10:46:20.885Z","runId":"20261221104251-daf5","level":"info","event":"collect.feed_ok","feed":"liberation","parsed":20,"kept":20}
+{"ts":"2026-12-21T10:46:20.885Z","runId":"20261221104251-daf5","level":"info","event":"collect.feed_ok","feed":"france24","parsed":24,"kept":22}
+{"ts":"2026-12-21T10:46:20.885Z","runId":"20261221104251-daf5","level":"info","event":"collect.feed_ok","feed":"lemonde-politique","parsed":20,"kept":16}
+{"ts":"2026-12-21T10:46:20.885Z","runId":"20261221104251-daf5","level":"info","event":"collect.feed_ok","feed":"franceinfo-politique","parsed":19,"kept":19}
+{"ts":"2026-12-21T10:46:20.885Z","runId":"20261221104251-daf5","level":"info","event":"collect.feed_ok","feed":"lemonde-international","parsed":20,"kept":11}
+{"ts":"2026-12-21T10:46:20.885Z","runId":"20261221104251-daf5","level":"info","event":"collect.feed_ok","feed":"lemonde-eco","parsed":20,"kept":11}
+{"ts":"2026-12-21T10:46:20.885Z","runId":"20261221104251-daf5","level":"info","event":"collect.feed_ok","feed":"lemonde-pixels","parsed":20,"kept":4}
+{"ts":"2026-12-21T10:46:20.885Z","runId":"20261221104251-daf5","level":"info","event":"collect.feed_ok","feed":"lemonde-culture","parsed":20,"kept":9}
+{"ts":"2026-12-21T10:46:20.885Z","runId":"20261221104251-daf5","level":"info","event":"collect.feed_ok","feed":"lemonde-sport","parsed":20,"kept":7}
+{"ts":"2026-12-21T10:46:20.885Z","runId":"20261221104251-daf5","level":"info","event":"collect.feed_ok","feed":"lemonde-planete","parsed":20,"kept":5}
+{"ts":"2026-12-21T10:46:21.970Z","runId":"20261221104251-daf5","level":"warn","event":"gemini.retry","purpose":"caricature","status":503,"attempt":1,"delayMs":4591}
+{"ts":"2026-12-21T10:46:27.224Z","runId":"20261221104251-daf5","level":"warn","event":"caricature.fallback_model","from":"gemini-3.6-flash","to":"gemini-3.8-flash"}
+{"ts":"2026-12-21T10:47:56.676Z","runId":"20261221104251-daf5","level":"warn","event":"gemini.retry","purpose":"caricature","status":504,"attempt":1,"delayMs":4241}
+{"ts":"2026-12-21T10:49:14.117Z","runId":"20261221104251-daf5","level":"info","event":"gemini.call","purpose":"caricature","model":"gemini-3.8-flash","inputTokens":296,"outputTokens":1038,"costUsd":0.008229}
+{"ts":"2026-12-21T10:49:17.821Z","runId":"20261221104251-daf5","level":"info","event":"gemini.call","purpose":"image_judge","model":"gemini-3.5-flash-lite","inputTokens":1272,"outputTokens":60,"costUsd":0.000532}
+{"ts":"2026-12-21T10:49:17.821Z","runId":"20261221104251-daf5","level":"info","event":"image.ok","slot":"caricature#2026-12-21","bytes":83138,"costUsd":0}
+{"ts":"2026-12-21T10:49:17.828Z","runId":"20261221104251-daf5","level":"info","event":"caricature.ok","date":"2026-12-21","titre":"Péril sur la pelouse"}
