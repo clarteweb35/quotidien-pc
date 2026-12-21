@@ -5,6 +5,11 @@ Formats : `.jpg`, `.png`, `.webp` · paysage 16:9 conseillé, 1280 px de large m
 
 ## Sans image (40)
 
+### `261221-03` — Chantier ferroviaire : une étude de 800 pages démontre qu'un trou dans une roche pleine d'eau laisse passer l'eau
+- Rubrique : environnement
+- Description suggérée : Vue de dos d'un ingénieur en gilet fluorescent observant une immense faille rocheuse d'où s'écoule un mince filet d'eau dans une galerie de tunnel sombre, style dessin de presse
+- Style conseillé : Illustration éditoriale de presse française, dessin à l'encre et aquarelle sur papier ivoire, trait expressif, palette sobre (noir, ivoire, rouge sombre, touches de couleur douce), composition lisible en format paysage.
+
 ### `261221-01` — ÉDITO – En délaissant les Alpes pour les Pyrénées, la France renonce à sa verticalité
 - Rubrique : editos
 - Description suggérée : Un caricaturiste dessine un homme en costume chic portant des skis sur les épaules, debout sur une toute petite butte de neige et observant de très hauts sommets au loin avec un air dédaigneux.
@@ -198,11 +203,6 @@ Formats : `.jpg`, `.png`, `.webp` · paysage 16:9 conseillé, 1280 px de large m
 ### `261213-01` — Édito : Pour une alliance politique réussie, exigeons un quota garanti de 48,7 % de mauvaise conscience
 - Rubrique : editos
 - Description suggérée : Un dessin de presse stylisé montrant une balance de précision pesant un bulletin de vote en papier d'un côté et une petite calculatrice de bureau de l'autre.
-- Style conseillé : Illustration éditoriale de presse française, dessin à l'encre et aquarelle sur papier ivoire, trait expressif, palette sobre (noir, ivoire, rouge sombre, touches de couleur douce), composition lisible en format paysage.
-
-### `261212-05` — Néons, sonos et roues de caddie : la rigoureuse décomposition d'un billet de 100 euros en supermarché
-- Rubrique : societe
-- Description suggérée : Un gigantesque ticket de caisse annoté se déroulant le long de l'allée d'un supermarché vide, avec des lignes de compte absurdes, style dessin de presse, sans visage visible.
 - Style conseillé : Illustration éditoriale de presse française, dessin à l'encre et aquarelle sur papier ivoire, trait expressif, palette sobre (noir, ivoire, rouge sombre, touches de couleur douce), composition lisible en format paysage.
 
 ## Déjà illustrés (0)

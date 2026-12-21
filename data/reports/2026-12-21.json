@@ -1,8 +1,15 @@
 {
   "date": "2026-12-21",
   "target": 5,
-  "publishedCount": 1,
+  "publishedCount": 2,
   "articles": [
+    {
+      "id": "fc382ba4759b",
+      "ref": "261221-03",
+      "title": "Chantier ferroviaire : une étude de 800 pages démontre qu'un trou dans une roche pleine d'eau laisse passer l'eau",
+      "category": "environnement",
+      "slug": "chantier-ferroviaire-une-etude-de-800-pages-demontre-qu-un"
+    },
     {
       "id": "ac4ea471de9e",
       "ref": "261221-01",
@@ -34,16 +41,21 @@
     {
       "idx": 2,
       "hhmm": "10:10",
-      "attempts": 2,
-      "status": "failed",
-      "startedAt": "2026-12-21T10:42:51.904Z",
-      "lastError": "gemini_unavailable: Gemini indisponible apres 2 tentatives (503): {\"error\":{\"code\":503,\"message\":\"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\"status\":\"UNAVAILABLE\"}}"
+      "attempts": 3,
+      "status": "published",
+      "startedAt": "2026-12-21T11:12:38.946Z",
+      "lastError": null,
+      "articleId": "fc382ba4759b",
+      "publishedAt": "2026-12-21T11:12:38.946Z",
+      "topicId": "55e66132895c"
     },
     {
       "idx": 3,
       "hhmm": "10:40",
-      "status": "pending",
-      "attempts": 0
+      "attempts": 1,
+      "status": "failed",
+      "startedAt": "2026-12-21T11:14:00.160Z",
+      "lastError": "gemini_unavailable: Gemini indisponible apres 2 tentatives (503): {\"error\":{\"code\":503,\"message\":\"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\"status\":\"UNAVAILABLE\"}}"
     },
     {
       "idx": 4,
@@ -55,19 +67,19 @@
   "rejections": 0,
   "quarantined": 30,
   "api": {
-    "calls": 6,
-    "inputTokens": 12117,
-    "outputTokens": 6576,
-    "costUsd": 0.06413,
+    "calls": 8,
+    "inputTokens": 17946,
+    "outputTokens": 8402,
+    "costUsd": 0.084912,
     "dailyCapUsd": 1,
-    "monthCostUsd": 5.412865,
+    "monthCostUsd": 5.433647,
     "monthlyCapUsd": 15
   },
   "paused": false,
   "lastRun": {
-    "at": "2026-12-21T10:42:51.223Z",
-    "runId": "20261221104251-daf5",
-    "published": 0,
+    "at": "2026-12-21T11:12:37.967Z",
+    "runId": "20261221111237-4138",
+    "published": 1,
     "stopped": "gemini_unavailable"
   }
 }

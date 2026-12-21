@@ -10936,8 +10936,9 @@
       "title": "Tunnel Lyon-Turin : une étude alerte sur l’impact du chantier concernant les eaux souterraines en Maurienne",
       "url": "https://www.lemonde.fr/planete/article/2026/12/21/tunnel-lyon-turin-une-etude-alerte-sur-l-impact-du-chantier-concernant-les-eaux-souterraines-en-maurienne_6823982_3244.html",
       "category": "environnement",
-      "seenAt": "2026-12-21T10:42:51.904Z",
-      "status": "in_progress"
+      "seenAt": "2026-12-21T11:12:38.946Z",
+      "status": "used",
+      "usedAt": "2026-12-21T11:12:38.946Z"
     },
     "a15cc0648cab": {
       "title": "Au Liban, un partisan du Hezbollah tué après une manifestation à Beyrouth",
@@ -10962,6 +10963,93 @@
       "seenAt": "2026-12-21T10:46:20.578Z",
       "status": "used",
       "usedAt": "2026-12-21T10:46:20.578Z"
+    },
+    "4fc274fcff2f": {
+      "title": "Projet d'attentat déjoué : le nihilisme violent est une \"mouvance transnationale\" et \"essentiellement numérique\", explique une spécialiste",
+      "url": "https://www.franceinfo.fr/faits-divers/terrorisme/le-nihilisme-violent-est-une-mouvance-transnationale-et-essentiellement-numerique-explique-une-specialiste_8338335.html#xtor=RSS-3-[lestitres]",
+      "category": "societe",
+      "seenAt": "2026-12-21T11:14:00.160Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "5d7a470f1a2f": {
+      "title": "L'Arabie saoudite annonce un mort dans une frappe contre le port de Jazan",
+      "url": "https://www.franceinfo.fr/monde/proche-orient/tensions-entre-l-arabie-saoudite-et-l-iran/l-arabie-saoudite-annonce-un-mort-dans-une-frappe-contre-le-port-de-jazan_8338490.html#xtor=RSS-3-[lestitres]",
+      "category": "societe",
+      "seenAt": "2026-12-21T11:14:00.160Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "07cd6772dade": {
+      "title": "Faire face à la solitude du deuil périnatal : « Il faut qu’on parle davantage de ces décès. Cela permettrait de légitimer la souffrance ressentie »",
+      "url": "https://www.lemonde.fr/societe/article/2026/12/21/faire-face-a-la-solitude-du-deuil-perinatal-il-faut-qu-on-parle-davantage-de-ces-deces-cela-permettrait-de-legitimer-la-souffrance-ressentie_6823910_3224.html",
+      "category": "societe",
+      "seenAt": "2026-12-21T11:14:00.160Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "bd2164788011": {
+      "title": "EN DIRECT, guerre en Ukraine : la circulation ferroviaire sur le pont de Crimée rétablie au lendemain d’une attaque ukrainienne",
+      "url": "https://www.lemonde.fr/international/live/2026/12/21/en-direct-guerre-en-ukraine-la-circulation-ferroviaire-sur-le-pont-de-crimee-retablie-au-lendemain-d-une-attaque-ukrainienne_6823647_3210.html",
+      "category": "societe",
+      "seenAt": "2026-12-21T11:14:00.160Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "1be45e35b09a": {
+      "title": "Projet d’attentat ciblant notamment le siège de LFI : le parti accuse le ministre de l’intérieur de « minimiser » les menaces la visant",
+      "url": "https://www.lemonde.fr/politique/article/2026/12/21/projet-d-attentat-ciblant-notamment-le-siege-de-lfi-le-parti-accuse-le-ministre-de-l-interieur-laurent-nunez-de-minimiser-les-menaces-la-visant_6824066_823448.html",
+      "category": "societe",
+      "seenAt": "2026-12-21T11:14:00.160Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "4ecf98e33584": {
+      "title": "Jean-Noël Barrot entre « symboliquement » dans la bande de Gaza, une première pour un ministre des affaires étrangères depuis le début de la guerre",
+      "url": "https://www.lemonde.fr/guerre-au-proche-orient/article/2026/12/21/gaza-jean-noel-barrot-entre-symboliquement-dans-l-enclave-une-premiere-pour-un-ministre-des-affaires-etrangeres-depuis-le-debut-de-la-guerre_6824054_6325529.html",
+      "category": "societe",
+      "seenAt": "2026-12-21T11:14:00.160Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "c150c57db077": {
+      "title": "La justice turque rouvre l’enquête sur l’assassinat du journaliste Hrant Dink, de nouveaux éléments ayant été présentés par la famille",
+      "url": "https://www.lemonde.fr/international/article/2026/12/21/la-justice-turque-rouvre-l-enquete-sur-l-assassinat-du-journaliste-hrant-dink-de-nouveaux-elements-ayant-ete-presentes-par-la-famille_6824060_3210.html",
+      "category": "societe",
+      "seenAt": "2026-12-21T11:14:00.160Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "9c6e067d520c": {
+      "title": "Le chèque est-il un moyen de paiement en voie de disparition ?",
+      "url": "https://www.lemonde.fr/argent/article/2026/12/21/le-cheque-est-il-un-moyen-de-paiement-en-voie-de-disparition_6823984_1657007.html",
+      "category": "societe",
+      "seenAt": "2026-12-21T11:14:00.160Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "a86fd8b8e1b8": {
+      "title": "Sans alcool, la fête n’est pas si molle",
+      "url": "https://www.liberation.fr/lifestyle/voyages/sans-alcool-la-fete-nest-pas-si-molle-20261221_DE4B4ZE3HND3DFBV3T5MYVQZCA/",
+      "category": "societe",
+      "seenAt": "2026-12-21T11:14:00.160Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "0307768fced6": {
+      "title": "Jean-Noël Barrot entre «symboliquement» dans la bande de Gaza",
+      "url": "https://www.liberation.fr/international/moyen-orient/jean-noel-barrot-entre-symboliquement-dans-la-bande-de-gaza-20261221_LXZLNHVU5JC4RIXEMXCVYGUKLA/",
+      "category": "societe",
+      "seenAt": "2026-12-21T11:14:00.160Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "36c5819fb9bb": {
+      "title": "L'option pour \"exclure totalement la musique générée par IA\" est désormais disponible sur l'application Deezer",
+      "url": "https://www.franceinfo.fr/internet/intelligence-artificielle/l-option-pour-exclure-totalement-la-musique-generee-par-ia-est-desormais-disponible-sur-l-application-deezer_8338505.html#xtor=RSS-3-[lestitres]",
+      "category": "societe",
+      "seenAt": "2026-12-21T11:14:00.160Z",
+      "status": "in_progress"
     }
   },
   "slots": {
@@ -13178,17 +13266,26 @@
         "lastError": "gemini_unavailable: Gemini indisponible apres 2 tentatives (503): {\"error\":{\"code\":503,\"message\":\"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\"status\":\"UNAVAILABLE\"}}"
       },
       "2": {
-        "attempts": 2,
+        "attempts": 3,
+        "status": "published",
+        "startedAt": "2026-12-21T11:12:38.946Z",
+        "lastError": null,
+        "articleId": "fc382ba4759b",
+        "publishedAt": "2026-12-21T11:12:38.946Z",
+        "topicId": "55e66132895c"
+      },
+      "3": {
+        "attempts": 1,
         "status": "failed",
-        "startedAt": "2026-12-21T10:42:51.904Z",
+        "startedAt": "2026-12-21T11:14:00.160Z",
         "lastError": "gemini_unavailable: Gemini indisponible apres 2 tentatives (503): {\"error\":{\"code\":503,\"message\":\"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\"status\":\"UNAVAILABLE\"}}"
       }
     }
   },
   "lastRun": {
-    "at": "2026-12-21T10:42:51.223Z",
-    "runId": "20261221104251-daf5",
-    "published": 0,
+    "at": "2026-12-21T11:12:37.967Z",
+    "runId": "20261221111237-4138",
+    "published": 1,
     "stopped": "gemini_unavailable"
   },
   "caricatures": {
