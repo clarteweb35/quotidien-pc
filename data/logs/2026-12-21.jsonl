@@ -81,3 +81,22 @@
 {"ts":"2026-12-21T09:43:43.498Z","runId":"20261221094238-6648","level":"warn","event":"gemini.fallback_model","from":"gemini-3.6-flash","to":"gemini-3.8-flash"}
 {"ts":"2026-12-21T09:43:45.209Z","runId":"20261221094238-6648","level":"warn","event":"gemini.retry","purpose":"generate","status":503,"attempt":1,"delayMs":4251}
 {"ts":"2026-12-21T09:45:18.170Z","runId":"20261221094238-6648","level":"error","event":"cycle.stopped","reason":"gemini_unavailable","error":"Gemini indisponible apres 2 tentatives (503): {\"error\":{\"code\":503,\"message\":\"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\"status\":\"UNAVAILABLE\"}}"}
+{"ts":"2026-12-21T10:12:40.434Z","runId":"20261221101240-567c","level":"info","event":"cycle.start","date":"2026-12-21","due":["2026-12-21#2","2026-12-21#3"],"remainingToday":4,"dryRun":false}
+{"ts":"2026-12-21T10:12:41.177Z","runId":"20261221101240-567c","level":"info","event":"collect.feed_ok","feed":"franceinfo-une","parsed":27,"kept":25}
+{"ts":"2026-12-21T10:12:41.177Z","runId":"20261221101240-567c","level":"info","event":"collect.feed_ok","feed":"lemonde-une","parsed":16,"kept":16}
+{"ts":"2026-12-21T10:12:41.177Z","runId":"20261221101240-567c","level":"info","event":"collect.feed_ok","feed":"liberation","parsed":20,"kept":20}
+{"ts":"2026-12-21T10:12:41.177Z","runId":"20261221101240-567c","level":"info","event":"collect.feed_ok","feed":"france24","parsed":24,"kept":22}
+{"ts":"2026-12-21T10:12:41.178Z","runId":"20261221101240-567c","level":"info","event":"collect.feed_ok","feed":"lemonde-politique","parsed":20,"kept":17}
+{"ts":"2026-12-21T10:12:41.178Z","runId":"20261221101240-567c","level":"info","event":"collect.feed_ok","feed":"franceinfo-politique","parsed":19,"kept":19}
+{"ts":"2026-12-21T10:12:41.178Z","runId":"20261221101240-567c","level":"info","event":"collect.feed_ok","feed":"lemonde-international","parsed":20,"kept":10}
+{"ts":"2026-12-21T10:12:41.178Z","runId":"20261221101240-567c","level":"info","event":"collect.feed_ok","feed":"lemonde-eco","parsed":20,"kept":11}
+{"ts":"2026-12-21T10:12:41.179Z","runId":"20261221101240-567c","level":"info","event":"collect.feed_ok","feed":"lemonde-pixels","parsed":20,"kept":4}
+{"ts":"2026-12-21T10:12:41.179Z","runId":"20261221101240-567c","level":"info","event":"collect.feed_ok","feed":"lemonde-culture","parsed":20,"kept":9}
+{"ts":"2026-12-21T10:12:41.179Z","runId":"20261221101240-567c","level":"info","event":"collect.feed_ok","feed":"lemonde-sport","parsed":20,"kept":7}
+{"ts":"2026-12-21T10:12:41.180Z","runId":"20261221101240-567c","level":"info","event":"collect.feed_ok","feed":"lemonde-planete","parsed":20,"kept":4}
+{"ts":"2026-12-21T10:12:41.180Z","runId":"20261221101240-567c","level":"info","event":"collect.done","items":164}
+{"ts":"2026-12-21T10:12:41.250Z","runId":"20261221101240-567c","level":"info","event":"topic.selection","slot":"2026-12-21#2","target":"environnement","candidates":164,"rejected":1,"chosen":"« Une expropriation déguisée » : à Vias, dans l’Hérault, la colère des habitants contre le nouveau tracé du trait de côte","score":4.5}
+{"ts":"2026-12-21T10:12:52.694Z","runId":"20261221101240-567c","level":"warn","event":"gemini.retry","purpose":"generate","status":503,"attempt":1,"delayMs":4221}
+{"ts":"2026-12-21T10:13:30.913Z","runId":"20261221101240-567c","level":"warn","event":"gemini.fallback_model","from":"gemini-3.6-flash","to":"gemini-3.8-flash"}
+{"ts":"2026-12-21T10:14:08.355Z","runId":"20261221101240-567c","level":"warn","event":"gemini.retry","purpose":"generate","status":503,"attempt":1,"delayMs":4839}
+{"ts":"2026-12-21T10:15:40.738Z","runId":"20261221101240-567c","level":"error","event":"cycle.stopped","reason":"gemini_unavailable","error":"Gemini indisponible apres 2 tentatives (503): {\"error\":{\"code\":503,\"message\":\"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\"status\":\"UNAVAILABLE\"}}"}

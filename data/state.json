@@ -10929,7 +10929,7 @@
       "title": "« Une expropriation déguisée » : à Vias, dans l’Hérault, la colère des habitants contre le nouveau tracé du trait de côte",
       "url": "https://www.lemonde.fr/planete/article/2026/12/20/une-expropriation-deguisee-a-vias-dans-l-herault-la-colere-des-habitants-contre-le-nouveau-trace-du-trait-de-cote_6823686_3244.html",
       "category": "environnement",
-      "seenAt": "2026-12-21T09:42:39.271Z",
+      "seenAt": "2026-12-21T10:12:41.180Z",
       "status": "in_progress"
     }
   },
@@ -13145,12 +13145,18 @@
         "status": "failed",
         "startedAt": "2026-12-21T09:42:39.271Z",
         "lastError": "gemini_unavailable: Gemini indisponible apres 2 tentatives (503): {\"error\":{\"code\":503,\"message\":\"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\"status\":\"UNAVAILABLE\"}}"
+      },
+      "2": {
+        "attempts": 1,
+        "status": "failed",
+        "startedAt": "2026-12-21T10:12:41.180Z",
+        "lastError": "gemini_unavailable: Gemini indisponible apres 2 tentatives (503): {\"error\":{\"code\":503,\"message\":\"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\"status\":\"UNAVAILABLE\"}}"
       }
     }
   },
   "lastRun": {
-    "at": "2026-12-21T09:42:38.760Z",
-    "runId": "20261221094238-6648",
+    "at": "2026-12-21T10:12:40.417Z",
+    "runId": "20261221101240-567c",
     "published": 0,
     "stopped": "gemini_unavailable"
   },
