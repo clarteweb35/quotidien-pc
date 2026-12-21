@@ -1,0 +1,21 @@
+{"ts":"2026-12-21T08:12:34.711Z","runId":"20261221081234-e500","level":"info","event":"cycle.start","date":"2026-12-21","due":["2026-12-21#0"],"remainingToday":5,"dryRun":false}
+{"ts":"2026-12-21T08:12:35.426Z","runId":"20261221081234-e500","level":"info","event":"collect.feed_ok","feed":"franceinfo-une","parsed":27,"kept":25}
+{"ts":"2026-12-21T08:12:35.426Z","runId":"20261221081234-e500","level":"info","event":"collect.feed_ok","feed":"lemonde-une","parsed":16,"kept":15}
+{"ts":"2026-12-21T08:12:35.426Z","runId":"20261221081234-e500","level":"info","event":"collect.feed_ok","feed":"liberation","parsed":20,"kept":20}
+{"ts":"2026-12-21T08:12:35.426Z","runId":"20261221081234-e500","level":"info","event":"collect.feed_ok","feed":"france24","parsed":24,"kept":23}
+{"ts":"2026-12-21T08:12:35.426Z","runId":"20261221081234-e500","level":"info","event":"collect.feed_ok","feed":"lemonde-politique","parsed":20,"kept":17}
+{"ts":"2026-12-21T08:12:35.427Z","runId":"20261221081234-e500","level":"info","event":"collect.feed_ok","feed":"franceinfo-politique","parsed":19,"kept":17}
+{"ts":"2026-12-21T08:12:35.427Z","runId":"20261221081234-e500","level":"info","event":"collect.feed_ok","feed":"lemonde-international","parsed":20,"kept":13}
+{"ts":"2026-12-21T08:12:35.427Z","runId":"20261221081234-e500","level":"info","event":"collect.feed_ok","feed":"lemonde-eco","parsed":20,"kept":9}
+{"ts":"2026-12-21T08:12:35.427Z","runId":"20261221081234-e500","level":"info","event":"collect.feed_ok","feed":"lemonde-pixels","parsed":20,"kept":4}
+{"ts":"2026-12-21T08:12:35.427Z","runId":"20261221081234-e500","level":"info","event":"collect.feed_ok","feed":"lemonde-culture","parsed":20,"kept":9}
+{"ts":"2026-12-21T08:12:35.427Z","runId":"20261221081234-e500","level":"info","event":"collect.feed_ok","feed":"lemonde-sport","parsed":20,"kept":6}
+{"ts":"2026-12-21T08:12:35.427Z","runId":"20261221081234-e500","level":"info","event":"collect.feed_ok","feed":"lemonde-planete","parsed":20,"kept":3}
+{"ts":"2026-12-21T08:12:35.427Z","runId":"20261221081234-e500","level":"info","event":"collect.done","items":161}
+{"ts":"2026-12-21T08:12:35.777Z","runId":"20261221081234-e500","level":"info","event":"topic.selection","slot":"2026-12-21#0","target":"editos","candidates":161,"rejected":34,"chosen":"Pour les vacances de Noël, les Français réservent moins, mais vont davantage dans les Pyrénées, selon une étude","score":8.5}
+{"ts":"2026-12-21T08:13:25.926Z","runId":"20261221081234-e500","level":"info","event":"gemini.call","purpose":"generate","model":"gemini-3.6-flash","inputTokens":4812,"outputTokens":2292,"costUsd":0.024408}
+{"ts":"2026-12-21T08:13:25.981Z","runId":"20261221081234-e500","level":"warn","event":"validate.deterministic_failed","slot":"2026-12-21#0","attempt":1,"issues":["chapo_trop_long","signature_dans_le_texte"]}
+{"ts":"2026-12-21T08:13:26.211Z","runId":"20261221081234-e500","level":"warn","event":"gemini.retry","purpose":"generate","status":503,"attempt":1,"delayMs":4920}
+{"ts":"2026-12-21T08:13:31.759Z","runId":"20261221081234-e500","level":"warn","event":"gemini.fallback_model","from":"gemini-3.6-flash","to":"gemini-3.8-flash"}
+{"ts":"2026-12-21T08:15:01.215Z","runId":"20261221081234-e500","level":"warn","event":"gemini.retry","purpose":"generate","status":504,"attempt":1,"delayMs":4942}
+{"ts":"2026-12-21T08:16:35.787Z","runId":"20261221081234-e500","level":"error","event":"cycle.stopped","reason":"gemini_unavailable","error":"Gemini indisponible apres 2 tentatives (503): {\"error\":{\"code\":503,\"message\":\"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\"status\":\"UNAVAILABLE\"}}"}
