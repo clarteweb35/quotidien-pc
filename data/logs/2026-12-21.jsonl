@@ -214,3 +214,5 @@
 {"ts":"2026-12-21T12:51:27.735Z","runId":"20261221125120-a0ec","level":"warn","event":"gemini.fallback_model","from":"gemini-3.6-flash","to":"gemini-3.8-flash"}
 {"ts":"2026-12-21T12:51:29.184Z","runId":"20261221125120-a0ec","level":"warn","event":"gemini.retry","purpose":"generate","status":503,"attempt":1,"delayMs":4371}
 {"ts":"2026-12-21T12:51:36.578Z","runId":"20261221125120-a0ec","level":"error","event":"cycle.stopped","reason":"gemini_unavailable","error":"Gemini indisponible apres 2 tentatives (503): {\"error\":{\"code\":503,\"message\":\"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\"status\":\"UNAVAILABLE\"}}"}
+{"ts":"2026-12-21T21:37:59.461Z","runId":"20261221213759-6c50","level":"warn","event":"cycle.slots_abandoned","count":2}
+{"ts":"2026-12-21T21:37:59.463Z","runId":"20261221213759-6c50","level":"info","event":"cycle.start","date":"2026-12-21","due":[],"remainingToday":2,"dryRun":false}

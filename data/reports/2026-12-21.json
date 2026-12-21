@@ -41,7 +41,7 @@
       "idx": 1,
       "hhmm": "09:40",
       "attempts": 3,
-      "status": "failed",
+      "status": "abandoned",
       "startedAt": "2026-12-21T09:42:39.271Z",
       "lastError": "gemini_unavailable: Gemini indisponible apres 2 tentatives (503): {\"error\":{\"code\":503,\"message\":\"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\"status\":\"UNAVAILABLE\"}}"
     },
@@ -71,7 +71,7 @@
       "idx": 4,
       "hhmm": "11:10",
       "attempts": 2,
-      "status": "failed",
+      "status": "abandoned",
       "startedAt": "2026-12-21T12:51:21.660Z",
       "lastError": "gemini_unavailable: Gemini indisponible apres 2 tentatives (503): {\"error\":{\"code\":503,\"message\":\"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\"status\":\"UNAVAILABLE\"}}"
     }
