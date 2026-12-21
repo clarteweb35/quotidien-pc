@@ -5,6 +5,11 @@ Formats : `.jpg`, `.png`, `.webp` · paysage 16:9 conseillé, 1280 px de large m
 
 ## Sans image (40)
 
+### `261221-01` — ÉDITO – En délaissant les Alpes pour les Pyrénées, la France renonce à sa verticalité
+- Rubrique : editos
+- Description suggérée : Un caricaturiste dessine un homme en costume chic portant des skis sur les épaules, debout sur une toute petite butte de neige et observant de très hauts sommets au loin avec un air dédaigneux.
+- Style conseillé : Illustration éditoriale de presse française, dessin à l'encre et aquarelle sur papier ivoire, trait expressif, palette sobre (noir, ivoire, rouge sombre, touches de couleur douce), composition lisible en format paysage.
+
 ### `261220-05` — Présidentielle 2027 : 140 journalistes convoqués pour assister au refus solennel d’éteindre un radiateur
 - Rubrique : politique
 - Description suggérée : Un pupitre politique solennel dressé dans une salle des fêtes municipale devant un vieux radiateur électrique blanc, un micro sur pied et des rangées de chaises vides, ambiance théâtrale et froide.
@@ -198,11 +203,6 @@ Formats : `.jpg`, `.png`, `.webp` · paysage 16:9 conseillé, 1280 px de large m
 ### `261212-05` — Néons, sonos et roues de caddie : la rigoureuse décomposition d'un billet de 100 euros en supermarché
 - Rubrique : societe
 - Description suggérée : Un gigantesque ticket de caisse annoté se déroulant le long de l'allée d'un supermarché vide, avec des lignes de compte absurdes, style dessin de presse, sans visage visible.
-- Style conseillé : Illustration éditoriale de presse française, dessin à l'encre et aquarelle sur papier ivoire, trait expressif, palette sobre (noir, ivoire, rouge sombre, touches de couleur douce), composition lisible en format paysage.
-
-### `261212-04` — Gestion de l’eau : le sommet d’Abou Dhabi valide l'idée d'organiser une réunion de cadrage
-- Rubrique : environnement
-- Description suggérée : Un grand salon de conférence diplomatique vide avec une immense table en verre, au centre de laquelle repose un unique verre vide posé sur un volumineux classeur fermé, style dessin de presse satirique.
 - Style conseillé : Illustration éditoriale de presse française, dessin à l'encre et aquarelle sur papier ivoire, trait expressif, palette sobre (noir, ivoire, rouge sombre, touches de couleur douce), composition lisible en format paysage.
 
 ## Déjà illustrés (0)

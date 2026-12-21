@@ -1,22 +1,35 @@
 {
   "date": "2026-12-21",
   "target": 5,
-  "publishedCount": 0,
-  "articles": [],
+  "publishedCount": 1,
+  "articles": [
+    {
+      "id": "ac4ea471de9e",
+      "ref": "261221-01",
+      "title": "ÉDITO – En délaissant les Alpes pour les Pyrénées, la France renonce à sa verticalité",
+      "category": "editos",
+      "slug": "edito-en-delaissant-les-alpes-pour-les-pyrenees-la-france"
+    }
+  ],
   "slots": [
     {
       "idx": 0,
       "hhmm": "09:10",
-      "attempts": 1,
-      "status": "failed",
-      "startedAt": "2026-12-21T08:12:35.427Z",
-      "lastError": "gemini_unavailable: Gemini indisponible apres 2 tentatives (503): {\"error\":{\"code\":503,\"message\":\"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\"status\":\"UNAVAILABLE\"}}"
+      "attempts": 2,
+      "status": "published",
+      "startedAt": "2026-12-21T08:42:33.714Z",
+      "lastError": null,
+      "articleId": "ac4ea471de9e",
+      "publishedAt": "2026-12-21T08:42:33.714Z",
+      "topicId": "731fc5c61e33"
     },
     {
       "idx": 1,
       "hhmm": "09:40",
-      "status": "pending",
-      "attempts": 0
+      "attempts": 1,
+      "status": "failed",
+      "startedAt": "2026-12-21T08:43:17.652Z",
+      "lastError": "gemini_unavailable: Gemini indisponible apres 2 tentatives (503): {\"error\":{\"code\":503,\"message\":\"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\"status\":\"UNAVAILABLE\"}}"
     },
     {
       "idx": 2,
@@ -40,19 +53,19 @@
   "rejections": 0,
   "quarantined": 30,
   "api": {
-    "calls": 1,
-    "inputTokens": 4812,
-    "outputTokens": 2292,
-    "costUsd": 0.024408,
+    "calls": 3,
+    "inputTokens": 10549,
+    "outputTokens": 5478,
+    "costUsd": 0.055369,
     "dailyCapUsd": 1,
-    "monthCostUsd": 5.373143,
+    "monthCostUsd": 5.404104,
     "monthlyCapUsd": 15
   },
   "paused": false,
   "lastRun": {
-    "at": "2026-12-21T08:12:34.686Z",
-    "runId": "20261221081234-e500",
-    "published": 0,
+    "at": "2026-12-21T08:42:33.194Z",
+    "runId": "20261221084233-da5c",
+    "published": 1,
     "stopped": "gemini_unavailable"
   }
 }

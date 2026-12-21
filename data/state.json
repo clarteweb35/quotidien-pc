@@ -10857,7 +10857,79 @@
       "title": "Pour les vacances de Noël, les Français réservent moins, mais vont davantage dans les Pyrénées, selon une étude",
       "url": "https://www.franceinfo.fr/decouverte/vacances/pour-les-vacances-de-noel-les-francais-reservent-moins-mais-vont-davantage-dans-les-pyrenees-selon-une-etude_8338125.html#xtor=RSS-3-[lestitres]",
       "category": "editos",
-      "seenAt": "2026-12-21T08:12:35.427Z",
+      "seenAt": "2026-12-21T08:42:33.714Z",
+      "status": "used",
+      "usedAt": "2026-12-21T08:42:33.714Z"
+    },
+    "7533fa564a5e": {
+      "title": "Jean-Noël Barrot est brièvement entré dans Gaza, une première pour un ministre des Affaires étrangères depuis le début de la guerre",
+      "url": "https://www.franceinfo.fr/monde/palestine/gaza/jean-noel-barrot-est-brievement-entre-dans-gaza-une-premiere-pour-un-ministre-des-affaires-etrangeres-depuis-le-debut-de-la-guerre_8338296.html#xtor=RSS-3-[lestitres]",
+      "category": "societe",
+      "seenAt": "2026-12-21T08:42:33.714Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "46e6e2e1fda3": {
+      "title": "Ce que l'on sait du projet d'attentat de deux jeunes soupçonnés d'appartenir \"à la mouvance du nihilisme violent\" et qui voulaient s'en prendre à des politiques et des médias",
+      "url": "https://www.franceinfo.fr/faits-divers/terrorisme/ce-que-l-on-sait-du-projet-d-attentat-de-deux-jeunes-soupconnes-d-appartenir-a-la-mouvance-du-nihilisme-violent-et-qui-voulaient-s-en-prendre-a-des-politiques-et-des-medias_8337537.html#xtor=RSS-3-[lestitres]",
+      "category": "societe",
+      "seenAt": "2026-12-21T08:42:33.714Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "72e0eebd2367": {
+      "title": "Royaume-Uni : Philip Young, ex-mari de Joanne Young, connaîtra sa peine dans une affaire de viols sous soumission chimique qui rappelle celle de Mazan",
+      "url": "https://www.lemonde.fr/international/article/2026/12/21/royaume-uni-philip-young-ex-mari-de-joanne-young-connaitra-sa-peine-dans-une-affaire-de-viols-sous-soumission-chimique-qui-rappelle-celle-de-mazan_6824050_3210.html",
+      "category": "societe",
+      "seenAt": "2026-12-21T08:42:33.714Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "4c6f602d136a": {
+      "title": "Lance Henriksen, connu pour ses rôles dans «Aliens» ou «Terminator», est mort à 86 ans",
+      "url": "https://www.liberation.fr/culture/cinema/lance-henriksen-connu-pour-ses-roles-dans-aliens-ou-terminator-est-mort-a-86-ans-20261221_IUQUHQCTOBEV7KOQZXPMJASHOE/",
+      "category": "societe",
+      "seenAt": "2026-12-21T08:42:33.714Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "abf8c70df4c4": {
+      "title": "Jean-Noël Barrot entre brièvement dans Gaza pour y acheminer de l'aide humanitaire",
+      "url": "https://www.france24.com/fr/moyen-orient/20261221-jean-no%C3%ABl-barrot-entre-bri%C3%A8vement-dans-gaza-pour-acheminer-aide-humanitaire",
+      "category": "monde",
+      "seenAt": "2026-12-21T08:42:33.714Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "c241e589e8a2": {
+      "title": "Guerres, détours, assurances : le commerce maritime en eaux troubles",
+      "url": "https://www.france24.com/fr/%C3%A9missions/info-%C3%A9co/20261221-guerres-d%C3%A9tours-assurances-le-commerce-maritime-en-eaux-troubles",
+      "category": "monde",
+      "seenAt": "2026-12-21T08:42:33.714Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "12f6f446271e": {
+      "title": "En direct : \"Je viens d'entrer à Gaza, en territoire palestinien\", déclare Jean-Noël Barrot",
+      "url": "https://www.france24.com/fr/moyen-orient/20261221-moyen-orient-en-direct-emmanuel-macron-attendu-liban-noel-finul-ormuz-iran",
+      "category": "monde",
+      "seenAt": "2026-12-21T08:42:33.714Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "21c2ea0a18c7": {
+      "title": "VIDEO Equateur : les images d’un cimetière détruit par les inondations",
+      "url": "https://www.lemonde.fr/planete/video/2026/12/21/equateur-les-images-d-un-cimetiere-detruit-par-les-inondations_6824053_3244.html",
+      "category": "monde",
+      "seenAt": "2026-12-21T08:42:33.714Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "5647330a29f6": {
+      "title": "« Une expropriation déguisée » : à Vias, dans l’Hérault, la colère des habitants contre le nouveau tracé du trait de côte",
+      "url": "https://www.lemonde.fr/planete/article/2026/12/20/une-expropriation-deguisee-a-vias-dans-l-herault-la-colere-des-habitants-contre-le-nouveau-trace-du-trait-de-cote_6823686_3244.html",
+      "category": "environnement",
+      "seenAt": "2026-12-21T08:43:17.652Z",
       "status": "in_progress"
     }
   },
@@ -13060,17 +13132,26 @@
     },
     "2026-12-21": {
       "0": {
+        "attempts": 2,
+        "status": "published",
+        "startedAt": "2026-12-21T08:42:33.714Z",
+        "lastError": null,
+        "articleId": "ac4ea471de9e",
+        "publishedAt": "2026-12-21T08:42:33.714Z",
+        "topicId": "731fc5c61e33"
+      },
+      "1": {
         "attempts": 1,
         "status": "failed",
-        "startedAt": "2026-12-21T08:12:35.427Z",
+        "startedAt": "2026-12-21T08:43:17.652Z",
         "lastError": "gemini_unavailable: Gemini indisponible apres 2 tentatives (503): {\"error\":{\"code\":503,\"message\":\"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\"status\":\"UNAVAILABLE\"}}"
       }
     }
   },
   "lastRun": {
-    "at": "2026-12-21T08:12:34.686Z",
-    "runId": "20261221081234-e500",
-    "published": 0,
+    "at": "2026-12-21T08:42:33.194Z",
+    "runId": "20261221084233-da5c",
+    "published": 1,
     "stopped": "gemini_unavailable"
   },
   "caricatures": {

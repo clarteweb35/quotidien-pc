@@ -19,3 +19,27 @@
 {"ts":"2026-12-21T08:13:31.759Z","runId":"20261221081234-e500","level":"warn","event":"gemini.fallback_model","from":"gemini-3.6-flash","to":"gemini-3.8-flash"}
 {"ts":"2026-12-21T08:15:01.215Z","runId":"20261221081234-e500","level":"warn","event":"gemini.retry","purpose":"generate","status":504,"attempt":1,"delayMs":4942}
 {"ts":"2026-12-21T08:16:35.787Z","runId":"20261221081234-e500","level":"error","event":"cycle.stopped","reason":"gemini_unavailable","error":"Gemini indisponible apres 2 tentatives (503): {\"error\":{\"code\":503,\"message\":\"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\"status\":\"UNAVAILABLE\"}}"}
+{"ts":"2026-12-21T08:42:33.222Z","runId":"20261221084233-da5c","level":"info","event":"cycle.start","date":"2026-12-21","due":["2026-12-21#0","2026-12-21#1"],"remainingToday":5,"dryRun":false}
+{"ts":"2026-12-21T08:42:33.712Z","runId":"20261221084233-da5c","level":"info","event":"collect.feed_ok","feed":"franceinfo-une","parsed":26,"kept":25}
+{"ts":"2026-12-21T08:42:33.712Z","runId":"20261221084233-da5c","level":"info","event":"collect.feed_ok","feed":"lemonde-une","parsed":16,"kept":15}
+{"ts":"2026-12-21T08:42:33.713Z","runId":"20261221084233-da5c","level":"info","event":"collect.feed_ok","feed":"liberation","parsed":20,"kept":20}
+{"ts":"2026-12-21T08:42:33.713Z","runId":"20261221084233-da5c","level":"info","event":"collect.feed_ok","feed":"france24","parsed":24,"kept":23}
+{"ts":"2026-12-21T08:42:33.713Z","runId":"20261221084233-da5c","level":"info","event":"collect.feed_ok","feed":"lemonde-politique","parsed":20,"kept":17}
+{"ts":"2026-12-21T08:42:33.713Z","runId":"20261221084233-da5c","level":"info","event":"collect.feed_ok","feed":"franceinfo-politique","parsed":19,"kept":19}
+{"ts":"2026-12-21T08:42:33.713Z","runId":"20261221084233-da5c","level":"info","event":"collect.feed_ok","feed":"lemonde-international","parsed":20,"kept":12}
+{"ts":"2026-12-21T08:42:33.713Z","runId":"20261221084233-da5c","level":"info","event":"collect.feed_ok","feed":"lemonde-eco","parsed":20,"kept":10}
+{"ts":"2026-12-21T08:42:33.713Z","runId":"20261221084233-da5c","level":"info","event":"collect.feed_ok","feed":"lemonde-pixels","parsed":20,"kept":4}
+{"ts":"2026-12-21T08:42:33.713Z","runId":"20261221084233-da5c","level":"info","event":"collect.feed_ok","feed":"lemonde-culture","parsed":20,"kept":9}
+{"ts":"2026-12-21T08:42:33.713Z","runId":"20261221084233-da5c","level":"info","event":"collect.feed_ok","feed":"lemonde-sport","parsed":20,"kept":6}
+{"ts":"2026-12-21T08:42:33.713Z","runId":"20261221084233-da5c","level":"info","event":"collect.feed_ok","feed":"lemonde-planete","parsed":20,"kept":3}
+{"ts":"2026-12-21T08:42:33.713Z","runId":"20261221084233-da5c","level":"info","event":"collect.done","items":163}
+{"ts":"2026-12-21T08:42:34.080Z","runId":"20261221084233-da5c","level":"info","event":"topic.selection","slot":"2026-12-21#0","target":"editos","candidates":163,"rejected":8,"chosen":"Pour les vacances de Noël, les Français réservent moins, mais vont davantage dans les Pyrénées, selon une étude","score":8.5}
+{"ts":"2026-12-21T08:43:16.539Z","runId":"20261221084233-da5c","level":"info","event":"gemini.call","purpose":"generate","model":"gemini-3.6-flash","inputTokens":4812,"outputTokens":3100,"costUsd":0.030468}
+{"ts":"2026-12-21T08:43:17.646Z","runId":"20261221084233-da5c","level":"info","event":"gemini.call","purpose":"judge","model":"gemini-3.5-flash-lite","inputTokens":925,"outputTokens":86,"costUsd":0.000493}
+{"ts":"2026-12-21T08:43:17.646Z","runId":"20261221084233-da5c","level":"info","event":"judge.result","slot":"2026-12-21#0","attempt":1,"humor":8,"coherence":9,"risk":1,"issues":[]}
+{"ts":"2026-12-21T08:43:17.652Z","runId":"20261221084233-da5c","level":"info","event":"publish.ok","slot":"2026-12-21#0","id":"ac4ea471de9e","slug":"edito-en-delaissant-les-alpes-pour-les-pyrenees-la-france","url":"/articles/edito-en-delaissant-les-alpes-pour-les-pyrenees-la-france/","attempt":1,"dryRun":false}
+{"ts":"2026-12-21T08:43:17.694Z","runId":"20261221084233-da5c","level":"info","event":"topic.selection","slot":"2026-12-21#1","target":"environnement","candidates":163,"rejected":1,"chosen":"« Une expropriation déguisée » : à Vias, dans l’Hérault, la colère des habitants contre le nouveau tracé du trait de côte","score":4.5}
+{"ts":"2026-12-21T08:43:18.531Z","runId":"20261221084233-da5c","level":"warn","event":"gemini.retry","purpose":"generate","status":503,"attempt":1,"delayMs":4356}
+{"ts":"2026-12-21T08:43:23.300Z","runId":"20261221084233-da5c","level":"warn","event":"gemini.fallback_model","from":"gemini-3.6-flash","to":"gemini-3.8-flash"}
+{"ts":"2026-12-21T08:44:52.988Z","runId":"20261221084233-da5c","level":"warn","event":"gemini.retry","purpose":"generate","status":504,"attempt":1,"delayMs":4551}
+{"ts":"2026-12-21T08:45:04.947Z","runId":"20261221084233-da5c","level":"error","event":"cycle.stopped","reason":"gemini_unavailable","error":"Gemini indisponible apres 2 tentatives (503): {\"error\":{\"code\":503,\"message\":\"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\"status\":\"UNAVAILABLE\"}}"}
