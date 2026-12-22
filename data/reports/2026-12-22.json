@@ -1,8 +1,23 @@
 {
   "date": "2026-12-22",
   "target": 5,
-  "publishedCount": 0,
-  "articles": [],
+  "publishedCount": 2,
+  "articles": [
+    {
+      "id": "d4dd0333c898",
+      "ref": "261222-02",
+      "title": "Football : Après trois heures de direct, les consultants confirment que le ballon est désespérément rond",
+      "category": "sport",
+      "slug": "football-apres-trois-heures-de-direct-les-consultants"
+    },
+    {
+      "id": "198a650e0bdc",
+      "ref": "261222-03",
+      "title": "Grand Palais : la mise en réserve d’un tableau par un rappeur élevée au rang de révolution scénographique",
+      "category": "culture",
+      "slug": "grand-palais-la-mise-en-reserve-d-un-tableau-par-un-rappeur"
+    }
+  ],
   "slots": [
     {
       "idx": 0,
@@ -15,16 +30,24 @@
     {
       "idx": 1,
       "hhmm": "09:40",
-      "attempts": 2,
-      "status": "failed",
-      "startedAt": "2026-12-22T10:12:38.440Z",
-      "lastError": "gemini_unavailable: Gemini indisponible apres 2 tentatives (503): {\"error\":{\"code\":503,\"message\":\"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\"status\":\"UNAVAILABLE\"}}"
+      "attempts": 3,
+      "status": "published",
+      "startedAt": "2026-12-22T10:42:37.671Z",
+      "lastError": null,
+      "articleId": "d4dd0333c898",
+      "publishedAt": "2026-12-22T10:42:37.671Z",
+      "topicId": "ev-sport-commentaire"
     },
     {
       "idx": 2,
       "hhmm": "10:10",
-      "status": "pending",
-      "attempts": 0
+      "attempts": 1,
+      "status": "published",
+      "startedAt": "2026-12-22T10:43:08.851Z",
+      "articleId": "198a650e0bdc",
+      "publishedAt": "2026-12-22T10:43:08.851Z",
+      "topicId": "e09a9f1da46a",
+      "lastError": null
     },
     {
       "idx": 3,
@@ -42,19 +65,19 @@
   "rejections": 0,
   "quarantined": 30,
   "api": {
-    "calls": 0,
-    "inputTokens": 0,
-    "outputTokens": 0,
-    "costUsd": 0,
+    "calls": 10,
+    "inputTokens": 18646,
+    "outputTokens": 9314,
+    "costUsd": 0.090849,
     "dailyCapUsd": 1,
-    "monthCostUsd": 5.474471,
+    "monthCostUsd": 5.56532,
     "monthlyCapUsd": 15
   },
   "paused": false,
   "lastRun": {
-    "at": "2026-12-22T10:12:38.097Z",
-    "runId": "20261222101238-a609",
-    "published": 0,
-    "stopped": "gemini_unavailable"
+    "at": "2026-12-22T10:42:36.900Z",
+    "runId": "20261222104236-8ba0",
+    "published": 2,
+    "stopped": null
   }
 }

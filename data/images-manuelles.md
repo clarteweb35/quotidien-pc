@@ -5,6 +5,16 @@ Formats : `.jpg`, `.png`, `.webp` · paysage 16:9 conseillé, 1280 px de large m
 
 ## Sans image (40)
 
+### `261222-03` — Grand Palais : la mise en réserve d’un tableau par un rappeur élevée au rang de révolution scénographique
+- Rubrique : culture
+- Description suggérée : Une grande salle de musée d'art contemporain épurée aux murs blancs. Au centre, un personnage de dos en veste sombre regarde un tableau abstrait accroché tout seul sur un mur immense. Style dessin de presse satirique.
+- Style conseillé : Illustration éditoriale de presse française, dessin à l'encre et aquarelle sur papier ivoire, trait expressif, palette sobre (noir, ivoire, rouge sombre, touches de couleur douce), composition lisible en format paysage.
+
+### `261222-02` — Football : Après trois heures de direct, les consultants confirment que le ballon est désespérément rond
+- Rubrique : sport
+- Description suggérée : Un consultant sportif anonyme en costume pointant d'un air solennel un ballon de football posé sur la table d'un studio de télévision, style dessin de presse.
+- Style conseillé : Illustration éditoriale de presse française, dessin à l'encre et aquarelle sur papier ivoire, trait expressif, palette sobre (noir, ivoire, rouge sombre, touches de couleur douce), composition lisible en format paysage.
+
 ### `261221-04` — Bouton anti-musique par IA : trois heures de séminaire pour convenir que le son reste globalement sonore
 - Rubrique : societe
 - Description suggérée : Une grande salle de réunion moderne vue de dos, des cadres assis autour d'une table en verre contemplant un graphique circulaire totalement blanc projeté sur un écran mural.
@@ -193,16 +203,6 @@ Formats : `.jpg`, `.png`, `.webp` · paysage 16:9 conseillé, 1280 px de large m
 ### `261213-04` — PEA : le bilan chiffré des 18 mois requis pour transférer 400 euros d'une banque à une autre
 - Rubrique : economie
 - Description suggérée : Un coffre-fort de banque couvert de toiles d'araignées et de poussière, entouré d'empilements grotesques de dossiers en papier jaunis, style dessin de presse.
-- Style conseillé : Illustration éditoriale de presse française, dessin à l'encre et aquarelle sur papier ivoire, trait expressif, palette sobre (noir, ivoire, rouge sombre, touches de couleur douce), composition lisible en format paysage.
-
-### `261213-03` — Culture : La commission d'aide à la création expérimente la réunion sans dialogue
-- Rubrique : culture
-- Description suggérée : Une longue table de réunion dans une salle feutrée où des silhouettes administratives en costume se regardent fixement sans parler, avec une carafe d'eau au centre, vue d'ensemble silencieuse et dépouillée.
-- Style conseillé : Illustration éditoriale de presse française, dessin à l'encre et aquarelle sur papier ivoire, trait expressif, palette sobre (noir, ivoire, rouge sombre, touches de couleur douce), composition lisible en format paysage.
-
-### `261213-02` — NBA Cup : Une étude de 400 pages confirme que marquer plus de points aide à gagner la finale
-- Rubrique : sport
-- Description suggérée : Dessin de presse montrant un grand tableau noir couvert de calculs mathématiques complexes et d'équations au bord d'un terrain de basket-ball vide.
 - Style conseillé : Illustration éditoriale de presse française, dessin à l'encre et aquarelle sur papier ivoire, trait expressif, palette sobre (noir, ivoire, rouge sombre, touches de couleur douce), composition lisible en format paysage.
 
 ## Déjà illustrés (0)

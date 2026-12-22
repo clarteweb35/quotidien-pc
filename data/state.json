@@ -11253,8 +11253,65 @@
       "title": "Le commentateur sportif qui découvre que le ballon est rond, une fois de plus",
       "url": "",
       "category": "sport",
-      "seenAt": "2026-12-22T10:12:38.440Z",
-      "status": "in_progress"
+      "seenAt": "2026-12-22T10:42:37.671Z",
+      "status": "used",
+      "usedAt": "2026-12-22T10:42:37.671Z"
+    },
+    "7aeedc214bf7": {
+      "title": "Lance Henriksen, figure du cinéma fantastique et héros de la série « Millennium », est mort",
+      "url": "https://www.lemonde.fr/disparitions/article/2026/12/21/lance-henriksen-figure-du-cinema-fantastique-et-heros-de-la-serie-millennium-est-mort_6824137_3382.html",
+      "category": "culture",
+      "seenAt": "2026-12-22T10:43:08.851Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "4db3f3624c27": {
+      "title": "« Colérique, impulsif, dictatorial » : au Samovar, l’école qu’il a créée, Franck Dinet, le faiseur de clowns, est désormais sur la sellette",
+      "url": "https://www.lemonde.fr/culture/article/2026/12/21/colerique-impulsif-dictatorial-au-samovar-l-ecole-qu-il-a-creee-franck-dinet-le-faiseur-de-clowns-est-desormais-sur-la-sellette_6824128_3246.html",
+      "category": "culture",
+      "seenAt": "2026-12-22T10:43:08.851Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "9c8b6b8cfd69": {
+      "title": "Geneviève Bujold, légende du cinéma canadien, est morte à l’âge de 84 ans",
+      "url": "https://www.lemonde.fr/disparitions/article/2026/12/21/genevieve-bujold-legende-du-cinema-canadien-est-morte-a-l-age-de-84-ans_6824100_3382.html",
+      "category": "culture",
+      "seenAt": "2026-12-22T10:43:08.851Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "e09a9f1da46a": {
+      "title": "Le « Musée imaginaire d’Oli », plongée dans le cerveau d’un rappeur amateur d’art contemporain",
+      "url": "https://www.lemonde.fr/culture/article/2026/12/21/le-musee-imaginaire-d-oli-plongee-dans-le-cerveau-d-un-rappeur-amateur-d-art-contemporain_6824110_3246.html",
+      "category": "culture",
+      "seenAt": "2026-12-22T10:43:08.851Z",
+      "status": "used",
+      "usedAt": "2026-12-22T10:43:08.851Z"
+    },
+    "d637636b3b4e": {
+      "title": "Vladimir Poutine, un dialogue tout en faux-semblants avec les Russes et ses homologues du G20",
+      "url": "https://www.lemonde.fr/idees/article/2026/12/22/vladimir-poutine-un-dialogue-tout-en-faux-semblants-avec-les-russes-et-ses-homologues-du-g20_6824491_3232.html",
+      "category": "monde",
+      "seenAt": "2026-12-22T10:43:50.718Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "424d49f2ed16": {
+      "title": "L’Ukraine doit gagner la guerre avec le soutien de l’Europe",
+      "url": "https://www.lemonde.fr/idees/article/2026/12/22/l-ukraine-doit-gagner-la-guerre-avec-le-soutien-de-l-europe_6824483_3232.html",
+      "category": "monde",
+      "seenAt": "2026-12-22T10:43:50.718Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "f295935cba90": {
+      "title": "Guerre en Ukraine : dans les ateliers où l’armée ukrainienne transforme ses blindés en « hérissons » antidrones",
+      "url": "https://www.lemonde.fr/international/article/2026/12/22/guerre-en-ukraine-dans-les-ateliers-ou-l-armee-ukrainienne-transforme-ses-blindes-en-herissons-antidrones_6824482_3210.html",
+      "category": "monde",
+      "seenAt": "2026-12-22T10:43:50.718Z",
+      "status": "excluded",
+      "reason": "sensitive"
     }
   },
   "slots": {
@@ -13503,18 +13560,30 @@
         "lastError": "gemini_unavailable: Gemini indisponible apres 2 tentatives (503): {\"error\":{\"code\":503,\"message\":\"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\"status\":\"UNAVAILABLE\"}}"
       },
       "1": {
-        "attempts": 2,
-        "status": "failed",
-        "startedAt": "2026-12-22T10:12:38.440Z",
-        "lastError": "gemini_unavailable: Gemini indisponible apres 2 tentatives (503): {\"error\":{\"code\":503,\"message\":\"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\"status\":\"UNAVAILABLE\"}}"
+        "attempts": 3,
+        "status": "published",
+        "startedAt": "2026-12-22T10:42:37.671Z",
+        "lastError": null,
+        "articleId": "d4dd0333c898",
+        "publishedAt": "2026-12-22T10:42:37.671Z",
+        "topicId": "ev-sport-commentaire"
+      },
+      "2": {
+        "attempts": 1,
+        "status": "published",
+        "startedAt": "2026-12-22T10:43:08.851Z",
+        "articleId": "198a650e0bdc",
+        "publishedAt": "2026-12-22T10:43:08.851Z",
+        "topicId": "e09a9f1da46a",
+        "lastError": null
       }
     }
   },
   "lastRun": {
-    "at": "2026-12-22T10:12:38.097Z",
-    "runId": "20261222101238-a609",
-    "published": 0,
-    "stopped": "gemini_unavailable"
+    "at": "2026-12-22T10:42:36.900Z",
+    "runId": "20261222104236-8ba0",
+    "published": 2,
+    "stopped": null
   },
   "caricatures": {
     "2026-10-27": {
@@ -13791,6 +13860,11 @@
       "status": "published",
       "attempts": 1,
       "lastError": null
+    },
+    "2026-12-22": {
+      "status": "failed",
+      "attempts": 1,
+      "lastError": "image_indisponible"
     }
   }
 }

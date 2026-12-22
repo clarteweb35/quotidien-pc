@@ -94,3 +94,47 @@
 {"ts":"2026-12-22T10:13:04.856Z","runId":"20261222101238-a609","level":"warn","event":"gemini.fallback_model","from":"gemini-3.6-flash","to":"gemini-3.8-flash"}
 {"ts":"2026-12-22T10:14:33.397Z","runId":"20261222101238-a609","level":"warn","event":"gemini.retry","purpose":"generate","status":504,"attempt":1,"delayMs":4457}
 {"ts":"2026-12-22T10:14:38.164Z","runId":"20261222101238-a609","level":"error","event":"cycle.stopped","reason":"gemini_unavailable","error":"Gemini indisponible apres 2 tentatives (503): {\"error\":{\"code\":503,\"message\":\"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\"status\":\"UNAVAILABLE\"}}"}
+{"ts":"2026-12-22T10:42:36.934Z","runId":"20261222104236-8ba0","level":"info","event":"cycle.start","date":"2026-12-22","due":["2026-12-22#1","2026-12-22#2"],"remainingToday":5,"dryRun":false}
+{"ts":"2026-12-22T10:42:37.669Z","runId":"20261222104236-8ba0","level":"info","event":"collect.feed_ok","feed":"franceinfo-une","parsed":30,"kept":25}
+{"ts":"2026-12-22T10:42:37.670Z","runId":"20261222104236-8ba0","level":"info","event":"collect.feed_ok","feed":"lemonde-une","parsed":16,"kept":16}
+{"ts":"2026-12-22T10:42:37.670Z","runId":"20261222104236-8ba0","level":"info","event":"collect.feed_ok","feed":"liberation","parsed":20,"kept":20}
+{"ts":"2026-12-22T10:42:37.670Z","runId":"20261222104236-8ba0","level":"info","event":"collect.feed_ok","feed":"france24","parsed":24,"kept":23}
+{"ts":"2026-12-22T10:42:37.670Z","runId":"20261222104236-8ba0","level":"info","event":"collect.feed_ok","feed":"lemonde-politique","parsed":20,"kept":13}
+{"ts":"2026-12-22T10:42:37.670Z","runId":"20261222104236-8ba0","level":"info","event":"collect.feed_ok","feed":"franceinfo-politique","parsed":19,"kept":19}
+{"ts":"2026-12-22T10:42:37.670Z","runId":"20261222104236-8ba0","level":"info","event":"collect.feed_ok","feed":"lemonde-international","parsed":20,"kept":14}
+{"ts":"2026-12-22T10:42:37.670Z","runId":"20261222104236-8ba0","level":"info","event":"collect.feed_ok","feed":"lemonde-eco","parsed":20,"kept":16}
+{"ts":"2026-12-22T10:42:37.670Z","runId":"20261222104236-8ba0","level":"info","event":"collect.feed_ok","feed":"lemonde-pixels","parsed":20,"kept":5}
+{"ts":"2026-12-22T10:42:37.671Z","runId":"20261222104236-8ba0","level":"info","event":"collect.feed_ok","feed":"lemonde-culture","parsed":20,"kept":11}
+{"ts":"2026-12-22T10:42:37.671Z","runId":"20261222104236-8ba0","level":"info","event":"collect.feed_ok","feed":"lemonde-sport","parsed":20,"kept":0}
+{"ts":"2026-12-22T10:42:37.671Z","runId":"20261222104236-8ba0","level":"info","event":"collect.feed_ok","feed":"lemonde-planete","parsed":20,"kept":10}
+{"ts":"2026-12-22T10:42:37.671Z","runId":"20261222104236-8ba0","level":"info","event":"collect.done","items":172}
+{"ts":"2026-12-22T10:42:37.701Z","runId":"20261222104236-8ba0","level":"info","event":"topic.selection","slot":"2026-12-22#1","target":"sport","candidates":172,"rejected":0,"chosen":null}
+{"ts":"2026-12-22T10:42:37.701Z","runId":"20261222104236-8ba0","level":"warn","event":"topic.evergreen_fallback","slot":"2026-12-22#1","theme":"Le commentateur sportif qui découvre que le ballon est rond, une fois de plus","target":"sport"}
+{"ts":"2026-12-22T10:42:54.636Z","runId":"20261222104236-8ba0","level":"info","event":"gemini.call","purpose":"generate","model":"gemini-3.6-flash","inputTokens":4553,"outputTokens":2541,"costUsd":0.025887}
+{"ts":"2026-12-22T10:43:00.395Z","runId":"20261222104236-8ba0","level":"info","event":"gemini.call","purpose":"judge","model":"gemini-3.5-flash-lite","inputTokens":984,"outputTokens":56,"costUsd":0.000435}
+{"ts":"2026-12-22T10:43:00.396Z","runId":"20261222104236-8ba0","level":"info","event":"judge.result","slot":"2026-12-22#1","attempt":1,"humor":8,"coherence":9,"risk":0,"issues":[]}
+{"ts":"2026-12-22T10:43:08.839Z","runId":"20261222104236-8ba0","level":"info","event":"gemini.call","purpose":"image_judge","model":"gemini-3.5-flash-lite","inputTokens":1236,"outputTokens":60,"costUsd":0.000521}
+{"ts":"2026-12-22T10:43:08.840Z","runId":"20261222104236-8ba0","level":"info","event":"image.ok","slot":"2026-12-22#1","bytes":51086,"costUsd":0}
+{"ts":"2026-12-22T10:43:08.851Z","runId":"20261222104236-8ba0","level":"info","event":"publish.ok","slot":"2026-12-22#1","id":"d4dd0333c898","slug":"football-apres-trois-heures-de-direct-les-consultants","url":"/articles/football-apres-trois-heures-de-direct-les-consultants/","attempt":1,"dryRun":false}
+{"ts":"2026-12-22T10:43:08.961Z","runId":"20261222104236-8ba0","level":"info","event":"topic.selection","slot":"2026-12-22#2","target":"culture","candidates":172,"rejected":7,"chosen":"Le « Musée imaginaire d’Oli », plongée dans le cerveau d’un rappeur amateur d’art contemporain","score":3.5}
+{"ts":"2026-12-22T10:43:24.566Z","runId":"20261222104236-8ba0","level":"info","event":"gemini.call","purpose":"generate","model":"gemini-3.6-flash","inputTokens":4668,"outputTokens":2145,"costUsd":0.02309}
+{"ts":"2026-12-22T10:43:24.667Z","runId":"20261222104236-8ba0","level":"warn","event":"validate.deterministic_failed","slot":"2026-12-22#2","attempt":1,"issues":["chapo_trop_long"]}
+{"ts":"2026-12-22T10:43:39.533Z","runId":"20261222104236-8ba0","level":"info","event":"gemini.call","purpose":"generate","model":"gemini-3.6-flash","inputTokens":4718,"outputTokens":3014,"costUsd":0.029682}
+{"ts":"2026-12-22T10:43:50.693Z","runId":"20261222104236-8ba0","level":"info","event":"gemini.call","purpose":"judge","model":"gemini-3.5-flash-lite","inputTokens":938,"outputTokens":128,"costUsd":0.000601}
+{"ts":"2026-12-22T10:43:50.693Z","runId":"20261222104236-8ba0","level":"info","event":"judge.result","slot":"2026-12-22#2","attempt":2,"humor":7,"coherence":9,"risk":1,"issues":[]}
+{"ts":"2026-12-22T10:43:50.708Z","runId":"20261222104236-8ba0","level":"info","event":"publish.ok","slot":"2026-12-22#2","id":"198a650e0bdc","slug":"grand-palais-la-mise-en-reserve-d-un-tableau-par-un-rappeur","url":"/articles/grand-palais-la-mise-en-reserve-d-un-tableau-par-un-rappeur/","attempt":2,"dryRun":false}
+{"ts":"2026-12-22T10:43:50.946Z","runId":"20261222104236-8ba0","level":"info","event":"collect.feed_ok","feed":"franceinfo-une","parsed":30,"kept":25}
+{"ts":"2026-12-22T10:43:50.946Z","runId":"20261222104236-8ba0","level":"info","event":"collect.feed_ok","feed":"lemonde-une","parsed":16,"kept":16}
+{"ts":"2026-12-22T10:43:50.946Z","runId":"20261222104236-8ba0","level":"info","event":"collect.feed_ok","feed":"liberation","parsed":20,"kept":20}
+{"ts":"2026-12-22T10:43:50.946Z","runId":"20261222104236-8ba0","level":"info","event":"collect.feed_ok","feed":"france24","parsed":24,"kept":23}
+{"ts":"2026-12-22T10:43:50.946Z","runId":"20261222104236-8ba0","level":"info","event":"collect.feed_ok","feed":"lemonde-politique","parsed":20,"kept":13}
+{"ts":"2026-12-22T10:43:50.947Z","runId":"20261222104236-8ba0","level":"info","event":"collect.feed_ok","feed":"franceinfo-politique","parsed":19,"kept":19}
+{"ts":"2026-12-22T10:43:50.947Z","runId":"20261222104236-8ba0","level":"info","event":"collect.feed_ok","feed":"lemonde-international","parsed":20,"kept":14}
+{"ts":"2026-12-22T10:43:50.947Z","runId":"20261222104236-8ba0","level":"info","event":"collect.feed_ok","feed":"lemonde-eco","parsed":20,"kept":16}
+{"ts":"2026-12-22T10:43:50.947Z","runId":"20261222104236-8ba0","level":"info","event":"collect.feed_ok","feed":"lemonde-pixels","parsed":20,"kept":5}
+{"ts":"2026-12-22T10:43:50.947Z","runId":"20261222104236-8ba0","level":"info","event":"collect.feed_ok","feed":"lemonde-culture","parsed":20,"kept":11}
+{"ts":"2026-12-22T10:43:50.947Z","runId":"20261222104236-8ba0","level":"info","event":"collect.feed_ok","feed":"lemonde-sport","parsed":20,"kept":0}
+{"ts":"2026-12-22T10:43:50.947Z","runId":"20261222104236-8ba0","level":"info","event":"collect.feed_ok","feed":"lemonde-planete","parsed":20,"kept":10}
+{"ts":"2026-12-22T10:43:59.424Z","runId":"20261222104236-8ba0","level":"info","event":"gemini.call","purpose":"caricature","model":"gemini-3.6-flash","inputTokens":298,"outputTokens":1277,"costUsd":0.010025}
+{"ts":"2026-12-22T10:44:03.478Z","runId":"20261222104236-8ba0","level":"info","event":"gemini.call","purpose":"image_judge","model":"gemini-3.5-flash-lite","inputTokens":1251,"outputTokens":93,"costUsd":0.000608}
+{"ts":"2026-12-22T10:44:03.478Z","runId":"20261222104236-8ba0","level":"warn","event":"image.rejected","slot":"caricature#2026-12-22","problems":["The central figure strongly resembles a real recognizable politician.","There is unreadable but present garbled text on the chair backs."],"flags":{"person":true,"text":true,"photo":false,"disturbing":false}}
