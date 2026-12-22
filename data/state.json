@@ -11199,8 +11199,16 @@
       "title": "Avec la création d’Orizera, nouveau mastodonte français de l’agroalimentaire, «il y a un risque que les agriculteurs soient les laissés-pour-compte»",
       "url": "https://www.liberation.fr/environnement/agriculture/avec-la-creation-dorizera-nouveau-mastodonte-francais-de-lagroalimentaire-il-y-a-un-risque-que-les-agriculteurs-soient-les-laisses-pour-compte-20261221_3MQ5TEGHKRCLLAV3R3BTUVYHPA/",
       "category": "editos",
-      "seenAt": "2026-12-22T08:12:46.731Z",
+      "seenAt": "2026-12-22T08:42:38.388Z",
       "status": "in_progress"
+    },
+    "add96a38a06a": {
+      "title": "Cancer du pancréas : Valérie Paecht porte plainte contre Sébastien Lecornu et Stéphanie Rist pour «non-assistance à personne en péril»",
+      "url": "https://www.liberation.fr/societe/sante/cancer-du-pancreas-valerie-paecht-porte-plainte-contre-sebastien-lecornu-et-stephanie-rist-pour-non-assistance-a-personne-en-peril-20261222_KL23MIJWBVBYRNMDQERTP5GGSE/",
+      "category": "societe",
+      "seenAt": "2026-12-22T08:42:38.388Z",
+      "status": "excluded",
+      "reason": "sensitive"
     }
   },
   "slots": {
@@ -13443,16 +13451,16 @@
     },
     "2026-12-22": {
       "0": {
-        "attempts": 1,
+        "attempts": 2,
         "status": "failed",
-        "startedAt": "2026-12-22T08:12:46.731Z",
+        "startedAt": "2026-12-22T08:42:38.388Z",
         "lastError": "gemini_unavailable: Gemini indisponible apres 2 tentatives (503): {\"error\":{\"code\":503,\"message\":\"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\"status\":\"UNAVAILABLE\"}}"
       }
     }
   },
   "lastRun": {
-    "at": "2026-12-22T08:12:46.356Z",
-    "runId": "20261222081246-3062",
+    "at": "2026-12-22T08:42:37.739Z",
+    "runId": "20261222084237-6a8b",
     "published": 0,
     "stopped": "gemini_unavailable"
   },

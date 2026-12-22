@@ -17,3 +17,22 @@
 {"ts":"2026-12-22T08:12:52.417Z","runId":"20261222081246-3062","level":"warn","event":"gemini.fallback_model","from":"gemini-3.6-flash","to":"gemini-3.8-flash"}
 {"ts":"2026-12-22T08:12:54.361Z","runId":"20261222081246-3062","level":"warn","event":"gemini.retry","purpose":"generate","status":503,"attempt":1,"delayMs":4941}
 {"ts":"2026-12-22T08:14:27.834Z","runId":"20261222081246-3062","level":"error","event":"cycle.stopped","reason":"gemini_unavailable","error":"Gemini indisponible apres 2 tentatives (503): {\"error\":{\"code\":503,\"message\":\"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\"status\":\"UNAVAILABLE\"}}"}
+{"ts":"2026-12-22T08:42:38.017Z","runId":"20261222084237-6a8b","level":"info","event":"cycle.start","date":"2026-12-22","due":["2026-12-22#0","2026-12-22#1"],"remainingToday":5,"dryRun":false}
+{"ts":"2026-12-22T08:42:38.386Z","runId":"20261222084237-6a8b","level":"info","event":"collect.feed_ok","feed":"franceinfo-une","parsed":27,"kept":25}
+{"ts":"2026-12-22T08:42:38.386Z","runId":"20261222084237-6a8b","level":"info","event":"collect.feed_ok","feed":"lemonde-une","parsed":16,"kept":16}
+{"ts":"2026-12-22T08:42:38.386Z","runId":"20261222084237-6a8b","level":"info","event":"collect.feed_ok","feed":"liberation","parsed":20,"kept":20}
+{"ts":"2026-12-22T08:42:38.386Z","runId":"20261222084237-6a8b","level":"info","event":"collect.feed_ok","feed":"france24","parsed":24,"kept":23}
+{"ts":"2026-12-22T08:42:38.386Z","runId":"20261222084237-6a8b","level":"info","event":"collect.feed_ok","feed":"lemonde-politique","parsed":20,"kept":17}
+{"ts":"2026-12-22T08:42:38.386Z","runId":"20261222084237-6a8b","level":"info","event":"collect.feed_ok","feed":"franceinfo-politique","parsed":19,"kept":19}
+{"ts":"2026-12-22T08:42:38.387Z","runId":"20261222084237-6a8b","level":"info","event":"collect.feed_ok","feed":"lemonde-international","parsed":20,"kept":11}
+{"ts":"2026-12-22T08:42:38.387Z","runId":"20261222084237-6a8b","level":"info","event":"collect.feed_ok","feed":"lemonde-eco","parsed":20,"kept":17}
+{"ts":"2026-12-22T08:42:38.387Z","runId":"20261222084237-6a8b","level":"info","event":"collect.feed_ok","feed":"lemonde-pixels","parsed":20,"kept":2}
+{"ts":"2026-12-22T08:42:38.387Z","runId":"20261222084237-6a8b","level":"info","event":"collect.feed_ok","feed":"lemonde-culture","parsed":20,"kept":12}
+{"ts":"2026-12-22T08:42:38.387Z","runId":"20261222084237-6a8b","level":"info","event":"collect.feed_ok","feed":"lemonde-sport","parsed":20,"kept":1}
+{"ts":"2026-12-22T08:42:38.387Z","runId":"20261222084237-6a8b","level":"info","event":"collect.feed_ok","feed":"lemonde-planete","parsed":20,"kept":8}
+{"ts":"2026-12-22T08:42:38.387Z","runId":"20261222084237-6a8b","level":"info","event":"collect.done","items":171}
+{"ts":"2026-12-22T08:42:38.974Z","runId":"20261222084237-6a8b","level":"info","event":"topic.selection","slot":"2026-12-22#0","target":"editos","candidates":171,"rejected":2,"chosen":"Avec la création d’Orizera, nouveau mastodonte français de l’agroalimentaire, «il y a un risque que les agriculteurs soient les laissés-pour-compte»","score":8}
+{"ts":"2026-12-22T08:42:39.235Z","runId":"20261222084237-6a8b","level":"warn","event":"gemini.retry","purpose":"generate","status":503,"attempt":1,"delayMs":4551}
+{"ts":"2026-12-22T08:42:46.014Z","runId":"20261222084237-6a8b","level":"warn","event":"gemini.fallback_model","from":"gemini-3.6-flash","to":"gemini-3.8-flash"}
+{"ts":"2026-12-22T08:42:46.540Z","runId":"20261222084237-6a8b","level":"warn","event":"gemini.retry","purpose":"generate","status":503,"attempt":1,"delayMs":4783}
+{"ts":"2026-12-22T08:42:52.732Z","runId":"20261222084237-6a8b","level":"error","event":"cycle.stopped","reason":"gemini_unavailable","error":"Gemini indisponible apres 2 tentatives (503): {\"error\":{\"code\":503,\"message\":\"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\"status\":\"UNAVAILABLE\"}}"}
