@@ -210,3 +210,22 @@
 {"ts":"2026-12-22T11:48:06.891Z","runId":"20261222114236-556e","level":"info","event":"gemini.call","purpose":"caricature","model":"gemini-3.8-flash","inputTokens":294,"outputTokens":607,"costUsd":0.004994}
 {"ts":"2026-12-22T11:48:12.123Z","runId":"20261222114236-556e","level":"info","event":"gemini.call","purpose":"image_judge","model":"gemini-3.5-flash-lite","inputTokens":1257,"outputTokens":77,"costUsd":0.00057}
 {"ts":"2026-12-22T11:48:12.124Z","runId":"20261222114236-556e","level":"warn","event":"image.rejected","slot":"caricature#2026-12-22","problems":["Presence of readable text or fake logo on the robot"],"flags":{"person":false,"text":true,"photo":false,"disturbing":false}}
+{"ts":"2026-12-22T12:33:40.973Z","runId":"20261222123340-b27b","level":"info","event":"cycle.start","date":"2026-12-22","due":["2026-12-22#3","2026-12-22#4"],"remainingToday":3,"dryRun":false}
+{"ts":"2026-12-22T12:33:41.955Z","runId":"20261222123340-b27b","level":"info","event":"collect.feed_ok","feed":"franceinfo-une","parsed":28,"kept":25}
+{"ts":"2026-12-22T12:33:41.955Z","runId":"20261222123340-b27b","level":"info","event":"collect.feed_ok","feed":"lemonde-une","parsed":16,"kept":15}
+{"ts":"2026-12-22T12:33:41.956Z","runId":"20261222123340-b27b","level":"info","event":"collect.feed_ok","feed":"liberation","parsed":20,"kept":20}
+{"ts":"2026-12-22T12:33:41.956Z","runId":"20261222123340-b27b","level":"info","event":"collect.feed_ok","feed":"france24","parsed":24,"kept":24}
+{"ts":"2026-12-22T12:33:41.956Z","runId":"20261222123340-b27b","level":"info","event":"collect.feed_ok","feed":"lemonde-politique","parsed":20,"kept":16}
+{"ts":"2026-12-22T12:33:41.956Z","runId":"20261222123340-b27b","level":"info","event":"collect.feed_ok","feed":"franceinfo-politique","parsed":19,"kept":19}
+{"ts":"2026-12-22T12:33:41.956Z","runId":"20261222123340-b27b","level":"info","event":"collect.feed_ok","feed":"lemonde-international","parsed":20,"kept":12}
+{"ts":"2026-12-22T12:33:41.956Z","runId":"20261222123340-b27b","level":"info","event":"collect.feed_ok","feed":"lemonde-eco","parsed":20,"kept":15}
+{"ts":"2026-12-22T12:33:41.956Z","runId":"20261222123340-b27b","level":"info","event":"collect.feed_ok","feed":"lemonde-pixels","parsed":20,"kept":4}
+{"ts":"2026-12-22T12:33:41.956Z","runId":"20261222123340-b27b","level":"info","event":"collect.feed_ok","feed":"lemonde-culture","parsed":20,"kept":13}
+{"ts":"2026-12-22T12:33:41.956Z","runId":"20261222123340-b27b","level":"info","event":"collect.feed_ok","feed":"lemonde-sport","parsed":20,"kept":0}
+{"ts":"2026-12-22T12:33:41.956Z","runId":"20261222123340-b27b","level":"info","event":"collect.feed_ok","feed":"lemonde-planete","parsed":20,"kept":11}
+{"ts":"2026-12-22T12:33:41.956Z","runId":"20261222123340-b27b","level":"info","event":"collect.done","items":174}
+{"ts":"2026-12-22T12:33:42.072Z","runId":"20261222123340-b27b","level":"info","event":"topic.selection","slot":"2026-12-22#3","target":"economie","candidates":174,"rejected":9,"chosen":"De Kant au code : que font des philosophes dans les entreprises d’IA ?","score":5}
+{"ts":"2026-12-22T12:35:11.195Z","runId":"20261222123340-b27b","level":"warn","event":"gemini.retry","purpose":"generate","status":504,"attempt":1,"delayMs":4718}
+{"ts":"2026-12-22T12:36:45.458Z","runId":"20261222123340-b27b","level":"warn","event":"gemini.fallback_model","from":"gemini-3.6-flash","to":"gemini-3.8-flash"}
+{"ts":"2026-12-22T12:36:53.687Z","runId":"20261222123340-b27b","level":"warn","event":"gemini.retry","purpose":"generate","status":503,"attempt":1,"delayMs":4211}
+{"ts":"2026-12-22T12:37:15.324Z","runId":"20261222123340-b27b","level":"error","event":"cycle.stopped","reason":"gemini_unavailable","error":"Gemini indisponible apres 2 tentatives (504): {\"error\":{\"code\":504,\"message\":\"Deadline expired before operation could complete.\",\"status\":\"DEADLINE_EXCEEDED\"}}"}
