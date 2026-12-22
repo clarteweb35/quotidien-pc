@@ -13570,7 +13570,7 @@
     "2026-12-22": {
       "0": {
         "attempts": 3,
-        "status": "failed",
+        "status": "abandoned",
         "startedAt": "2026-12-22T09:13:00.245Z",
         "lastError": "gemini_unavailable: Gemini indisponible apres 2 tentatives (503): {\"error\":{\"code\":503,\"message\":\"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\"status\":\"UNAVAILABLE\"}}"
       },
@@ -13594,9 +13594,14 @@
       },
       "3": {
         "attempts": 3,
-        "status": "failed",
+        "status": "abandoned",
         "startedAt": "2026-12-22T12:33:41.957Z",
         "lastError": "gemini_unavailable: Gemini indisponible apres 2 tentatives (504): {\"error\":{\"code\":504,\"message\":\"Deadline expired before operation could complete.\",\"status\":\"DEADLINE_EXCEEDED\"}}"
+      },
+      "4": {
+        "attempts": 0,
+        "status": "abandoned",
+        "lastError": "fenetre_de_rattrapage_depassee"
       }
     }
   },
