@@ -11016,7 +11016,7 @@
       "title": "Le sacre des « Etouffeuses » : les Françaises de nouveau reines d’Europe du handball",
       "url": "https://www.lemonde.fr/sport/article/2026/12/20/le-sacre-des-etouffeuses-les-francaises-a-nouveau-reines-d-europe-du-handball_6823788_3242.html",
       "category": "sport",
-      "seenAt": "2026-12-21T12:51:21.660Z",
+      "seenAt": "2026-12-22T09:42:44.901Z",
       "status": "in_progress"
     },
     "c6b93c47df78": {
@@ -13494,12 +13494,18 @@
         "status": "failed",
         "startedAt": "2026-12-22T09:13:00.245Z",
         "lastError": "gemini_unavailable: Gemini indisponible apres 2 tentatives (503): {\"error\":{\"code\":503,\"message\":\"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\"status\":\"UNAVAILABLE\"}}"
+      },
+      "1": {
+        "attempts": 1,
+        "status": "failed",
+        "startedAt": "2026-12-22T09:42:44.901Z",
+        "lastError": "gemini_unavailable: Gemini indisponible apres 2 tentatives (503): {\"error\":{\"code\":503,\"message\":\"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\"status\":\"UNAVAILABLE\"}}"
       }
     }
   },
   "lastRun": {
-    "at": "2026-12-22T09:12:59.917Z",
-    "runId": "20261222091259-85e4",
+    "at": "2026-12-22T09:42:43.931Z",
+    "runId": "20261222094243-7ec7",
     "published": 0,
     "stopped": "gemini_unavailable"
   },
