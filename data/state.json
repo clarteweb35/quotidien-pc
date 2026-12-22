@@ -1,54 +1,6 @@
 {
   "version": 1,
   "topics": {
-    "267cc360f878": {
-      "title": "En Pologne, les tensions politiques exacerbées après l'attaque de Cracovie",
-      "url": "https://www.france24.com/fr/europe/20261109-pologne-tensions-politiques-exacerb%C3%A9es-apr%C3%A8s-attaque-cracovie-extreme-droite-tusk",
-      "category": "monde",
-      "seenAt": "2026-11-09T13:46:52.298Z",
-      "status": "excluded",
-      "reason": "sensitive"
-    },
-    "f2169002fea2": {
-      "title": "Nvidia : son patron au cœur d'une affaire d'espionnage chinois",
-      "url": "https://www.france24.com/fr/%C3%A9missions/info-%C3%A9co/20261109-nvidia-son-patron-au-c%C5%93ur-d-une-affaire-d-espionnage-chinois",
-      "category": "monde",
-      "seenAt": "2026-11-09T13:46:52.298Z",
-      "status": "excluded",
-      "reason": "sensitive"
-    },
-    "6e7c46af50ee": {
-      "title": "A Gaza, la détresse des habitants après les pluies diluviennes qui ont submergé des dizaines de milliers d’abris de fortune",
-      "url": "https://www.lemonde.fr/international/article/2026/11/09/a-gaza-la-detresse-des-habitants-apres-les-pluies-diluviennes-qui-ont-submerge-des-dizaines-de-milliers-d-abris-de-fortune_6808645_3210.html",
-      "category": "monde",
-      "seenAt": "2026-11-09T13:46:52.298Z",
-      "status": "excluded",
-      "reason": "sensitive"
-    },
-    "bb1331918810": {
-      "title": "La fermeture du journal « Novaïa Gazeta », la fin d’un repère pour l’« autre Russie »",
-      "url": "https://www.lemonde.fr/idees/article/2026/11/09/la-fermeture-de-novaia-gazeta-la-fin-d-un-repere-pour-l-autre-russie_6808564_3232.html",
-      "category": "monde",
-      "seenAt": "2026-11-09T13:46:52.298Z",
-      "status": "excluded",
-      "reason": "sensitive"
-    },
-    "93846a641039": {
-      "title": "Guerre en Ukraine : Marco Rubio fait état de progrès pour l’« architecture de sécurité » après la guerre. Retrouvez les informations du 1ᵉʳ au 8 novembre.",
-      "url": "https://www.lemonde.fr/international/live/2026/11/09/en-direct-guerre-en-ukraine-marco-rubio-fait-etat-de-progres-pour-l-architecture-de-securite-apres-la-guerre_6803934_3210.html",
-      "category": "monde",
-      "seenAt": "2026-11-09T13:46:52.298Z",
-      "status": "excluded",
-      "reason": "sensitive"
-    },
-    "00740e2e59fa": {
-      "title": "Sénégal : au moins 35 morts dans le naufrage d’une pirogue de migrants",
-      "url": "https://www.lemonde.fr/afrique/article/2026/11/08/senegal-au-moins-34-morts-dans-le-naufrage-d-une-pirogue-de-migrants_6808424_3213.html",
-      "category": "monde",
-      "seenAt": "2026-11-09T13:46:52.298Z",
-      "status": "excluded",
-      "reason": "sensitive"
-    },
     "3016e771da5e": {
       "title": "Guerre en Ukraine : 400 000 morts russes ?",
       "url": "https://www.france24.com/fr/vid%C3%A9o/20261110-guerre-en-ukraine-400-000-morts-russes",
@@ -11066,6 +11018,189 @@
       "category": "sport",
       "seenAt": "2026-12-21T12:51:21.660Z",
       "status": "in_progress"
+    },
+    "c6b93c47df78": {
+      "title": "Le nombre de mineurs mis en cause dans un trafic de stupéfiants a bondi de 55% sur les dix dernières années, selon un rapport de l'Office antistupéfiants",
+      "url": "https://www.franceinfo.fr/societe/drogue/info-franceinfo-le-nombre-de-mineurs-mis-en-cause-dans-un-trafic-de-stupefiants-a-bondi-de-55-sur-les-10-dernieres-annees-selon-un-rapport-de-l-office-antistupefiants_8339189.html#xtor=RSS-3-[lestitres]",
+      "category": "societe",
+      "seenAt": "2026-12-22T08:12:46.731Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "eff6697bb939": {
+      "title": "Au Pérou, une coulée de boue a fait au moins 25 morts, selon un nouveau bilan après cinq jours de recherches",
+      "url": "https://www.franceinfo.fr/environnement/crise-climatique/el-nino/au-perou-une-coulee-de-boue-a-fait-au-moins-25-morts-selon-un-nouveau-bilan-apres-cinq-jours-de-recherches_8339534.html#xtor=RSS-3-[lestitres]",
+      "category": "societe",
+      "seenAt": "2026-12-22T08:12:46.731Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "aefa35fe1184": {
+      "title": "Denzel, l'enfant placé de la communauté des gens du voyage dans le Morbihan, pourrait être confié à des membres de sa famille avant Noël",
+      "url": "https://www.franceinfo.fr/faits-divers/denzel-l-enfant-place-de-la-communaute-des-gens-du-voyage-pourrait-etre-confie-a-sa-famille-avant-noel_8339066.html#xtor=RSS-3-[lestitres]",
+      "category": "societe",
+      "seenAt": "2026-12-22T08:12:46.731Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "e397bcfadcb1": {
+      "title": "Une patiente souffrant d'un cancer du pancréas annonce avoir déposé plainte à la CJR contre la ministre de la Santé Stéphanie Rist pour \"non-assistance à personne en péril\"",
+      "url": "https://www.franceinfo.fr/societe/justice/info-radio-france-une-patiente-souffrant-d-un-cancer-du-pancreas-veut-saisir-la-cjr-contre-la-ministre-de-la-sante-stephanie-rist-pour-non-assistance-a-personne-en-peril_8339018.html#xtor=RSS-3-[lestitres]",
+      "category": "societe",
+      "seenAt": "2026-12-22T08:12:46.731Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "e4c7096e5ce1": {
+      "title": "Des victimes de violences sexuelles demandent au pape de ne pas nommer cardinal l'archevêque de Paris",
+      "url": "https://www.franceinfo.fr/societe/religion/pedophilie-de-l-eglise/des-victimes-de-violences-sexuelles-demandent-au-pape-de-ne-pas-nommer-cardinal-l-archeveque-de-paris_8339111.html#xtor=RSS-3-[lestitres]",
+      "category": "societe",
+      "seenAt": "2026-12-22T08:12:46.731Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "8bfd5e985e5b": {
+      "title": "Philip Young condamné à la prison à vie pour avoir drogué, violé et livré sa femme Joanne à des inconnus pendant treize ans",
+      "url": "https://www.franceinfo.fr/faits-divers/affaire-des-viols-de-mazan/philip-young-condamne-a-la-prison-a-vie-pour-avoir-drogue-viole-et-livre-sa-femme-joanne-a-des-inconnus-pendant-treize-ans_8338802.html#xtor=RSS-3-[lestitres]",
+      "category": "societe",
+      "seenAt": "2026-12-22T08:12:46.731Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "75ecb46015e6": {
+      "title": "Elon Musk et SpaceX dotent les \"comptes Trump\" pour les enfants américains de 20 milliards d'euros en actions",
+      "url": "https://www.franceinfo.fr/monde/usa/elon-musk-et-spacex-dotent-les-comptes-trump-pour-les-enfants-americains-de-20-milliards-d-euros-en-actions_8339210.html#xtor=RSS-3-[lestitres]",
+      "category": "societe",
+      "seenAt": "2026-12-22T08:12:46.731Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "afd8a1e0f375": {
+      "title": "LFI et la police : une guerre des mots et un programme de réforme « de la cave au grenier » pour l’élection présidentielle de 2027",
+      "url": "https://www.lemonde.fr/societe/article/2026/12/22/lfi-et-la-police-une-guerre-des-mots-et-un-programme-de-reforme-de-la-cave-au-grenier-pour-l-election-presidentielle-de-2027_6824404_3224.html",
+      "category": "societe",
+      "seenAt": "2026-12-22T08:12:46.731Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "692c67e576a0": {
+      "title": "Comment on a redonné vie à une mangrove disparue en Nouvelle-Calédonie",
+      "url": "https://www.lemonde.fr/chaleur-humaine/article/2026/12/22/comment-on-a-redonne-vie-a-une-mangrove-disparue-en-nouvelle-caledonie_6824305_6125299.html",
+      "category": "societe",
+      "seenAt": "2026-12-22T08:12:46.731Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "f0a527351a64": {
+      "title": "EN DIRECT, guerre en Ukraine : la Russie prépare de nouvelles frappes de missiles contre le territoire ukrainien, selon Volodymyr Zelensky",
+      "url": "https://www.lemonde.fr/international/live/2026/12/22/en-direct-guerre-en-ukraine-la-russie-prepare-de-nouvelles-frappes-de-missiles-contre-le-territoire-ukrainien-selon-volodymyr-zelensky_6823647_3210.html",
+      "category": "societe",
+      "seenAt": "2026-12-22T08:12:46.731Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "de49add41061": {
+      "title": "La nomination de Laurent Ulrich comme cardinal contestée par des victimes de violences sexuelles qui mettent en cause sa gestion à Lille",
+      "url": "https://www.lemonde.fr/societe/article/2026/12/22/la-nomination-de-laurent-ulrich-comme-cardinal-contestee-par-des-victimes-de-violences-sexuelles-qui-mettent-en-cause-sa-gestion-a-lille_6824206_3224.html",
+      "category": "societe",
+      "seenAt": "2026-12-22T08:12:46.731Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "df6b8d2951a7": {
+      "title": "Couacs en série, demande de suspension et moratoires aux Etats-Unis : les jouets IA vont-ils passer un mauvais réveillon ?",
+      "url": "https://www.liberation.fr/economie/economie-numerique/couacs-en-serie-demande-de-suspension-et-moratoire-aux-etats-unis-les-jouets-ia-vont-ils-passer-un-mauvais-reveillon-20261222_H3NFVKYAXVGK5JLZ53B4D6AROM/",
+      "category": "societe",
+      "seenAt": "2026-12-22T08:12:46.731Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "3009e4d6cc95": {
+      "title": "Noël à l’Opéra de Kyiv : «J’ai envie de me plonger dans une atmosphère de beauté»",
+      "url": "https://www.liberation.fr/international/europe/noel-a-lopera-de-kyiv-jai-envie-de-me-plonger-dans-une-atmosphere-de-beaute-20261221_OW7SGLLO2BA27NE3T6L3NLDS74/",
+      "category": "societe",
+      "seenAt": "2026-12-22T08:12:46.731Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "eaac9fdf1977": {
+      "title": "Morbihan : après la mobilisation de la communauté des gens du voyage, le jeune Denzel finalement confié à des membres de sa famille",
+      "url": "https://www.liberation.fr/societe/morbihan-apres-la-mobilisation-de-la-communaute-des-gens-du-voyage-le-jeune-denzel-finalement-confie-a-des-membres-de-sa-famille-20261221_5FVDPBP5UZARXLASQBOHN4DXGQ/",
+      "category": "societe",
+      "seenAt": "2026-12-22T08:12:46.731Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "8c3fb070f792": {
+      "title": "Cancer du pancréas : Stéphanie Paecht porte plainte contre Sébastien Lecornu et Stéphanie Rist pour «non-assistance à personne en péril»",
+      "url": "https://www.liberation.fr/societe/sante/cancer-du-pancreas-stephanie-paecht-porte-plainte-contre-sebastien-lecornu-et-stephanie-rist-pour-non-assistance-a-personne-en-peril-20261221_KL23MIJWBVBYRNMDQERTP5GGSE/",
+      "category": "societe",
+      "seenAt": "2026-12-22T08:12:46.731Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "1ec312bfab30": {
+      "title": "Après Awen et Céline, l’urgence de faire de l’Ecole un lieu sûr pour les élèves trans",
+      "url": "https://www.liberation.fr/idees-et-debats/tribunes/apres-awen-et-celine-lurgence-de-faire-de-lecole-un-lieu-sur-pour-les-eleves-trans-20261222_XSNOMKVPFRCPBMKBGD6KJWKUGA/",
+      "category": "societe",
+      "seenAt": "2026-12-22T08:12:46.731Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "7bc5d6650c1b": {
+      "title": "La comédienne Geneviève Bujold est morte à l’âge de 84 ans",
+      "url": "https://www.liberation.fr/culture/cinema/la-comedienne-genevieve-bujold-est-morte-a-lage-de-84-ans-20261221_4YIAEO2V2VCPZDD3HKJR2PF3BY/",
+      "category": "societe",
+      "seenAt": "2026-12-22T08:12:46.731Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "c3ae5895afcc": {
+      "title": "\"On plaisante sur le fait de mourir en dansant\" : à Kiev, la techno aide Daryna à vivre avec la guerre",
+      "url": "https://www.france24.com/fr/europe/20261222-ukraine-guerre-russie-techno-kiev-mourir-dansant-daryna-rave",
+      "category": "monde",
+      "seenAt": "2026-12-22T08:12:46.731Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "563980c31241": {
+      "title": "Procès Maradona : la justice rend son verdict sur les responsabilités dans la mort du \"Pibe de oro\"",
+      "url": "https://www.france24.com/fr/am%C3%A9riques/20261222-proc%C3%A8s-maradona-la-justice-rend-son-verdict-sur-les-responsabilit%C3%A9s-dans-la-mort-du-pibe-de-oro",
+      "category": "monde",
+      "seenAt": "2026-12-22T08:12:46.731Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "6af193e0071e": {
+      "title": "Projet d'attentat : LFI déplore un manque de communication, le parquet antiterroriste temporise",
+      "url": "https://www.france24.com/fr/france/20261221-projet-d-attentat-le-ministre-de-l-int%C3%A9rieur-nu%C3%B1ez-accus%C3%A9-par-lfi-de-minimiser-les-menaces",
+      "category": "monde",
+      "seenAt": "2026-12-22T08:12:46.731Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "57bb49b2f9f2": {
+      "title": "Au Pérou, les recherches s’achèvent après la coulée de boue qui a fait 25 morts dans un village de montagne",
+      "url": "https://www.lemonde.fr/international/article/2026/12/22/au-perou-les-recherches-s-achevent-apres-la-coulee-de-boue-qui-a-fait-25-morts-dans-un-village-de-montagne_6824173_3210.html",
+      "category": "monde",
+      "seenAt": "2026-12-22T08:12:46.731Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "e1afb7dbfc0a": {
+      "title": "Jean-Noël Barrot effectue une entrée courte mais symbolique dans la bande de Gaza",
+      "url": "https://www.lemonde.fr/international/article/2026/12/21/jean-noel-barrot-effectue-une-entree-courte-mais-symbolique-dans-la-bande-de-gaza_6824127_3210.html",
+      "category": "monde",
+      "seenAt": "2026-12-22T08:12:46.731Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "66aa349ffaff": {
+      "title": "Avec la création d’Orizera, nouveau mastodonte français de l’agroalimentaire, «il y a un risque que les agriculteurs soient les laissés-pour-compte»",
+      "url": "https://www.liberation.fr/environnement/agriculture/avec-la-creation-dorizera-nouveau-mastodonte-francais-de-lagroalimentaire-il-y-a-un-risque-que-les-agriculteurs-soient-les-laisses-pour-compte-20261221_3MQ5TEGHKRCLLAV3R3BTUVYHPA/",
+      "category": "editos",
+      "seenAt": "2026-12-22T08:12:46.731Z",
+      "status": "in_progress"
     }
   },
   "slots": {
@@ -13305,11 +13440,19 @@
         "startedAt": "2026-12-21T12:51:21.660Z",
         "lastError": "gemini_unavailable: Gemini indisponible apres 2 tentatives (503): {\"error\":{\"code\":503,\"message\":\"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\"status\":\"UNAVAILABLE\"}}"
       }
+    },
+    "2026-12-22": {
+      "0": {
+        "attempts": 1,
+        "status": "failed",
+        "startedAt": "2026-12-22T08:12:46.731Z",
+        "lastError": "gemini_unavailable: Gemini indisponible apres 2 tentatives (503): {\"error\":{\"code\":503,\"message\":\"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\"status\":\"UNAVAILABLE\"}}"
+      }
     }
   },
   "lastRun": {
-    "at": "2026-12-21T12:51:20.018Z",
-    "runId": "20261221125120-a0ec",
+    "at": "2026-12-22T08:12:46.356Z",
+    "runId": "20261222081246-3062",
     "published": 0,
     "stopped": "gemini_unavailable"
   },
