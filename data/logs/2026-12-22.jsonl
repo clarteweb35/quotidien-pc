@@ -138,3 +138,38 @@
 {"ts":"2026-12-22T10:43:59.424Z","runId":"20261222104236-8ba0","level":"info","event":"gemini.call","purpose":"caricature","model":"gemini-3.6-flash","inputTokens":298,"outputTokens":1277,"costUsd":0.010025}
 {"ts":"2026-12-22T10:44:03.478Z","runId":"20261222104236-8ba0","level":"info","event":"gemini.call","purpose":"image_judge","model":"gemini-3.5-flash-lite","inputTokens":1251,"outputTokens":93,"costUsd":0.000608}
 {"ts":"2026-12-22T10:44:03.478Z","runId":"20261222104236-8ba0","level":"warn","event":"image.rejected","slot":"caricature#2026-12-22","problems":["The central figure strongly resembles a real recognizable politician.","There is unreadable but present garbled text on the chair backs."],"flags":{"person":true,"text":true,"photo":false,"disturbing":false}}
+{"ts":"2026-12-22T11:12:36.405Z","runId":"20261222111236-5d8e","level":"info","event":"cycle.start","date":"2026-12-22","due":["2026-12-22#3","2026-12-22#4"],"remainingToday":3,"dryRun":false}
+{"ts":"2026-12-22T11:12:37.529Z","runId":"20261222111236-5d8e","level":"info","event":"collect.feed_ok","feed":"franceinfo-une","parsed":30,"kept":25}
+{"ts":"2026-12-22T11:12:37.530Z","runId":"20261222111236-5d8e","level":"info","event":"collect.feed_ok","feed":"lemonde-une","parsed":16,"kept":16}
+{"ts":"2026-12-22T11:12:37.530Z","runId":"20261222111236-5d8e","level":"info","event":"collect.feed_ok","feed":"liberation","parsed":20,"kept":20}
+{"ts":"2026-12-22T11:12:37.530Z","runId":"20261222111236-5d8e","level":"info","event":"collect.feed_ok","feed":"france24","parsed":24,"kept":23}
+{"ts":"2026-12-22T11:12:37.530Z","runId":"20261222111236-5d8e","level":"info","event":"collect.feed_ok","feed":"lemonde-politique","parsed":20,"kept":13}
+{"ts":"2026-12-22T11:12:37.530Z","runId":"20261222111236-5d8e","level":"info","event":"collect.feed_ok","feed":"franceinfo-politique","parsed":19,"kept":19}
+{"ts":"2026-12-22T11:12:37.530Z","runId":"20261222111236-5d8e","level":"info","event":"collect.feed_ok","feed":"lemonde-international","parsed":20,"kept":14}
+{"ts":"2026-12-22T11:12:37.530Z","runId":"20261222111236-5d8e","level":"info","event":"collect.feed_ok","feed":"lemonde-eco","parsed":20,"kept":15}
+{"ts":"2026-12-22T11:12:37.530Z","runId":"20261222111236-5d8e","level":"info","event":"collect.feed_ok","feed":"lemonde-pixels","parsed":20,"kept":5}
+{"ts":"2026-12-22T11:12:37.530Z","runId":"20261222111236-5d8e","level":"info","event":"collect.feed_ok","feed":"lemonde-culture","parsed":20,"kept":11}
+{"ts":"2026-12-22T11:12:37.530Z","runId":"20261222111236-5d8e","level":"info","event":"collect.feed_ok","feed":"lemonde-sport","parsed":20,"kept":0}
+{"ts":"2026-12-22T11:12:37.530Z","runId":"20261222111236-5d8e","level":"info","event":"collect.feed_ok","feed":"lemonde-planete","parsed":20,"kept":10}
+{"ts":"2026-12-22T11:12:37.530Z","runId":"20261222111236-5d8e","level":"info","event":"collect.done","items":171}
+{"ts":"2026-12-22T11:12:37.707Z","runId":"20261222111236-5d8e","level":"info","event":"topic.selection","slot":"2026-12-22#3","target":"economie","candidates":171,"rejected":9,"chosen":"De Kant au code : que font des philosophes dans les entreprises d’IA ?","score":5}
+{"ts":"2026-12-22T11:12:50.559Z","runId":"20261222111236-5d8e","level":"warn","event":"gemini.retry","purpose":"generate","status":503,"attempt":1,"delayMs":4503}
+{"ts":"2026-12-22T11:12:55.383Z","runId":"20261222111236-5d8e","level":"warn","event":"gemini.fallback_model","from":"gemini-3.6-flash","to":"gemini-3.8-flash"}
+{"ts":"2026-12-22T11:14:25.123Z","runId":"20261222111236-5d8e","level":"warn","event":"gemini.retry","purpose":"generate","status":504,"attempt":1,"delayMs":4869}
+{"ts":"2026-12-22T11:15:58.668Z","runId":"20261222111236-5d8e","level":"error","event":"cycle.stopped","reason":"gemini_unavailable","error":"Gemini indisponible apres 2 tentatives (503): {\"error\":{\"code\":503,\"message\":\"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\"status\":\"UNAVAILABLE\"}}"}
+{"ts":"2026-12-22T11:15:59.171Z","runId":"20261222111236-5d8e","level":"info","event":"collect.feed_ok","feed":"franceinfo-une","parsed":30,"kept":25}
+{"ts":"2026-12-22T11:15:59.171Z","runId":"20261222111236-5d8e","level":"info","event":"collect.feed_ok","feed":"lemonde-une","parsed":16,"kept":16}
+{"ts":"2026-12-22T11:15:59.171Z","runId":"20261222111236-5d8e","level":"info","event":"collect.feed_ok","feed":"liberation","parsed":20,"kept":20}
+{"ts":"2026-12-22T11:15:59.171Z","runId":"20261222111236-5d8e","level":"info","event":"collect.feed_ok","feed":"france24","parsed":24,"kept":23}
+{"ts":"2026-12-22T11:15:59.171Z","runId":"20261222111236-5d8e","level":"info","event":"collect.feed_ok","feed":"lemonde-politique","parsed":20,"kept":13}
+{"ts":"2026-12-22T11:15:59.172Z","runId":"20261222111236-5d8e","level":"info","event":"collect.feed_ok","feed":"franceinfo-politique","parsed":19,"kept":19}
+{"ts":"2026-12-22T11:15:59.172Z","runId":"20261222111236-5d8e","level":"info","event":"collect.feed_ok","feed":"lemonde-international","parsed":20,"kept":14}
+{"ts":"2026-12-22T11:15:59.172Z","runId":"20261222111236-5d8e","level":"info","event":"collect.feed_ok","feed":"lemonde-eco","parsed":20,"kept":15}
+{"ts":"2026-12-22T11:15:59.172Z","runId":"20261222111236-5d8e","level":"info","event":"collect.feed_ok","feed":"lemonde-pixels","parsed":20,"kept":5}
+{"ts":"2026-12-22T11:15:59.172Z","runId":"20261222111236-5d8e","level":"info","event":"collect.feed_ok","feed":"lemonde-culture","parsed":20,"kept":11}
+{"ts":"2026-12-22T11:15:59.172Z","runId":"20261222111236-5d8e","level":"info","event":"collect.feed_ok","feed":"lemonde-sport","parsed":20,"kept":0}
+{"ts":"2026-12-22T11:15:59.172Z","runId":"20261222111236-5d8e","level":"info","event":"collect.feed_ok","feed":"lemonde-planete","parsed":20,"kept":10}
+{"ts":"2026-12-22T11:16:01.751Z","runId":"20261222111236-5d8e","level":"warn","event":"gemini.retry","purpose":"caricature","status":503,"attempt":1,"delayMs":4511}
+{"ts":"2026-12-22T11:16:08.039Z","runId":"20261222111236-5d8e","level":"warn","event":"caricature.fallback_model","from":"gemini-3.6-flash","to":"gemini-3.8-flash"}
+{"ts":"2026-12-22T11:16:11.504Z","runId":"20261222111236-5d8e","level":"warn","event":"gemini.retry","purpose":"caricature","status":503,"attempt":1,"delayMs":4579}
+{"ts":"2026-12-22T11:16:25.261Z","runId":"20261222111236-5d8e","level":"warn","event":"caricature.error","date":"2026-12-22","error":"Gemini indisponible apres 2 tentatives (503): {\"error\":{\"code\":503,\"message\":\"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\"status"}

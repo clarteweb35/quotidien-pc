@@ -11312,6 +11312,13 @@
       "seenAt": "2026-12-22T10:43:50.718Z",
       "status": "excluded",
       "reason": "sensitive"
+    },
+    "34bea5398e37": {
+      "title": "De Kant au code : que font des philosophes dans les entreprises d’IA ?",
+      "url": "https://www.lemonde.fr/idees/article/2026/12/22/de-kant-au-code-que-font-des-philosophes-dans-les-entreprises-d-ia_6824473_3232.html",
+      "category": "economie",
+      "seenAt": "2026-12-22T11:12:37.531Z",
+      "status": "in_progress"
     }
   },
   "slots": {
@@ -13576,14 +13583,20 @@
         "publishedAt": "2026-12-22T10:43:08.851Z",
         "topicId": "e09a9f1da46a",
         "lastError": null
+      },
+      "3": {
+        "attempts": 1,
+        "status": "failed",
+        "startedAt": "2026-12-22T11:12:37.531Z",
+        "lastError": "gemini_unavailable: Gemini indisponible apres 2 tentatives (503): {\"error\":{\"code\":503,\"message\":\"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\"status\":\"UNAVAILABLE\"}}"
       }
     }
   },
   "lastRun": {
-    "at": "2026-12-22T10:42:36.900Z",
-    "runId": "20261222104236-8ba0",
-    "published": 2,
-    "stopped": null
+    "at": "2026-12-22T11:12:36.368Z",
+    "runId": "20261222111236-5d8e",
+    "published": 0,
+    "stopped": "gemini_unavailable"
   },
   "caricatures": {
     "2026-10-27": {
@@ -13863,8 +13876,8 @@
     },
     "2026-12-22": {
       "status": "failed",
-      "attempts": 1,
-      "lastError": "image_indisponible"
+      "attempts": 2,
+      "lastError": "UnavailableError: Gemini indisponible apres 2 tentatives (503): {\"error\":{\"code\":503,\"message\":\"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\"status"
     }
   }
 }
