@@ -74,3 +74,23 @@
 {"ts":"2026-12-22T09:44:19.051Z","runId":"20261222094243-7ec7","level":"warn","event":"gemini.fallback_model","from":"gemini-3.6-flash","to":"gemini-3.8-flash"}
 {"ts":"2026-12-22T09:44:38.971Z","runId":"20261222094243-7ec7","level":"warn","event":"gemini.retry","purpose":"generate","status":503,"attempt":1,"delayMs":4121}
 {"ts":"2026-12-22T09:44:46.904Z","runId":"20261222094243-7ec7","level":"error","event":"cycle.stopped","reason":"gemini_unavailable","error":"Gemini indisponible apres 2 tentatives (503): {\"error\":{\"code\":503,\"message\":\"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\"status\":\"UNAVAILABLE\"}}"}
+{"ts":"2026-12-22T10:12:38.114Z","runId":"20261222101238-a609","level":"info","event":"cycle.start","date":"2026-12-22","due":["2026-12-22#1","2026-12-22#2"],"remainingToday":5,"dryRun":false}
+{"ts":"2026-12-22T10:12:38.438Z","runId":"20261222101238-a609","level":"info","event":"collect.feed_ok","feed":"franceinfo-une","parsed":30,"kept":25}
+{"ts":"2026-12-22T10:12:38.438Z","runId":"20261222101238-a609","level":"info","event":"collect.feed_ok","feed":"lemonde-une","parsed":16,"kept":16}
+{"ts":"2026-12-22T10:12:38.438Z","runId":"20261222101238-a609","level":"info","event":"collect.feed_ok","feed":"liberation","parsed":20,"kept":20}
+{"ts":"2026-12-22T10:12:38.439Z","runId":"20261222101238-a609","level":"info","event":"collect.feed_ok","feed":"france24","parsed":24,"kept":23}
+{"ts":"2026-12-22T10:12:38.439Z","runId":"20261222101238-a609","level":"info","event":"collect.feed_ok","feed":"lemonde-politique","parsed":20,"kept":15}
+{"ts":"2026-12-22T10:12:38.439Z","runId":"20261222101238-a609","level":"info","event":"collect.feed_ok","feed":"franceinfo-politique","parsed":19,"kept":19}
+{"ts":"2026-12-22T10:12:38.439Z","runId":"20261222101238-a609","level":"info","event":"collect.feed_ok","feed":"lemonde-international","parsed":20,"kept":13}
+{"ts":"2026-12-22T10:12:38.439Z","runId":"20261222101238-a609","level":"info","event":"collect.feed_ok","feed":"lemonde-eco","parsed":20,"kept":16}
+{"ts":"2026-12-22T10:12:38.439Z","runId":"20261222101238-a609","level":"info","event":"collect.feed_ok","feed":"lemonde-pixels","parsed":20,"kept":4}
+{"ts":"2026-12-22T10:12:38.439Z","runId":"20261222101238-a609","level":"info","event":"collect.feed_ok","feed":"lemonde-culture","parsed":20,"kept":11}
+{"ts":"2026-12-22T10:12:38.439Z","runId":"20261222101238-a609","level":"info","event":"collect.feed_ok","feed":"lemonde-sport","parsed":20,"kept":0}
+{"ts":"2026-12-22T10:12:38.439Z","runId":"20261222101238-a609","level":"info","event":"collect.feed_ok","feed":"lemonde-planete","parsed":20,"kept":9}
+{"ts":"2026-12-22T10:12:38.440Z","runId":"20261222101238-a609","level":"info","event":"collect.done","items":171}
+{"ts":"2026-12-22T10:12:38.493Z","runId":"20261222101238-a609","level":"info","event":"topic.selection","slot":"2026-12-22#1","target":"sport","candidates":171,"rejected":0,"chosen":null}
+{"ts":"2026-12-22T10:12:38.494Z","runId":"20261222101238-a609","level":"warn","event":"topic.evergreen_fallback","slot":"2026-12-22#1","theme":"Le commentateur sportif qui découvre que le ballon est rond, une fois de plus","target":"sport"}
+{"ts":"2026-12-22T10:12:55.556Z","runId":"20261222101238-a609","level":"warn","event":"gemini.retry","purpose":"generate","status":503,"attempt":1,"delayMs":4883}
+{"ts":"2026-12-22T10:13:04.856Z","runId":"20261222101238-a609","level":"warn","event":"gemini.fallback_model","from":"gemini-3.6-flash","to":"gemini-3.8-flash"}
+{"ts":"2026-12-22T10:14:33.397Z","runId":"20261222101238-a609","level":"warn","event":"gemini.retry","purpose":"generate","status":504,"attempt":1,"delayMs":4457}
+{"ts":"2026-12-22T10:14:38.164Z","runId":"20261222101238-a609","level":"error","event":"cycle.stopped","reason":"gemini_unavailable","error":"Gemini indisponible apres 2 tentatives (503): {\"error\":{\"code\":503,\"message\":\"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\"status\":\"UNAVAILABLE\"}}"}
