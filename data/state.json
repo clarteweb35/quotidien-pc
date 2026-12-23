@@ -11454,6 +11454,13 @@
       "category": "economie",
       "seenAt": "2026-12-23T09:42:46.432Z",
       "status": "in_progress"
+    },
+    "5a3109aafd31": {
+      "title": "Après l’affaire Nvidia, les Etats-Unis durcissent le contrôle des exportations des puces électroniques pour freiner la Chine dans la course à l’IA",
+      "url": "https://www.lemonde.fr/economie/article/2026/12/22/les-etats-unis-durcissent-le-controle-des-exportations-des-puces-electroniques-pour-freiner-la-chine-dans-la-course-a-l-intelligence-artificielle_6824549_3234.html",
+      "category": "economie",
+      "seenAt": "2026-12-23T10:12:50.022Z",
+      "status": "in_progress"
     }
   },
   "slots": {
@@ -13746,12 +13753,18 @@
         "status": "failed",
         "startedAt": "2026-12-23T09:42:46.432Z",
         "lastError": "gemini_unavailable: Gemini indisponible apres 2 tentatives (503): {\"error\":{\"code\":503,\"message\":\"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\"status\":\"UNAVAILABLE\"}}"
+      },
+      "2": {
+        "attempts": 1,
+        "status": "failed",
+        "startedAt": "2026-12-23T10:12:50.022Z",
+        "lastError": "gemini_unavailable: Gemini indisponible apres 2 tentatives (503): {\"error\":{\"code\":503,\"message\":\"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\"status\":\"UNAVAILABLE\"}}"
       }
     }
   },
   "lastRun": {
-    "at": "2026-12-23T09:42:45.680Z",
-    "runId": "20261223094245-8ebb",
+    "at": "2026-12-23T10:12:49.047Z",
+    "runId": "20261223101249-f2ab",
     "published": 0,
     "stopped": "gemini_unavailable"
   },
