@@ -11452,7 +11452,7 @@
       "title": "PEA : ce qu’il faut savoir avant de confier la gestion de son portefeuille à un professionnel",
       "url": "https://www.lemonde.fr/argent/article/2026/12/23/pea-ce-qu-il-faut-savoir-avant-de-confier-la-gestion-de-son-portefeuille-a-un-professionnel_6824841_1657007.html",
       "category": "economie",
-      "seenAt": "2026-12-23T09:12:34.215Z",
+      "seenAt": "2026-12-23T09:42:46.432Z",
       "status": "in_progress"
     }
   },
@@ -13742,16 +13742,16 @@
         "lastError": null
       },
       "1": {
-        "attempts": 2,
+        "attempts": 3,
         "status": "failed",
-        "startedAt": "2026-12-23T09:12:34.215Z",
+        "startedAt": "2026-12-23T09:42:46.432Z",
         "lastError": "gemini_unavailable: Gemini indisponible apres 2 tentatives (503): {\"error\":{\"code\":503,\"message\":\"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\"status\":\"UNAVAILABLE\"}}"
       }
     }
   },
   "lastRun": {
-    "at": "2026-12-23T09:12:33.669Z",
-    "runId": "20261223091233-6711",
+    "at": "2026-12-23T09:42:45.680Z",
+    "runId": "20261223094245-8ebb",
     "published": 0,
     "stopped": "gemini_unavailable"
   },
