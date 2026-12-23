@@ -1,14 +1,28 @@
 {
   "date": "2026-12-23",
   "target": 5,
-  "publishedCount": 1,
+  "publishedCount": 3,
   "articles": [
+    {
+      "id": "ea28e2c0a43d",
+      "ref": "261223-04",
+      "title": "Caraïbes : Une armada surarmée déployée pour regarder l’horizon avec insistance pendant six heures",
+      "category": "monde",
+      "slug": "caraibes-une-armada-surarmee-deployee-pour-regarder-l"
+    },
     {
       "id": "b3e7322322fb",
       "ref": "261223-01",
       "title": "ÉDITO – « On verra ce qui se passe » : saluons enfin le retour du vrai pragmatisme diplomatique",
       "category": "editos",
       "slug": "edito-on-verra-ce-qui-se-passe-saluons-enfin-le-retour-du"
+    },
+    {
+      "id": "aa867aa8c49a",
+      "ref": "261223-03",
+      "title": "Puces électroniques : un audit de 600 pages confirme qu’un colis non expédié a peu de chances d’arriver",
+      "category": "economie",
+      "slug": "puces-electroniques-un-audit-de-600-pages-confirme-qu-un"
     }
   ],
   "slots": [
@@ -34,16 +48,24 @@
     {
       "idx": 2,
       "hhmm": "10:10",
-      "attempts": 1,
-      "status": "failed",
-      "startedAt": "2026-12-23T10:12:50.022Z",
-      "lastError": "gemini_unavailable: Gemini indisponible apres 2 tentatives (503): {\"error\":{\"code\":503,\"message\":\"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\"status\":\"UNAVAILABLE\"}}"
+      "attempts": 2,
+      "status": "published",
+      "startedAt": "2026-12-23T10:42:40.152Z",
+      "lastError": null,
+      "articleId": "aa867aa8c49a",
+      "publishedAt": "2026-12-23T10:42:40.152Z",
+      "topicId": "5a3109aafd31"
     },
     {
       "idx": 3,
       "hhmm": "10:40",
-      "status": "pending",
-      "attempts": 0
+      "attempts": 1,
+      "status": "published",
+      "startedAt": "2026-12-23T10:44:30.746Z",
+      "articleId": "ea28e2c0a43d",
+      "publishedAt": "2026-12-23T10:44:30.746Z",
+      "topicId": "0d08d4a1cc03",
+      "lastError": null
     },
     {
       "idx": 4,
@@ -55,19 +77,19 @@
   "rejections": 0,
   "quarantined": 30,
   "api": {
-    "calls": 2,
-    "inputTokens": 5828,
-    "outputTokens": 3011,
-    "costUsd": 0.029529,
+    "calls": 7,
+    "inputTokens": 21774,
+    "outputTokens": 8870,
+    "costUsd": 0.094573,
     "dailyCapUsd": 1,
-    "monthCostUsd": 5.600413,
+    "monthCostUsd": 5.665457,
     "monthlyCapUsd": 15
   },
   "paused": false,
   "lastRun": {
-    "at": "2026-12-23T10:12:49.047Z",
-    "runId": "20261223101249-f2ab",
-    "published": 0,
-    "stopped": "gemini_unavailable"
+    "at": "2026-12-23T10:42:39.348Z",
+    "runId": "20261223104239-4636",
+    "published": 2,
+    "stopped": null
   }
 }

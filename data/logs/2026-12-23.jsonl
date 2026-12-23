@@ -93,3 +93,49 @@
 {"ts":"2026-12-23T10:13:03.208Z","runId":"20261223101249-f2ab","level":"warn","event":"gemini.fallback_model","from":"gemini-3.6-flash","to":"gemini-3.8-flash"}
 {"ts":"2026-12-23T10:13:09.840Z","runId":"20261223101249-f2ab","level":"warn","event":"gemini.retry","purpose":"generate","status":503,"attempt":1,"delayMs":4455}
 {"ts":"2026-12-23T10:14:42.926Z","runId":"20261223101249-f2ab","level":"error","event":"cycle.stopped","reason":"gemini_unavailable","error":"Gemini indisponible apres 2 tentatives (503): {\"error\":{\"code\":503,\"message\":\"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\"status\":\"UNAVAILABLE\"}}"}
+{"ts":"2026-12-23T10:42:39.642Z","runId":"20261223104239-4636","level":"info","event":"cycle.start","date":"2026-12-23","due":["2026-12-23#2","2026-12-23#3"],"remainingToday":4,"dryRun":false}
+{"ts":"2026-12-23T10:42:40.150Z","runId":"20261223104239-4636","level":"info","event":"collect.feed_ok","feed":"franceinfo-une","parsed":34,"kept":25}
+{"ts":"2026-12-23T10:42:40.150Z","runId":"20261223104239-4636","level":"info","event":"collect.feed_ok","feed":"lemonde-une","parsed":16,"kept":16}
+{"ts":"2026-12-23T10:42:40.150Z","runId":"20261223104239-4636","level":"info","event":"collect.feed_ok","feed":"liberation","parsed":20,"kept":20}
+{"ts":"2026-12-23T10:42:40.150Z","runId":"20261223104239-4636","level":"info","event":"collect.feed_ok","feed":"france24","parsed":24,"kept":22}
+{"ts":"2026-12-23T10:42:40.150Z","runId":"20261223104239-4636","level":"info","event":"collect.feed_ok","feed":"lemonde-politique","parsed":20,"kept":18}
+{"ts":"2026-12-23T10:42:40.150Z","runId":"20261223104239-4636","level":"info","event":"collect.feed_ok","feed":"franceinfo-politique","parsed":20,"kept":20}
+{"ts":"2026-12-23T10:42:40.150Z","runId":"20261223104239-4636","level":"info","event":"collect.feed_ok","feed":"lemonde-international","parsed":20,"kept":11}
+{"ts":"2026-12-23T10:42:40.150Z","runId":"20261223104239-4636","level":"info","event":"collect.feed_ok","feed":"lemonde-eco","parsed":20,"kept":17}
+{"ts":"2026-12-23T10:42:40.151Z","runId":"20261223104239-4636","level":"info","event":"collect.feed_ok","feed":"lemonde-pixels","parsed":20,"kept":9}
+{"ts":"2026-12-23T10:42:40.151Z","runId":"20261223104239-4636","level":"info","event":"collect.feed_ok","feed":"lemonde-culture","parsed":20,"kept":16}
+{"ts":"2026-12-23T10:42:40.151Z","runId":"20261223104239-4636","level":"info","event":"collect.feed_ok","feed":"lemonde-sport","parsed":20,"kept":4}
+{"ts":"2026-12-23T10:42:40.151Z","runId":"20261223104239-4636","level":"info","event":"collect.feed_ok","feed":"lemonde-planete","parsed":20,"kept":11}
+{"ts":"2026-12-23T10:42:40.151Z","runId":"20261223104239-4636","level":"info","event":"collect.done","items":189}
+{"ts":"2026-12-23T10:42:40.359Z","runId":"20261223104239-4636","level":"info","event":"topic.selection","slot":"2026-12-23#2","target":"economie","candidates":189,"rejected":6,"chosen":"Après l’affaire Nvidia, les Etats-Unis durcissent le contrôle des exportations des puces électroniques pour freiner la Chine dans la course à l’IA","score":4.5}
+{"ts":"2026-12-23T10:42:40.846Z","runId":"20261223104239-4636","level":"warn","event":"gemini.retry","purpose":"generate","status":503,"attempt":1,"delayMs":4419}
+{"ts":"2026-12-23T10:42:57.867Z","runId":"20261223104239-4636","level":"warn","event":"gemini.fallback_model","from":"gemini-3.6-flash","to":"gemini-3.8-flash"}
+{"ts":"2026-12-23T10:43:15.821Z","runId":"20261223104239-4636","level":"info","event":"gemini.call","purpose":"generate","model":"gemini-3.8-flash","inputTokens":4678,"outputTokens":2118,"costUsd":0.022902}
+{"ts":"2026-12-23T10:43:15.938Z","runId":"20261223104239-4636","level":"warn","event":"validate.deterministic_failed","slot":"2026-12-23#2","attempt":1,"issues":["chapo_trop_long"]}
+{"ts":"2026-12-23T10:43:16.886Z","runId":"20261223104239-4636","level":"warn","event":"gemini.retry","purpose":"generate","status":503,"attempt":1,"delayMs":4560}
+{"ts":"2026-12-23T10:43:22.895Z","runId":"20261223104239-4636","level":"warn","event":"gemini.fallback_model","from":"gemini-3.6-flash","to":"gemini-3.8-flash"}
+{"ts":"2026-12-23T10:44:28.638Z","runId":"20261223104239-4636","level":"info","event":"gemini.call","purpose":"generate","model":"gemini-3.8-flash","inputTokens":4728,"outputTokens":2237,"costUsd":0.02387}
+{"ts":"2026-12-23T10:44:30.735Z","runId":"20261223104239-4636","level":"info","event":"gemini.call","purpose":"judge","model":"gemini-3.5-flash-lite","inputTokens":1053,"outputTokens":56,"costUsd":0.000456}
+{"ts":"2026-12-23T10:44:30.736Z","runId":"20261223104239-4636","level":"info","event":"judge.result","slot":"2026-12-23#2","attempt":2,"humor":8,"coherence":9,"risk":0,"issues":[]}
+{"ts":"2026-12-23T10:44:30.746Z","runId":"20261223104239-4636","level":"info","event":"publish.ok","slot":"2026-12-23#2","id":"aa867aa8c49a","slug":"puces-electroniques-un-audit-de-600-pages-confirme-qu-un","url":"/articles/puces-electroniques-un-audit-de-600-pages-confirme-qu-un/","attempt":2,"dryRun":false}
+{"ts":"2026-12-23T10:44:30.958Z","runId":"20261223104239-4636","level":"info","event":"topic.selection","slot":"2026-12-23#3","target":"monde","candidates":189,"rejected":3,"chosen":"Les États-Unis annoncent mener des exercices militaires près de Cuba","score":6.5}
+{"ts":"2026-12-23T10:44:33.034Z","runId":"20261223104239-4636","level":"warn","event":"gemini.retry","purpose":"generate","status":503,"attempt":1,"delayMs":4974}
+{"ts":"2026-12-23T10:44:38.404Z","runId":"20261223104239-4636","level":"warn","event":"gemini.fallback_model","from":"gemini-3.6-flash","to":"gemini-3.8-flash"}
+{"ts":"2026-12-23T10:45:14.063Z","runId":"20261223104239-4636","level":"info","event":"gemini.call","purpose":"generate","model":"gemini-3.8-flash","inputTokens":4658,"outputTokens":1392,"costUsd":0.017427}
+{"ts":"2026-12-23T10:45:15.265Z","runId":"20261223104239-4636","level":"info","event":"gemini.call","purpose":"judge","model":"gemini-3.5-flash-lite","inputTokens":829,"outputTokens":56,"costUsd":0.000389}
+{"ts":"2026-12-23T10:45:15.265Z","runId":"20261223104239-4636","level":"info","event":"judge.result","slot":"2026-12-23#3","attempt":1,"humor":8,"coherence":9,"risk":0,"issues":[]}
+{"ts":"2026-12-23T10:45:15.275Z","runId":"20261223104239-4636","level":"info","event":"publish.ok","slot":"2026-12-23#3","id":"ea28e2c0a43d","slug":"caraibes-une-armada-surarmee-deployee-pour-regarder-l","url":"/articles/caraibes-une-armada-surarmee-deployee-pour-regarder-l/","attempt":1,"dryRun":false}
+{"ts":"2026-12-23T10:45:15.753Z","runId":"20261223104239-4636","level":"info","event":"collect.feed_ok","feed":"franceinfo-une","parsed":34,"kept":25}
+{"ts":"2026-12-23T10:45:15.753Z","runId":"20261223104239-4636","level":"info","event":"collect.feed_ok","feed":"lemonde-une","parsed":16,"kept":16}
+{"ts":"2026-12-23T10:45:15.753Z","runId":"20261223104239-4636","level":"info","event":"collect.feed_ok","feed":"liberation","parsed":20,"kept":20}
+{"ts":"2026-12-23T10:45:15.753Z","runId":"20261223104239-4636","level":"info","event":"collect.feed_ok","feed":"france24","parsed":24,"kept":22}
+{"ts":"2026-12-23T10:45:15.753Z","runId":"20261223104239-4636","level":"info","event":"collect.feed_ok","feed":"lemonde-politique","parsed":20,"kept":18}
+{"ts":"2026-12-23T10:45:15.753Z","runId":"20261223104239-4636","level":"info","event":"collect.feed_ok","feed":"franceinfo-politique","parsed":20,"kept":20}
+{"ts":"2026-12-23T10:45:15.753Z","runId":"20261223104239-4636","level":"info","event":"collect.feed_ok","feed":"lemonde-international","parsed":20,"kept":11}
+{"ts":"2026-12-23T10:45:15.753Z","runId":"20261223104239-4636","level":"info","event":"collect.feed_ok","feed":"lemonde-eco","parsed":20,"kept":17}
+{"ts":"2026-12-23T10:45:15.753Z","runId":"20261223104239-4636","level":"info","event":"collect.feed_ok","feed":"lemonde-pixels","parsed":20,"kept":9}
+{"ts":"2026-12-23T10:45:15.753Z","runId":"20261223104239-4636","level":"info","event":"collect.feed_ok","feed":"lemonde-culture","parsed":20,"kept":16}
+{"ts":"2026-12-23T10:45:15.753Z","runId":"20261223104239-4636","level":"info","event":"collect.feed_ok","feed":"lemonde-sport","parsed":20,"kept":4}
+{"ts":"2026-12-23T10:45:15.753Z","runId":"20261223104239-4636","level":"info","event":"collect.feed_ok","feed":"lemonde-planete","parsed":20,"kept":11}
+{"ts":"2026-12-23T10:45:19.404Z","runId":"20261223104239-4636","level":"warn","event":"gemini.retry","purpose":"caricature","status":503,"attempt":1,"delayMs":4949}
+{"ts":"2026-12-23T10:45:24.454Z","runId":"20261223104239-4636","level":"warn","event":"caricature.error","date":"2026-12-23","error":"Quota Gemini epuise ou limite de debit (HTTP 429): {\"error\":{\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information on this error, head"}

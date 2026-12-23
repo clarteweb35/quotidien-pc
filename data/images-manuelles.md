@@ -5,6 +5,16 @@ Formats : `.jpg`, `.png`, `.webp` · paysage 16:9 conseillé, 1280 px de large m
 
 ## Sans image (40)
 
+### `261223-04` — Caraïbes : Une armada surarmée déployée pour regarder l’horizon avec insistance pendant six heures
+- Rubrique : monde
+- Description suggérée : Vue de dos d'un officier de marine en grand uniforme sur la passerelle d'un navire de guerre, observant un horizon marin vide avec des jumelles sous un ciel tropical.
+- Style conseillé : Illustration éditoriale de presse française, dessin à l'encre et aquarelle sur papier ivoire, trait expressif, palette sobre (noir, ivoire, rouge sombre, touches de couleur douce), composition lisible en format paysage.
+
+### `261223-03` — Puces électroniques : un audit de 600 pages confirme qu’un colis non expédié a peu de chances d’arriver
+- Rubrique : economie
+- Description suggérée : Un entrepôt logistique immense et silencieux où un unique carton fermé repose au centre d'une palette en bois, éclairé par un projecteur zénithal austère.
+- Style conseillé : Illustration éditoriale de presse française, dessin à l'encre et aquarelle sur papier ivoire, trait expressif, palette sobre (noir, ivoire, rouge sombre, touches de couleur douce), composition lisible en format paysage.
+
 ### `261223-01` — ÉDITO – « On verra ce qui se passe » : saluons enfin le retour du vrai pragmatisme diplomatique
 - Rubrique : editos
 - Description suggérée : Un bureau diplomatique gigantesque et luxueux, vu de loin avec deux fauteuils en cuir vides disposés face à une grande fenêtre donnant sur un jardin, ambiance feutrée et solennelle, style dessin de presse satirique.
@@ -193,16 +203,6 @@ Formats : `.jpg`, `.png`, `.webp` · paysage 16:9 conseillé, 1280 px de large m
 ### `261214-02` — Normes : les textes générés par IA officiellement rebaptisés « assemblages d’encre à feuilleter »
 - Rubrique : tech
 - Description suggérée : Dessin de presse montrant une étagère de librairie séparée en deux avec des étiquettes administratives géantes, un contrôleur mesurant un ouvrage avec un pied à coulisse.
-- Style conseillé : Illustration éditoriale de presse française, dessin à l'encre et aquarelle sur papier ivoire, trait expressif, palette sobre (noir, ivoire, rouge sombre, touches de couleur douce), composition lisible en format paysage.
-
-### `261214-01` — Édito : Pour sauver nos librairies, interdisons enfin la lecture des livres
-- Rubrique : editos
-- Description suggérée : Dessin de presse satirique représentant une librairie chic où tous les livres sur les étagères sont enveloppés dans de lourdes chaînes et des cadenas transparents, avec un client qui regarde respectueusement un ouvrage sans le toucher.
-- Style conseillé : Illustration éditoriale de presse française, dessin à l'encre et aquarelle sur papier ivoire, trait expressif, palette sobre (noir, ivoire, rouge sombre, touches de couleur douce), composition lisible en format paysage.
-
-### `261213-05` — Diplomatie : Les observateurs de l’ONU fascinés par la trêve politique des fêtes en France
-- Rubrique : monde
-- Description suggérée : Dans une grande halle de congrès vue de dos, deux diplomates en costume avec des badges d'observateurs internationaux prennent des notes sur un carnet en observant une tribune vide surmontée d'une guirlande de fête.
 - Style conseillé : Illustration éditoriale de presse française, dessin à l'encre et aquarelle sur papier ivoire, trait expressif, palette sobre (noir, ivoire, rouge sombre, touches de couleur douce), composition lisible en format paysage.
 
 ## Déjà illustrés (0)
