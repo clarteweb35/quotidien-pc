@@ -139,3 +139,39 @@
 {"ts":"2026-12-23T10:45:15.753Z","runId":"20261223104239-4636","level":"info","event":"collect.feed_ok","feed":"lemonde-planete","parsed":20,"kept":11}
 {"ts":"2026-12-23T10:45:19.404Z","runId":"20261223104239-4636","level":"warn","event":"gemini.retry","purpose":"caricature","status":503,"attempt":1,"delayMs":4949}
 {"ts":"2026-12-23T10:45:24.454Z","runId":"20261223104239-4636","level":"warn","event":"caricature.error","date":"2026-12-23","error":"Quota Gemini epuise ou limite de debit (HTTP 429): {\"error\":{\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information on this error, head"}
+{"ts":"2026-12-23T11:12:45.608Z","runId":"20261223111245-b635","level":"info","event":"cycle.start","date":"2026-12-23","due":["2026-12-23#4"],"remainingToday":2,"dryRun":false}
+{"ts":"2026-12-23T11:12:46.076Z","runId":"20261223111245-b635","level":"info","event":"collect.feed_ok","feed":"franceinfo-une","parsed":34,"kept":25}
+{"ts":"2026-12-23T11:12:46.076Z","runId":"20261223111245-b635","level":"info","event":"collect.feed_ok","feed":"lemonde-une","parsed":16,"kept":16}
+{"ts":"2026-12-23T11:12:46.076Z","runId":"20261223111245-b635","level":"info","event":"collect.feed_ok","feed":"liberation","parsed":20,"kept":20}
+{"ts":"2026-12-23T11:12:46.077Z","runId":"20261223111245-b635","level":"info","event":"collect.feed_ok","feed":"france24","parsed":24,"kept":22}
+{"ts":"2026-12-23T11:12:46.077Z","runId":"20261223111245-b635","level":"info","event":"collect.feed_ok","feed":"lemonde-politique","parsed":20,"kept":18}
+{"ts":"2026-12-23T11:12:46.077Z","runId":"20261223111245-b635","level":"info","event":"collect.feed_ok","feed":"franceinfo-politique","parsed":20,"kept":20}
+{"ts":"2026-12-23T11:12:46.077Z","runId":"20261223111245-b635","level":"info","event":"collect.feed_ok","feed":"lemonde-international","parsed":20,"kept":13}
+{"ts":"2026-12-23T11:12:46.077Z","runId":"20261223111245-b635","level":"info","event":"collect.feed_ok","feed":"lemonde-eco","parsed":20,"kept":16}
+{"ts":"2026-12-23T11:12:46.077Z","runId":"20261223111245-b635","level":"info","event":"collect.feed_ok","feed":"lemonde-pixels","parsed":20,"kept":8}
+{"ts":"2026-12-23T11:12:46.077Z","runId":"20261223111245-b635","level":"info","event":"collect.feed_ok","feed":"lemonde-culture","parsed":20,"kept":16}
+{"ts":"2026-12-23T11:12:46.077Z","runId":"20261223111245-b635","level":"info","event":"collect.feed_ok","feed":"lemonde-sport","parsed":20,"kept":4}
+{"ts":"2026-12-23T11:12:46.077Z","runId":"20261223111245-b635","level":"info","event":"collect.feed_ok","feed":"lemonde-planete","parsed":20,"kept":11}
+{"ts":"2026-12-23T11:12:46.077Z","runId":"20261223111245-b635","level":"info","event":"collect.done","items":189}
+{"ts":"2026-12-23T11:12:46.165Z","runId":"20261223111245-b635","level":"info","event":"topic.selection","slot":"2026-12-23#4","target":"tech","candidates":189,"rejected":1,"chosen":"« L’IA est une drogue dure qui met en péril les soubassements de nos sociétés »","score":7}
+{"ts":"2026-12-23T11:13:58.455Z","runId":"20261223111245-b635","level":"info","event":"gemini.call","purpose":"generate","model":"gemini-3.6-flash","inputTokens":4647,"outputTokens":2995,"costUsd":0.029433}
+{"ts":"2026-12-23T11:13:59.159Z","runId":"20261223111245-b635","level":"info","event":"gemini.call","purpose":"judge","model":"gemini-3.5-flash-lite","inputTokens":843,"outputTokens":56,"costUsd":0.000393}
+{"ts":"2026-12-23T11:13:59.160Z","runId":"20261223111245-b635","level":"info","event":"judge.result","slot":"2026-12-23#4","attempt":1,"humor":8,"coherence":9,"risk":0,"issues":[]}
+{"ts":"2026-12-23T11:13:59.168Z","runId":"20261223111245-b635","level":"info","event":"publish.ok","slot":"2026-12-23#4","id":"94e0f8c42e68","slug":"addiction-l-etat-classe-les-llm-en-stupefiants-et-lance-des","url":"/articles/addiction-l-etat-classe-les-llm-en-stupefiants-et-lance-des/","attempt":1,"dryRun":false}
+{"ts":"2026-12-23T11:13:59.303Z","runId":"20261223111245-b635","level":"info","event":"collect.feed_ok","feed":"franceinfo-une","parsed":34,"kept":25}
+{"ts":"2026-12-23T11:13:59.303Z","runId":"20261223111245-b635","level":"info","event":"collect.feed_ok","feed":"lemonde-une","parsed":16,"kept":16}
+{"ts":"2026-12-23T11:13:59.303Z","runId":"20261223111245-b635","level":"info","event":"collect.feed_ok","feed":"liberation","parsed":20,"kept":20}
+{"ts":"2026-12-23T11:13:59.303Z","runId":"20261223111245-b635","level":"info","event":"collect.feed_ok","feed":"france24","parsed":24,"kept":22}
+{"ts":"2026-12-23T11:13:59.303Z","runId":"20261223111245-b635","level":"info","event":"collect.feed_ok","feed":"lemonde-politique","parsed":20,"kept":18}
+{"ts":"2026-12-23T11:13:59.303Z","runId":"20261223111245-b635","level":"info","event":"collect.feed_ok","feed":"franceinfo-politique","parsed":20,"kept":20}
+{"ts":"2026-12-23T11:13:59.303Z","runId":"20261223111245-b635","level":"info","event":"collect.feed_ok","feed":"lemonde-international","parsed":20,"kept":13}
+{"ts":"2026-12-23T11:13:59.303Z","runId":"20261223111245-b635","level":"info","event":"collect.feed_ok","feed":"lemonde-eco","parsed":20,"kept":16}
+{"ts":"2026-12-23T11:13:59.303Z","runId":"20261223111245-b635","level":"info","event":"collect.feed_ok","feed":"lemonde-pixels","parsed":20,"kept":8}
+{"ts":"2026-12-23T11:13:59.304Z","runId":"20261223111245-b635","level":"info","event":"collect.feed_ok","feed":"lemonde-culture","parsed":20,"kept":16}
+{"ts":"2026-12-23T11:13:59.304Z","runId":"20261223111245-b635","level":"info","event":"collect.feed_ok","feed":"lemonde-sport","parsed":20,"kept":4}
+{"ts":"2026-12-23T11:13:59.304Z","runId":"20261223111245-b635","level":"info","event":"collect.feed_ok","feed":"lemonde-planete","parsed":20,"kept":11}
+{"ts":"2026-12-23T11:14:00.100Z","runId":"20261223111245-b635","level":"warn","event":"gemini.retry","purpose":"caricature","status":429,"attempt":1,"delayMs":4180}
+{"ts":"2026-12-23T11:14:31.904Z","runId":"20261223111245-b635","level":"info","event":"gemini.call","purpose":"caricature","model":"gemini-3.6-flash","inputTokens":307,"outputTokens":938,"costUsd":0.007496}
+{"ts":"2026-12-23T11:14:37.557Z","runId":"20261223111245-b635","level":"info","event":"gemini.call","purpose":"image_judge","model":"gemini-3.5-flash-lite","inputTokens":1281,"outputTokens":60,"costUsd":0.000534}
+{"ts":"2026-12-23T11:14:37.557Z","runId":"20261223111245-b635","level":"info","event":"image.ok","slot":"caricature#2026-12-23","bytes":87380,"costUsd":0}
+{"ts":"2026-12-23T11:14:37.564Z","runId":"20261223111245-b635","level":"info","event":"caricature.ok","date":"2026-12-23","titre":"Désengagement diplomatique"}

@@ -1,8 +1,15 @@
 {
   "date": "2026-12-23",
   "target": 5,
-  "publishedCount": 3,
+  "publishedCount": 4,
   "articles": [
+    {
+      "id": "94e0f8c42e68",
+      "ref": "261223-05",
+      "title": "Addiction : L’État classe les LLM en stupéfiants et lance des patchs de substitution à l’Excel 97",
+      "category": "tech",
+      "slug": "addiction-l-etat-classe-les-llm-en-stupefiants-et-lance-des"
+    },
     {
       "id": "ea28e2c0a43d",
       "ref": "261223-04",
@@ -70,26 +77,31 @@
     {
       "idx": 4,
       "hhmm": "11:10",
-      "status": "pending",
-      "attempts": 0
+      "attempts": 1,
+      "status": "published",
+      "startedAt": "2026-12-23T11:12:46.077Z",
+      "articleId": "94e0f8c42e68",
+      "publishedAt": "2026-12-23T11:12:46.077Z",
+      "topicId": "74e314b53a61",
+      "lastError": null
     }
   ],
   "rejections": 0,
   "quarantined": 30,
   "api": {
-    "calls": 7,
-    "inputTokens": 21774,
-    "outputTokens": 8870,
-    "costUsd": 0.094573,
+    "calls": 12,
+    "inputTokens": 28852,
+    "outputTokens": 12919,
+    "costUsd": 0.132429,
     "dailyCapUsd": 1,
-    "monthCostUsd": 5.665457,
+    "monthCostUsd": 5.703313,
     "monthlyCapUsd": 15
   },
   "paused": false,
   "lastRun": {
-    "at": "2026-12-23T10:42:39.348Z",
-    "runId": "20261223104239-4636",
-    "published": 2,
+    "at": "2026-12-23T11:12:45.251Z",
+    "runId": "20261223111245-b635",
+    "published": 1,
     "stopped": null
   }
 }

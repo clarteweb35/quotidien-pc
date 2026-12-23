@@ -5,6 +5,11 @@ Formats : `.jpg`, `.png`, `.webp` · paysage 16:9 conseillé, 1280 px de large m
 
 ## Sans image (40)
 
+### `261223-05` — Addiction : L’État classe les LLM en stupéfiants et lance des patchs de substitution à l’Excel 97
+- Rubrique : tech
+- Description suggérée : Un bureau administratif sombre avec un dictionnaire imprimé posé sur la table et un timbre de papier collé sur l'avant-bras d'un bureaucrate tenant une calculatrice manuelle.
+- Style conseillé : Illustration éditoriale de presse française, dessin à l'encre et aquarelle sur papier ivoire, trait expressif, palette sobre (noir, ivoire, rouge sombre, touches de couleur douce), composition lisible en format paysage.
+
 ### `261223-04` — Caraïbes : Une armada surarmée déployée pour regarder l’horizon avec insistance pendant six heures
 - Rubrique : monde
 - Description suggérée : Vue de dos d'un officier de marine en grand uniforme sur la passerelle d'un navire de guerre, observant un horizon marin vide avec des jumelles sous un ciel tropical.
@@ -198,11 +203,6 @@ Formats : `.jpg`, `.png`, `.webp` · paysage 16:9 conseillé, 1280 px de large m
 ### `261214-03` — Campagne 2027 : le rigoureux bilan chiffré de la censure algorithmique subie à 100 % par tous les états-majors
 - Rubrique : politique
 - Description suggérée : Un bureau de campagne électorale plongé dans la pénombre, où des militants vus de dos scrutent des graphiques absurdes et des courbes en dents de scie projetés sur un mur défraîchi.
-- Style conseillé : Illustration éditoriale de presse française, dessin à l'encre et aquarelle sur papier ivoire, trait expressif, palette sobre (noir, ivoire, rouge sombre, touches de couleur douce), composition lisible en format paysage.
-
-### `261214-02` — Normes : les textes générés par IA officiellement rebaptisés « assemblages d’encre à feuilleter »
-- Rubrique : tech
-- Description suggérée : Dessin de presse montrant une étagère de librairie séparée en deux avec des étiquettes administratives géantes, un contrôleur mesurant un ouvrage avec un pied à coulisse.
 - Style conseillé : Illustration éditoriale de presse française, dessin à l'encre et aquarelle sur papier ivoire, trait expressif, palette sobre (noir, ivoire, rouge sombre, touches de couleur douce), composition lisible en format paysage.
 
 ## Déjà illustrés (0)
