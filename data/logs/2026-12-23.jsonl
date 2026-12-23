@@ -1,0 +1,19 @@
+{"ts":"2026-12-23T08:12:34.437Z","runId":"20261223081234-12da","level":"info","event":"cycle.start","date":"2026-12-23","due":["2026-12-23#0"],"remainingToday":5,"dryRun":false}
+{"ts":"2026-12-23T08:12:34.770Z","runId":"20261223081234-12da","level":"info","event":"collect.feed_ok","feed":"franceinfo-une","parsed":34,"kept":25}
+{"ts":"2026-12-23T08:12:34.771Z","runId":"20261223081234-12da","level":"info","event":"collect.feed_ok","feed":"lemonde-une","parsed":16,"kept":16}
+{"ts":"2026-12-23T08:12:34.771Z","runId":"20261223081234-12da","level":"info","event":"collect.feed_ok","feed":"liberation","parsed":20,"kept":20}
+{"ts":"2026-12-23T08:12:34.771Z","runId":"20261223081234-12da","level":"info","event":"collect.feed_ok","feed":"france24","parsed":24,"kept":22}
+{"ts":"2026-12-23T08:12:34.771Z","runId":"20261223081234-12da","level":"info","event":"collect.feed_ok","feed":"lemonde-politique","parsed":20,"kept":19}
+{"ts":"2026-12-23T08:12:34.771Z","runId":"20261223081234-12da","level":"info","event":"collect.feed_ok","feed":"franceinfo-politique","parsed":20,"kept":20}
+{"ts":"2026-12-23T08:12:34.771Z","runId":"20261223081234-12da","level":"info","event":"collect.feed_ok","feed":"lemonde-international","parsed":20,"kept":10}
+{"ts":"2026-12-23T08:12:34.771Z","runId":"20261223081234-12da","level":"info","event":"collect.feed_ok","feed":"lemonde-eco","parsed":20,"kept":17}
+{"ts":"2026-12-23T08:12:34.771Z","runId":"20261223081234-12da","level":"info","event":"collect.feed_ok","feed":"lemonde-pixels","parsed":20,"kept":7}
+{"ts":"2026-12-23T08:12:34.771Z","runId":"20261223081234-12da","level":"info","event":"collect.feed_ok","feed":"lemonde-culture","parsed":20,"kept":16}
+{"ts":"2026-12-23T08:12:34.771Z","runId":"20261223081234-12da","level":"info","event":"collect.feed_ok","feed":"lemonde-sport","parsed":20,"kept":4}
+{"ts":"2026-12-23T08:12:34.772Z","runId":"20261223081234-12da","level":"info","event":"collect.feed_ok","feed":"lemonde-planete","parsed":20,"kept":9}
+{"ts":"2026-12-23T08:12:34.772Z","runId":"20261223081234-12da","level":"info","event":"collect.done","items":185}
+{"ts":"2026-12-23T08:12:35.361Z","runId":"20261223081234-12da","level":"info","event":"topic.selection","slot":"2026-12-23#0","target":"editos","candidates":185,"rejected":25,"chosen":"Donald Trump est le \"meilleur ami d'Israël\", lance le nouveau Premier ministre israélien Gadi Eisenkot à l'issue de leur première rencontre","score":8.5}
+{"ts":"2026-12-23T08:13:07.068Z","runId":"20261223081234-12da","level":"info","event":"gemini.call","purpose":"generate","model":"gemini-3.6-flash","inputTokens":4807,"outputTokens":2897,"costUsd":0.028938}
+{"ts":"2026-12-23T08:13:08.206Z","runId":"20261223081234-12da","level":"info","event":"gemini.call","purpose":"judge","model":"gemini-3.5-flash-lite","inputTokens":1021,"outputTokens":114,"costUsd":0.000591}
+{"ts":"2026-12-23T08:13:08.206Z","runId":"20261223081234-12da","level":"info","event":"judge.result","slot":"2026-12-23#0","attempt":1,"humor":7,"coherence":8,"risk":1,"issues":[]}
+{"ts":"2026-12-23T08:13:08.214Z","runId":"20261223081234-12da","level":"info","event":"publish.ok","slot":"2026-12-23#0","id":"b3e7322322fb","slug":"edito-on-verra-ce-qui-se-passe-saluons-enfin-le-retour-du","url":"/articles/edito-on-verra-ce-qui-se-passe-saluons-enfin-le-retour-du/","attempt":1,"dryRun":false}

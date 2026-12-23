@@ -1,14 +1,27 @@
 {
   "date": "2026-12-23",
   "target": 5,
-  "publishedCount": 0,
-  "articles": [],
+  "publishedCount": 1,
+  "articles": [
+    {
+      "id": "b3e7322322fb",
+      "ref": "261223-01",
+      "title": "ÉDITO – « On verra ce qui se passe » : saluons enfin le retour du vrai pragmatisme diplomatique",
+      "category": "editos",
+      "slug": "edito-on-verra-ce-qui-se-passe-saluons-enfin-le-retour-du"
+    }
+  ],
   "slots": [
     {
       "idx": 0,
       "hhmm": "09:10",
-      "status": "pending",
-      "attempts": 0
+      "attempts": 1,
+      "status": "published",
+      "startedAt": "2026-12-23T08:12:34.772Z",
+      "articleId": "b3e7322322fb",
+      "publishedAt": "2026-12-23T08:12:34.772Z",
+      "topicId": "dcb221e505b1",
+      "lastError": null
     },
     {
       "idx": 1,
@@ -38,19 +51,19 @@
   "rejections": 0,
   "quarantined": 30,
   "api": {
-    "calls": 0,
-    "inputTokens": 0,
-    "outputTokens": 0,
-    "costUsd": 0,
+    "calls": 2,
+    "inputTokens": 5828,
+    "outputTokens": 3011,
+    "costUsd": 0.029529,
     "dailyCapUsd": 1,
-    "monthCostUsd": 5.570884,
+    "monthCostUsd": 5.600413,
     "monthlyCapUsd": 15
   },
   "paused": false,
   "lastRun": {
-    "at": "2026-12-22T12:33:40.920Z",
-    "runId": "20261222123340-b27b",
-    "published": 0,
-    "stopped": "gemini_unavailable"
+    "at": "2026-12-23T08:12:34.207Z",
+    "runId": "20261223081234-12da",
+    "published": 1,
+    "stopped": null
   }
 }

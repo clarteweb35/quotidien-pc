@@ -5,6 +5,11 @@ Formats : `.jpg`, `.png`, `.webp` · paysage 16:9 conseillé, 1280 px de large m
 
 ## Sans image (40)
 
+### `261223-01` — ÉDITO – « On verra ce qui se passe » : saluons enfin le retour du vrai pragmatisme diplomatique
+- Rubrique : editos
+- Description suggérée : Un bureau diplomatique gigantesque et luxueux, vu de loin avec deux fauteuils en cuir vides disposés face à une grande fenêtre donnant sur un jardin, ambiance feutrée et solennelle, style dessin de presse satirique.
+- Style conseillé : Illustration éditoriale de presse française, dessin à l'encre et aquarelle sur papier ivoire, trait expressif, palette sobre (noir, ivoire, rouge sombre, touches de couleur douce), composition lisible en format paysage.
+
 ### `261222-03` — Grand Palais : la mise en réserve d’un tableau par un rappeur élevée au rang de révolution scénographique
 - Rubrique : culture
 - Description suggérée : Une grande salle de musée d'art contemporain épurée aux murs blancs. Au centre, un personnage de dos en veste sombre regarde un tableau abstrait accroché tout seul sur un mur immense. Style dessin de presse satirique.
@@ -198,11 +203,6 @@ Formats : `.jpg`, `.png`, `.webp` · paysage 16:9 conseillé, 1280 px de large m
 ### `261213-05` — Diplomatie : Les observateurs de l’ONU fascinés par la trêve politique des fêtes en France
 - Rubrique : monde
 - Description suggérée : Dans une grande halle de congrès vue de dos, deux diplomates en costume avec des badges d'observateurs internationaux prennent des notes sur un carnet en observant une tribune vide surmontée d'une guirlande de fête.
-- Style conseillé : Illustration éditoriale de presse française, dessin à l'encre et aquarelle sur papier ivoire, trait expressif, palette sobre (noir, ivoire, rouge sombre, touches de couleur douce), composition lisible en format paysage.
-
-### `261213-04` — PEA : le bilan chiffré des 18 mois requis pour transférer 400 euros d'une banque à une autre
-- Rubrique : economie
-- Description suggérée : Un coffre-fort de banque couvert de toiles d'araignées et de poussière, entouré d'empilements grotesques de dossiers en papier jaunis, style dessin de presse.
 - Style conseillé : Illustration éditoriale de presse française, dessin à l'encre et aquarelle sur papier ivoire, trait expressif, palette sobre (noir, ivoire, rouge sombre, touches de couleur douce), composition lisible en format paysage.
 
 ## Déjà illustrés (0)
