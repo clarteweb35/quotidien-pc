@@ -177,3 +177,5 @@
 {"ts":"2026-12-23T11:14:37.564Z","runId":"20261223111245-b635","level":"info","event":"caricature.ok","date":"2026-12-23","titre":"Désengagement diplomatique"}
 {"ts":"2026-12-23T11:42:39.065Z","runId":"20261223114238-e021","level":"info","event":"cycle.start","date":"2026-12-23","due":[],"remainingToday":1,"dryRun":false}
 {"ts":"2026-12-23T12:09:35.145Z","runId":"20261223120935-0fb4","level":"info","event":"cycle.start","date":"2026-12-23","due":[],"remainingToday":1,"dryRun":false}
+{"ts":"2026-12-23T19:15:34.951Z","runId":"20261223191534-ce1c","level":"warn","event":"cycle.slots_abandoned","count":1}
+{"ts":"2026-12-23T19:15:34.952Z","runId":"20261223191534-ce1c","level":"info","event":"cycle.start","date":"2026-12-23","due":[],"remainingToday":1,"dryRun":false}
