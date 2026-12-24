@@ -195,3 +195,18 @@
 {"ts":"2026-12-24T11:13:36.469Z","runId":"20261224111238-93d9","level":"info","event":"collect.feed_ok","feed":"lemonde-planete","parsed":20,"kept":5}
 {"ts":"2026-12-24T11:13:36.928Z","runId":"20261224111238-93d9","level":"warn","event":"gemini.retry","purpose":"caricature","status":429,"attempt":1,"delayMs":4706}
 {"ts":"2026-12-24T11:13:41.738Z","runId":"20261224111238-93d9","level":"warn","event":"caricature.error","date":"2026-12-24","error":"Quota Gemini epuise ou limite de debit (HTTP 429): {\"error\":{\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information on this error, head"}
+{"ts":"2026-12-24T11:42:36.220Z","runId":"20261224114236-c68d","level":"info","event":"cycle.start","date":"2026-12-24","due":[],"remainingToday":0,"dryRun":false}
+{"ts":"2026-12-24T11:42:36.630Z","runId":"20261224114236-c68d","level":"info","event":"collect.feed_ok","feed":"franceinfo-une","parsed":25,"kept":25}
+{"ts":"2026-12-24T11:42:36.630Z","runId":"20261224114236-c68d","level":"info","event":"collect.feed_ok","feed":"lemonde-une","parsed":16,"kept":16}
+{"ts":"2026-12-24T11:42:36.631Z","runId":"20261224114236-c68d","level":"info","event":"collect.feed_ok","feed":"liberation","parsed":20,"kept":20}
+{"ts":"2026-12-24T11:42:36.631Z","runId":"20261224114236-c68d","level":"info","event":"collect.feed_ok","feed":"france24","parsed":24,"kept":23}
+{"ts":"2026-12-24T11:42:36.631Z","runId":"20261224114236-c68d","level":"info","event":"collect.feed_ok","feed":"lemonde-politique","parsed":20,"kept":14}
+{"ts":"2026-12-24T11:42:36.631Z","runId":"20261224114236-c68d","level":"info","event":"collect.feed_ok","feed":"franceinfo-politique","parsed":20,"kept":20}
+{"ts":"2026-12-24T11:42:36.631Z","runId":"20261224114236-c68d","level":"info","event":"collect.feed_ok","feed":"lemonde-international","parsed":20,"kept":15}
+{"ts":"2026-12-24T11:42:36.631Z","runId":"20261224114236-c68d","level":"info","event":"collect.feed_ok","feed":"lemonde-eco","parsed":20,"kept":9}
+{"ts":"2026-12-24T11:42:36.632Z","runId":"20261224114236-c68d","level":"info","event":"collect.feed_ok","feed":"lemonde-pixels","parsed":20,"kept":7}
+{"ts":"2026-12-24T11:42:36.632Z","runId":"20261224114236-c68d","level":"info","event":"collect.feed_ok","feed":"lemonde-culture","parsed":20,"kept":16}
+{"ts":"2026-12-24T11:42:36.632Z","runId":"20261224114236-c68d","level":"info","event":"collect.feed_ok","feed":"lemonde-sport","parsed":20,"kept":2}
+{"ts":"2026-12-24T11:42:36.632Z","runId":"20261224114236-c68d","level":"info","event":"collect.feed_ok","feed":"lemonde-planete","parsed":20,"kept":5}
+{"ts":"2026-12-24T11:42:36.881Z","runId":"20261224114236-c68d","level":"warn","event":"gemini.retry","purpose":"caricature","status":429,"attempt":1,"delayMs":4567}
+{"ts":"2026-12-24T11:42:41.548Z","runId":"20261224114236-c68d","level":"warn","event":"caricature.error","date":"2026-12-24","error":"Quota Gemini epuise ou limite de debit (HTTP 429): {\"error\":{\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information on this error, head"}

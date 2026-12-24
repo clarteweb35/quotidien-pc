@@ -14372,7 +14372,7 @@
     },
     "2026-12-24": {
       "status": "failed",
-      "attempts": 2,
+      "attempts": 3,
       "lastError": "QuotaError: Quota Gemini epuise ou limite de debit (HTTP 429): {\"error\":{\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information on this error, head"
     }
   }
