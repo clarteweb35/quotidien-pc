@@ -17,3 +17,25 @@
 {"ts":"2026-12-24T08:13:06.220Z","runId":"20261224081233-35be","level":"info","event":"gemini.call","purpose":"judge","model":"gemini-3.5-flash-lite","inputTokens":907,"outputTokens":72,"costUsd":0.000452}
 {"ts":"2026-12-24T08:13:06.221Z","runId":"20261224081233-35be","level":"info","event":"judge.result","slot":"2026-12-24#0","attempt":1,"humor":7,"coherence":8,"risk":1,"issues":[]}
 {"ts":"2026-12-24T08:13:06.227Z","runId":"20261224081233-35be","level":"info","event":"publish.ok","slot":"2026-12-24#0","id":"50887291179f","slug":"edito-fusionner-l-election-presidentielle-et-paris-roubaix","url":"/articles/edito-fusionner-l-election-presidentielle-et-paris-roubaix/","attempt":1,"dryRun":false}
+{"ts":"2026-12-24T08:42:35.678Z","runId":"20261224084235-0459","level":"info","event":"cycle.start","date":"2026-12-24","due":["2026-12-24#1"],"remainingToday":4,"dryRun":false}
+{"ts":"2026-12-24T08:42:36.067Z","runId":"20261224084235-0459","level":"info","event":"collect.feed_ok","feed":"franceinfo-une","parsed":29,"kept":25}
+{"ts":"2026-12-24T08:42:36.067Z","runId":"20261224084235-0459","level":"info","event":"collect.feed_ok","feed":"lemonde-une","parsed":16,"kept":15}
+{"ts":"2026-12-24T08:42:36.068Z","runId":"20261224084235-0459","level":"info","event":"collect.feed_ok","feed":"liberation","parsed":20,"kept":20}
+{"ts":"2026-12-24T08:42:36.068Z","runId":"20261224084235-0459","level":"info","event":"collect.feed_ok","feed":"france24","parsed":24,"kept":24}
+{"ts":"2026-12-24T08:42:36.068Z","runId":"20261224084235-0459","level":"info","event":"collect.feed_ok","feed":"lemonde-politique","parsed":20,"kept":12}
+{"ts":"2026-12-24T08:42:36.068Z","runId":"20261224084235-0459","level":"info","event":"collect.feed_ok","feed":"franceinfo-politique","parsed":20,"kept":20}
+{"ts":"2026-12-24T08:42:36.068Z","runId":"20261224084235-0459","level":"info","event":"collect.feed_ok","feed":"lemonde-international","parsed":20,"kept":16}
+{"ts":"2026-12-24T08:42:36.068Z","runId":"20261224084235-0459","level":"info","event":"collect.feed_ok","feed":"lemonde-eco","parsed":20,"kept":8}
+{"ts":"2026-12-24T08:42:36.068Z","runId":"20261224084235-0459","level":"info","event":"collect.feed_ok","feed":"lemonde-pixels","parsed":20,"kept":6}
+{"ts":"2026-12-24T08:42:36.068Z","runId":"20261224084235-0459","level":"info","event":"collect.feed_ok","feed":"lemonde-culture","parsed":20,"kept":16}
+{"ts":"2026-12-24T08:42:36.068Z","runId":"20261224084235-0459","level":"info","event":"collect.feed_ok","feed":"lemonde-sport","parsed":20,"kept":2}
+{"ts":"2026-12-24T08:42:36.068Z","runId":"20261224084235-0459","level":"info","event":"collect.feed_ok","feed":"lemonde-planete","parsed":20,"kept":5}
+{"ts":"2026-12-24T08:42:36.068Z","runId":"20261224084235-0459","level":"info","event":"collect.done","items":169}
+{"ts":"2026-12-24T08:42:36.387Z","runId":"20261224084235-0459","level":"info","event":"topic.selection","slot":"2026-12-24#1","target":"politique","candidates":169,"rejected":3,"chosen":"La garantie « émeutes », un nouveau dispositif d’indemnisation abondé par les assureurs, entrera en vigueur le 1ᵉʳ janvier 2027","score":8}
+{"ts":"2026-12-24T08:43:08.488Z","runId":"20261224084235-0459","level":"info","event":"gemini.call","purpose":"generate","model":"gemini-3.6-flash","inputTokens":4699,"outputTokens":2602,"costUsd":0.026564}
+{"ts":"2026-12-24T08:43:08.583Z","runId":"20261224084235-0459","level":"warn","event":"validate.deterministic_failed","slot":"2026-12-24#1","attempt":1,"issues":["chapo_trop_long"]}
+{"ts":"2026-12-24T08:43:09.447Z","runId":"20261224084235-0459","level":"warn","event":"gemini.retry","purpose":"generate","status":503,"attempt":1,"delayMs":4200}
+{"ts":"2026-12-24T08:43:53.371Z","runId":"20261224084235-0459","level":"info","event":"gemini.call","purpose":"generate","model":"gemini-3.6-flash","inputTokens":4749,"outputTokens":3049,"costUsd":0.029991}
+{"ts":"2026-12-24T08:43:53.455Z","runId":"20261224084235-0459","level":"warn","event":"validate.deterministic_failed","slot":"2026-12-24#1","attempt":2,"issues":["chapo_trop_long","corps_trop_court","copie_source"]}
+{"ts":"2026-12-24T08:43:53.455Z","runId":"20261224084235-0459","level":"warn","event":"slot.quarantined","slot":"2026-12-24#1","reasons":["chapo_trop_long","corps_trop_court","copie_source"]}
+{"ts":"2026-12-24T08:43:53.465Z","runId":"20261224084235-0459","level":"warn","event":"slot.failed","slot":"2026-12-24#1","reason":"chapo_trop_long,corps_trop_court,copie_source"}

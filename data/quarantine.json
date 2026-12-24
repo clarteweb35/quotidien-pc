@@ -2763,6 +2763,99 @@
       "judge": null,
       "status": "quarantined",
       "retries": 0
+    },
+    {
+      "id": "06b8af7d6a3e",
+      "createdAt": "2026-12-24T08:42:36.069Z",
+      "slotKey": "2026-12-24#1",
+      "topic": {
+        "id": "df4cb73870b9",
+        "title": "La garantie « émeutes », un nouveau dispositif d’indemnisation abondé par les assureurs, entrera en vigueur le 1ᵉʳ janvier 2027",
+        "summary": "Le décret d’application, attendu depuis l’adoption du PLF 2026, en février, a été publié mercredi au « Journal officiel ». Il définit les règles de saisine de la commission qui décidera de ces indemnisations, financées par une contribution pouvant atteindre 1,5 % des cotisations d’assurances de dommages.",
+        "url": "https://www.lemonde.fr/economie/article/2026/12/23/la-garantie-emeutes-un-nouveau-dispositif-d-indemnisation-abonde-par-les-assureurs-entrera-en-vigueur-le-1-janvier-2027_6824883_3234.html",
+        "publishedAt": "2026-12-23T14:51:27.000Z",
+        "feedId": "lemonde-politique",
+        "sourceName": "Le Monde - Politique",
+        "category": "politique",
+        "score": 8,
+        "kind": "news",
+        "forcedCategory": "politique"
+      },
+      "article": {
+        "status": "ready_for_review",
+        "rejection_reason": "",
+        "title": "« Garantie émeutes » : l’État instaure un Cerfa pour certifier la conformité des dégradations",
+        "chapo": "Publié au Journal officiel, le décret instaurant la garantie émeutes s’accompagne d'un formulaire administratif. Désormais, les victimes devront prouver que leur mobilier a été détruit par une émeute homologuée et non par un simple élan de mécontentement spontané.",
+        "category": "politique",
+        "tags": [
+          "assurances",
+          "décret",
+          "bureaucratie",
+          "journal officiel",
+          "garantie émeutes"
+        ],
+        "seo_description": "Le décret sur la garantie émeutes impose un contrôle strict : pour être indemnisé, votre sinistre doit résulter d'une émeute duly homologuée.",
+        "angle": "Pour bénéficier du nouveau dispositif d'indemnisation, l'administration exige que les dégâts soient causés par une émeute administrativement certifiée conforme.",
+        "fictional_elements": [
+          "Le formulaire Cerfa n° 16-302-BIS de qualification du désordre",
+          "La Commission nationale de certification du vacarme public",
+          "Le barème d'homologation selon l'effectif des contestataires"
+        ],
+        "author": "Claire Delatour",
+        "image_prompt": "Un bureaucrate en costume applique un grand tampon rouge d'homologation sur un formulaire au-dessus d'une rue dégagée, style dessin de presse",
+        "image_alt": "Un tampon d'homologation officielle apposé sur un document administratif.",
+        "quality_checks": {
+          "facts_verified": true,
+          "fiction_clearly_satirical": true,
+          "no_invented_quotes": true,
+          "no_personal_attack": true,
+          "original_angle": true,
+          "no_known_duplicate": true
+        },
+        "body": [
+          {
+            "kind": "p",
+            "text": "L’attente aura été longue depuis le vote du budget en février dernier. Le décret créant la garantie émeutes a été publié mercredi au Journal officiel, fixant enfin le cadre des indemnisations abondées par une prélèvement maximal de 1,5 % sur les cotisations d’assurance. Mais derrière l’élégance administrative du dispositif se cache une exigence technique essentielle : pour percevoir le moindre centime, le sinistre devra s'inscrire dans une altération de la paix publique dument reconnue."
+          },
+          {
+            "kind": "h2",
+            "text": "Une grille tarifaire selon l'intensité du mécontentement"
+          },
+          {
+            "kind": "p",
+            "text": "Pour trancher les litiges, la nouvelle commission administrative de saisine s'appuiera sur un barème d'évaluation particulièrement précis. Un carreau brisé par trois individus mécontents lors d'un départ en retraite improvisé ne relèvera que du régime commun du bris de glace. En revanche, si la dégradation s'accompagne d'au moins deux slogans Scandés en chœur et d'un attroupement supérieur à quarante personnes, le dossier pourra prétendre à la qualification officielle d'agitation certifiée."
+          },
+          {
+            "kind": "h2",
+            "text": "Des pièces justificatives d'une rare précision"
+          },
+          {
+            "kind": "p",
+            "text": "Les assurés demandeurs devront remplir le formulaire Cerfa n° 16-302-BIS, accompagnant leur déclaration de photographies contextualisées, d'un extrait de cadastre et d'une attestation d'ambiance acoustique. Il s'agira notamment de prouver que la vitre a cédé sous la pression directe de l'Histoire et non en raison d'une défaillance d'isolation thermique préexistante."
+          },
+          {
+            "kind": "p",
+            "text": "Du côté des assureurs, on se félicite de ce cadre clarifié qui évitera les dérives. Les usagers sont toutefois invités à conserver soigneusement l'ensemble de leurs factures et débris, au cas où un inspecteur de la commission souhaiterait faire reconstituer le choc à l'identique lors d'une contre-expertise sur pièce."
+          }
+        ]
+      },
+      "issues": [
+        {
+          "code": "chapo_trop_long",
+          "msg": "Chapo: 264 caracteres (maximum 260)"
+        },
+        {
+          "code": "corps_trop_court",
+          "msg": "Corps: 256 mots (minimum 280)"
+        },
+        {
+          "code": "copie_source",
+          "msg": "Passage recopie de la source"
+        }
+      ],
+      "judge": null,
+      "status": "quarantined",
+      "retries": 0
     }
   ],
   "history": [
@@ -3153,6 +3246,22 @@
       "stage": "generation",
       "reasons": [
         "rejet_du_redacteur: Le sujet traite d'un événement tragique impliquant des pertes humaines (explosions meurtrières), ce qui entre dans la catégorie des drames et catastrophes proscrits par la charte éditoriale du journal"
+      ]
+    },
+    {
+      "ts": "2026-12-24T08:42:36.069Z",
+      "slot": "2026-12-24#1",
+      "topic": "La garantie « émeutes », un nouveau dispositif d’indemnisation abondé par les assureurs, entrera en vigueur le 1ᵉʳ janvier 2027",
+      "stage": "validation",
+      "reasons": [
+        "chapo_trop_long",
+        "corps_trop_court",
+        "copie_source"
+      ],
+      "messages": [
+        "Chapo: 264 caracteres (maximum 260)",
+        "Corps: 256 mots (minimum 280)",
+        "Passage recopie de la source"
       ]
     }
   ]

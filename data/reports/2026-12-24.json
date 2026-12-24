@@ -26,8 +26,10 @@
     {
       "idx": 1,
       "hhmm": "09:40",
-      "status": "pending",
-      "attempts": 0
+      "attempts": 1,
+      "status": "failed",
+      "startedAt": "2026-12-24T08:42:36.069Z",
+      "lastError": "chapo_trop_long,corps_trop_court,copie_source"
     },
     {
       "idx": 2,
@@ -48,22 +50,22 @@
       "attempts": 0
     }
   ],
-  "rejections": 0,
-  "quarantined": 30,
+  "rejections": 1,
+  "quarantined": 31,
   "api": {
-    "calls": 2,
-    "inputTokens": 5721,
-    "outputTokens": 2332,
-    "costUsd": 0.024623,
+    "calls": 4,
+    "inputTokens": 15169,
+    "outputTokens": 7983,
+    "costUsd": 0.081178,
     "dailyCapUsd": 1,
-    "monthCostUsd": 5.727936,
+    "monthCostUsd": 5.784491,
     "monthlyCapUsd": 15
   },
   "paused": false,
   "lastRun": {
-    "at": "2026-12-24T08:12:33.927Z",
-    "runId": "20261224081233-35be",
-    "published": 1,
+    "at": "2026-12-24T08:42:35.567Z",
+    "runId": "20261224084235-0459",
+    "published": 0,
     "stopped": null
   }
 }

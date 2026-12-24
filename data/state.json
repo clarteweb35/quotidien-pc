@@ -11550,6 +11550,37 @@
       "seenAt": "2026-12-24T08:12:34.405Z",
       "status": "used",
       "usedAt": "2026-12-24T08:12:34.405Z"
+    },
+    "8c65c1e47f88": {
+      "title": "Conservateur, pro mariage gay... Clint Eastwood une figure difficilement classable politiquement",
+      "url": "https://www.franceinfo.fr/replay-radio/le-tour-de-la-question/conservateur-pro-mariage-gay-clint-eastwood-une-figure-difficilement-classable-politiquement_8341064.html#xtor=RSS-3-%5Bpolitique%5D",
+      "category": "politique",
+      "seenAt": "2026-12-24T08:42:36.069Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "fc2ca6286c8a": {
+      "title": "Mort de Clint Eastwood : Emmanuel Macron salue \"un cinéaste de légende\" à l'esprit \"farouchement libre\"",
+      "url": "https://www.franceinfo.fr/culture/cinema/clint-eastwood/direct-mort-de-clint-eastwood-l-homme-a-l-ecran-est-devenu-mon-ami-mon-professeur-reagit-arnold-schwarzenegger_8340941.html#xtor=RSS-3-%5Bpolitique%5D",
+      "category": "politique",
+      "seenAt": "2026-12-24T08:42:36.069Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "b2636ca7dd36": {
+      "title": "Le directeur général de Reporters sans frontières estime que Jean-Luc Mélenchon a \"déclaré la guerre aux médias\"",
+      "url": "https://www.franceinfo.fr/politique/melenchon/le-directeur-general-de-reporters-sans-frontieres-estime-que-jean-luc-melenchon-a-declare-la-guerre-aux-medias_8340686.html#xtor=RSS-3-%5Bpolitique%5D",
+      "category": "politique",
+      "seenAt": "2026-12-24T08:42:36.069Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "df4cb73870b9": {
+      "title": "La garantie « émeutes », un nouveau dispositif d’indemnisation abondé par les assureurs, entrera en vigueur le 1ᵉʳ janvier 2027",
+      "url": "https://www.lemonde.fr/economie/article/2026/12/23/la-garantie-emeutes-un-nouveau-dispositif-d-indemnisation-abonde-par-les-assureurs-entrera-en-vigueur-le-1-janvier-2027_6824883_3234.html",
+      "category": "politique",
+      "seenAt": "2026-12-24T08:42:36.069Z",
+      "status": "rejected"
     }
   },
   "slots": {
@@ -13816,13 +13847,19 @@
         "publishedAt": "2026-12-24T08:12:34.405Z",
         "topicId": "81483dd3d902",
         "lastError": null
+      },
+      "1": {
+        "attempts": 1,
+        "status": "failed",
+        "startedAt": "2026-12-24T08:42:36.069Z",
+        "lastError": "chapo_trop_long,corps_trop_court,copie_source"
       }
     }
   },
   "lastRun": {
-    "at": "2026-12-24T08:12:33.927Z",
-    "runId": "20261224081233-35be",
-    "published": 1,
+    "at": "2026-12-24T08:42:35.567Z",
+    "runId": "20261224084235-0459",
+    "published": 0,
     "stopped": null
   },
   "caricatures": {
