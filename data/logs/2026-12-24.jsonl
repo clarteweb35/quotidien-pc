@@ -159,3 +159,39 @@
 {"ts":"2026-12-24T10:47:01.445Z","runId":"20261224104232-9ebe","level":"warn","event":"caricature.fallback_model","from":"gemini-3.6-flash","to":"gemini-3.8-flash"}
 {"ts":"2026-12-24T10:47:04.081Z","runId":"20261224104232-9ebe","level":"warn","event":"gemini.retry","purpose":"caricature","status":503,"attempt":1,"delayMs":4379}
 {"ts":"2026-12-24T10:48:37.009Z","runId":"20261224104232-9ebe","level":"warn","event":"caricature.error","date":"2026-12-24","error":"Gemini indisponible apres 2 tentatives (504): {\"error\":{\"code\":504,\"message\":\"Deadline expired before operation could complete.\",\"status\":\"DEADLINE_EXCEEDED\"}}"}
+{"ts":"2026-12-24T11:12:38.235Z","runId":"20261224111238-93d9","level":"info","event":"cycle.start","date":"2026-12-24","due":["2026-12-24#4"],"remainingToday":1,"dryRun":false}
+{"ts":"2026-12-24T11:12:39.137Z","runId":"20261224111238-93d9","level":"info","event":"collect.feed_ok","feed":"franceinfo-une","parsed":25,"kept":25}
+{"ts":"2026-12-24T11:12:39.137Z","runId":"20261224111238-93d9","level":"info","event":"collect.feed_ok","feed":"lemonde-une","parsed":16,"kept":16}
+{"ts":"2026-12-24T11:12:39.137Z","runId":"20261224111238-93d9","level":"info","event":"collect.feed_ok","feed":"liberation","parsed":20,"kept":20}
+{"ts":"2026-12-24T11:12:39.137Z","runId":"20261224111238-93d9","level":"info","event":"collect.feed_ok","feed":"france24","parsed":24,"kept":23}
+{"ts":"2026-12-24T11:12:39.137Z","runId":"20261224111238-93d9","level":"info","event":"collect.feed_ok","feed":"lemonde-politique","parsed":20,"kept":13}
+{"ts":"2026-12-24T11:12:39.137Z","runId":"20261224111238-93d9","level":"info","event":"collect.feed_ok","feed":"franceinfo-politique","parsed":20,"kept":19}
+{"ts":"2026-12-24T11:12:39.138Z","runId":"20261224111238-93d9","level":"info","event":"collect.feed_ok","feed":"lemonde-international","parsed":20,"kept":14}
+{"ts":"2026-12-24T11:12:39.138Z","runId":"20261224111238-93d9","level":"info","event":"collect.feed_ok","feed":"lemonde-eco","parsed":20,"kept":10}
+{"ts":"2026-12-24T11:12:39.138Z","runId":"20261224111238-93d9","level":"info","event":"collect.feed_ok","feed":"lemonde-pixels","parsed":20,"kept":7}
+{"ts":"2026-12-24T11:12:39.138Z","runId":"20261224111238-93d9","level":"info","event":"collect.feed_ok","feed":"lemonde-culture","parsed":20,"kept":17}
+{"ts":"2026-12-24T11:12:39.138Z","runId":"20261224111238-93d9","level":"info","event":"collect.feed_ok","feed":"lemonde-sport","parsed":20,"kept":2}
+{"ts":"2026-12-24T11:12:39.138Z","runId":"20261224111238-93d9","level":"info","event":"collect.feed_ok","feed":"lemonde-planete","parsed":20,"kept":5}
+{"ts":"2026-12-24T11:12:39.138Z","runId":"20261224111238-93d9","level":"info","event":"collect.done","items":171}
+{"ts":"2026-12-24T11:12:39.173Z","runId":"20261224111238-93d9","level":"info","event":"topic.selection","slot":"2026-12-24#4","target":"sport","candidates":171,"rejected":1,"chosen":null}
+{"ts":"2026-12-24T11:12:40.345Z","runId":"20261224111238-93d9","level":"info","event":"topic.selection","slot":"2026-12-24#4","target":null,"candidates":171,"rejected":19,"chosen":"Sécurité sociale : « Les grands perdants de la tronçonneuse Lisnard seraient les assurés et les grands gagnants, les compagnies d’assurances »","score":7.8}
+{"ts":"2026-12-24T11:12:53.208Z","runId":"20261224111238-93d9","level":"info","event":"gemini.call","purpose":"generate","model":"gemini-3.6-flash","inputTokens":4689,"outputTokens":1641,"costUsd":0.019341}
+{"ts":"2026-12-24T11:12:53.311Z","runId":"20261224111238-93d9","level":"warn","event":"validate.deterministic_failed","slot":"2026-12-24#4","attempt":1,"issues":["titre_trop_long","chapo_trop_long"]}
+{"ts":"2026-12-24T11:13:35.251Z","runId":"20261224111238-93d9","level":"info","event":"gemini.call","purpose":"generate","model":"gemini-3.6-flash","inputTokens":4756,"outputTokens":2832,"costUsd":0.028374}
+{"ts":"2026-12-24T11:13:36.182Z","runId":"20261224111238-93d9","level":"info","event":"gemini.call","purpose":"judge","model":"gemini-3.5-flash-lite","inputTokens":857,"outputTokens":109,"costUsd":0.00053}
+{"ts":"2026-12-24T11:13:36.182Z","runId":"20261224111238-93d9","level":"info","event":"judge.result","slot":"2026-12-24#4","attempt":2,"humor":7,"coherence":9,"risk":2,"issues":[]}
+{"ts":"2026-12-24T11:13:36.191Z","runId":"20261224111238-93d9","level":"info","event":"publish.ok","slot":"2026-12-24#4","id":"fbdea5ebbed0","slug":"mise-en-concurrence-de-la-secu-les-usagers-invites-a","url":"/articles/mise-en-concurrence-de-la-secu-les-usagers-invites-a/","attempt":2,"dryRun":false}
+{"ts":"2026-12-24T11:13:36.468Z","runId":"20261224111238-93d9","level":"info","event":"collect.feed_ok","feed":"franceinfo-une","parsed":25,"kept":25}
+{"ts":"2026-12-24T11:13:36.469Z","runId":"20261224111238-93d9","level":"info","event":"collect.feed_ok","feed":"lemonde-une","parsed":16,"kept":16}
+{"ts":"2026-12-24T11:13:36.469Z","runId":"20261224111238-93d9","level":"info","event":"collect.feed_ok","feed":"liberation","parsed":20,"kept":20}
+{"ts":"2026-12-24T11:13:36.469Z","runId":"20261224111238-93d9","level":"info","event":"collect.feed_ok","feed":"france24","parsed":24,"kept":23}
+{"ts":"2026-12-24T11:13:36.469Z","runId":"20261224111238-93d9","level":"info","event":"collect.feed_ok","feed":"lemonde-politique","parsed":20,"kept":13}
+{"ts":"2026-12-24T11:13:36.469Z","runId":"20261224111238-93d9","level":"info","event":"collect.feed_ok","feed":"franceinfo-politique","parsed":20,"kept":19}
+{"ts":"2026-12-24T11:13:36.469Z","runId":"20261224111238-93d9","level":"info","event":"collect.feed_ok","feed":"lemonde-international","parsed":20,"kept":14}
+{"ts":"2026-12-24T11:13:36.469Z","runId":"20261224111238-93d9","level":"info","event":"collect.feed_ok","feed":"lemonde-eco","parsed":20,"kept":10}
+{"ts":"2026-12-24T11:13:36.469Z","runId":"20261224111238-93d9","level":"info","event":"collect.feed_ok","feed":"lemonde-pixels","parsed":20,"kept":7}
+{"ts":"2026-12-24T11:13:36.469Z","runId":"20261224111238-93d9","level":"info","event":"collect.feed_ok","feed":"lemonde-culture","parsed":20,"kept":17}
+{"ts":"2026-12-24T11:13:36.469Z","runId":"20261224111238-93d9","level":"info","event":"collect.feed_ok","feed":"lemonde-sport","parsed":20,"kept":2}
+{"ts":"2026-12-24T11:13:36.469Z","runId":"20261224111238-93d9","level":"info","event":"collect.feed_ok","feed":"lemonde-planete","parsed":20,"kept":5}
+{"ts":"2026-12-24T11:13:36.928Z","runId":"20261224111238-93d9","level":"warn","event":"gemini.retry","purpose":"caricature","status":429,"attempt":1,"delayMs":4706}
+{"ts":"2026-12-24T11:13:41.738Z","runId":"20261224111238-93d9","level":"warn","event":"caricature.error","date":"2026-12-24","error":"Quota Gemini epuise ou limite de debit (HTTP 429): {\"error\":{\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information on this error, head"}

@@ -1,7 +1,7 @@
 {
   "date": "2026-12-24",
   "target": 5,
-  "publishedCount": 4,
+  "publishedCount": 5,
   "articles": [
     {
       "id": "5984253031e4",
@@ -23,6 +23,13 @@
       "title": "ÉDITO – Fusionner l’élection présidentielle et Paris-Roubaix : la seule réponse républicaine",
       "category": "editos",
       "slug": "edito-fusionner-l-election-presidentielle-et-paris-roubaix"
+    },
+    {
+      "id": "fbdea5ebbed0",
+      "ref": "261224-05",
+      "title": "Mise en concurrence de la Sécu : les usagers invités à comparer trois devis d'assureurs pendant leur arrêt cardiaque",
+      "category": "politique",
+      "slug": "mise-en-concurrence-de-la-secu-les-usagers-invites-a"
     },
     {
       "id": "9cf6bf3da069",
@@ -80,26 +87,31 @@
     {
       "idx": 4,
       "hhmm": "11:10",
-      "status": "pending",
-      "attempts": 0
+      "attempts": 1,
+      "status": "published",
+      "startedAt": "2026-12-24T11:12:39.139Z",
+      "articleId": "fbdea5ebbed0",
+      "publishedAt": "2026-12-24T11:12:39.139Z",
+      "topicId": "837b4cecf411",
+      "lastError": null
     }
   ],
   "rejections": 3,
   "quarantined": 33,
   "api": {
-    "calls": 19,
-    "inputTokens": 66374,
-    "outputTokens": 37149,
-    "costUsd": 0.37047,
+    "calls": 22,
+    "inputTokens": 76676,
+    "outputTokens": 41731,
+    "costUsd": 0.418715,
     "dailyCapUsd": 1,
-    "monthCostUsd": 6.073783,
+    "monthCostUsd": 6.122028,
     "monthlyCapUsd": 15
   },
   "paused": false,
   "lastRun": {
-    "at": "2026-12-24T10:42:32.872Z",
-    "runId": "20261224104232-9ebe",
-    "published": 2,
+    "at": "2026-12-24T11:12:38.203Z",
+    "runId": "20261224111238-93d9",
+    "published": 1,
     "stopped": null
   }
 }

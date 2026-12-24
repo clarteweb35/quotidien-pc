@@ -11669,6 +11669,110 @@
       "seenAt": "2026-12-24T10:45:27.063Z",
       "status": "excluded",
       "reason": "sensitive"
+    },
+    "04c98d5865a7": {
+      "title": "Joan Chelimo, marathonienne : « En Afrique de l’Est, les athlètes féminines sont des cibles parce qu’elles remettent en cause les normes de genre »",
+      "url": "https://www.lemonde.fr/afrique/article/2026/12/23/joan-chelimo-marathonienne-en-afrique-de-l-est-les-athletes-feminines-sont-des-cibles-parce-qu-elles-remettent-en-cause-les-normes-de-genre_6824860_3212.html",
+      "category": "sport",
+      "seenAt": "2026-12-24T11:12:39.139Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "bffdeb59480e": {
+      "title": "Dans la défense, l’autonomie historique de la France menacée par les difficultés budgétaires et le basculement vers la guerre connectée",
+      "url": "https://www.lemonde.fr/economie/article/2026/12/23/dans-la-defense-l-autonomie-historique-de-la-france-menacee-par-les-difficultes-budgetaires-et-le-basculement-vers-la-guerre-connectee_6824876_3234.html",
+      "category": "economie",
+      "seenAt": "2026-12-24T11:12:39.139Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "70d22f19ed41": {
+      "title": "Piratage de la Commission de la carte de presse : un homme de 19 ans interpellé à Tours",
+      "url": "https://www.lemonde.fr/pixels/article/2026/12/23/piratage-de-la-commission-de-la-carte-de-presse-un-jeune-homme-de-19-ans-interpelle-a-tours_6824898_4408996.html",
+      "category": "tech",
+      "seenAt": "2026-12-24T11:12:39.139Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "43a0831feffb": {
+      "title": "Mort de Clint Eastwood : un géant du cinéma américain salué par de nombreux hommages",
+      "url": "https://www.lemonde.fr/culture/live/2026/12/23/mort-de-clint-eastwood-un-geant-du-cinema-americain-salue-par-de-nombreux-hommages_6824844_3246.html",
+      "category": "culture",
+      "seenAt": "2026-12-24T11:12:39.139Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "66fb8ac2a8ce": {
+      "title": "Mort de Clint Eastwood : cinq films qui racontent sa vie",
+      "url": "https://www.lemonde.fr/disparitions/video/2026/12/23/mort-de-clint-eastwood-cinq-films-qui-racontent-sa-vie_6824888_3382.html",
+      "category": "culture",
+      "seenAt": "2026-12-24T11:12:39.139Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "fdd461b87246": {
+      "title": "La mort de Lance Henriksen, « bad guy » du cinéma hollywoodien et célèbre méchant dans « Aliens » et « Terminator »",
+      "url": "https://www.lemonde.fr/disparitions/article/2026/12/23/la-mort-de-lance-henriksen-bad-guy-du-cinema-hollywoodien-et-celebre-mechant-dans-aliens-et-terminator_6824877_3382.html",
+      "category": "culture",
+      "seenAt": "2026-12-24T11:12:39.139Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "c9822723fe93": {
+      "title": "Clint Eastwood, un chef d’équipe fidèle et respecté",
+      "url": "https://www.lemonde.fr/m-le-mag/article/2026/12/23/clint-eastwood-un-chef-d-equipe-fidele-et-respecte_6100482_4500056.html",
+      "category": "culture",
+      "seenAt": "2026-12-24T11:12:39.139Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "2c8d9866d341": {
+      "title": "Clint Eastwood dans les archives du « Monde »",
+      "url": "https://www.lemonde.fr/disparitions/article/2026/12/23/clint-eastwood-dans-les-archives-du-monde_6824853_3382.html",
+      "category": "culture",
+      "seenAt": "2026-12-24T11:12:39.139Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "caf637eda654": {
+      "title": "VIDEO. Clint Eastwood, légende d’Hollywood, est mort à l’âge de 96 ans",
+      "url": "https://www.lemonde.fr/disparitions/video/2026/12/23/l-acteur-et-realisateur-clint-eastwood-legende-d-hollywood-est-mort-a-l-age-de-96-ans_6824846_3382.html",
+      "category": "culture",
+      "seenAt": "2026-12-24T11:12:39.139Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "72da2eb0cc5f": {
+      "title": "Clint Eastwood : « Je préfère affronter une nouvelle vague au lieu de surfer sur la même »",
+      "url": "https://www.lemonde.fr/disparitions/article/2026/12/23/clint-eastwood-je-prefere-affronter-une-nouvelle-vague-au-lieu-de-surfer-sur-la-meme_6824843_3382.html",
+      "category": "culture",
+      "seenAt": "2026-12-24T11:12:39.139Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "59b778ab2475": {
+      "title": "« Cinéaste légendaire » à la « carrière illustre » : le monde du septième art rend hommage à Clint Eastwood",
+      "url": "https://www.lemonde.fr/disparitions/article/2026/12/23/cineaste-legendaire-a-la-carriere-illustre-le-monde-du-septieme-art-rend-hommage-a-clint-eastwood_6824837_3382.html",
+      "category": "culture",
+      "seenAt": "2026-12-24T11:12:39.139Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "fa070374afc8": {
+      "title": "Clint Eastwood, pianiste, compositeur et même chanteur à quelques occasions",
+      "url": "https://www.lemonde.fr/disparitions/article/2026/12/23/clint-eastwood-pianiste-compositeur-et-meme-chanteur-a-quelques-occasions-7100-s-revise-avril-2025_6824738_3382.html",
+      "category": "culture",
+      "seenAt": "2026-12-24T11:12:39.139Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "837b4cecf411": {
+      "title": "Sécurité sociale : « Les grands perdants de la tronçonneuse Lisnard seraient les assurés et les grands gagnants, les compagnies d’assurances »",
+      "url": "https://www.lemonde.fr/idees/article/2026/12/24/securite-sociale-les-grands-perdants-de-la-tronconneuse-lisnard-seraient-les-assures-et-les-grands-gagnants-les-compagnies-d-assurances_6825074_3232.html",
+      "category": "politique",
+      "seenAt": "2026-12-24T11:12:39.139Z",
+      "status": "used",
+      "usedAt": "2026-12-24T11:12:39.139Z"
     }
   },
   "slots": {
@@ -13962,13 +14066,22 @@
         "articleId": "9cf6bf3da069",
         "publishedAt": "2026-12-24T10:43:42.640Z",
         "topicId": "767767723ea5"
+      },
+      "4": {
+        "attempts": 1,
+        "status": "published",
+        "startedAt": "2026-12-24T11:12:39.139Z",
+        "articleId": "fbdea5ebbed0",
+        "publishedAt": "2026-12-24T11:12:39.139Z",
+        "topicId": "837b4cecf411",
+        "lastError": null
       }
     }
   },
   "lastRun": {
-    "at": "2026-12-24T10:42:32.872Z",
-    "runId": "20261224104232-9ebe",
-    "published": 2,
+    "at": "2026-12-24T11:12:38.203Z",
+    "runId": "20261224111238-93d9",
+    "published": 1,
     "stopped": null
   },
   "caricatures": {
@@ -14259,8 +14372,8 @@
     },
     "2026-12-24": {
       "status": "failed",
-      "attempts": 1,
-      "lastError": "UnavailableError: Gemini indisponible apres 2 tentatives (504): {\"error\":{\"code\":504,\"message\":\"Deadline expired before operation could complete.\",\"status\":\"DEADLINE_EXCEEDED\"}}"
+      "attempts": 2,
+      "lastError": "QuotaError: Quota Gemini epuise ou limite de debit (HTTP 429): {\"error\":{\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information on this error, head"
     }
   }
 }

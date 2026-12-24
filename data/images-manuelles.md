@@ -5,6 +5,11 @@ Formats : `.jpg`, `.png`, `.webp` · paysage 16:9 conseillé, 1280 px de large m
 
 ## Sans image (40)
 
+### `261224-05` — Mise en concurrence de la Sécu : les usagers invités à comparer trois devis d'assureurs pendant leur arrêt cardiaque
+- Rubrique : politique
+- Description suggérée : Dessin de presse montrant un brancardier attend stoïquement qu'un patient assis sur un brancard remplisse un comparateur d'assurances sur sa tablette devant une ambulance, ambiance absurde de bureaucratie médicale.
+- Style conseillé : Illustration éditoriale de presse française, dessin à l'encre et aquarelle sur papier ivoire, trait expressif, palette sobre (noir, ivoire, rouge sombre, touches de couleur douce), composition lisible en format paysage.
+
 ### `261224-04` — Société : Quatre heures de séminaire au sommet pour s'accorder sur le fait que l'IA va « redistribuer les cartes »
 - Rubrique : societe
 - Description suggérée : Une salle de réunion moderne avec une grande table ovale vue de trois-quarts. Des silhouettes de cadres en costume écoutent un présentateur de dos devant un écran montrant une unique flèche montant vers la droite.
@@ -198,11 +203,6 @@ Formats : `.jpg`, `.png`, `.webp` · paysage 16:9 conseillé, 1280 px de large m
 ### `261215-03` — Audiovisuel : après 17 régularisations en un an, une enquête émet l’hypothèse d’un « léger pli habitudinaire »
 - Rubrique : culture
 - Description suggérée : Dessin de presse montrant un énorme classeur administratif débordant de dossiers rouges de rappel à l'ordre posé sur un bureau d'analyste désert.
-- Style conseillé : Illustration éditoriale de presse française, dessin à l'encre et aquarelle sur papier ivoire, trait expressif, palette sobre (noir, ivoire, rouge sombre, touches de couleur douce), composition lisible en format paysage.
-
-### `261215-02` — Formule 1 : le bilan télémétrique très rigoureux des 1 442 soupirs de Frédéric Vasseur chez Ferrari
-- Rubrique : sport
-- Description suggérée : Dans les stands d'un circuit automobile rouge vif, un tableau noir couvert de graphiques absurdes et de courbes de télémétrie sur des soupirs, deux casques de course posés côte à côte, ambiance dessin de presse sans texte.
 - Style conseillé : Illustration éditoriale de presse française, dessin à l'encre et aquarelle sur papier ivoire, trait expressif, palette sobre (noir, ivoire, rouge sombre, touches de couleur douce), composition lisible en format paysage.
 
 ## Déjà illustrés (0)
