@@ -212,3 +212,4 @@
 {"ts":"2026-12-24T11:42:41.548Z","runId":"20261224114236-c68d","level":"warn","event":"caricature.error","date":"2026-12-24","error":"Quota Gemini epuise ou limite de debit (HTTP 429): {\"error\":{\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information on this error, head"}
 {"ts":"2026-12-24T12:18:04.973Z","runId":"20261224121804-87f8","level":"info","event":"cycle.start","date":"2026-12-24","due":[],"remainingToday":0,"dryRun":false}
 {"ts":"2026-12-24T19:10:59.757Z","runId":"20261224191059-1a1c","level":"info","event":"cycle.start","date":"2026-12-24","due":[],"remainingToday":0,"dryRun":false}
+{"ts":"2026-12-24T23:43:51.399Z","runId":"20261224234351-3f33","level":"info","event":"cycle.start","date":"2026-12-25","due":[],"remainingToday":5,"dryRun":false}
