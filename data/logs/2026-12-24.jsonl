@@ -116,3 +116,46 @@
 {"ts":"2026-12-24T10:14:40.120Z","runId":"20261224101244-ba74","level":"info","event":"gemini.call","purpose":"generate","model":"gemini-3.6-flash","inputTokens":4686,"outputTokens":2590,"costUsd":0.026454}
 {"ts":"2026-12-24T10:14:44.898Z","runId":"20261224101244-ba74","level":"warn","event":"gemini.retry","purpose":"judge","status":503,"attempt":1,"delayMs":4599}
 {"ts":"2026-12-24T10:14:53.538Z","runId":"20261224101244-ba74","level":"error","event":"cycle.stopped","reason":"gemini_unavailable","error":"Gemini indisponible apres 2 tentatives (503): {\"error\":{\"code\":503,\"message\":\"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\"status\":\"UNAVAILABLE\"}}"}
+{"ts":"2026-12-24T10:42:32.902Z","runId":"20261224104232-9ebe","level":"info","event":"cycle.start","date":"2026-12-24","due":["2026-12-24#2","2026-12-24#3"],"remainingToday":3,"dryRun":false}
+{"ts":"2026-12-24T10:42:33.476Z","runId":"20261224104232-9ebe","level":"info","event":"collect.feed_ok","feed":"franceinfo-une","parsed":25,"kept":25}
+{"ts":"2026-12-24T10:42:33.476Z","runId":"20261224104232-9ebe","level":"info","event":"collect.feed_ok","feed":"lemonde-une","parsed":16,"kept":16}
+{"ts":"2026-12-24T10:42:33.476Z","runId":"20261224104232-9ebe","level":"info","event":"collect.feed_ok","feed":"liberation","parsed":20,"kept":20}
+{"ts":"2026-12-24T10:42:33.476Z","runId":"20261224104232-9ebe","level":"info","event":"collect.feed_ok","feed":"france24","parsed":24,"kept":23}
+{"ts":"2026-12-24T10:42:33.476Z","runId":"20261224104232-9ebe","level":"info","event":"collect.feed_ok","feed":"lemonde-politique","parsed":20,"kept":11}
+{"ts":"2026-12-24T10:42:33.476Z","runId":"20261224104232-9ebe","level":"info","event":"collect.feed_ok","feed":"franceinfo-politique","parsed":20,"kept":19}
+{"ts":"2026-12-24T10:42:33.476Z","runId":"20261224104232-9ebe","level":"info","event":"collect.feed_ok","feed":"lemonde-international","parsed":20,"kept":14}
+{"ts":"2026-12-24T10:42:33.476Z","runId":"20261224104232-9ebe","level":"info","event":"collect.feed_ok","feed":"lemonde-eco","parsed":20,"kept":10}
+{"ts":"2026-12-24T10:42:33.477Z","runId":"20261224104232-9ebe","level":"info","event":"collect.feed_ok","feed":"lemonde-pixels","parsed":20,"kept":7}
+{"ts":"2026-12-24T10:42:33.477Z","runId":"20261224104232-9ebe","level":"info","event":"collect.feed_ok","feed":"lemonde-culture","parsed":20,"kept":17}
+{"ts":"2026-12-24T10:42:33.477Z","runId":"20261224104232-9ebe","level":"info","event":"collect.feed_ok","feed":"lemonde-sport","parsed":20,"kept":2}
+{"ts":"2026-12-24T10:42:33.477Z","runId":"20261224104232-9ebe","level":"info","event":"collect.feed_ok","feed":"lemonde-planete","parsed":20,"kept":5}
+{"ts":"2026-12-24T10:42:33.477Z","runId":"20261224104232-9ebe","level":"info","event":"collect.done","items":169}
+{"ts":"2026-12-24T10:42:33.541Z","runId":"20261224104232-9ebe","level":"info","event":"topic.selection","slot":"2026-12-24#2","target":"environnement","candidates":169,"rejected":1,"chosen":"Episode El Niño : « On va vers un état de fusion permanent entre la crise climatique et toutes les autres crises »","score":4}
+{"ts":"2026-12-24T10:43:41.869Z","runId":"20261224104232-9ebe","level":"info","event":"gemini.call","purpose":"generate","model":"gemini-3.6-flash","inputTokens":4682,"outputTokens":3166,"costUsd":0.030768}
+{"ts":"2026-12-24T10:43:42.629Z","runId":"20261224104232-9ebe","level":"info","event":"gemini.call","purpose":"judge","model":"gemini-3.5-flash-lite","inputTokens":1059,"outputTokens":56,"costUsd":0.000458}
+{"ts":"2026-12-24T10:43:42.629Z","runId":"20261224104232-9ebe","level":"info","event":"judge.result","slot":"2026-12-24#2","attempt":1,"humor":8,"coherence":9,"risk":0,"issues":[]}
+{"ts":"2026-12-24T10:43:42.640Z","runId":"20261224104232-9ebe","level":"info","event":"publish.ok","slot":"2026-12-24#2","id":"cbf944510d54","slug":"climat-des-experts-preconisent-un-agenda-des-catastrophes","url":"/articles/climat-des-experts-preconisent-un-agenda-des-catastrophes/","attempt":1,"dryRun":false}
+{"ts":"2026-12-24T10:43:43.033Z","runId":"20261224104232-9ebe","level":"info","event":"topic.selection","slot":"2026-12-24#3","target":"societe","candidates":169,"rejected":6,"chosen":"« L’IA annonce une nouvelle ère dont elle sera la signature, mais l’année 2026 a été celle des avertissements »","score":8.5}
+{"ts":"2026-12-24T10:44:07.666Z","runId":"20261224104232-9ebe","level":"warn","event":"gemini.retry","purpose":"generate","status":503,"attempt":1,"delayMs":4972}
+{"ts":"2026-12-24T10:44:52.792Z","runId":"20261224104232-9ebe","level":"info","event":"gemini.call","purpose":"generate","model":"gemini-3.6-flash","inputTokens":4671,"outputTokens":2191,"costUsd":0.023439}
+{"ts":"2026-12-24T10:44:52.863Z","runId":"20261224104232-9ebe","level":"warn","event":"validate.deterministic_failed","slot":"2026-12-24#3","attempt":1,"issues":["chapo_trop_long"]}
+{"ts":"2026-12-24T10:45:16.164Z","runId":"20261224104232-9ebe","level":"info","event":"gemini.call","purpose":"generate","model":"gemini-3.6-flash","inputTokens":4721,"outputTokens":3359,"costUsd":0.032274}
+{"ts":"2026-12-24T10:45:27.046Z","runId":"20261224104232-9ebe","level":"info","event":"gemini.call","purpose":"judge","model":"gemini-3.5-flash-lite","inputTokens":950,"outputTokens":75,"costUsd":0.000473}
+{"ts":"2026-12-24T10:45:27.047Z","runId":"20261224104232-9ebe","level":"info","event":"judge.result","slot":"2026-12-24#3","attempt":2,"humor":7,"coherence":9,"risk":1,"issues":[]}
+{"ts":"2026-12-24T10:45:27.055Z","runId":"20261224104232-9ebe","level":"info","event":"publish.ok","slot":"2026-12-24#3","id":"9cf6bf3da069","slug":"societe-quatre-heures-de-seminaire-au-sommet-pour-s","url":"/articles/societe-quatre-heures-de-seminaire-au-sommet-pour-s/","attempt":2,"dryRun":false}
+{"ts":"2026-12-24T10:45:27.434Z","runId":"20261224104232-9ebe","level":"info","event":"collect.feed_ok","feed":"franceinfo-une","parsed":25,"kept":25}
+{"ts":"2026-12-24T10:45:27.435Z","runId":"20261224104232-9ebe","level":"info","event":"collect.feed_ok","feed":"lemonde-une","parsed":16,"kept":16}
+{"ts":"2026-12-24T10:45:27.435Z","runId":"20261224104232-9ebe","level":"info","event":"collect.feed_ok","feed":"liberation","parsed":20,"kept":20}
+{"ts":"2026-12-24T10:45:27.435Z","runId":"20261224104232-9ebe","level":"info","event":"collect.feed_ok","feed":"france24","parsed":24,"kept":23}
+{"ts":"2026-12-24T10:45:27.435Z","runId":"20261224104232-9ebe","level":"info","event":"collect.feed_ok","feed":"lemonde-politique","parsed":20,"kept":11}
+{"ts":"2026-12-24T10:45:27.435Z","runId":"20261224104232-9ebe","level":"info","event":"collect.feed_ok","feed":"franceinfo-politique","parsed":20,"kept":19}
+{"ts":"2026-12-24T10:45:27.435Z","runId":"20261224104232-9ebe","level":"info","event":"collect.feed_ok","feed":"lemonde-international","parsed":20,"kept":14}
+{"ts":"2026-12-24T10:45:27.435Z","runId":"20261224104232-9ebe","level":"info","event":"collect.feed_ok","feed":"lemonde-eco","parsed":20,"kept":10}
+{"ts":"2026-12-24T10:45:27.435Z","runId":"20261224104232-9ebe","level":"info","event":"collect.feed_ok","feed":"lemonde-pixels","parsed":20,"kept":7}
+{"ts":"2026-12-24T10:45:27.435Z","runId":"20261224104232-9ebe","level":"info","event":"collect.feed_ok","feed":"lemonde-culture","parsed":20,"kept":17}
+{"ts":"2026-12-24T10:45:27.435Z","runId":"20261224104232-9ebe","level":"info","event":"collect.feed_ok","feed":"lemonde-sport","parsed":20,"kept":2}
+{"ts":"2026-12-24T10:45:27.435Z","runId":"20261224104232-9ebe","level":"info","event":"collect.feed_ok","feed":"lemonde-planete","parsed":20,"kept":5}
+{"ts":"2026-12-24T10:45:27.806Z","runId":"20261224104232-9ebe","level":"warn","event":"gemini.retry","purpose":"caricature","status":503,"attempt":1,"delayMs":4621}
+{"ts":"2026-12-24T10:47:01.445Z","runId":"20261224104232-9ebe","level":"warn","event":"caricature.fallback_model","from":"gemini-3.6-flash","to":"gemini-3.8-flash"}
+{"ts":"2026-12-24T10:47:04.081Z","runId":"20261224104232-9ebe","level":"warn","event":"gemini.retry","purpose":"caricature","status":503,"attempt":1,"delayMs":4379}
+{"ts":"2026-12-24T10:48:37.009Z","runId":"20261224104232-9ebe","level":"warn","event":"caricature.error","date":"2026-12-24","error":"Gemini indisponible apres 2 tentatives (504): {\"error\":{\"code\":504,\"message\":\"Deadline expired before operation could complete.\",\"status\":\"DEADLINE_EXCEEDED\"}}"}

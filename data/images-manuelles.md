@@ -5,6 +5,16 @@ Formats : `.jpg`, `.png`, `.webp` · paysage 16:9 conseillé, 1280 px de large m
 
 ## Sans image (40)
 
+### `261224-04` — Société : Quatre heures de séminaire au sommet pour s'accorder sur le fait que l'IA va « redistribuer les cartes »
+- Rubrique : societe
+- Description suggérée : Une salle de réunion moderne avec une grande table ovale vue de trois-quarts. Des silhouettes de cadres en costume écoutent un présentateur de dos devant un écran montrant une unique flèche montant vers la droite.
+- Style conseillé : Illustration éditoriale de presse française, dessin à l'encre et aquarelle sur papier ivoire, trait expressif, palette sobre (noir, ivoire, rouge sombre, touches de couleur douce), composition lisible en format paysage.
+
+### `261224-03` — Climat : Des experts préconisent un agenda des catastrophes pour éviter le surmenage de l'angoisse
+- Rubrique : environnement
+- Description suggérée : Un bureau administratif encombré de réveils, de baromètres et d'emplois du temps complexes affichés au mur, dans le style d'un dessin de presse épuré.
+- Style conseillé : Illustration éditoriale de presse française, dessin à l'encre et aquarelle sur papier ivoire, trait expressif, palette sobre (noir, ivoire, rouge sombre, touches de couleur douce), composition lisible en format paysage.
+
 ### `261224-02` — Chèque éducation : une école primaire lance la première « Draft » pour sélectionner ses élèves de CP
 - Rubrique : politique
 - Description suggérée : Un petit enfant de six ans assis de dos sur une chaise trop grande face a un bureau de direction avec des dossiers empiles style dessin de presse
@@ -193,16 +203,6 @@ Formats : `.jpg`, `.png`, `.webp` · paysage 16:9 conseillé, 1280 px de large m
 ### `261215-02` — Formule 1 : le bilan télémétrique très rigoureux des 1 442 soupirs de Frédéric Vasseur chez Ferrari
 - Rubrique : sport
 - Description suggérée : Dans les stands d'un circuit automobile rouge vif, un tableau noir couvert de graphiques absurdes et de courbes de télémétrie sur des soupirs, deux casques de course posés côte à côte, ambiance dessin de presse sans texte.
-- Style conseillé : Illustration éditoriale de presse française, dessin à l'encre et aquarelle sur papier ivoire, trait expressif, palette sobre (noir, ivoire, rouge sombre, touches de couleur douce), composition lisible en format paysage.
-
-### `261215-01` — ÉDITO - Pour éradiquer la haine dans le débat public, supprimons enfin l'usage des mots
-- Rubrique : editos
-- Description suggérée : Un pupitre en bois noble dans un hémicycle parlementaire désert et baigné d'une lumière solennelle, avec un micro éteint posé devant un fauteuil en velours rouge, style dessin de presse satirique.
-- Style conseillé : Illustration éditoriale de presse française, dessin à l'encre et aquarelle sur papier ivoire, trait expressif, palette sobre (noir, ivoire, rouge sombre, touches de couleur douce), composition lisible en format paysage.
-
-### `261214-05` — Littérature et IA : quatre heures de table ronde pour convenir que le mot compte
-- Rubrique : societe
-- Description suggérée : Une grande table de réunion encombrée de carafes d'eau tiède, de dossiers cartonnés fermés et de tasses à café vides, dans une salle administrative aux stores à demi baissés.
 - Style conseillé : Illustration éditoriale de presse française, dessin à l'encre et aquarelle sur papier ivoire, trait expressif, palette sobre (noir, ivoire, rouge sombre, touches de couleur douce), composition lisible en format paysage.
 
 ## Déjà illustrés (0)

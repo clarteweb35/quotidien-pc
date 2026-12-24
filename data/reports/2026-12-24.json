@@ -1,7 +1,7 @@
 {
   "date": "2026-12-24",
   "target": 5,
-  "publishedCount": 2,
+  "publishedCount": 4,
   "articles": [
     {
       "id": "5984253031e4",
@@ -11,11 +11,25 @@
       "slug": "cheque-education-une-ecole-primaire-lance-la-premiere-draft"
     },
     {
+      "id": "cbf944510d54",
+      "ref": "261224-03",
+      "title": "Climat : Des experts préconisent un agenda des catastrophes pour éviter le surmenage de l'angoisse",
+      "category": "environnement",
+      "slug": "climat-des-experts-preconisent-un-agenda-des-catastrophes"
+    },
+    {
       "id": "50887291179f",
       "ref": "261224-01",
       "title": "ÉDITO – Fusionner l’élection présidentielle et Paris-Roubaix : la seule réponse républicaine",
       "category": "editos",
       "slug": "edito-fusionner-l-election-presidentielle-et-paris-roubaix"
+    },
+    {
+      "id": "9cf6bf3da069",
+      "ref": "261224-04",
+      "title": "Société : Quatre heures de séminaire au sommet pour s'accorder sur le fait que l'IA va « redistribuer les cartes »",
+      "category": "societe",
+      "slug": "societe-quatre-heures-de-seminaire-au-sommet-pour-s"
     }
   ],
   "slots": [
@@ -44,18 +58,24 @@
     {
       "idx": 2,
       "hhmm": "10:10",
-      "attempts": 2,
-      "status": "failed",
-      "startedAt": "2026-12-24T10:12:45.135Z",
-      "lastError": "corps_trop_court"
+      "attempts": 3,
+      "status": "published",
+      "startedAt": "2026-12-24T10:42:33.477Z",
+      "lastError": null,
+      "articleId": "cbf944510d54",
+      "publishedAt": "2026-12-24T10:42:33.477Z",
+      "topicId": "d2f2ec924e4f"
     },
     {
       "idx": 3,
       "hhmm": "10:40",
-      "attempts": 1,
-      "status": "failed",
-      "startedAt": "2026-12-24T10:13:48.802Z",
-      "lastError": "gemini_unavailable: Gemini indisponible apres 2 tentatives (503): {\"error\":{\"code\":503,\"message\":\"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\"status\":\"UNAVAILABLE\"}}"
+      "attempts": 2,
+      "status": "published",
+      "startedAt": "2026-12-24T10:43:42.640Z",
+      "lastError": null,
+      "articleId": "9cf6bf3da069",
+      "publishedAt": "2026-12-24T10:43:42.640Z",
+      "topicId": "767767723ea5"
     },
     {
       "idx": 4,
@@ -67,19 +87,19 @@
   "rejections": 3,
   "quarantined": 33,
   "api": {
-    "calls": 14,
-    "inputTokens": 50291,
-    "outputTokens": 28302,
-    "costUsd": 0.283058,
+    "calls": 19,
+    "inputTokens": 66374,
+    "outputTokens": 37149,
+    "costUsd": 0.37047,
     "dailyCapUsd": 1,
-    "monthCostUsd": 5.986371,
+    "monthCostUsd": 6.073783,
     "monthlyCapUsd": 15
   },
   "paused": false,
   "lastRun": {
-    "at": "2026-12-24T10:12:44.034Z",
-    "runId": "20261224101244-ba74",
-    "published": 0,
-    "stopped": "gemini_unavailable"
+    "at": "2026-12-24T10:42:32.872Z",
+    "runId": "20261224104232-9ebe",
+    "published": 2,
+    "stopped": null
   }
 }

@@ -11602,8 +11602,73 @@
       "title": "Episode El Niño : « On va vers un état de fusion permanent entre la crise climatique et toutes les autres crises »",
       "url": "https://www.lemonde.fr/planete/article/2026/12/24/episode-el-nino-on-va-vers-un-etat-de-fusion-permanent-entre-la-crise-climatique-et-toutes-les-autres-crises_6825041_3244.html",
       "category": "environnement",
-      "seenAt": "2026-12-24T10:13:48.802Z",
-      "status": "in_progress"
+      "seenAt": "2026-12-24T10:42:33.477Z",
+      "status": "used",
+      "usedAt": "2026-12-24T10:42:33.477Z"
+    },
+    "1db275c4239b": {
+      "title": "\"C'est impossible à imaginer\" : ce que l'on sait du drame survenu à Pantin, où des jumelles de 3 mois ont été défenestrées",
+      "url": "https://www.franceinfo.fr/faits-divers/c-est-impossible-a-imaginer-ce-que-l-on-sait-du-drame-survenu-a-pantin-ou-des-jumelles-de-3-mois-ont-ete-defenestrees_8342564.html#xtor=RSS-3-[lestitres]",
+      "category": "societe",
+      "seenAt": "2026-12-24T10:43:42.640Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "5dd4a8f019d9": {
+      "title": "La nomination de l'archevêque de Paris en cardinal est \"une trahison par rapport\" au discours du pape, dénonce une victime de violences sexuelles dans l'Eglise",
+      "url": "https://www.franceinfo.fr/societe/religion/pedophilie-de-l-eglise/la-nomination-de-l-archeveque-de-paris-en-cardinal-est-une-trahison-par-rapport-au-discours-du-pape-denonce-une-victime-de-violences-sexuelles-dans-l-eglise_8340593.html#xtor=RSS-3-[lestitres]",
+      "category": "societe",
+      "seenAt": "2026-12-24T10:43:42.640Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "41d508d73c0c": {
+      "title": "Dans le Tarn-et-Garonne, une collecte pour transformer une maison en lieu de mémoire de la Seconde Guerre mondiale",
+      "url": "https://www.franceinfo.fr/replay-radio/histoire-du-jour/dans-le-tarn-et-garonne-une-collecte-pour-transformer-une-maison-en-lieu-de-memoire-de-la-seconde-guerre-mondiale_8319879.html#xtor=RSS-3-[lestitres]",
+      "category": "societe",
+      "seenAt": "2026-12-24T10:43:42.640Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "f42d951961d3": {
+      "title": "L'une des jumelles de 3 mois défenestrées à Pantin par l'ex-compagnon de la mère est morte hier soir, sa sœur toujours en soins intensifs",
+      "url": "https://www.franceinfo.fr/faits-divers/l-une-des-jumelles-de-3-mois-defenestrees-a-pantin-est-decedee-mercredi-soir_8342546.html#xtor=RSS-3-[lestitres]",
+      "category": "societe",
+      "seenAt": "2026-12-24T10:43:42.640Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "d4ae5ee69ab6": {
+      "title": "EN DIRECT, guerre en Ukraine : Moscou accuse Kiev d’avoir violé la trêve de Noël avec des attaques de drones et des tirs d’artillerie",
+      "url": "https://www.lemonde.fr/international/live/2026/12/24/en-direct-guerre-en-ukraine-volodymyr-zelensky-appelle-a-prolonger-la-treve-de-noel-et-a-ne-pas-reprendre-les-combats_6823647_3210.html",
+      "category": "societe",
+      "seenAt": "2026-12-24T10:43:42.640Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "72d9c53f4650": {
+      "title": "Bébés défenestrés à Pantin : l’une des jumelles est morte, un homme a été placé en garde à vue",
+      "url": "https://www.lemonde.fr/societe/article/2026/12/24/bebes-defenestres-a-pantin-l-une-des-jumelles-est-morte-un-homme-a-ete-place-en-garde-a-vue_6825063_3224.html",
+      "category": "societe",
+      "seenAt": "2026-12-24T10:43:42.640Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "767767723ea5": {
+      "title": "« L’IA annonce une nouvelle ère dont elle sera la signature, mais l’année 2026 a été celle des avertissements »",
+      "url": "https://www.lemonde.fr/idees/article/2026/12/24/l-ia-annonce-une-nouvelle-ere-dont-elle-sera-la-signature-mais-l-annee-2026-a-ete-celle-des-avertissements_6825058_3232.html",
+      "category": "societe",
+      "seenAt": "2026-12-24T10:43:42.640Z",
+      "status": "used",
+      "usedAt": "2026-12-24T10:43:42.640Z"
+    },
+    "535832a0a55a": {
+      "title": "A la veille de Noël, la ville ukrainienne de Zaporijia cible de violents bombardements russes",
+      "url": "https://www.lemonde.fr/international/article/2026/12/24/en-ukraine-sous-couvert-de-treve-de-noel-la-russie-intensifie-son-pilonnage-de-zaporijia_6825036_3210.html",
+      "category": "monde",
+      "seenAt": "2026-12-24T10:45:27.063Z",
+      "status": "excluded",
+      "reason": "sensitive"
     }
   },
   "slots": {
@@ -13881,24 +13946,30 @@
         "topicId": "1688899747bb"
       },
       "2": {
-        "attempts": 2,
-        "status": "failed",
-        "startedAt": "2026-12-24T10:12:45.135Z",
-        "lastError": "corps_trop_court"
+        "attempts": 3,
+        "status": "published",
+        "startedAt": "2026-12-24T10:42:33.477Z",
+        "lastError": null,
+        "articleId": "cbf944510d54",
+        "publishedAt": "2026-12-24T10:42:33.477Z",
+        "topicId": "d2f2ec924e4f"
       },
       "3": {
-        "attempts": 1,
-        "status": "failed",
-        "startedAt": "2026-12-24T10:13:48.802Z",
-        "lastError": "gemini_unavailable: Gemini indisponible apres 2 tentatives (503): {\"error\":{\"code\":503,\"message\":\"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\"status\":\"UNAVAILABLE\"}}"
+        "attempts": 2,
+        "status": "published",
+        "startedAt": "2026-12-24T10:43:42.640Z",
+        "lastError": null,
+        "articleId": "9cf6bf3da069",
+        "publishedAt": "2026-12-24T10:43:42.640Z",
+        "topicId": "767767723ea5"
       }
     }
   },
   "lastRun": {
-    "at": "2026-12-24T10:12:44.034Z",
-    "runId": "20261224101244-ba74",
-    "published": 0,
-    "stopped": "gemini_unavailable"
+    "at": "2026-12-24T10:42:32.872Z",
+    "runId": "20261224104232-9ebe",
+    "published": 2,
+    "stopped": null
   },
   "caricatures": {
     "2026-10-27": {
@@ -14185,6 +14256,11 @@
       "status": "published",
       "attempts": 2,
       "lastError": null
+    },
+    "2026-12-24": {
+      "status": "failed",
+      "attempts": 1,
+      "lastError": "UnavailableError: Gemini indisponible apres 2 tentatives (504): {\"error\":{\"code\":504,\"message\":\"Deadline expired before operation could complete.\",\"status\":\"DEADLINE_EXCEEDED\"}}"
     }
   }
 }
