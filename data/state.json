@@ -11581,6 +11581,13 @@
       "category": "politique",
       "seenAt": "2026-12-24T08:42:36.069Z",
       "status": "rejected"
+    },
+    "1688899747bb": {
+      "title": "« Avec le chèque éducation, le risque est de passer du libre choix de l’établissement par les parents au libre choix des élèves par l’établissement »",
+      "url": "https://www.lemonde.fr/idees/article/2026/12/23/avec-le-cheque-education-le-risque-est-de-passer-du-libre-choix-de-l-etablissement-par-les-parents-au-libre-choix-des-eleves-par-l-etablissement_6824899_3232.html",
+      "category": "politique",
+      "seenAt": "2026-12-24T09:12:47.516Z",
+      "status": "in_progress"
     }
   },
   "slots": {
@@ -13849,18 +13856,18 @@
         "lastError": null
       },
       "1": {
-        "attempts": 1,
+        "attempts": 2,
         "status": "failed",
-        "startedAt": "2026-12-24T08:42:36.069Z",
-        "lastError": "chapo_trop_long,corps_trop_court,copie_source"
+        "startedAt": "2026-12-24T09:12:47.516Z",
+        "lastError": "gemini_unavailable: Gemini indisponible apres 2 tentatives (503): {\"error\":{\"code\":503,\"message\":\"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\"status\":\"UNAVAILABLE\"}}"
       }
     }
   },
   "lastRun": {
-    "at": "2026-12-24T08:42:35.567Z",
-    "runId": "20261224084235-0459",
+    "at": "2026-12-24T09:12:45.818Z",
+    "runId": "20261224091245-e530",
     "published": 0,
-    "stopped": null
+    "stopped": "gemini_unavailable"
   },
   "caricatures": {
     "2026-10-27": {
