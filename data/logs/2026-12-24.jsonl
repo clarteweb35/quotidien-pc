@@ -210,3 +210,4 @@
 {"ts":"2026-12-24T11:42:36.632Z","runId":"20261224114236-c68d","level":"info","event":"collect.feed_ok","feed":"lemonde-planete","parsed":20,"kept":5}
 {"ts":"2026-12-24T11:42:36.881Z","runId":"20261224114236-c68d","level":"warn","event":"gemini.retry","purpose":"caricature","status":429,"attempt":1,"delayMs":4567}
 {"ts":"2026-12-24T11:42:41.548Z","runId":"20261224114236-c68d","level":"warn","event":"caricature.error","date":"2026-12-24","error":"Quota Gemini epuise ou limite de debit (HTTP 429): {\"error\":{\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information on this error, head"}
+{"ts":"2026-12-24T12:18:04.973Z","runId":"20261224121804-87f8","level":"info","event":"cycle.start","date":"2026-12-24","due":[],"remainingToday":0,"dryRun":false}
