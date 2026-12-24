@@ -5,6 +5,11 @@ Formats : `.jpg`, `.png`, `.webp` · paysage 16:9 conseillé, 1280 px de large m
 
 ## Sans image (40)
 
+### `261224-02` — Chèque éducation : une école primaire lance la première « Draft » pour sélectionner ses élèves de CP
+- Rubrique : politique
+- Description suggérée : Un petit enfant de six ans assis de dos sur une chaise trop grande face a un bureau de direction avec des dossiers empiles style dessin de presse
+- Style conseillé : Illustration éditoriale de presse française, dessin à l'encre et aquarelle sur papier ivoire, trait expressif, palette sobre (noir, ivoire, rouge sombre, touches de couleur douce), composition lisible en format paysage.
+
 ### `261224-01` — ÉDITO – Fusionner l’élection présidentielle et Paris-Roubaix : la seule réponse républicaine
 - Rubrique : editos
 - Description suggérée : Un vélo de course vintage posé à côté d'une urne électorale transparente posée sur une route en pavés poussiéreuse, style dessin de presse satirique.
@@ -198,11 +203,6 @@ Formats : `.jpg`, `.png`, `.webp` · paysage 16:9 conseillé, 1280 px de large m
 ### `261214-05` — Littérature et IA : quatre heures de table ronde pour convenir que le mot compte
 - Rubrique : societe
 - Description suggérée : Une grande table de réunion encombrée de carafes d'eau tiède, de dossiers cartonnés fermés et de tasses à café vides, dans une salle administrative aux stores à demi baissés.
-- Style conseillé : Illustration éditoriale de presse française, dessin à l'encre et aquarelle sur papier ivoire, trait expressif, palette sobre (noir, ivoire, rouge sombre, touches de couleur douce), composition lisible en format paysage.
-
-### `261214-04` — Gestion des déchets : la commission de concertation sur le bac jaune parvient à ne rien trancher sur le pot de yaourt
-- Rubrique : environnement
-- Description suggérée : Dans une salle municipale sobre, des participants vus de dos autour d'une table ovale observent avec une gravité solennelle un bac de tri sélectif jaune fermé posé au bout de la pièce.
 - Style conseillé : Illustration éditoriale de presse française, dessin à l'encre et aquarelle sur papier ivoire, trait expressif, palette sobre (noir, ivoire, rouge sombre, touches de couleur douce), composition lisible en format paysage.
 
 ## Déjà illustrés (0)

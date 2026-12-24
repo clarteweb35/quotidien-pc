@@ -1,8 +1,15 @@
 {
   "date": "2026-12-24",
   "target": 5,
-  "publishedCount": 1,
+  "publishedCount": 2,
   "articles": [
+    {
+      "id": "5984253031e4",
+      "ref": "261224-02",
+      "title": "Chèque éducation : une école primaire lance la première « Draft » pour sélectionner ses élèves de CP",
+      "category": "politique",
+      "slug": "cheque-education-une-ecole-primaire-lance-la-premiere-draft"
+    },
     {
       "id": "50887291179f",
       "ref": "261224-01",
@@ -26,16 +33,21 @@
     {
       "idx": 1,
       "hhmm": "09:40",
-      "attempts": 2,
-      "status": "failed",
-      "startedAt": "2026-12-24T09:12:47.516Z",
-      "lastError": "gemini_unavailable: Gemini indisponible apres 2 tentatives (503): {\"error\":{\"code\":503,\"message\":\"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\"status\":\"UNAVAILABLE\"}}"
+      "attempts": 3,
+      "status": "published",
+      "startedAt": "2026-12-24T09:42:38.003Z",
+      "lastError": null,
+      "articleId": "5984253031e4",
+      "publishedAt": "2026-12-24T09:42:38.003Z",
+      "topicId": "1688899747bb"
     },
     {
       "idx": 2,
       "hhmm": "10:10",
-      "status": "pending",
-      "attempts": 0
+      "attempts": 1,
+      "status": "failed",
+      "startedAt": "2026-12-24T09:45:13.709Z",
+      "lastError": "titre_trop_long"
     },
     {
       "idx": 3,
@@ -50,22 +62,22 @@
       "attempts": 0
     }
   ],
-  "rejections": 1,
-  "quarantined": 31,
+  "rejections": 2,
+  "quarantined": 32,
   "api": {
-    "calls": 4,
-    "inputTokens": 15169,
-    "outputTokens": 7983,
-    "costUsd": 0.081178,
+    "calls": 11,
+    "inputTokens": 36191,
+    "outputTokens": 19567,
+    "costUsd": 0.196395,
     "dailyCapUsd": 1,
-    "monthCostUsd": 5.784491,
+    "monthCostUsd": 5.899708,
     "monthlyCapUsd": 15
   },
   "paused": false,
   "lastRun": {
-    "at": "2026-12-24T09:12:45.818Z",
-    "runId": "20261224091245-e530",
-    "published": 0,
-    "stopped": "gemini_unavailable"
+    "at": "2026-12-24T09:42:37.489Z",
+    "runId": "20261224094237-3848",
+    "published": 1,
+    "stopped": null
   }
 }

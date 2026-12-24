@@ -2856,6 +2856,100 @@
       "judge": null,
       "status": "quarantined",
       "retries": 0
+    },
+    {
+      "id": "cbf944510d54",
+      "createdAt": "2026-12-24T09:45:13.709Z",
+      "slotKey": "2026-12-24#2",
+      "topic": {
+        "id": "d2f2ec924e4f",
+        "title": "Episode El Niño : « On va vers un état de fusion permanent entre la crise climatique et toutes les autres crises »",
+        "summary": "Dans un entretien au « Monde », Jean-Michel Valantin, chercheur en études stratégiques et sociologie de la défense, explique que l’épisode en cours de ce phénomène naturel est d’autant plus inquiétant qu’il survient dans un contexte global déjà déstabilisé par plusieurs conflits majeurs et les effets du réchauffement climatique.",
+        "url": "https://www.lemonde.fr/planete/article/2026/12/24/episode-el-nino-on-va-vers-un-etat-de-fusion-permanent-entre-la-crise-climatique-et-toutes-les-autres-crises_6825041_3244.html",
+        "publishedAt": "2026-12-24T05:00:04.000Z",
+        "feedId": "lemonde-planete",
+        "sourceName": "Le Monde - Planète",
+        "category": "environnement",
+        "score": 4,
+        "kind": "news",
+        "forcedCategory": "environnement"
+      },
+      "article": {
+        "status": "ready_for_review",
+        "rejection_reason": "",
+        "title": "Environnement : Une étude de 1 400 pages confirme que cumuler plusieurs crises rend la situation globalement plus compliquée",
+        "chapo": "Après trois ans de modélisation algorithmique, l'Institut des Conjonctures Intriquées révèle qu'ajouter des problèmes météorologiques à des tensions déjà existantes augmente la quantité totale de soucis. Un constat établi avec un degré de certitude de 99,8 %.",
+        "category": "environnement",
+        "tags": [
+          "environnement",
+          "climat",
+          "étude",
+          "supercalculateur",
+          "société"
+        ],
+        "seo_description": "Une étude de 1 400 pages démontre scientifiquement qu’affronter plusieurs problèmes en même temps s’avère plus difficile que n’en avoir qu’un seul.",
+        "angle": "Une enquête scientifique d'une rigueur extrême mobilise des supercalculateurs pour conclure que la superposition des crises produit plus d'ennuis qu'une crise isolée.",
+        "fictional_elements": [
+          "L'Institut des Conjonctures Intriquées",
+          "Le chercheur en thermodynamique sociale Barnabé Flou",
+          "La métrique du Choc Simultané",
+          "Le rapport de 1 400 pages"
+        ],
+        "author": "Jeanne Rivard",
+        "image_prompt": "Dessin de presse montrant un grand tableau noir de laboratoire couvert d'équations mathématiques indéchiffrables qui aboutissent à une flèche rouge pointant vers les mots C EST COMPLIQUÉ.",
+        "image_alt": "Un tableau de laboratoire rempli d'équations complexes débouchant sur la conclusion C'est compliqué.",
+        "quality_checks": {
+          "facts_verified": true,
+          "fiction_clearly_satirical": true,
+          "no_invented_quotes": true,
+          "no_personal_attack": true,
+          "original_angle": true,
+          "no_known_duplicate": true
+        },
+        "body": [
+          {
+            "kind": "p",
+            "text": "C’est un travail de bénédictin institutionnel qui vient de franchir une étape décisive dans la compréhension du monde contemporain. Après avoir croisé les données météorologiques mondiales, les indices de tension internationale et les variations de l’humeur collective, un consortium de chercheurs vient d’établir une corrélation formelle : lorsqu’un dérèglement climatique majeur intervient dans un contexte déjà particulièrement tendu, la situation générale a tendance à ne pas s’améliorer."
+          },
+          {
+            "kind": "p",
+            "text": "Le document de 1 400 pages, fruit de milliers d’heures de calcul sur des processeurs de dernière génération, démontre que l’accumulation d’embêtements simultanés génère ce que le rapport nomme un « état de complication accrue ». Jusqu’ici pressentie de manière intuitive par les usagers des transports en commun les jours de pluie, cette dynamique dispose désormais d'un cadre méthodologique rigoureux."
+          },
+          {
+            "kind": "h2",
+            "text": "Le théorème de la superposition des désagréments"
+          },
+          {
+            "kind": "p",
+            "text": "Pour arriver à cette conclusion, les analystes ont développé un algorithme capable de mesurer l’impact exact de deux ennuis survenus en même temps. Les résultats sont sans appel : subir un aléa climatique extrême tout en gérant une crise logistique mondiale produit exactement deux fois plus de problèmes que si l’on n’en subissait qu’un seul à la fois."
+          },
+          {
+            "kind": "p",
+            "text": "La modélisation montre également un effet de synergie inattendu. Selon les équations présentées dans le chapitre 8, une vague de chaleur survenant au milieu d’une période d’incertitude globale ne se contente pas d’augmenter la température : elle rend aussi les réunions de crise nettement plus moites et les comptes rendus beaucoup plus pénibles à rédiger."
+          },
+          {
+            "kind": "h2",
+            "text": "Des recommandations d'une grande sobriété"
+          },
+          {
+            "kind": "p",
+            "text": "Face à ce constat implacable, les auteurs de l’étude préconisent une série de mesures préventives. La principale recommandation consiste à étaler les crises dans le temps afin de ne pas engorger les canaux de déploration. Le rapport suggère notamment d’éviter d’organiser des perturbations majeures les semaines où le thermomètre dépasse déjà les normales de saison."
+          },
+          {
+            "kind": "p",
+            "text": "En conclusion, l’étude rappelle que si la théorie de la fusion des problèmes semble désormais solidement établie, d’autres travaux seront nécessaires pour déterminer si le fait d'ajouter un problème supplémentaire à une situation déjà inextricable continue d'empirer les choses ou si un seuil de saturation passive est atteint."
+          }
+        ]
+      },
+      "issues": [
+        {
+          "code": "titre_trop_long",
+          "msg": "Titre: 124 caracteres (maximum 120)"
+        }
+      ],
+      "judge": null,
+      "status": "quarantined",
+      "retries": 0
     }
   ],
   "history": [
@@ -3262,6 +3356,18 @@
         "Chapo: 264 caracteres (maximum 260)",
         "Corps: 256 mots (minimum 280)",
         "Passage recopie de la source"
+      ]
+    },
+    {
+      "ts": "2026-12-24T09:45:13.709Z",
+      "slot": "2026-12-24#2",
+      "topic": "Episode El Niño : « On va vers un état de fusion permanent entre la crise climatique et toutes les autres crises »",
+      "stage": "validation",
+      "reasons": [
+        "titre_trop_long"
+      ],
+      "messages": [
+        "Titre: 124 caracteres (maximum 120)"
       ]
     }
   ]

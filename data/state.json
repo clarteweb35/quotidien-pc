@@ -11586,8 +11586,24 @@
       "title": "« Avec le chèque éducation, le risque est de passer du libre choix de l’établissement par les parents au libre choix des élèves par l’établissement »",
       "url": "https://www.lemonde.fr/idees/article/2026/12/23/avec-le-cheque-education-le-risque-est-de-passer-du-libre-choix-de-l-etablissement-par-les-parents-au-libre-choix-des-eleves-par-l-etablissement_6824899_3232.html",
       "category": "politique",
-      "seenAt": "2026-12-24T09:12:47.516Z",
-      "status": "in_progress"
+      "seenAt": "2026-12-24T09:42:38.003Z",
+      "status": "used",
+      "usedAt": "2026-12-24T09:42:38.003Z"
+    },
+    "65c4e0042acb": {
+      "title": "Au Paraguay, 24 morts et 160 000 personnes touchées par les intempéries liées à El Niño",
+      "url": "https://www.lemonde.fr/planete/article/2026/12/23/paraguay-24-morts-et-160-000-personnes-touchees-par-les-intemperies-liees-a-el-nino_6824904_3244.html",
+      "category": "environnement",
+      "seenAt": "2026-12-24T09:45:13.709Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "d2f2ec924e4f": {
+      "title": "Episode El Niño : « On va vers un état de fusion permanent entre la crise climatique et toutes les autres crises »",
+      "url": "https://www.lemonde.fr/planete/article/2026/12/24/episode-el-nino-on-va-vers-un-etat-de-fusion-permanent-entre-la-crise-climatique-et-toutes-les-autres-crises_6825041_3244.html",
+      "category": "environnement",
+      "seenAt": "2026-12-24T09:45:13.709Z",
+      "status": "rejected"
     }
   },
   "slots": {
@@ -13856,18 +13872,27 @@
         "lastError": null
       },
       "1": {
-        "attempts": 2,
+        "attempts": 3,
+        "status": "published",
+        "startedAt": "2026-12-24T09:42:38.003Z",
+        "lastError": null,
+        "articleId": "5984253031e4",
+        "publishedAt": "2026-12-24T09:42:38.003Z",
+        "topicId": "1688899747bb"
+      },
+      "2": {
+        "attempts": 1,
         "status": "failed",
-        "startedAt": "2026-12-24T09:12:47.516Z",
-        "lastError": "gemini_unavailable: Gemini indisponible apres 2 tentatives (503): {\"error\":{\"code\":503,\"message\":\"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\"status\":\"UNAVAILABLE\"}}"
+        "startedAt": "2026-12-24T09:45:13.709Z",
+        "lastError": "titre_trop_long"
       }
     }
   },
   "lastRun": {
-    "at": "2026-12-24T09:12:45.818Z",
-    "runId": "20261224091245-e530",
-    "published": 0,
-    "stopped": "gemini_unavailable"
+    "at": "2026-12-24T09:42:37.489Z",
+    "runId": "20261224094237-3848",
+    "published": 1,
+    "stopped": null
   },
   "caricatures": {
     "2026-10-27": {

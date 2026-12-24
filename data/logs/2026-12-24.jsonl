@@ -58,3 +58,35 @@
 {"ts":"2026-12-24T09:14:22.590Z","runId":"20261224091245-e530","level":"warn","event":"gemini.fallback_model","from":"gemini-3.6-flash","to":"gemini-3.8-flash"}
 {"ts":"2026-12-24T09:14:27.114Z","runId":"20261224091245-e530","level":"warn","event":"gemini.retry","purpose":"generate","status":503,"attempt":1,"delayMs":4644}
 {"ts":"2026-12-24T09:14:44.556Z","runId":"20261224091245-e530","level":"error","event":"cycle.stopped","reason":"gemini_unavailable","error":"Gemini indisponible apres 2 tentatives (503): {\"error\":{\"code\":503,\"message\":\"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\"status\":\"UNAVAILABLE\"}}"}
+{"ts":"2026-12-24T09:42:37.535Z","runId":"20261224094237-3848","level":"info","event":"cycle.start","date":"2026-12-24","due":["2026-12-24#1","2026-12-24#2"],"remainingToday":4,"dryRun":false}
+{"ts":"2026-12-24T09:42:38.000Z","runId":"20261224094237-3848","level":"info","event":"collect.feed_ok","feed":"franceinfo-une","parsed":26,"kept":25}
+{"ts":"2026-12-24T09:42:38.001Z","runId":"20261224094237-3848","level":"info","event":"collect.feed_ok","feed":"lemonde-une","parsed":16,"kept":15}
+{"ts":"2026-12-24T09:42:38.001Z","runId":"20261224094237-3848","level":"info","event":"collect.feed_ok","feed":"liberation","parsed":20,"kept":20}
+{"ts":"2026-12-24T09:42:38.001Z","runId":"20261224094237-3848","level":"info","event":"collect.feed_ok","feed":"france24","parsed":24,"kept":23}
+{"ts":"2026-12-24T09:42:38.001Z","runId":"20261224094237-3848","level":"info","event":"collect.feed_ok","feed":"lemonde-politique","parsed":20,"kept":12}
+{"ts":"2026-12-24T09:42:38.001Z","runId":"20261224094237-3848","level":"info","event":"collect.feed_ok","feed":"franceinfo-politique","parsed":20,"kept":19}
+{"ts":"2026-12-24T09:42:38.001Z","runId":"20261224094237-3848","level":"info","event":"collect.feed_ok","feed":"lemonde-international","parsed":20,"kept":15}
+{"ts":"2026-12-24T09:42:38.001Z","runId":"20261224094237-3848","level":"info","event":"collect.feed_ok","feed":"lemonde-eco","parsed":20,"kept":9}
+{"ts":"2026-12-24T09:42:38.002Z","runId":"20261224094237-3848","level":"info","event":"collect.feed_ok","feed":"lemonde-pixels","parsed":20,"kept":7}
+{"ts":"2026-12-24T09:42:38.002Z","runId":"20261224094237-3848","level":"info","event":"collect.feed_ok","feed":"lemonde-culture","parsed":20,"kept":16}
+{"ts":"2026-12-24T09:42:38.002Z","runId":"20261224094237-3848","level":"info","event":"collect.feed_ok","feed":"lemonde-sport","parsed":20,"kept":2}
+{"ts":"2026-12-24T09:42:38.002Z","runId":"20261224094237-3848","level":"info","event":"collect.feed_ok","feed":"lemonde-planete","parsed":20,"kept":5}
+{"ts":"2026-12-24T09:42:38.002Z","runId":"20261224094237-3848","level":"info","event":"collect.done","items":168}
+{"ts":"2026-12-24T09:42:38.353Z","runId":"20261224094237-3848","level":"info","event":"topic.selection","slot":"2026-12-24#1","target":"politique","candidates":168,"rejected":0,"chosen":"« Avec le chèque éducation, le risque est de passer du libre choix de l’établissement par les parents au libre choix des élèves par l’établissement »","score":7}
+{"ts":"2026-12-24T09:43:07.470Z","runId":"20261224094237-3848","level":"info","event":"gemini.call","purpose":"generate","model":"gemini-3.6-flash","inputTokens":4684,"outputTokens":2806,"costUsd":0.028071}
+{"ts":"2026-12-24T09:43:07.574Z","runId":"20261224094237-3848","level":"warn","event":"validate.deterministic_failed","slot":"2026-12-24#1","attempt":1,"issues":["chapo_trop_long"]}
+{"ts":"2026-12-24T09:44:36.602Z","runId":"20261224094237-3848","level":"warn","event":"gemini.retry","purpose":"generate","status":504,"attempt":1,"delayMs":4317}
+{"ts":"2026-12-24T09:45:08.789Z","runId":"20261224094237-3848","level":"info","event":"gemini.call","purpose":"generate","model":"gemini-3.6-flash","inputTokens":4734,"outputTokens":2498,"costUsd":0.025836}
+{"ts":"2026-12-24T09:45:09.502Z","runId":"20261224094237-3848","level":"info","event":"gemini.call","purpose":"judge","model":"gemini-3.5-flash-lite","inputTokens":953,"outputTokens":56,"costUsd":0.000426}
+{"ts":"2026-12-24T09:45:09.503Z","runId":"20261224094237-3848","level":"info","event":"judge.result","slot":"2026-12-24#1","attempt":2,"humor":8,"coherence":9,"risk":0,"issues":[]}
+{"ts":"2026-12-24T09:45:13.698Z","runId":"20261224094237-3848","level":"info","event":"gemini.call","purpose":"image_judge","model":"gemini-3.5-flash-lite","inputTokens":1227,"outputTokens":60,"costUsd":0.000518}
+{"ts":"2026-12-24T09:45:13.698Z","runId":"20261224094237-3848","level":"info","event":"image.ok","slot":"2026-12-24#1","bytes":37564,"costUsd":0}
+{"ts":"2026-12-24T09:45:13.709Z","runId":"20261224094237-3848","level":"info","event":"publish.ok","slot":"2026-12-24#1","id":"5984253031e4","slug":"cheque-education-une-ecole-primaire-lance-la-premiere-draft","url":"/articles/cheque-education-une-ecole-primaire-lance-la-premiere-draft/","attempt":2,"dryRun":false}
+{"ts":"2026-12-24T09:45:13.793Z","runId":"20261224094237-3848","level":"info","event":"topic.selection","slot":"2026-12-24#2","target":"environnement","candidates":168,"rejected":2,"chosen":"Episode El Niño : « On va vers un état de fusion permanent entre la crise climatique et toutes les autres crises »","score":4}
+{"ts":"2026-12-24T09:45:14.276Z","runId":"20261224094237-3848","level":"warn","event":"gemini.retry","purpose":"generate","status":503,"attempt":1,"delayMs":4095}
+{"ts":"2026-12-24T09:45:51.910Z","runId":"20261224094237-3848","level":"info","event":"gemini.call","purpose":"generate","model":"gemini-3.6-flash","inputTokens":4687,"outputTokens":3349,"costUsd":0.032148}
+{"ts":"2026-12-24T09:45:52.005Z","runId":"20261224094237-3848","level":"warn","event":"validate.deterministic_failed","slot":"2026-12-24#2","attempt":1,"issues":["chapo_trop_long"]}
+{"ts":"2026-12-24T09:46:20.391Z","runId":"20261224094237-3848","level":"info","event":"gemini.call","purpose":"generate","model":"gemini-3.6-flash","inputTokens":4737,"outputTokens":2815,"costUsd":0.028218}
+{"ts":"2026-12-24T09:46:20.490Z","runId":"20261224094237-3848","level":"warn","event":"validate.deterministic_failed","slot":"2026-12-24#2","attempt":2,"issues":["titre_trop_long"]}
+{"ts":"2026-12-24T09:46:20.490Z","runId":"20261224094237-3848","level":"warn","event":"slot.quarantined","slot":"2026-12-24#2","reasons":["titre_trop_long"]}
+{"ts":"2026-12-24T09:46:20.499Z","runId":"20261224094237-3848","level":"warn","event":"slot.failed","slot":"2026-12-24#2","reason":"titre_trop_long"}
