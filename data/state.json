@@ -11602,8 +11602,8 @@
       "title": "Episode El Niño : « On va vers un état de fusion permanent entre la crise climatique et toutes les autres crises »",
       "url": "https://www.lemonde.fr/planete/article/2026/12/24/episode-el-nino-on-va-vers-un-etat-de-fusion-permanent-entre-la-crise-climatique-et-toutes-les-autres-crises_6825041_3244.html",
       "category": "environnement",
-      "seenAt": "2026-12-24T09:45:13.709Z",
-      "status": "rejected"
+      "seenAt": "2026-12-24T10:13:48.802Z",
+      "status": "in_progress"
     }
   },
   "slots": {
@@ -13881,18 +13881,24 @@
         "topicId": "1688899747bb"
       },
       "2": {
+        "attempts": 2,
+        "status": "failed",
+        "startedAt": "2026-12-24T10:12:45.135Z",
+        "lastError": "corps_trop_court"
+      },
+      "3": {
         "attempts": 1,
         "status": "failed",
-        "startedAt": "2026-12-24T09:45:13.709Z",
-        "lastError": "titre_trop_long"
+        "startedAt": "2026-12-24T10:13:48.802Z",
+        "lastError": "gemini_unavailable: Gemini indisponible apres 2 tentatives (503): {\"error\":{\"code\":503,\"message\":\"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\"status\":\"UNAVAILABLE\"}}"
       }
     }
   },
   "lastRun": {
-    "at": "2026-12-24T09:42:37.489Z",
-    "runId": "20261224094237-3848",
-    "published": 1,
-    "stopped": null
+    "at": "2026-12-24T10:12:44.034Z",
+    "runId": "20261224101244-ba74",
+    "published": 0,
+    "stopped": "gemini_unavailable"
   },
   "caricatures": {
     "2026-10-27": {

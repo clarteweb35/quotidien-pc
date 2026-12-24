@@ -90,3 +90,29 @@
 {"ts":"2026-12-24T09:46:20.490Z","runId":"20261224094237-3848","level":"warn","event":"validate.deterministic_failed","slot":"2026-12-24#2","attempt":2,"issues":["titre_trop_long"]}
 {"ts":"2026-12-24T09:46:20.490Z","runId":"20261224094237-3848","level":"warn","event":"slot.quarantined","slot":"2026-12-24#2","reasons":["titre_trop_long"]}
 {"ts":"2026-12-24T09:46:20.499Z","runId":"20261224094237-3848","level":"warn","event":"slot.failed","slot":"2026-12-24#2","reason":"titre_trop_long"}
+{"ts":"2026-12-24T10:12:44.276Z","runId":"20261224101244-ba74","level":"info","event":"cycle.start","date":"2026-12-24","due":["2026-12-24#2","2026-12-24#3"],"remainingToday":3,"dryRun":false}
+{"ts":"2026-12-24T10:12:45.132Z","runId":"20261224101244-ba74","level":"info","event":"collect.feed_ok","feed":"franceinfo-une","parsed":26,"kept":25}
+{"ts":"2026-12-24T10:12:45.133Z","runId":"20261224101244-ba74","level":"info","event":"collect.feed_ok","feed":"lemonde-une","parsed":16,"kept":15}
+{"ts":"2026-12-24T10:12:45.133Z","runId":"20261224101244-ba74","level":"info","event":"collect.feed_ok","feed":"liberation","parsed":20,"kept":20}
+{"ts":"2026-12-24T10:12:45.133Z","runId":"20261224101244-ba74","level":"info","event":"collect.feed_ok","feed":"france24","parsed":24,"kept":23}
+{"ts":"2026-12-24T10:12:45.133Z","runId":"20261224101244-ba74","level":"info","event":"collect.feed_ok","feed":"lemonde-politique","parsed":20,"kept":11}
+{"ts":"2026-12-24T10:12:45.133Z","runId":"20261224101244-ba74","level":"info","event":"collect.feed_ok","feed":"franceinfo-politique","parsed":20,"kept":19}
+{"ts":"2026-12-24T10:12:45.133Z","runId":"20261224101244-ba74","level":"info","event":"collect.feed_ok","feed":"lemonde-international","parsed":20,"kept":15}
+{"ts":"2026-12-24T10:12:45.134Z","runId":"20261224101244-ba74","level":"info","event":"collect.feed_ok","feed":"lemonde-eco","parsed":20,"kept":9}
+{"ts":"2026-12-24T10:12:45.134Z","runId":"20261224101244-ba74","level":"info","event":"collect.feed_ok","feed":"lemonde-pixels","parsed":20,"kept":7}
+{"ts":"2026-12-24T10:12:45.134Z","runId":"20261224101244-ba74","level":"info","event":"collect.feed_ok","feed":"lemonde-culture","parsed":20,"kept":16}
+{"ts":"2026-12-24T10:12:45.134Z","runId":"20261224101244-ba74","level":"info","event":"collect.feed_ok","feed":"lemonde-sport","parsed":20,"kept":2}
+{"ts":"2026-12-24T10:12:45.134Z","runId":"20261224101244-ba74","level":"info","event":"collect.feed_ok","feed":"lemonde-planete","parsed":20,"kept":5}
+{"ts":"2026-12-24T10:12:45.134Z","runId":"20261224101244-ba74","level":"info","event":"collect.done","items":167}
+{"ts":"2026-12-24T10:12:45.228Z","runId":"20261224101244-ba74","level":"info","event":"topic.selection","slot":"2026-12-24#2","target":"environnement","candidates":167,"rejected":1,"chosen":"Episode El Niño : « On va vers un état de fusion permanent entre la crise climatique et toutes les autres crises »","score":4}
+{"ts":"2026-12-24T10:13:07.675Z","runId":"20261224101244-ba74","level":"info","event":"gemini.call","purpose":"generate","model":"gemini-3.6-flash","inputTokens":4682,"outputTokens":2252,"costUsd":0.023913}
+{"ts":"2026-12-24T10:13:07.781Z","runId":"20261224101244-ba74","level":"warn","event":"validate.deterministic_failed","slot":"2026-12-24#2","attempt":1,"issues":["chapo_trop_long"]}
+{"ts":"2026-12-24T10:13:08.409Z","runId":"20261224101244-ba74","level":"warn","event":"gemini.retry","purpose":"generate","status":503,"attempt":1,"delayMs":4838}
+{"ts":"2026-12-24T10:13:48.704Z","runId":"20261224101244-ba74","level":"info","event":"gemini.call","purpose":"generate","model":"gemini-3.6-flash","inputTokens":4732,"outputTokens":3893,"costUsd":0.036296}
+{"ts":"2026-12-24T10:13:48.792Z","runId":"20261224101244-ba74","level":"warn","event":"validate.deterministic_failed","slot":"2026-12-24#2","attempt":2,"issues":["corps_trop_court"]}
+{"ts":"2026-12-24T10:13:48.793Z","runId":"20261224101244-ba74","level":"warn","event":"slot.quarantined","slot":"2026-12-24#2","reasons":["corps_trop_court"]}
+{"ts":"2026-12-24T10:13:48.802Z","runId":"20261224101244-ba74","level":"warn","event":"slot.failed","slot":"2026-12-24#2","reason":"corps_trop_court"}
+{"ts":"2026-12-24T10:13:48.885Z","runId":"20261224101244-ba74","level":"info","event":"topic.selection","slot":"2026-12-24#3","target":"environnement","candidates":167,"rejected":1,"chosen":"Episode El Niño : « On va vers un état de fusion permanent entre la crise climatique et toutes les autres crises »","score":4}
+{"ts":"2026-12-24T10:14:40.120Z","runId":"20261224101244-ba74","level":"info","event":"gemini.call","purpose":"generate","model":"gemini-3.6-flash","inputTokens":4686,"outputTokens":2590,"costUsd":0.026454}
+{"ts":"2026-12-24T10:14:44.898Z","runId":"20261224101244-ba74","level":"warn","event":"gemini.retry","purpose":"judge","status":503,"attempt":1,"delayMs":4599}
+{"ts":"2026-12-24T10:14:53.538Z","runId":"20261224101244-ba74","level":"error","event":"cycle.stopped","reason":"gemini_unavailable","error":"Gemini indisponible apres 2 tentatives (503): {\"error\":{\"code\":503,\"message\":\"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\"status\":\"UNAVAILABLE\"}}"}

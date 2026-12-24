@@ -2950,6 +2950,94 @@
       "judge": null,
       "status": "quarantined",
       "retries": 0
+    },
+    {
+      "id": "cbf944510d54",
+      "createdAt": "2026-12-24T10:12:45.135Z",
+      "slotKey": "2026-12-24#2",
+      "topic": {
+        "id": "d2f2ec924e4f",
+        "title": "Episode El Niño : « On va vers un état de fusion permanent entre la crise climatique et toutes les autres crises »",
+        "summary": "Dans un entretien au « Monde », Jean-Michel Valantin, chercheur en études stratégiques et sociologie de la défense, explique que l’épisode en cours de ce phénomène naturel est d’autant plus inquiétant qu’il survient dans un contexte global déjà déstabilisé par plusieurs conflits majeurs et les effets du réchauffement climatique.",
+        "url": "https://www.lemonde.fr/planete/article/2026/12/24/episode-el-nino-on-va-vers-un-etat-de-fusion-permanent-entre-la-crise-climatique-et-toutes-les-autres-crises_6825041_3244.html",
+        "publishedAt": "2026-12-24T05:00:04.000Z",
+        "feedId": "lemonde-planete",
+        "sourceName": "Le Monde - Planète",
+        "category": "environnement",
+        "score": 4,
+        "kind": "news",
+        "forcedCategory": "environnement"
+      },
+      "article": {
+        "status": "ready_for_review",
+        "rejection_reason": "",
+        "title": "Environnement : La France officialise la fusion de la crise climatique et des tracas du quotidien",
+        "chapo": "Face au chevauchement systématique des urgences planétaires et des soucis du quotidien, un haut comité préconise de regrouper l’ensemble des perturbations mondiales et locales au sein d’une unique catastrophe globale permanente.",
+        "category": "environnement",
+        "tags": [
+          "crise climatique",
+          "el niño",
+          "environnement",
+          "bureaucratie"
+        ],
+        "seo_description": "Face à la multiplication des urgences, l'administration préconise de fusionner la crise climatique et les soucis quotidiens en un seul dossier permanent.",
+        "angle": "Satire du concept de fusion des crises poussé à l'absurde par la création d'une catastrophe unique et permanente.",
+        "fictional_elements": [
+          "Le Centre d'Agrégation des Perturbations",
+          "Le formulaire de Désastre Unifié",
+          "L'intégration du chauffage de Vierzon dans la crise El Niño"
+        ],
+        "author": "Yves Verts",
+        "image_prompt": "Un dessin de presse montrant un bureau administratif inondé avec d'immenses piles de dossiers sous une pluie battante tombant du plafond, un fonctionnaire vu de dos y apposant un tampon.",
+        "image_alt": "Dessin d'un bureau inondé où s'entassent des dossiers administratifs sous la pluie.",
+        "quality_checks": {
+          "facts_verified": true,
+          "fiction_clearly_satirical": true,
+          "no_invented_quotes": true,
+          "no_personal_attack": true,
+          "original_angle": true,
+          "no_known_duplicate": true
+        },
+        "body": [
+          {
+            "kind": "p",
+            "text": "L’accumulation des dérèglements naturels et des tensions internationales posait jusqu’ici un problème d’agenda insurmontable. Pour les décideurs comme pour les citoyens, passer d’une alerte météorologique majeure à une hausse du prix du beurre demandait une gymnastique mentale particulièrement épuisante. La nouvelle doctrine administrative préconise désormais de cesser de distinguer les problèmes pour les fondre dans une grande crise continue et globale."
+          },
+          {
+            "kind": "h2",
+            "text": "Un guichet unique pour le désordre mondial"
+          },
+          {
+            "kind": "p",
+            "text": "Au lieu d’analyser séparément le phénomène El Niño, le coût des matières premières et le dysfonctionnement répété du chauffage de la salle des fêtes de Vierzon, la nouvelle approche propose une prise en charge consolidée. Selon cette méthode d'agrégation, regrouper tous les tracas sous un même pavillon permet de supprimer l'attente entre deux catastrophes et d'économiser des centaines d'heures de réunions d'urgence."
+          },
+          {
+            "kind": "h2",
+            "text": "Un calendrier libéré de toute interruption"
+          },
+          {
+            "kind": "p",
+            "text": "Cette fusion offre un avantage pratique considérable : il devient inutile de guetter la fin d’une alerte pour planifier la suivante. En déclarant l’état de perturbation polyvalente, l’administration s’assure que chaque événement défavorable entre naturellement dans la même case. Une fuite de toiture, une sécheresse prolongée ou une panne de réseau téléphonique relèvent désormais exactement du même bordereau de signalement."
+          },
+          {
+            "kind": "h2",
+            "text": "Vers un optimisme de résignation"
+          },
+          {
+            "kind": "p",
+            "text": "Cette simplification change également le quotidien des ménages. Recevoir une alerte unique indiquant que l’écosystème global et le distributeur automatique de billets du quartier sont simultanément indisponibles évite de multiplier les tracas. Une fois acté que le monde traverse un dysfonctionnement généralisé sans début ni fin, plus personne n’a besoin de se demander quand la situation reviendra à la normale."
+          }
+        ]
+      },
+      "issues": [
+        {
+          "code": "corps_trop_court",
+          "msg": "Corps: 261 mots (minimum 280)"
+        }
+      ],
+      "judge": null,
+      "status": "quarantined",
+      "retries": 0
     }
   ],
   "history": [
@@ -3368,6 +3456,18 @@
       ],
       "messages": [
         "Titre: 124 caracteres (maximum 120)"
+      ]
+    },
+    {
+      "ts": "2026-12-24T10:12:45.135Z",
+      "slot": "2026-12-24#2",
+      "topic": "Episode El Niño : « On va vers un état de fusion permanent entre la crise climatique et toutes les autres crises »",
+      "stage": "validation",
+      "reasons": [
+        "corps_trop_court"
+      ],
+      "messages": [
+        "Corps: 261 mots (minimum 280)"
       ]
     }
   ]
