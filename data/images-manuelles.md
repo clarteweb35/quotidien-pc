@@ -5,6 +5,11 @@ Formats : `.jpg`, `.png`, `.webp` · paysage 16:9 conseillé, 1280 px de large m
 
 ## Sans image (40)
 
+### `261224-01` — ÉDITO – Fusionner l’élection présidentielle et Paris-Roubaix : la seule réponse républicaine
+- Rubrique : editos
+- Description suggérée : Un vélo de course vintage posé à côté d'une urne électorale transparente posée sur une route en pavés poussiéreuse, style dessin de presse satirique.
+- Style conseillé : Illustration éditoriale de presse française, dessin à l'encre et aquarelle sur papier ivoire, trait expressif, palette sobre (noir, ivoire, rouge sombre, touches de couleur douce), composition lisible en format paysage.
+
 ### `261223-05` — Addiction : L’État classe les LLM en stupéfiants et lance des patchs de substitution à l’Excel 97
 - Rubrique : tech
 - Description suggérée : Un bureau administratif sombre avec un dictionnaire imprimé posé sur la table et un timbre de papier collé sur l'avant-bras d'un bureaucrate tenant une calculatrice manuelle.
@@ -198,11 +203,6 @@ Formats : `.jpg`, `.png`, `.webp` · paysage 16:9 conseillé, 1280 px de large m
 ### `261214-04` — Gestion des déchets : la commission de concertation sur le bac jaune parvient à ne rien trancher sur le pot de yaourt
 - Rubrique : environnement
 - Description suggérée : Dans une salle municipale sobre, des participants vus de dos autour d'une table ovale observent avec une gravité solennelle un bac de tri sélectif jaune fermé posé au bout de la pièce.
-- Style conseillé : Illustration éditoriale de presse française, dessin à l'encre et aquarelle sur papier ivoire, trait expressif, palette sobre (noir, ivoire, rouge sombre, touches de couleur douce), composition lisible en format paysage.
-
-### `261214-03` — Campagne 2027 : le rigoureux bilan chiffré de la censure algorithmique subie à 100 % par tous les états-majors
-- Rubrique : politique
-- Description suggérée : Un bureau de campagne électorale plongé dans la pénombre, où des militants vus de dos scrutent des graphiques absurdes et des courbes en dents de scie projetés sur un mur défraîchi.
 - Style conseillé : Illustration éditoriale de presse française, dessin à l'encre et aquarelle sur papier ivoire, trait expressif, palette sobre (noir, ivoire, rouge sombre, touches de couleur douce), composition lisible en format paysage.
 
 ## Déjà illustrés (0)

@@ -1,0 +1,19 @@
+{"ts":"2026-12-24T08:12:34.011Z","runId":"20261224081233-35be","level":"info","event":"cycle.start","date":"2026-12-24","due":["2026-12-24#0"],"remainingToday":5,"dryRun":false}
+{"ts":"2026-12-24T08:12:34.404Z","runId":"20261224081233-35be","level":"info","event":"collect.feed_ok","feed":"franceinfo-une","parsed":31,"kept":25}
+{"ts":"2026-12-24T08:12:34.404Z","runId":"20261224081233-35be","level":"info","event":"collect.feed_ok","feed":"lemonde-une","parsed":16,"kept":15}
+{"ts":"2026-12-24T08:12:34.404Z","runId":"20261224081233-35be","level":"info","event":"collect.feed_ok","feed":"liberation","parsed":20,"kept":20}
+{"ts":"2026-12-24T08:12:34.404Z","runId":"20261224081233-35be","level":"info","event":"collect.feed_ok","feed":"france24","parsed":24,"kept":24}
+{"ts":"2026-12-24T08:12:34.404Z","runId":"20261224081233-35be","level":"info","event":"collect.feed_ok","feed":"lemonde-politique","parsed":20,"kept":13}
+{"ts":"2026-12-24T08:12:34.404Z","runId":"20261224081233-35be","level":"info","event":"collect.feed_ok","feed":"franceinfo-politique","parsed":20,"kept":20}
+{"ts":"2026-12-24T08:12:34.404Z","runId":"20261224081233-35be","level":"info","event":"collect.feed_ok","feed":"lemonde-international","parsed":20,"kept":15}
+{"ts":"2026-12-24T08:12:34.405Z","runId":"20261224081233-35be","level":"info","event":"collect.feed_ok","feed":"lemonde-eco","parsed":20,"kept":9}
+{"ts":"2026-12-24T08:12:34.405Z","runId":"20261224081233-35be","level":"info","event":"collect.feed_ok","feed":"lemonde-pixels","parsed":20,"kept":6}
+{"ts":"2026-12-24T08:12:34.405Z","runId":"20261224081233-35be","level":"info","event":"collect.feed_ok","feed":"lemonde-culture","parsed":20,"kept":16}
+{"ts":"2026-12-24T08:12:34.405Z","runId":"20261224081233-35be","level":"info","event":"collect.feed_ok","feed":"lemonde-sport","parsed":20,"kept":2}
+{"ts":"2026-12-24T08:12:34.405Z","runId":"20261224081233-35be","level":"info","event":"collect.feed_ok","feed":"lemonde-planete","parsed":20,"kept":6}
+{"ts":"2026-12-24T08:12:34.405Z","runId":"20261224081233-35be","level":"info","event":"collect.done","items":171}
+{"ts":"2026-12-24T08:12:34.795Z","runId":"20261224081233-35be","level":"info","event":"topic.selection","slot":"2026-12-24#0","target":"editos","candidates":171,"rejected":36,"chosen":"Avec l'avancement de l'élection présidentielle, Paris-Roubaix s'interroge sur son calendrier","score":7}
+{"ts":"2026-12-24T08:13:05.482Z","runId":"20261224081233-35be","level":"info","event":"gemini.call","purpose":"generate","model":"gemini-3.6-flash","inputTokens":4814,"outputTokens":2260,"costUsd":0.024171}
+{"ts":"2026-12-24T08:13:06.220Z","runId":"20261224081233-35be","level":"info","event":"gemini.call","purpose":"judge","model":"gemini-3.5-flash-lite","inputTokens":907,"outputTokens":72,"costUsd":0.000452}
+{"ts":"2026-12-24T08:13:06.221Z","runId":"20261224081233-35be","level":"info","event":"judge.result","slot":"2026-12-24#0","attempt":1,"humor":7,"coherence":8,"risk":1,"issues":[]}
+{"ts":"2026-12-24T08:13:06.227Z","runId":"20261224081233-35be","level":"info","event":"publish.ok","slot":"2026-12-24#0","id":"50887291179f","slug":"edito-fusionner-l-election-presidentielle-et-paris-roubaix","url":"/articles/edito-fusionner-l-election-presidentielle-et-paris-roubaix/","attempt":1,"dryRun":false}
