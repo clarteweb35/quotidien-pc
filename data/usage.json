@@ -10709,6 +10709,21 @@
       "inputTokens": 4888,
       "outputTokens": 2838,
       "costUsd": 0.028617
+    },
+    {
+      "ts": "2026-12-25T08:43:06.348Z",
+      "date": "2026-12-25",
+      "month": "2026-12",
+      "runId": "20261225084231-d6c9",
+      "purpose": "generate",
+      "model": "gemini-3.6-flash",
+      "params": {
+        "temperature": 1,
+        "maxOutputTokens": 4096
+      },
+      "inputTokens": 4830,
+      "outputTokens": 2803,
+      "costUsd": 0.028268
     }
   ],
   "monthly": {
@@ -10725,10 +10740,10 @@
       "calls": 188
     },
     "2026-12": {
-      "costUsd": 6.179487,
-      "inputTokens": 1158072,
-      "outputTokens": 625854,
-      "calls": 454
+      "costUsd": 6.207755,
+      "inputTokens": 1162902,
+      "outputTokens": 628657,
+      "calls": 455
     }
   }
 }

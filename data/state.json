@@ -11866,8 +11866,16 @@
       "title": "La difficulté de surveiller l’IA suscite une nouvelle vague d’inquiétudes : « La technologie va trop vite »",
       "url": "https://www.lemonde.fr/economie/article/2026/12/24/la-difficulte-de-surveiller-l-ia-suscite-une-nouvelle-vague-d-inquietudes-la-technologie-va-trop-vite_6825120_3234.html",
       "category": "editos",
-      "seenAt": "2026-12-25T08:12:38.292Z",
-      "status": "rejected"
+      "seenAt": "2026-12-25T08:42:32.258Z",
+      "status": "in_progress"
+    },
+    "cb2cdcd5e2d3": {
+      "title": "Dans « Les Enfants », l’historienne Manon Pignot dresse le constat sévère de l’échec de l’Etat dans la protection des mineurs",
+      "url": "https://www.lemonde.fr/livres/article/2026/12/25/dans-les-enfants-l-historienne-manon-pignot-dresse-le-constat-severe-de-l-echec-de-l-etat-dans-la-protection-des-mineurs_6825236_3260.html",
+      "category": "societe",
+      "seenAt": "2026-12-25T08:42:32.258Z",
+      "status": "excluded",
+      "reason": "sensitive"
     }
   },
   "slots": {
@@ -14090,18 +14098,18 @@
     },
     "2026-12-25": {
       "0": {
-        "attempts": 1,
+        "attempts": 2,
         "status": "failed",
-        "startedAt": "2026-12-25T08:12:38.292Z",
-        "lastError": "corps_trop_court"
+        "startedAt": "2026-12-25T08:42:32.258Z",
+        "lastError": "gemini_unavailable: Gemini indisponible apres 2 tentatives (503): {\"error\":{\"code\":503,\"message\":\"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\"status\":\"UNAVAILABLE\"}}"
       }
     }
   },
   "lastRun": {
-    "at": "2026-12-25T08:12:37.958Z",
-    "runId": "20261225081237-f60c",
+    "at": "2026-12-25T08:42:31.734Z",
+    "runId": "20261225084231-d6c9",
     "published": 0,
-    "stopped": null
+    "stopped": "gemini_unavailable"
   },
   "caricatures": {
     "2026-10-27": {
