@@ -133,3 +133,4 @@
 {"ts":"2026-12-25T10:43:06.605Z","runId":"20261225104235-2e02","level":"info","event":"gemini.call","purpose":"image_judge","model":"gemini-3.5-flash-lite","inputTokens":1264,"outputTokens":60,"costUsd":0.000529}
 {"ts":"2026-12-25T10:43:06.605Z","runId":"20261225104235-2e02","level":"info","event":"image.ok","slot":"caricature#2026-12-25","bytes":133520,"costUsd":0}
 {"ts":"2026-12-25T10:43:06.614Z","runId":"20261225104235-2e02","level":"info","event":"caricature.ok","date":"2026-12-25","titre":"Guerre froide dans le freezer"}
+{"ts":"2026-12-25T11:12:59.845Z","runId":"20261225111259-7efe","level":"info","event":"cycle.start","date":"2026-12-25","due":[],"remainingToday":0,"dryRun":false}
