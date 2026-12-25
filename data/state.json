@@ -11933,6 +11933,54 @@
       "seenAt": "2026-12-25T10:12:33.422Z",
       "status": "used",
       "usedAt": "2026-12-25T10:12:33.422Z"
+    },
+    "ea882069d87e": {
+      "title": "Qu'est que le rasonque, ce nouveau traitement contre le cancer du pancréas ?",
+      "url": "https://www.france24.com/fr/vid%C3%A9o/20261225-qu-est-que-le-rasonque-ce-nouveau-traitement-contre-le-cancer-du-pancr%C3%A9as",
+      "category": "monde",
+      "seenAt": "2026-12-25T10:42:35.442Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "fab2c3bb20f1": {
+      "title": "Un traitement révolutionnaire contre le cancer du pancréas disponible \"dès janvier\"",
+      "url": "https://www.france24.com/fr/vid%C3%A9o/20261225-un-traitement-r%C3%A9volutionnaire-contre-le-cancer-du-pancr%C3%A9as-disponible-d%C3%A8s-janvier",
+      "category": "monde",
+      "seenAt": "2026-12-25T10:42:35.442Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "01d4510277cc": {
+      "title": "Premier League : l'étrange Noël de Manchester United, entre crise et festivités",
+      "url": "https://www.france24.com/fr/%C3%A9missions/sports/20261225-premier-league-%C3%A9trange-no%C3%ABl-manchester-united-entre-crise-et-festivit%C3%A9s-haaland-arsenal-ekitike",
+      "category": "monde",
+      "seenAt": "2026-12-25T10:42:35.442Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "a5742ffd8840": {
+      "title": "\"La peur\" ne doit pas déterminer notre avenir : célébrations de Noël à Bethléem",
+      "url": "https://www.france24.com/fr/vid%C3%A9o/20261225-la-peur-ne-doit-pas-d%C3%A9terminer-notre-avenir-c%C3%A9l%C3%A9brations-de-no%C3%ABl-%C3%A0-bethl%C3%A9em",
+      "category": "monde",
+      "seenAt": "2026-12-25T10:42:35.442Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "c3e1ac3e8ba5": {
+      "title": "Guerre en Ukraine : SpaceX reconnaît avoir bridé Starlink, privant Kiev d’une partie de ses capacités offensives et défensives",
+      "url": "https://www.lemonde.fr/international/article/2026/12/25/guerre-en-ukraine-spacex-reconnait-avoir-bride-starlink-privant-kiev-d-une-partie-de-ses-capacites-offensives-et-defensives_6825252_3210.html",
+      "category": "monde",
+      "seenAt": "2026-12-25T10:42:35.442Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "515da434a02e": {
+      "title": "Cyberattaque : Macron presse l'Iran de cesser les \"actions hostiles\" contre la France",
+      "url": "https://www.france24.com/fr/vid%C3%A9o/20261225-cyberattaque-macron-presse-l-iran-de-cesser-les-actions-hostiles-contre-la-france",
+      "category": "monde",
+      "seenAt": "2026-12-25T10:42:35.442Z",
+      "status": "used",
+      "usedAt": "2026-12-25T10:42:35.442Z"
     }
   },
   "slots": {
@@ -14497,6 +14545,11 @@
       "status": "failed",
       "attempts": 3,
       "lastError": "QuotaError: Quota Gemini epuise ou limite de debit (HTTP 429): {\"error\":{\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information on this error, head"
+    },
+    "2026-12-25": {
+      "status": "published",
+      "attempts": 1,
+      "lastError": null
     }
   }
 }
