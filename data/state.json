@@ -11885,6 +11885,22 @@
       "seenAt": "2026-12-25T09:13:27.847Z",
       "status": "used",
       "usedAt": "2026-12-25T09:13:27.847Z"
+    },
+    "9d89e6b7aa69": {
+      "title": "« Le livre est devenu le nouveau code du raffinement des élites, disqualifiant dans le même temps la culture de masse numérique »",
+      "url": "https://www.lemonde.fr/idees/article/2026/12/25/le-livre-est-devenu-le-nouveau-code-du-raffinement-des-elites-disqualifiant-dans-le-meme-temps-la-culture-de-masse-numerique_6825245_3232.html",
+      "category": "culture",
+      "seenAt": "2026-12-25T09:42:32.390Z",
+      "status": "used",
+      "usedAt": "2026-12-25T09:42:32.390Z"
+    },
+    "b5323f0dea46": {
+      "title": "Les avions les plus bruyants progressivement interdits à Paris - Charles-de-Gaulle d’ici à 2033",
+      "url": "https://www.lemonde.fr/economie/article/2026/12/24/les-avions-les-plus-bruyants-progressivement-interdits-a-paris-charles-de-gaulle-d-ici-a-2033_6825090_3234.html",
+      "category": "economie",
+      "seenAt": "2026-12-25T09:44:18.724Z",
+      "status": "used",
+      "usedAt": "2026-12-25T09:44:18.724Z"
     }
   },
   "slots": {
@@ -14123,12 +14139,30 @@
         "publishedAt": "2026-12-25T09:13:27.847Z",
         "topicId": "c96a653135f7",
         "lastError": null
+      },
+      "2": {
+        "attempts": 1,
+        "status": "published",
+        "startedAt": "2026-12-25T09:42:32.390Z",
+        "articleId": "17591c621b19",
+        "publishedAt": "2026-12-25T09:42:32.390Z",
+        "topicId": "9d89e6b7aa69",
+        "lastError": null
+      },
+      "3": {
+        "attempts": 1,
+        "status": "published",
+        "startedAt": "2026-12-25T09:44:18.724Z",
+        "articleId": "ff0ca744b56b",
+        "publishedAt": "2026-12-25T09:44:18.724Z",
+        "topicId": "b5323f0dea46",
+        "lastError": null
       }
     }
   },
   "lastRun": {
-    "at": "2026-12-25T09:12:32.775Z",
-    "runId": "20261225091232-d1c1",
+    "at": "2026-12-25T09:42:31.720Z",
+    "runId": "20261225094231-89b4",
     "published": 2,
     "stopped": null
   },

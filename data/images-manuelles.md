@@ -5,6 +5,16 @@ Formats : `.jpg`, `.png`, `.webp` · paysage 16:9 conseillé, 1280 px de large m
 
 ## Sans image (40)
 
+### `261225-04` — Aéroport de Roissy : Un compte à rebours de sept ans officiellement lancé pour préparer le calme de 2033
+- Rubrique : economie
+- Description suggérée : Un panneau numérique géant dans un hall d'aéroport affichant un compte à rebours de plus de 2000 jours sous le regard concentré de cadres en costume tenant des blocs-notes. Style dessin de presse.
+- Style conseillé : Illustration éditoriale de presse française, dessin à l'encre et aquarelle sur papier ivoire, trait expressif, palette sobre (noir, ivoire, rouge sombre, touches de couleur douce), composition lisible en format paysage.
+
+### `261225-03` — Luxe : Le livre s'impose comme ultime accessoire de mode à condition de ne surtout pas le lire
+- Rubrique : culture
+- Description suggérée : Un mannequin sur un podium de défilé de mode portant un volumineux livre ancien enfermé dans un étui en verre transparent comme un sac de luxe. Dessin de presse satirique.
+- Style conseillé : Illustration éditoriale de presse française, dessin à l'encre et aquarelle sur papier ivoire, trait expressif, palette sobre (noir, ivoire, rouge sombre, touches de couleur douce), composition lisible en format paysage.
+
 ### `261225-02` — JO 2030 : pour décarboner la publicité, les organisateurs optent pour des bannières totalement vierges
 - Rubrique : sport
 - Description suggérée : Une piste de ski alpin avec des panneaux de bannières publicitaires faits de cartons de déménagement bruts et vierges sans aucun logo, style dessin de presse humoristique.
@@ -193,16 +203,6 @@ Formats : `.jpg`, `.png`, `.webp` · paysage 16:9 conseillé, 1280 px de large m
 ### `261216-02` — Réseaux sociaux aux moins de 15 ans : le bilan chiffré du dispositif de contrôle d'âge
 - Rubrique : tech
 - Description suggérée : Un smartphone géant pose sur un bureau administratif recouvert de piles de formulaires en papier et d'une règle graduée en dessin de presse.
-- Style conseillé : Illustration éditoriale de presse française, dessin à l'encre et aquarelle sur papier ivoire, trait expressif, palette sobre (noir, ivoire, rouge sombre, touches de couleur douce), composition lisible en format paysage.
-
-### `261216-01` — ÉDITO - Pour une présidentielle apaisée, remplaçons le vote par l'examen des délais d'appel
-- Rubrique : editos
-- Description suggérée : Un gigantesque calendrier mural posé dans une salle solennelle, avec une loupe géante braquée sur une date entourée de rouge, dans le style dessin de presse satirique.
-- Style conseillé : Illustration éditoriale de presse française, dessin à l'encre et aquarelle sur papier ivoire, trait expressif, palette sobre (noir, ivoire, rouge sombre, touches de couleur douce), composition lisible en format paysage.
-
-### `261215-05` — G20 à Miami : les dirigeants bloquent huit heures sur la rédaction d'un adjectif rejeté par le correcteur automatique
-- Rubrique : monde
-- Description suggérée : Dans une grande salle de conférence internationale à la moquette bleue, des hommes et femmes en costume sombre vus de dos observent un écran géant affichant un curseur clignotant sur une page blanche.
 - Style conseillé : Illustration éditoriale de presse française, dessin à l'encre et aquarelle sur papier ivoire, trait expressif, palette sobre (noir, ivoire, rouge sombre, touches de couleur douce), composition lisible en format paysage.
 
 ## Déjà illustrés (0)
