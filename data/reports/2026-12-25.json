@@ -1,7 +1,7 @@
 {
   "date": "2026-12-25",
   "target": 5,
-  "publishedCount": 4,
+  "publishedCount": 5,
   "articles": [
     {
       "id": "ff0ca744b56b",
@@ -30,6 +30,13 @@
       "title": "Luxe : Le livre s'impose comme ultime accessoire de mode à condition de ne surtout pas le lire",
       "category": "culture",
       "slug": "luxe-le-livre-s-impose-comme-ultime-accessoire-de-mode-a"
+    },
+    {
+      "id": "fdf204f12060",
+      "ref": "261225-05",
+      "title": "Sommet du sapin : un rapport international alerte sur l'inclinaison globale des étoiles de Noël",
+      "category": "monde",
+      "slug": "sommet-du-sapin-un-rapport-international-alerte-sur-l"
     }
   ],
   "slots": [
@@ -80,26 +87,31 @@
     {
       "idx": 4,
       "hhmm": "11:10",
-      "status": "pending",
-      "attempts": 0
+      "attempts": 1,
+      "status": "published",
+      "startedAt": "2026-12-25T10:12:33.422Z",
+      "articleId": "fdf204f12060",
+      "publishedAt": "2026-12-25T10:12:33.422Z",
+      "topicId": "984a23338a0f",
+      "lastError": null
     }
   ],
   "rejections": 1,
   "quarantined": 34,
   "api": {
-    "calls": 16,
-    "inputTokens": 53009,
-    "outputTokens": 31188,
-    "costUsd": 0.305882,
+    "calls": 18,
+    "inputTokens": 58681,
+    "outputTokens": 34718,
+    "costUsd": 0.339389,
     "dailyCapUsd": 1,
-    "monthCostUsd": 6.42791,
+    "monthCostUsd": 6.461417,
     "monthlyCapUsd": 15
   },
   "paused": false,
   "lastRun": {
-    "at": "2026-12-25T09:42:31.720Z",
-    "runId": "20261225094231-89b4",
-    "published": 2,
+    "at": "2026-12-25T10:12:33.039Z",
+    "runId": "20261225101233-6ab2",
+    "published": 1,
     "stopped": null
   }
 }

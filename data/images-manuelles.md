@@ -5,6 +5,11 @@ Formats : `.jpg`, `.png`, `.webp` · paysage 16:9 conseillé, 1280 px de large m
 
 ## Sans image (40)
 
+### `261225-05` — Sommet du sapin : un rapport international alerte sur l'inclinaison globale des étoiles de Noël
+- Rubrique : monde
+- Description suggérée : Dessin de presse montrant des diplomates en costume autour d'un grand sapin de Noël, mesurant avec un fil à plomb et une équerre géante l'inclinaison d'une étoile dorée vacillante au sommet du conifère.
+- Style conseillé : Illustration éditoriale de presse française, dessin à l'encre et aquarelle sur papier ivoire, trait expressif, palette sobre (noir, ivoire, rouge sombre, touches de couleur douce), composition lisible en format paysage.
+
 ### `261225-04` — Aéroport de Roissy : Un compte à rebours de sept ans officiellement lancé pour préparer le calme de 2033
 - Rubrique : economie
 - Description suggérée : Un panneau numérique géant dans un hall d'aéroport affichant un compte à rebours de plus de 2000 jours sous le regard concentré de cadres en costume tenant des blocs-notes. Style dessin de presse.
@@ -198,11 +203,6 @@ Formats : `.jpg`, `.png`, `.webp` · paysage 16:9 conseillé, 1280 px de large m
 ### `261216-03` — Sénat : un texte adopté à l'unanimité déclenche l'ouverture immédiate d'une cellule de crise
 - Rubrique : politique
 - Description suggérée : Un grand hémicycle parlementaire feutré avec des fauteuils en velours rouge, où des sièges dorés sont occupés par des silhouettes de parlementaires vus de dos, observant avec perplexité un tableau d'affichage électronique affichant un résultat parfaitement vert.
-- Style conseillé : Illustration éditoriale de presse française, dessin à l'encre et aquarelle sur papier ivoire, trait expressif, palette sobre (noir, ivoire, rouge sombre, touches de couleur douce), composition lisible en format paysage.
-
-### `261216-02` — Réseaux sociaux aux moins de 15 ans : le bilan chiffré du dispositif de contrôle d'âge
-- Rubrique : tech
-- Description suggérée : Un smartphone géant pose sur un bureau administratif recouvert de piles de formulaires en papier et d'une règle graduée en dessin de presse.
 - Style conseillé : Illustration éditoriale de presse française, dessin à l'encre et aquarelle sur papier ivoire, trait expressif, palette sobre (noir, ivoire, rouge sombre, touches de couleur douce), composition lisible en format paysage.
 
 ## Déjà illustrés (0)
