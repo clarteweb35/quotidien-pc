@@ -11645,6 +11645,229 @@
       "seenAt": "2026-12-24T11:12:39.139Z",
       "status": "used",
       "usedAt": "2026-12-24T11:12:39.139Z"
+    },
+    "b7242785ce01": {
+      "title": "L'accès accéléré au nouveau traitement contre le cancer du pancréas est \"le plus beau cadeau de Noël que j'aie pu recevoir\", salue Valérie Paecht",
+      "url": "https://www.franceinfo.fr/sante/cancer/l-acces-accelere-au-nouveau-traitement-contre-le-cancer-du-pancreas-est-le-plus-beau-cadeau-de-noel-que-j-aie-pu-recevoir-salue-valerie-paecht_8344028.html#xtor=RSS-3-[lestitres]",
+      "category": "societe",
+      "seenAt": "2026-12-25T08:12:38.292Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "6594ae314cc0": {
+      "title": "Lisieux : une manifestation contre le racisme organisée le 7 janvier après la plainte d'une famille contre un automobiliste",
+      "url": "https://www.franceinfo.fr/societe/racisme/lisieux-une-manifestation-contre-le-racisme-organisee-le-7-janvier-apres-la-plainte-d-une-famille-contre-un-automobiliste_8343965.html#xtor=RSS-3-[lestitres]",
+      "category": "societe",
+      "seenAt": "2026-12-25T08:12:38.292Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "5376ba78d7ca": {
+      "title": "Emmanuel Macron annonce que le Rasonque, nouveau traitement contre le cancer du pancréas, pourrait être disponible \"dès janvier\"",
+      "url": "https://www.franceinfo.fr/sante/cancer/emmanuel-macron-annonce-que-le-rasonque-nouveau-traitement-contre-le-cancer-du-pancreas-pourrait-etre-disponible-des-janvier-apres-l-engagement-du-laboratoire-pour-un-acces-accelere_8343161.html#xtor=RSS-3-[lestitres]",
+      "category": "societe",
+      "seenAt": "2026-12-25T08:12:38.292Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "a4ae7590336b": {
+      "title": "Périscolaire parisien : \"C'est difficile à digérer\", réagit le père d'un élève après la remise en liberté d'un animateur accusé de viol",
+      "url": "https://www.franceinfo.fr/societe/education/violences-dans-le-periscolaire/periscolaire-parisien-c-est-difficile-a-digerer-reagit-le-pere-d-un-eleve-apres-la-remise-en-liberte-d-un-animateur-accuse-de-viol_8343941.html#xtor=RSS-3-[lestitres]",
+      "category": "societe",
+      "seenAt": "2026-12-25T08:12:38.292Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "30752651589f": {
+      "title": "Guerre en Ukraine : un Noël particulier sur le front",
+      "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/guerre-en-ukraine-un-noel-particulier-sur-le-front_8343383.html#xtor=RSS-3-[lestitres]",
+      "category": "societe",
+      "seenAt": "2026-12-25T08:12:38.292Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "3bc25e91d185": {
+      "title": "A Lisieux, un homme placé en détention provisoire après une agression raciste d'enfants",
+      "url": "https://www.franceinfo.fr/societe/racisme/a-lisieux-un-homme-place-en-detention-provisoire-apres-une-agression-raciste-d-enfants_8343374.html#xtor=RSS-3-[lestitres]",
+      "category": "societe",
+      "seenAt": "2026-12-25T08:12:38.292Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "d7f47f97f16d": {
+      "title": "Le christianisme, du message de Jésus à une religion universelle, par l’historien Pierre Maraval : l’émancipation du judaïsme",
+      "url": "https://www.lemonde.fr/le-monde-des-religions/article/2026/12/25/le-christianisme-du-message-de-jesus-a-une-religion-universelle-par-l-historien-pierre-maraval-l-emancipation-du-judaisme_6825233_6038514.html",
+      "category": "societe",
+      "seenAt": "2026-12-25T08:12:38.292Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "e179318deaef": {
+      "title": "EN DIRECT, guerre en Ukraine : l’état-major ukrainien fait état de 101 affrontements au cours des dernières vingt-quatre heures, en dépit de la trêve annoncée",
+      "url": "https://www.lemonde.fr/international/live/2026/12/25/en-direct-guerre-en-ukraine-vladimir-poutine-n-envisage-pas-un-cessez-le-feu-plus-long-que-les-trois-treves-negociees-pour-noel-et-le-nouvel-an_6823647_3210.html",
+      "category": "societe",
+      "seenAt": "2026-12-25T08:12:38.292Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "e22076bbe7f6": {
+      "title": "Comment les tradeurs de pétrole ont transformé le blocus d’Ormuz en bonus record",
+      "url": "https://www.lemonde.fr/economie/article/2026/12/25/comment-les-tradeurs-de-petrole-ont-transforme-le-blocus-d-ormuz-en-bonus-record_6825237_3234.html",
+      "category": "societe",
+      "seenAt": "2026-12-25T08:12:38.292Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "f43459939069": {
+      "title": "Agression raciste à Lisieux : un homme en détention provisoire, soupçonné d’avoir voulu percuter trois enfants noirs avec sa voiture",
+      "url": "https://www.lemonde.fr/societe/article/2026/12/24/agression-raciste-a-lisieux-un-homme-en-detention-provisoire-soupconne-d-avoir-voulu-percuter-trois-enfants-noirs-avec-sa-voiture_6825093_3224.html",
+      "category": "societe",
+      "seenAt": "2026-12-25T08:12:38.292Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "f412d5e97165": {
+      "title": "En Polynésie, la dépression tropicale Zita a engendré des dégâts matériels, sans faire de victime ni de blessé",
+      "url": "https://www.lemonde.fr/planete/article/2026/12/25/en-polynesie-la-depression-tropicale-zita-a-engendre-des-degats-materiels-sans-faire-de-victime-ni-de-blesse_6825130_3244.html",
+      "category": "societe",
+      "seenAt": "2026-12-25T08:12:38.292Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "eb41257320ce": {
+      "title": "Dans les Bouches-du-Rhône, la mystérieuse disparition de la Coupo Santo, un symbole provençal",
+      "url": "https://www.lemonde.fr/m-le-mag/article/2026/12/25/dans-les-bouches-du-rhone-la-mysterieuse-disparition-de-la-coupo-santo-un-symbole-provencal_6825234_4500055.html",
+      "category": "societe",
+      "seenAt": "2026-12-25T08:12:38.292Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "db2d30dec990": {
+      "title": "A Kinshasa, au moins 115 morts dans des inondations provoquées par de fortes pluies",
+      "url": "https://www.lemonde.fr/afrique/article/2026/12/25/a-kinshasa-au-moins-115-morts-dans-des-inondations-provoquees-par-de-fortes-pluies_6825235_3212.html",
+      "category": "societe",
+      "seenAt": "2026-12-25T08:12:38.292Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "2e1285d5fbab": {
+      "title": "Cancer du pancréas : l’accès au Rasonque, «c’est le plus cadeau de Noël que j’ai pu recevoir», se réjouit Valérie Paecht",
+      "url": "https://www.liberation.fr/societe/sante/cancer-du-pancreas-lacces-au-rasonque-cest-le-plus-cadeau-de-noel-que-jai-pu-recevoir-se-rejouit-valerie-paecht-20261225_JN6NAU3BAJBQDB4LYKIXDIJDYQ/",
+      "category": "societe",
+      "seenAt": "2026-12-25T08:12:38.292Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "f24282f110a1": {
+      "title": "En Ukraine, sans électricité mais en famille : «La Russie n’a pas réussi à tuer l’esprit de Noël»",
+      "url": "https://www.liberation.fr/international/europe/en-ukraine-sans-electricite-mais-en-famille-la-russie-na-pas-reussi-a-tuer-lesprit-de-noel-20261224_JIMKQB23OVHV5LRXJ5ZLUM3EHQ/",
+      "category": "societe",
+      "seenAt": "2026-12-25T08:12:38.292Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "357a9f6f8aec": {
+      "title": "Infanticide à Pantin : «S’en prendre aux enfants pour atteindre la mère, une forme de violence qui va créer chez elle une détresse immense»",
+      "url": "https://www.liberation.fr/societe/infanticide-a-pantin-sen-prendre-aux-enfants-pour-atteindre-la-mere-une-forme-de-violence-qui-va-creer-chez-elle-une-detresse-immense-20261224_BM53T3LGBFCBLIEPH3XKRDNOSU/",
+      "category": "societe",
+      "seenAt": "2026-12-25T08:12:38.292Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "dffa6bd9881a": {
+      "title": "Guerre en Ukraine en direct : au moins quatre blessés à Zaporijjia en 24 heures malgré la trêve",
+      "url": "https://www.france24.com/fr/europe/20261225-guerre-en-ukraine-en-direct-au-moins-quatre-bless%C3%A9s-%C3%A0-zaporijjia-en-24-heures-treve-russie-poutine-frappes-drones",
+      "category": "monde",
+      "seenAt": "2026-12-25T08:12:38.292Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "7257ffcc4a0d": {
+      "title": "Le cessez-le-feu de Noël entre la Russie et l'Ukraine globalement respecté, malgré des violations",
+      "url": "https://www.france24.com/fr/europe/20261224-cessez-feu-noel-entre-russie-ukraine-globalement-respecte-violations-attaque-drones-missiles-europe-guerre-treve",
+      "category": "monde",
+      "seenAt": "2026-12-25T08:12:38.292Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "414639436ae4": {
+      "title": "Des célébrations de Noël plus festives à Bethléem",
+      "url": "https://www.france24.com/fr/vid%C3%A9o/20261224-des-c%C3%A9l%C3%A9brations-de-no%C3%ABl-plus-festives-%C3%A0-bethl%C3%A9em",
+      "category": "monde",
+      "seenAt": "2026-12-25T08:12:38.292Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "e861b86b2cfe": {
+      "title": "Cancer du pancréas : la France obtient un \"accès accéléré\" au médicament Rasonque",
+      "url": "https://www.france24.com/fr/france/20261224-cancer-du-pancr%C3%A9as-le-labo-revolution-medicines-s-engage-%C3%A0-un-acc%C3%A8s-acc%C3%A9l%C3%A9r%C3%A9-%C3%A0-son-m%C3%A9dicament-rasonque",
+      "category": "monde",
+      "seenAt": "2026-12-25T08:12:38.292Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "4960b04bda54": {
+      "title": "La trêve de Noël est entrée en vigueur dans une Ukraine épuisée par la guerre",
+      "url": "https://www.france24.com/fr/vid%C3%A9o/20261224-la-tr%C3%AAve-de-no%C3%ABl-est-entr%C3%A9e-en-vigueur-dans-une-ukraine-%C3%A9puis%C3%A9e-par-la-guerre",
+      "category": "monde",
+      "seenAt": "2026-12-25T08:12:38.292Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "bed04fce0140": {
+      "title": "En Ukraine, un banquet de Noël pour sensibiliser à l'adoption des orphelins de guerre",
+      "url": "https://www.france24.com/fr/europe/20261224-ukraine-banquet-noel-sensibiliser-adoption-orphelins-guerre-russie",
+      "category": "monde",
+      "seenAt": "2026-12-25T08:12:38.292Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "446af603bf59": {
+      "title": "Pérou : le bilan de la coulée de boue s’alourdit à 61 morts",
+      "url": "https://www.france24.com/fr/vid%C3%A9o/20261224-p%C3%A9rou-le-bilan-de-la-coul%C3%A9e-de-boue-s-alourdit-%C3%A0-61-morts",
+      "category": "monde",
+      "seenAt": "2026-12-25T08:12:38.292Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "6d2267ada359": {
+      "title": "En Ouganda, des œufs en poudre pour lutter contre la malnutrition",
+      "url": "https://www.lemonde.fr/international/article/2026/12/25/en-ouganda-des-ufs-en-poudre-pour-lutter-contre-la-malnutrition_6825239_3210.html",
+      "category": "monde",
+      "seenAt": "2026-12-25T08:12:38.292Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "64003640d832": {
+      "title": "Au Maroc, le mariage des mineures persiste, tandis que la réforme du code de la famille se fait attendre",
+      "url": "https://www.lemonde.fr/afrique/article/2026/12/24/au-maroc-le-mariage-des-mineures-persiste-tandis-que-la-reforme-du-code-de-la-famille-se-fait-attendre_6825111_3212.html",
+      "category": "monde",
+      "seenAt": "2026-12-25T08:12:38.292Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "4db683e8a924": {
+      "title": "Mohamed Mounir, « El-King » de la pop égyptienne et voix engagée, est mort",
+      "url": "https://www.lemonde.fr/disparitions/article/2026/12/24/mohamed-mounir-el-king-de-la-pop-egyptienne-et-voix-engagee-est-mort_6825107_3382.html",
+      "category": "monde",
+      "seenAt": "2026-12-25T08:12:38.292Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "4e94bcc1b13e": {
+      "title": "Au Japon, des enseignants créent la polémique en reproduisant des actes de discrimination dont furent victimes les chrétiens au XVIᵉ siècle",
+      "url": "https://www.lemonde.fr/international/article/2026/12/24/au-japon-des-enseignants-creent-la-polemique-en-reproduisant-des-actes-de-discrimination-dont-furent-victimes-les-chretiens-au-xvi-siecle_6825108_3210.html",
+      "category": "monde",
+      "seenAt": "2026-12-25T08:12:38.292Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "f21bfe35b4e6": {
+      "title": "La difficulté de surveiller l’IA suscite une nouvelle vague d’inquiétudes : « La technologie va trop vite »",
+      "url": "https://www.lemonde.fr/economie/article/2026/12/24/la-difficulte-de-surveiller-l-ia-suscite-une-nouvelle-vague-d-inquietudes-la-technologie-va-trop-vite_6825120_3234.html",
+      "category": "editos",
+      "seenAt": "2026-12-25T08:12:38.292Z",
+      "status": "rejected"
     }
   },
   "slots": {
@@ -13864,12 +14087,20 @@
         "topicId": "837b4cecf411",
         "lastError": null
       }
+    },
+    "2026-12-25": {
+      "0": {
+        "attempts": 1,
+        "status": "failed",
+        "startedAt": "2026-12-25T08:12:38.292Z",
+        "lastError": "corps_trop_court"
+      }
     }
   },
   "lastRun": {
-    "at": "2026-12-24T11:12:38.203Z",
-    "runId": "20261224111238-93d9",
-    "published": 1,
+    "at": "2026-12-25T08:12:37.958Z",
+    "runId": "20261225081237-f60c",
+    "published": 0,
     "stopped": null
   },
   "caricatures": {

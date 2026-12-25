@@ -3038,6 +3038,95 @@
       "judge": null,
       "status": "quarantined",
       "retries": 0
+    },
+    {
+      "id": "80f366e686d3",
+      "createdAt": "2026-12-25T08:12:38.292Z",
+      "slotKey": "2026-12-25#0",
+      "topic": {
+        "id": "f21bfe35b4e6",
+        "title": "La difficulté de surveiller l’IA suscite une nouvelle vague d’inquiétudes : « La technologie va trop vite »",
+        "summary": "Un rapport sur les modèles d’intelligence artificielle du laboratoire d’Anthropic ainsi que la démission d’un cadre de Google DeepMind ravivent les débats sur les risques liés à cette technologie, qui auront marqué l’année 2026.",
+        "url": "https://www.lemonde.fr/economie/article/2026/12/24/la-difficulte-de-surveiller-l-ia-suscite-une-nouvelle-vague-d-inquietudes-la-technologie-va-trop-vite_6825120_3234.html",
+        "publishedAt": "2026-12-24T18:00:09.000Z",
+        "feedId": "lemonde-une",
+        "sourceName": "Le Monde",
+        "category": "editos",
+        "score": 8,
+        "kind": "news",
+        "forcedCategory": "editos"
+      },
+      "article": {
+        "status": "ready_for_review",
+        "rejection_reason": "",
+        "title": "ÉDITO – L’IA va trop vite ? Soumettons chaque algorithme au guichet n°4 de la sous-préfecture",
+        "chapo": "Face aux inquiétudes nées du rythme effréné des technologies, la solution ne réside ni dans l'éthique ni dans le code, mais dans la bureaucratie. Une IA contrainte de remplir un Cerfa 13704 en quatre exemplaires n'ira plus jamais trop vite.",
+        "category": "editos",
+        "tags": [
+          "édito",
+          "intelligence artificielle",
+          "bureaucratie",
+          "administration",
+          "technologie"
+        ],
+        "seo_description": "Si l'intelligence artificielle progresse trop rapidement, la bureaucratie française est le seul rempart efficace. Mon billet d'humeur.",
+        "angle": "Pour freiner la vitesse excessive des algorithmes, il suffit de soumettre chaque calcul à une demande d'autorisation administrative sur formulaire papier.",
+        "fictional_elements": [
+          "L'obligation pour une IA de faire la queue au guichet administratif",
+          "La demande de timbre fiscal et de justificatif de domicile pour chaque requête algorithmique",
+          "Le formulaire Cerfa 13704 imposé aux réseaux de neurones"
+        ],
+        "author": "Jean-Eudes de la Manchette",
+        "image_prompt": "Dessin de presse satirique montrant une gigantesque tour informatique en forme de processeur, faisant la queue patiemment dans un hall administratif sombre devant un guichet en bois surmonté de tampons encreurs.",
+        "image_alt": "Une file d'attente d'ordinateurs devant un guichet administratif.",
+        "quality_checks": {
+          "facts_verified": true,
+          "fiction_clearly_satirical": true,
+          "no_invented_quotes": true,
+          "no_personal_attack": true,
+          "original_angle": true,
+          "no_known_duplicate": true
+        },
+        "body": [
+          {
+            "kind": "h2",
+            "text": "Le vertige de la vitesse synthétique"
+          },
+          {
+            "kind": "p",
+            "text": "On nous explique à longueur de colonnes que les ordinateurs calculent désormais plus vite que leur ombre, que les algorithmes s'emballent et que la société peine à suivre le rythme. Mais enfin, qui a décrété qu'un microprocesseur devait avoir le dernier mot sur l'agenda humain ? Si une machine répond à trois mille questions par seconde, c'est tout simplement parce qu'on oublie de lui demander un timbre fiscal de 15 euros avant chaque requête."
+          },
+          {
+            "kind": "h2",
+            "text": "La vertu apaisante du guichet unique"
+          },
+          {
+            "kind": "p",
+            "text": "Je le dis sans détours : la technologie ne va pas trop vite, ce sont nos procédures qui se sont scandaleusement relâchées. De mon temps, lorsqu'on voulait faire valider une équation ou produire une synthèse, il fallait faire la queue dès sept heures du matin devant une vitre en plexiglas empoussiérée. Il suffisait qu'un tampon soit appliqué de travers pour gagner deux mois d'une salutaire réflexion."
+          },
+          {
+            "kind": "p",
+            "text": "Pourquoi la Silicon Valley échapperait-elle à ce bon sens ancestral ? Si nous exigeons qu'un modèle de langage dépose un dossier en trois exemplaires papier accompagnés d'un justificatif de domicile de moins de trois mois, je vous garantis que la singularité technologique attendra gentiment la rentrée de septembre."
+          },
+          {
+            "kind": "h2",
+            "text": "Le choc de simplification par le ralentissement"
+          },
+          {
+            "kind": "p",
+            "text": "Il est grand temps d'opposer à la frénésie du supercalculateur la force tranquille de notre génie administratif. Qu'un réseau de neurones veuille rédiger un poème ou traduire un traité d'astronomie ? Fort bien. Qu'il formule sa demande par écrit, sur papier buvard, et repasse le mardi matin entre 9h30 et 11h15 muni de la pièce d'identité de son programmateur. Nous verrons alors si les puces électroniques plastronnent encore."
+          }
+        ]
+      },
+      "issues": [
+        {
+          "code": "corps_trop_court",
+          "msg": "Corps: 275 mots (minimum 280)"
+        }
+      ],
+      "judge": null,
+      "status": "quarantined",
+      "retries": 0
     }
   ],
   "history": [
@@ -3468,6 +3557,18 @@
       ],
       "messages": [
         "Corps: 261 mots (minimum 280)"
+      ]
+    },
+    {
+      "ts": "2026-12-25T08:12:38.292Z",
+      "slot": "2026-12-25#0",
+      "topic": "La difficulté de surveiller l’IA suscite une nouvelle vague d’inquiétudes : « La technologie va trop vite »",
+      "stage": "validation",
+      "reasons": [
+        "corps_trop_court"
+      ],
+      "messages": [
+        "Corps: 275 mots (minimum 280)"
       ]
     }
   ]

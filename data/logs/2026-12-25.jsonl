@@ -1,0 +1,21 @@
+{"ts":"2026-12-25T08:12:38.028Z","runId":"20261225081237-f60c","level":"info","event":"cycle.start","date":"2026-12-25","due":["2026-12-25#0"],"remainingToday":5,"dryRun":false}
+{"ts":"2026-12-25T08:12:38.291Z","runId":"20261225081237-f60c","level":"info","event":"collect.feed_ok","feed":"franceinfo-une","parsed":30,"kept":25}
+{"ts":"2026-12-25T08:12:38.291Z","runId":"20261225081237-f60c","level":"info","event":"collect.feed_ok","feed":"lemonde-une","parsed":16,"kept":16}
+{"ts":"2026-12-25T08:12:38.291Z","runId":"20261225081237-f60c","level":"info","event":"collect.feed_ok","feed":"liberation","parsed":20,"kept":18}
+{"ts":"2026-12-25T08:12:38.291Z","runId":"20261225081237-f60c","level":"info","event":"collect.feed_ok","feed":"france24","parsed":24,"kept":24}
+{"ts":"2026-12-25T08:12:38.291Z","runId":"20261225081237-f60c","level":"info","event":"collect.feed_ok","feed":"lemonde-politique","parsed":20,"kept":14}
+{"ts":"2026-12-25T08:12:38.291Z","runId":"20261225081237-f60c","level":"info","event":"collect.feed_ok","feed":"franceinfo-politique","parsed":20,"kept":12}
+{"ts":"2026-12-25T08:12:38.291Z","runId":"20261225081237-f60c","level":"info","event":"collect.feed_ok","feed":"lemonde-international","parsed":20,"kept":14}
+{"ts":"2026-12-25T08:12:38.291Z","runId":"20261225081237-f60c","level":"info","event":"collect.feed_ok","feed":"lemonde-eco","parsed":20,"kept":10}
+{"ts":"2026-12-25T08:12:38.292Z","runId":"20261225081237-f60c","level":"info","event":"collect.feed_ok","feed":"lemonde-pixels","parsed":20,"kept":4}
+{"ts":"2026-12-25T08:12:38.292Z","runId":"20261225081237-f60c","level":"info","event":"collect.feed_ok","feed":"lemonde-culture","parsed":20,"kept":6}
+{"ts":"2026-12-25T08:12:38.292Z","runId":"20261225081237-f60c","level":"info","event":"collect.feed_ok","feed":"lemonde-sport","parsed":20,"kept":2}
+{"ts":"2026-12-25T08:12:38.292Z","runId":"20261225081237-f60c","level":"info","event":"collect.feed_ok","feed":"lemonde-planete","parsed":20,"kept":6}
+{"ts":"2026-12-25T08:12:38.292Z","runId":"20261225081237-f60c","level":"info","event":"collect.done","items":151}
+{"ts":"2026-12-25T08:12:38.734Z","runId":"20261225081237-f60c","level":"info","event":"topic.selection","slot":"2026-12-25#0","target":"editos","candidates":151,"rejected":31,"chosen":"La difficulté de surveiller l’IA suscite une nouvelle vague d’inquiétudes : « La technologie va trop vite »","score":8}
+{"ts":"2026-12-25T08:13:26.344Z","runId":"20261225081237-f60c","level":"info","event":"gemini.call","purpose":"generate","model":"gemini-3.6-flash","inputTokens":4838,"outputTokens":2878,"costUsd":0.028842}
+{"ts":"2026-12-25T08:13:26.408Z","runId":"20261225081237-f60c","level":"warn","event":"validate.deterministic_failed","slot":"2026-12-25#0","attempt":1,"issues":["chapo_trop_long"]}
+{"ts":"2026-12-25T08:13:59.429Z","runId":"20261225081237-f60c","level":"info","event":"gemini.call","purpose":"generate","model":"gemini-3.6-flash","inputTokens":4888,"outputTokens":2838,"costUsd":0.028617}
+{"ts":"2026-12-25T08:13:59.480Z","runId":"20261225081237-f60c","level":"warn","event":"validate.deterministic_failed","slot":"2026-12-25#0","attempt":2,"issues":["corps_trop_court"]}
+{"ts":"2026-12-25T08:13:59.480Z","runId":"20261225081237-f60c","level":"warn","event":"slot.quarantined","slot":"2026-12-25#0","reasons":["corps_trop_court"]}
+{"ts":"2026-12-25T08:13:59.486Z","runId":"20261225081237-f60c","level":"warn","event":"slot.failed","slot":"2026-12-25#0","reason":"corps_trop_court"}
