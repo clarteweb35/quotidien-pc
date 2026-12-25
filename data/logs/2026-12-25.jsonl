@@ -40,3 +40,34 @@
 {"ts":"2026-12-25T08:43:11.738Z","runId":"20261225084231-d6c9","level":"warn","event":"gemini.fallback_model","from":"gemini-3.6-flash","to":"gemini-3.8-flash"}
 {"ts":"2026-12-25T08:44:41.506Z","runId":"20261225084231-d6c9","level":"warn","event":"gemini.retry","purpose":"generate","status":504,"attempt":1,"delayMs":4169}
 {"ts":"2026-12-25T08:44:46.095Z","runId":"20261225084231-d6c9","level":"error","event":"cycle.stopped","reason":"gemini_unavailable","error":"Gemini indisponible apres 2 tentatives (503): {\"error\":{\"code\":503,\"message\":\"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\"status\":\"UNAVAILABLE\"}}"}
+{"ts":"2026-12-25T09:12:32.822Z","runId":"20261225091232-d1c1","level":"info","event":"cycle.start","date":"2026-12-25","due":["2026-12-25#0","2026-12-25#1"],"remainingToday":5,"dryRun":false}
+{"ts":"2026-12-25T09:12:33.723Z","runId":"20261225091232-d1c1","level":"info","event":"collect.feed_ok","feed":"franceinfo-une","parsed":30,"kept":25}
+{"ts":"2026-12-25T09:12:33.723Z","runId":"20261225091232-d1c1","level":"info","event":"collect.feed_ok","feed":"lemonde-une","parsed":16,"kept":16}
+{"ts":"2026-12-25T09:12:33.723Z","runId":"20261225091232-d1c1","level":"info","event":"collect.feed_ok","feed":"liberation","parsed":20,"kept":18}
+{"ts":"2026-12-25T09:12:33.724Z","runId":"20261225091232-d1c1","level":"info","event":"collect.feed_ok","feed":"france24","parsed":24,"kept":24}
+{"ts":"2026-12-25T09:12:33.724Z","runId":"20261225091232-d1c1","level":"info","event":"collect.feed_ok","feed":"lemonde-politique","parsed":20,"kept":14}
+{"ts":"2026-12-25T09:12:33.724Z","runId":"20261225091232-d1c1","level":"info","event":"collect.feed_ok","feed":"franceinfo-politique","parsed":20,"kept":13}
+{"ts":"2026-12-25T09:12:33.724Z","runId":"20261225091232-d1c1","level":"info","event":"collect.feed_ok","feed":"lemonde-international","parsed":20,"kept":16}
+{"ts":"2026-12-25T09:12:33.724Z","runId":"20261225091232-d1c1","level":"info","event":"collect.feed_ok","feed":"lemonde-eco","parsed":20,"kept":11}
+{"ts":"2026-12-25T09:12:33.724Z","runId":"20261225091232-d1c1","level":"info","event":"collect.feed_ok","feed":"lemonde-pixels","parsed":20,"kept":5}
+{"ts":"2026-12-25T09:12:33.724Z","runId":"20261225091232-d1c1","level":"info","event":"collect.feed_ok","feed":"lemonde-culture","parsed":20,"kept":6}
+{"ts":"2026-12-25T09:12:33.724Z","runId":"20261225091232-d1c1","level":"info","event":"collect.feed_ok","feed":"lemonde-sport","parsed":20,"kept":2}
+{"ts":"2026-12-25T09:12:33.724Z","runId":"20261225091232-d1c1","level":"info","event":"collect.feed_ok","feed":"lemonde-planete","parsed":20,"kept":5}
+{"ts":"2026-12-25T09:12:33.724Z","runId":"20261225091232-d1c1","level":"info","event":"collect.done","items":155}
+{"ts":"2026-12-25T09:12:34.266Z","runId":"20261225091232-d1c1","level":"info","event":"topic.selection","slot":"2026-12-25#0","target":"editos","candidates":155,"rejected":9,"chosen":"La difficulté de surveiller l’IA suscite une nouvelle vague d’inquiétudes : « La technologie va trop vite »","score":8}
+{"ts":"2026-12-25T09:13:04.453Z","runId":"20261225091232-d1c1","level":"info","event":"gemini.call","purpose":"generate","model":"gemini-3.6-flash","inputTokens":4832,"outputTokens":3299,"costUsd":0.03199}
+{"ts":"2026-12-25T09:13:04.541Z","runId":"20261225091232-d1c1","level":"warn","event":"validate.deterministic_failed","slot":"2026-12-25#0","attempt":1,"issues":["chapo_trop_long","signature_dans_le_texte"]}
+{"ts":"2026-12-25T09:13:25.097Z","runId":"20261225091232-d1c1","level":"info","event":"gemini.call","purpose":"generate","model":"gemini-3.6-flash","inputTokens":4911,"outputTokens":3072,"costUsd":0.030407}
+{"ts":"2026-12-25T09:13:27.838Z","runId":"20261225091232-d1c1","level":"info","event":"gemini.call","purpose":"judge","model":"gemini-3.5-flash-lite","inputTokens":944,"outputTokens":56,"costUsd":0.000423}
+{"ts":"2026-12-25T09:13:27.839Z","runId":"20261225091232-d1c1","level":"info","event":"judge.result","slot":"2026-12-25#0","attempt":2,"humor":7,"coherence":9,"risk":0,"issues":[]}
+{"ts":"2026-12-25T09:13:27.847Z","runId":"20261225091232-d1c1","level":"info","event":"publish.ok","slot":"2026-12-25#0","id":"80f366e686d3","slug":"edito-face-a-la-vitesse-de-l-ia-appliquons-la-seule","url":"/articles/edito-face-a-la-vitesse-de-l-ia-appliquons-la-seule/","attempt":2,"dryRun":false}
+{"ts":"2026-12-25T09:13:27.891Z","runId":"20261225091232-d1c1","level":"info","event":"topic.selection","slot":"2026-12-25#1","target":"sport","candidates":155,"rejected":0,"chosen":"JO 2030 : « Le premier poste d’émissions de CO₂ des grands événements sportifs n’est plus la construction des édifices ou les transports, mais le marketing »","score":3.5}
+{"ts":"2026-12-25T09:13:57.093Z","runId":"20261225091232-d1c1","level":"info","event":"gemini.call","purpose":"generate","model":"gemini-3.6-flash","inputTokens":4708,"outputTokens":3225,"costUsd":0.03125}
+{"ts":"2026-12-25T09:13:57.179Z","runId":"20261225091232-d1c1","level":"warn","event":"validate.deterministic_failed","slot":"2026-12-25#1","attempt":1,"issues":["titre_trop_long","chapo_trop_long"]}
+{"ts":"2026-12-25T09:14:24.561Z","runId":"20261225091232-d1c1","level":"info","event":"gemini.call","purpose":"generate","model":"gemini-3.6-flash","inputTokens":4775,"outputTokens":3611,"costUsd":0.034245}
+{"ts":"2026-12-25T09:14:25.469Z","runId":"20261225091232-d1c1","level":"info","event":"gemini.call","purpose":"judge","model":"gemini-3.5-flash-lite","inputTokens":1011,"outputTokens":56,"costUsd":0.000443}
+{"ts":"2026-12-25T09:14:25.469Z","runId":"20261225091232-d1c1","level":"info","event":"judge.result","slot":"2026-12-25#1","attempt":2,"humor":8,"coherence":9,"risk":0,"issues":[]}
+{"ts":"2026-12-25T09:14:29.066Z","runId":"20261225091232-d1c1","level":"warn","event":"gemini.retry","purpose":"image_judge","status":503,"attempt":1,"delayMs":4686}
+{"ts":"2026-12-25T09:14:34.517Z","runId":"20261225091232-d1c1","level":"info","event":"gemini.call","purpose":"image_judge","model":"gemini-3.5-flash-lite","inputTokens":1241,"outputTokens":60,"costUsd":0.000522}
+{"ts":"2026-12-25T09:14:34.517Z","runId":"20261225091232-d1c1","level":"info","event":"image.ok","slot":"2026-12-25#1","bytes":37344,"costUsd":0}
+{"ts":"2026-12-25T09:14:34.526Z","runId":"20261225091232-d1c1","level":"info","event":"publish.ok","slot":"2026-12-25#1","id":"24faff616b79","slug":"jo-2030-pour-decarboner-la-publicite-les-organisateurs","url":"/articles/jo-2030-pour-decarboner-la-publicite-les-organisateurs/","attempt":2,"dryRun":false}

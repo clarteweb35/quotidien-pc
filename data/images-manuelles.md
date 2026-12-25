@@ -5,6 +5,16 @@ Formats : `.jpg`, `.png`, `.webp` · paysage 16:9 conseillé, 1280 px de large m
 
 ## Sans image (40)
 
+### `261225-02` — JO 2030 : pour décarboner la publicité, les organisateurs optent pour des bannières totalement vierges
+- Rubrique : sport
+- Description suggérée : Une piste de ski alpin avec des panneaux de bannières publicitaires faits de cartons de déménagement bruts et vierges sans aucun logo, style dessin de presse humoristique.
+- Style conseillé : Illustration éditoriale de presse française, dessin à l'encre et aquarelle sur papier ivoire, trait expressif, palette sobre (noir, ivoire, rouge sombre, touches de couleur douce), composition lisible en format paysage.
+
+### `261225-01` — ÉDITO – Face à la vitesse de l’IA, appliquons la seule stratégie raisonnable : s'asseoir et l'attendre
+- Rubrique : editos
+- Description suggérée : Un petit robot ultra rapide court frénétiquement en cercle sur une piste d'athlétisme, tandis qu'un homme moustachu en costume est assis tranquillement sur un banc en le regardant passer, style dessin de presse.
+- Style conseillé : Illustration éditoriale de presse française, dessin à l'encre et aquarelle sur papier ivoire, trait expressif, palette sobre (noir, ivoire, rouge sombre, touches de couleur douce), composition lisible en format paysage.
+
 ### `261224-05` — Mise en concurrence de la Sécu : les usagers invités à comparer trois devis d'assureurs pendant leur arrêt cardiaque
 - Rubrique : politique
 - Description suggérée : Dessin de presse montrant un brancardier attend stoïquement qu'un patient assis sur un brancard remplisse un comparateur d'assurances sur sa tablette devant une ambulance, ambiance absurde de bureaucratie médicale.
@@ -193,16 +203,6 @@ Formats : `.jpg`, `.png`, `.webp` · paysage 16:9 conseillé, 1280 px de large m
 ### `261215-05` — G20 à Miami : les dirigeants bloquent huit heures sur la rédaction d'un adjectif rejeté par le correcteur automatique
 - Rubrique : monde
 - Description suggérée : Dans une grande salle de conférence internationale à la moquette bleue, des hommes et femmes en costume sombre vus de dos observent un écran géant affichant un curseur clignotant sur une page blanche.
-- Style conseillé : Illustration éditoriale de presse française, dessin à l'encre et aquarelle sur papier ivoire, trait expressif, palette sobre (noir, ivoire, rouge sombre, touches de couleur douce), composition lisible en format paysage.
-
-### `261215-04` — Fin du ticket de métro en carton : le ministère des Finances envisage de baser le franc fiscal sur le trombone
-- Rubrique : economie
-- Description suggérée : Un petit ticket de métro en carton jaune posé sur un piédestal de velours rouge sous une cloche de verre dans un grand bureau ministériel désert.
-- Style conseillé : Illustration éditoriale de presse française, dessin à l'encre et aquarelle sur papier ivoire, trait expressif, palette sobre (noir, ivoire, rouge sombre, touches de couleur douce), composition lisible en format paysage.
-
-### `261215-03` — Audiovisuel : après 17 régularisations en un an, une enquête émet l’hypothèse d’un « léger pli habitudinaire »
-- Rubrique : culture
-- Description suggérée : Dessin de presse montrant un énorme classeur administratif débordant de dossiers rouges de rappel à l'ordre posé sur un bureau d'analyste désert.
 - Style conseillé : Illustration éditoriale de presse française, dessin à l'encre et aquarelle sur papier ivoire, trait expressif, palette sobre (noir, ivoire, rouge sombre, touches de couleur douce), composition lisible en format paysage.
 
 ## Déjà illustrés (0)

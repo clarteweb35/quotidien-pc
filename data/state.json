@@ -11866,8 +11866,9 @@
       "title": "La difficulté de surveiller l’IA suscite une nouvelle vague d’inquiétudes : « La technologie va trop vite »",
       "url": "https://www.lemonde.fr/economie/article/2026/12/24/la-difficulte-de-surveiller-l-ia-suscite-une-nouvelle-vague-d-inquietudes-la-technologie-va-trop-vite_6825120_3234.html",
       "category": "editos",
-      "seenAt": "2026-12-25T08:42:32.258Z",
-      "status": "in_progress"
+      "seenAt": "2026-12-25T09:12:33.725Z",
+      "status": "used",
+      "usedAt": "2026-12-25T09:12:33.725Z"
     },
     "cb2cdcd5e2d3": {
       "title": "Dans « Les Enfants », l’historienne Manon Pignot dresse le constat sévère de l’échec de l’Etat dans la protection des mineurs",
@@ -11876,6 +11877,14 @@
       "seenAt": "2026-12-25T08:42:32.258Z",
       "status": "excluded",
       "reason": "sensitive"
+    },
+    "c96a653135f7": {
+      "title": "JO 2030 : « Le premier poste d’émissions de CO₂ des grands événements sportifs n’est plus la construction des édifices ou les transports, mais le marketing »",
+      "url": "https://www.lemonde.fr/idees/article/2026/12/24/jo-2030-le-premier-poste-d-emissions-de-co-des-grands-evenements-sportifs-n-est-plus-la-construction-des-edifices-ou-les-transports-mais-le-marketing_6825116_3232.html",
+      "category": "sport",
+      "seenAt": "2026-12-25T09:13:27.847Z",
+      "status": "used",
+      "usedAt": "2026-12-25T09:13:27.847Z"
     }
   },
   "slots": {
@@ -14098,18 +14107,30 @@
     },
     "2026-12-25": {
       "0": {
-        "attempts": 2,
-        "status": "failed",
-        "startedAt": "2026-12-25T08:42:32.258Z",
-        "lastError": "gemini_unavailable: Gemini indisponible apres 2 tentatives (503): {\"error\":{\"code\":503,\"message\":\"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\"status\":\"UNAVAILABLE\"}}"
+        "attempts": 3,
+        "status": "published",
+        "startedAt": "2026-12-25T09:12:33.725Z",
+        "lastError": null,
+        "articleId": "80f366e686d3",
+        "publishedAt": "2026-12-25T09:12:33.725Z",
+        "topicId": "f21bfe35b4e6"
+      },
+      "1": {
+        "attempts": 1,
+        "status": "published",
+        "startedAt": "2026-12-25T09:13:27.847Z",
+        "articleId": "24faff616b79",
+        "publishedAt": "2026-12-25T09:13:27.847Z",
+        "topicId": "c96a653135f7",
+        "lastError": null
       }
     }
   },
   "lastRun": {
-    "at": "2026-12-25T08:42:31.734Z",
-    "runId": "20261225084231-d6c9",
-    "published": 0,
-    "stopped": "gemini_unavailable"
+    "at": "2026-12-25T09:12:32.775Z",
+    "runId": "20261225091232-d1c1",
+    "published": 2,
+    "stopped": null
   },
   "caricatures": {
     "2026-10-27": {

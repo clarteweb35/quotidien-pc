@@ -1,22 +1,45 @@
 {
   "date": "2026-12-25",
   "target": 5,
-  "publishedCount": 0,
-  "articles": [],
+  "publishedCount": 2,
+  "articles": [
+    {
+      "id": "80f366e686d3",
+      "ref": "261225-01",
+      "title": "ÉDITO – Face à la vitesse de l’IA, appliquons la seule stratégie raisonnable : s'asseoir et l'attendre",
+      "category": "editos",
+      "slug": "edito-face-a-la-vitesse-de-l-ia-appliquons-la-seule"
+    },
+    {
+      "id": "24faff616b79",
+      "ref": "261225-02",
+      "title": "JO 2030 : pour décarboner la publicité, les organisateurs optent pour des bannières totalement vierges",
+      "category": "sport",
+      "slug": "jo-2030-pour-decarboner-la-publicite-les-organisateurs"
+    }
+  ],
   "slots": [
     {
       "idx": 0,
       "hhmm": "09:10",
-      "attempts": 2,
-      "status": "failed",
-      "startedAt": "2026-12-25T08:42:32.258Z",
-      "lastError": "gemini_unavailable: Gemini indisponible apres 2 tentatives (503): {\"error\":{\"code\":503,\"message\":\"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\"status\":\"UNAVAILABLE\"}}"
+      "attempts": 3,
+      "status": "published",
+      "startedAt": "2026-12-25T09:12:33.725Z",
+      "lastError": null,
+      "articleId": "80f366e686d3",
+      "publishedAt": "2026-12-25T09:12:33.725Z",
+      "topicId": "f21bfe35b4e6"
     },
     {
       "idx": 1,
       "hhmm": "09:40",
-      "status": "pending",
-      "attempts": 0
+      "attempts": 1,
+      "status": "published",
+      "startedAt": "2026-12-25T09:13:27.847Z",
+      "articleId": "24faff616b79",
+      "publishedAt": "2026-12-25T09:13:27.847Z",
+      "topicId": "c96a653135f7",
+      "lastError": null
     },
     {
       "idx": 2,
@@ -40,19 +63,19 @@
   "rejections": 1,
   "quarantined": 34,
   "api": {
-    "calls": 3,
-    "inputTokens": 14556,
-    "outputTokens": 8519,
-    "costUsd": 0.085727,
+    "calls": 11,
+    "inputTokens": 36978,
+    "outputTokens": 21898,
+    "costUsd": 0.215007,
     "dailyCapUsd": 1,
-    "monthCostUsd": 6.207755,
+    "monthCostUsd": 6.337035,
     "monthlyCapUsd": 15
   },
   "paused": false,
   "lastRun": {
-    "at": "2026-12-25T08:42:31.734Z",
-    "runId": "20261225084231-d6c9",
-    "published": 0,
-    "stopped": "gemini_unavailable"
+    "at": "2026-12-25T09:12:32.775Z",
+    "runId": "20261225091232-d1c1",
+    "published": 2,
+    "stopped": null
   }
 }
