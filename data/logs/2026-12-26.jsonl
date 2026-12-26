@@ -93,3 +93,22 @@
 {"ts":"2026-12-26T09:47:31.630Z","runId":"20261226094237-a915","level":"info","event":"gemini.call","purpose":"judge","model":"gemini-3.5-flash-lite","inputTokens":914,"outputTokens":56,"costUsd":0.000414}
 {"ts":"2026-12-26T09:47:31.630Z","runId":"20261226094237-a915","level":"info","event":"judge.result","slot":"2026-12-26#3","attempt":2,"humor":8,"coherence":9,"risk":1,"issues":[]}
 {"ts":"2026-12-26T09:47:31.640Z","runId":"20261226094237-a915","level":"info","event":"publish.ok","slot":"2026-12-26#3","id":"051fc7fa4c5d","slug":"espace-aerien-une-enquete-de-huit-mois-conclut-qu-un-avion","url":"/articles/espace-aerien-une-enquete-de-huit-mois-conclut-qu-un-avion/","attempt":2,"dryRun":false}
+{"ts":"2026-12-26T10:12:32.259Z","runId":"20261226101232-66dc","level":"info","event":"cycle.start","date":"2026-12-26","due":["2026-12-26#4"],"remainingToday":1,"dryRun":false}
+{"ts":"2026-12-26T10:12:32.662Z","runId":"20261226101232-66dc","level":"info","event":"collect.feed_ok","feed":"franceinfo-une","parsed":26,"kept":25}
+{"ts":"2026-12-26T10:12:32.662Z","runId":"20261226101232-66dc","level":"info","event":"collect.feed_ok","feed":"lemonde-une","parsed":16,"kept":16}
+{"ts":"2026-12-26T10:12:32.662Z","runId":"20261226101232-66dc","level":"info","event":"collect.feed_ok","feed":"liberation","parsed":20,"kept":19}
+{"ts":"2026-12-26T10:12:32.662Z","runId":"20261226101232-66dc","level":"warn","event":"collect.feed_failed","feed":"france24","error":"HTTP 403"}
+{"ts":"2026-12-26T10:12:32.662Z","runId":"20261226101232-66dc","level":"info","event":"collect.feed_ok","feed":"lemonde-politique","parsed":20,"kept":9}
+{"ts":"2026-12-26T10:12:32.662Z","runId":"20261226101232-66dc","level":"info","event":"collect.feed_ok","feed":"franceinfo-politique","parsed":20,"kept":5}
+{"ts":"2026-12-26T10:12:32.663Z","runId":"20261226101232-66dc","level":"info","event":"collect.feed_ok","feed":"lemonde-international","parsed":20,"kept":14}
+{"ts":"2026-12-26T10:12:32.663Z","runId":"20261226101232-66dc","level":"info","event":"collect.feed_ok","feed":"lemonde-eco","parsed":20,"kept":7}
+{"ts":"2026-12-26T10:12:32.663Z","runId":"20261226101232-66dc","level":"info","event":"collect.feed_ok","feed":"lemonde-pixels","parsed":20,"kept":4}
+{"ts":"2026-12-26T10:12:32.663Z","runId":"20261226101232-66dc","level":"info","event":"collect.feed_ok","feed":"lemonde-culture","parsed":20,"kept":7}
+{"ts":"2026-12-26T10:12:32.663Z","runId":"20261226101232-66dc","level":"info","event":"collect.feed_ok","feed":"lemonde-sport","parsed":20,"kept":1}
+{"ts":"2026-12-26T10:12:32.663Z","runId":"20261226101232-66dc","level":"info","event":"collect.feed_ok","feed":"lemonde-planete","parsed":20,"kept":5}
+{"ts":"2026-12-26T10:12:32.663Z","runId":"20261226101232-66dc","level":"info","event":"collect.done","items":112}
+{"ts":"2026-12-26T10:12:32.790Z","runId":"20261226101232-66dc","level":"info","event":"topic.selection","slot":"2026-12-26#4","target":"politique","candidates":112,"rejected":4,"chosen":"Premier cercle cannois, famille libérale et figures médiatiques : on vous présente la galaxie David Lisnard pour la présidentielle","score":6.5}
+{"ts":"2026-12-26T10:12:33.019Z","runId":"20261226101232-66dc","level":"warn","event":"gemini.retry","purpose":"generate","status":503,"attempt":1,"delayMs":4269}
+{"ts":"2026-12-26T10:12:37.506Z","runId":"20261226101232-66dc","level":"warn","event":"gemini.fallback_model","from":"gemini-3.6-flash","to":"gemini-3.8-flash"}
+{"ts":"2026-12-26T10:14:06.671Z","runId":"20261226101232-66dc","level":"warn","event":"gemini.retry","purpose":"generate","status":504,"attempt":1,"delayMs":4618}
+{"ts":"2026-12-26T10:15:40.247Z","runId":"20261226101232-66dc","level":"error","event":"cycle.stopped","reason":"gemini_unavailable","error":"Gemini indisponible apres 2 tentatives (503): {\"error\":{\"code\":503,\"message\":\"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\"status\":\"UNAVAILABLE\"}}"}

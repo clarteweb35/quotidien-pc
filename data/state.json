@@ -12189,6 +12189,45 @@
       "seenAt": "2026-12-26T09:45:55.567Z",
       "status": "used",
       "usedAt": "2026-12-26T09:45:55.567Z"
+    },
+    "60f5ecbe9757": {
+      "title": "Après l’attentat de Trappes, le poison du racisme à Lisieux",
+      "url": "https://www.lemonde.fr/idees/article/2026/12/26/apres-l-attentat-de-trappes-le-poison-du-racisme-a-lisieux_6825487_3232.html",
+      "category": "politique",
+      "seenAt": "2026-12-26T10:12:32.664Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "0b887ca04c1a": {
+      "title": "Opération « Boléro-Paprika » : quand la France expulsait des réfugiés espagnols vers des pays d’Europe de l’Est en pleine guerre froide",
+      "url": "https://www.lemonde.fr/histoire/article/2026/12/26/operation-bolero-paprika-quand-la-france-expulsait-des-refugies-espagnols-vers-l-urss-en-pleine-guerre-froide_6825462_4655323.html",
+      "category": "politique",
+      "seenAt": "2026-12-26T10:12:32.664Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "e6a59a891140": {
+      "title": "Un ex-médecin condamné à 15 ans de prison pour viols retrouvé à Lille, après deux ans de cavale",
+      "url": "https://www.lemonde.fr/societe/article/2026/12/25/un-ex-medecin-condamne-pour-viols-retrouve-a-lille-apres-deux-ans-de-cavale_6825287_3224.html",
+      "category": "politique",
+      "seenAt": "2026-12-26T10:12:32.664Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "dab5a9f4ed6e": {
+      "title": "En Guadeloupe, un homme tué par des gendarmes lors du braquage d’un petit supermarché à Sainte-Rose",
+      "url": "https://www.lemonde.fr/societe/article/2026/12/25/en-guadeloupe-un-homme-tue-par-des-gendarmes-lors-du-braquage-d-un-petit-supermarche-a-sainte-rose_6825267_3224.html",
+      "category": "politique",
+      "seenAt": "2026-12-26T10:12:32.664Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "8daf3e74ee6d": {
+      "title": "Premier cercle cannois, famille libérale et figures médiatiques : on vous présente la galaxie David Lisnard pour la présidentielle",
+      "url": "https://www.franceinfo.fr/elections/premier-cercle-cannois-famille-liberale-et-figures-mediatiques-on-vous-presente-la-galaxie-david-lisnard-pour-la-presidentielle_8338409.html#xtor=RSS-3-%5Bpolitique%5D",
+      "category": "politique",
+      "seenAt": "2026-12-26T10:12:32.664Z",
+      "status": "in_progress"
     }
   },
   "slots": {
@@ -14449,14 +14488,20 @@
         "publishedAt": "2026-12-26T09:45:55.567Z",
         "topicId": "ddb1d9da283f",
         "lastError": null
+      },
+      "4": {
+        "attempts": 1,
+        "status": "failed",
+        "startedAt": "2026-12-26T10:12:32.664Z",
+        "lastError": "gemini_unavailable: Gemini indisponible apres 2 tentatives (503): {\"error\":{\"code\":503,\"message\":\"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\"status\":\"UNAVAILABLE\"}}"
       }
     }
   },
   "lastRun": {
-    "at": "2026-12-26T09:42:37.720Z",
-    "runId": "20261226094237-a915",
-    "published": 2,
-    "stopped": null
+    "at": "2026-12-26T10:12:32.246Z",
+    "runId": "20261226101232-66dc",
+    "published": 0,
+    "stopped": "gemini_unavailable"
   },
   "caricatures": {
     "2026-10-27": {
