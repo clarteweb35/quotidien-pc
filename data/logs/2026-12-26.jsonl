@@ -148,3 +148,4 @@
 {"ts":"2026-12-26T10:44:16.966Z","runId":"20261226104232-b0c4","level":"info","event":"image.ok","slot":"caricature#2026-12-26","bytes":60072,"costUsd":0}
 {"ts":"2026-12-26T10:44:16.974Z","runId":"20261226104232-b0c4","level":"info","event":"caricature.ok","date":"2026-12-26","titre":"Le grand retour à petits pas"}
 {"ts":"2026-12-26T11:12:37.431Z","runId":"20261226111237-ddc2","level":"info","event":"cycle.start","date":"2026-12-26","due":[],"remainingToday":0,"dryRun":false}
+{"ts":"2026-12-26T11:35:21.385Z","runId":"20261226113521-e1f5","level":"info","event":"cycle.start","date":"2026-12-26","due":[],"remainingToday":0,"dryRun":false}
