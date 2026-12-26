@@ -5,6 +5,11 @@ Formats : `.jpg`, `.png`, `.webp` · paysage 16:9 conseillé, 1280 px de large m
 
 ## Sans image (40)
 
+### `261226-01` — ÉDITO – Pourquoi je réinvestis l’intégralité de mon PEL dans les monnaies périmées
+- Rubrique : editos
+- Description suggérée : Un meuble d'archiviste en bois précieux aux tiroirs ouverts remplis de vieilles pièces de monnaie oxydées, examinées avec une loupe par des mains gantées de velours.
+- Style conseillé : Illustration éditoriale de presse française, dessin à l'encre et aquarelle sur papier ivoire, trait expressif, palette sobre (noir, ivoire, rouge sombre, touches de couleur douce), composition lisible en format paysage.
+
 ### `261225-05` — Sommet du sapin : un rapport international alerte sur l'inclinaison globale des étoiles de Noël
 - Rubrique : monde
 - Description suggérée : Dessin de presse montrant des diplomates en costume autour d'un grand sapin de Noël, mesurant avec un fil à plomb et une équerre géante l'inclinaison d'une étoile dorée vacillante au sommet du conifère.
@@ -198,11 +203,6 @@ Formats : `.jpg`, `.png`, `.webp` · paysage 16:9 conseillé, 1280 px de large m
 ### `261216-05` — Démographie : Quatre heures de sommet pour saluer un léger ralentissement de courbe sans savoir quoi en faire
 - Rubrique : environnement
 - Description suggérée : Une grande salle de réunion institutionnelle moderne vue du fond, avec des silhouettes d'experts de dos regardant un écran affichant une courbe presque horizontale.
-- Style conseillé : Illustration éditoriale de presse française, dessin à l'encre et aquarelle sur papier ivoire, trait expressif, palette sobre (noir, ivoire, rouge sombre, touches de couleur douce), composition lisible en format paysage.
-
-### `261216-03` — Sénat : un texte adopté à l'unanimité déclenche l'ouverture immédiate d'une cellule de crise
-- Rubrique : politique
-- Description suggérée : Un grand hémicycle parlementaire feutré avec des fauteuils en velours rouge, où des sièges dorés sont occupés par des silhouettes de parlementaires vus de dos, observant avec perplexité un tableau d'affichage électronique affichant un résultat parfaitement vert.
 - Style conseillé : Illustration éditoriale de presse française, dessin à l'encre et aquarelle sur papier ivoire, trait expressif, palette sobre (noir, ivoire, rouge sombre, touches de couleur douce), composition lisible en format paysage.
 
 ## Déjà illustrés (0)

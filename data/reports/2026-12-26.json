@@ -1,14 +1,27 @@
 {
   "date": "2026-12-26",
   "target": 5,
-  "publishedCount": 0,
-  "articles": [],
+  "publishedCount": 1,
+  "articles": [
+    {
+      "id": "41fd850378de",
+      "ref": "261226-01",
+      "title": "ÉDITO – Pourquoi je réinvestis l’intégralité de mon PEL dans les monnaies périmées",
+      "category": "editos",
+      "slug": "edito-pourquoi-je-reinvestis-l-integralite-de-mon-pel-dans"
+    }
+  ],
   "slots": [
     {
       "idx": 0,
       "hhmm": "09:10",
-      "status": "pending",
-      "attempts": 0
+      "attempts": 1,
+      "status": "published",
+      "startedAt": "2026-12-26T08:12:56.262Z",
+      "articleId": "41fd850378de",
+      "publishedAt": "2026-12-26T08:12:56.262Z",
+      "topicId": "ce28f65ced0e",
+      "lastError": null
     },
     {
       "idx": 1,
@@ -38,18 +51,18 @@
   "rejections": 0,
   "quarantined": 34,
   "api": {
-    "calls": 0,
-    "inputTokens": 0,
-    "outputTokens": 0,
-    "costUsd": 0,
+    "calls": 3,
+    "inputTokens": 10687,
+    "outputTokens": 5480,
+    "costUsd": 0.055567,
     "dailyCapUsd": 1,
-    "monthCostUsd": 6.469919,
+    "monthCostUsd": 6.525486,
     "monthlyCapUsd": 15
   },
   "paused": false,
   "lastRun": {
-    "at": "2026-12-25T10:12:33.039Z",
-    "runId": "20261225101233-6ab2",
+    "at": "2026-12-26T08:12:55.344Z",
+    "runId": "20261226081255-695d",
     "published": 1,
     "stopped": null
   }

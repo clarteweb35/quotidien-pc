@@ -1,0 +1,21 @@
+{"ts":"2026-12-26T08:12:55.940Z","runId":"20261226081255-695d","level":"info","event":"cycle.start","date":"2026-12-26","due":["2026-12-26#0"],"remainingToday":5,"dryRun":false}
+{"ts":"2026-12-26T08:12:56.260Z","runId":"20261226081255-695d","level":"info","event":"collect.feed_ok","feed":"franceinfo-une","parsed":29,"kept":25}
+{"ts":"2026-12-26T08:12:56.261Z","runId":"20261226081255-695d","level":"info","event":"collect.feed_ok","feed":"lemonde-une","parsed":16,"kept":16}
+{"ts":"2026-12-26T08:12:56.261Z","runId":"20261226081255-695d","level":"info","event":"collect.feed_ok","feed":"liberation","parsed":20,"kept":19}
+{"ts":"2026-12-26T08:12:56.261Z","runId":"20261226081255-695d","level":"info","event":"collect.feed_ok","feed":"france24","parsed":24,"kept":24}
+{"ts":"2026-12-26T08:12:56.261Z","runId":"20261226081255-695d","level":"info","event":"collect.feed_ok","feed":"lemonde-politique","parsed":20,"kept":7}
+{"ts":"2026-12-26T08:12:56.261Z","runId":"20261226081255-695d","level":"info","event":"collect.feed_ok","feed":"franceinfo-politique","parsed":20,"kept":4}
+{"ts":"2026-12-26T08:12:56.261Z","runId":"20261226081255-695d","level":"info","event":"collect.feed_ok","feed":"lemonde-international","parsed":20,"kept":14}
+{"ts":"2026-12-26T08:12:56.261Z","runId":"20261226081255-695d","level":"info","event":"collect.feed_ok","feed":"lemonde-eco","parsed":20,"kept":5}
+{"ts":"2026-12-26T08:12:56.261Z","runId":"20261226081255-695d","level":"info","event":"collect.feed_ok","feed":"lemonde-pixels","parsed":20,"kept":3}
+{"ts":"2026-12-26T08:12:56.261Z","runId":"20261226081255-695d","level":"info","event":"collect.feed_ok","feed":"lemonde-culture","parsed":20,"kept":7}
+{"ts":"2026-12-26T08:12:56.261Z","runId":"20261226081255-695d","level":"info","event":"collect.feed_ok","feed":"lemonde-sport","parsed":20,"kept":0}
+{"ts":"2026-12-26T08:12:56.261Z","runId":"20261226081255-695d","level":"info","event":"collect.feed_ok","feed":"lemonde-planete","parsed":20,"kept":5}
+{"ts":"2026-12-26T08:12:56.261Z","runId":"20261226081255-695d","level":"info","event":"collect.done","items":129}
+{"ts":"2026-12-26T08:12:56.770Z","runId":"20261226081255-695d","level":"info","event":"topic.selection","slot":"2026-12-26#0","target":"editos","candidates":129,"rejected":36,"chosen":"En Syrie, deux ans après la fin du régime Al-Assad, le brumeux marché des pièces de l’organisation Etat islamique, vendues à prix d’or","score":7.5}
+{"ts":"2026-12-26T08:13:21.939Z","runId":"20261226081255-695d","level":"info","event":"gemini.call","purpose":"generate","model":"gemini-3.6-flash","inputTokens":4875,"outputTokens":2570,"costUsd":0.026588}
+{"ts":"2026-12-26T08:13:22.017Z","runId":"20261226081255-695d","level":"warn","event":"validate.deterministic_failed","slot":"2026-12-26#0","attempt":1,"issues":["chapo_trop_long","signature_dans_le_texte"]}
+{"ts":"2026-12-26T08:13:47.612Z","runId":"20261226081255-695d","level":"info","event":"gemini.call","purpose":"generate","model":"gemini-3.6-flash","inputTokens":4954,"outputTokens":2803,"costUsd":0.028454}
+{"ts":"2026-12-26T08:13:48.414Z","runId":"20261226081255-695d","level":"info","event":"gemini.call","purpose":"judge","model":"gemini-3.5-flash-lite","inputTokens":858,"outputTokens":107,"costUsd":0.000525}
+{"ts":"2026-12-26T08:13:48.414Z","runId":"20261226081255-695d","level":"info","event":"judge.result","slot":"2026-12-26#0","attempt":2,"humor":7,"coherence":8,"risk":1,"issues":[]}
+{"ts":"2026-12-26T08:13:48.422Z","runId":"20261226081255-695d","level":"info","event":"publish.ok","slot":"2026-12-26#0","id":"41fd850378de","slug":"edito-pourquoi-je-reinvestis-l-integralite-de-mon-pel-dans","url":"/articles/edito-pourquoi-je-reinvestis-l-integralite-de-mon-pel-dans/","attempt":2,"dryRun":false}
