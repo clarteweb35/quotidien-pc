@@ -1,7 +1,7 @@
 {
   "date": "2026-12-26",
   "target": 5,
-  "publishedCount": 4,
+  "publishedCount": 5,
   "articles": [
     {
       "id": "c992250d1f8f",
@@ -30,6 +30,13 @@
       "title": "Jeu vidéo : Un rapport dresse le bilan comptable effrayant de 28 ans d'infractions routières virtuelles",
       "category": "tech",
       "slug": "jeu-video-un-rapport-dresse-le-bilan-comptable-effrayant-de"
+    },
+    {
+      "id": "603c332d8d54",
+      "ref": "261226-05",
+      "title": "Présidentielle 2027 : La droite libérale teste la fusion entre rigueur comptable et lancer de serviettes",
+      "category": "politique",
+      "slug": "presidentielle-2027-la-droite-liberale-teste-la-fusion"
     }
   ],
   "slots": [
@@ -80,28 +87,31 @@
     {
       "idx": 4,
       "hhmm": "11:10",
-      "attempts": 1,
-      "status": "failed",
-      "startedAt": "2026-12-26T10:12:32.664Z",
-      "lastError": "gemini_unavailable: Gemini indisponible apres 2 tentatives (503): {\"error\":{\"code\":503,\"message\":\"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\"status\":\"UNAVAILABLE\"}}"
+      "attempts": 2,
+      "status": "published",
+      "startedAt": "2026-12-26T10:42:33.157Z",
+      "lastError": null,
+      "articleId": "603c332d8d54",
+      "publishedAt": "2026-12-26T10:42:33.157Z",
+      "topicId": "8daf3e74ee6d"
     }
   ],
   "rejections": 1,
   "quarantined": 35,
   "api": {
-    "calls": 15,
-    "inputTokens": 47867,
-    "outputTokens": 26878,
-    "costUsd": 0.265365,
+    "calls": 20,
+    "inputTokens": 55058,
+    "outputTokens": 30125,
+    "costUsd": 0.296963,
     "dailyCapUsd": 1,
-    "monthCostUsd": 6.735284,
+    "monthCostUsd": 6.766882,
     "monthlyCapUsd": 15
   },
   "paused": false,
   "lastRun": {
-    "at": "2026-12-26T10:12:32.246Z",
-    "runId": "20261226101232-66dc",
-    "published": 0,
-    "stopped": "gemini_unavailable"
+    "at": "2026-12-26T10:42:32.518Z",
+    "runId": "20261226104232-b0c4",
+    "published": 1,
+    "stopped": null
   }
 }

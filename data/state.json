@@ -12226,8 +12226,81 @@
       "title": "Premier cercle cannois, famille libérale et figures médiatiques : on vous présente la galaxie David Lisnard pour la présidentielle",
       "url": "https://www.franceinfo.fr/elections/premier-cercle-cannois-famille-liberale-et-figures-mediatiques-on-vous-presente-la-galaxie-david-lisnard-pour-la-presidentielle_8338409.html#xtor=RSS-3-%5Bpolitique%5D",
       "category": "politique",
-      "seenAt": "2026-12-26T10:12:32.664Z",
-      "status": "in_progress"
+      "seenAt": "2026-12-26T10:42:33.157Z",
+      "status": "used",
+      "usedAt": "2026-12-26T10:42:33.157Z"
+    },
+    "9f9fa67c1c84": {
+      "title": "Pérou : le bilan de la coulée de boue s'alourdit à 73 morts après El Niño",
+      "url": "https://www.france24.com/fr/vid%C3%A9o/20261226-p%C3%A9rou-le-bilan-de-la-coul%C3%A9e-de-boue-s-alourdit-%C3%A0-73-morts-apr%C3%A8s-el-ni%C3%B1o",
+      "category": "monde",
+      "seenAt": "2026-12-26T10:42:57.296Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "28bf5f721b9f": {
+      "title": "Guerre en Ukraine : \"La trêve n’a pas survécu aux deux jours convenus\"",
+      "url": "https://www.france24.com/fr/vid%C3%A9o/20261226-guerre-en-ukraine-la-tr%C3%AAve-n-a-pas-surv%C3%A9cu-aux-deux-jours-convenus",
+      "category": "monde",
+      "seenAt": "2026-12-26T10:42:57.296Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "aa02010e86ba": {
+      "title": "Le Paraguay frappé par des intempéries meurtrières liées à El Niño",
+      "url": "https://www.france24.com/fr/vid%C3%A9o/20261226-le-paraguay-frapp%C3%A9-par-des-intemp%C3%A9ries-meurtri%C3%A8res-li%C3%A9es-%C3%A0-el-ni%C3%B1o",
+      "category": "monde",
+      "seenAt": "2026-12-26T10:42:57.296Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "27c0b16a6eb3": {
+      "title": "Serbie : Radomir Saicic, le professeur de 65 ans, fait figure de grand favori",
+      "url": "https://www.france24.com/fr/vid%C3%A9o/20261226-serbie-radomir-saicic-le-professeur-de-65-ans-fait-figure-de-grand-favori",
+      "category": "monde",
+      "seenAt": "2026-12-26T10:42:57.296Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "d813b5eb5063": {
+      "title": "Épidémie d'Ebola : plus de 7 000 morts et 14 000 cas confirmés en République démocratique du Congo",
+      "url": "https://www.france24.com/fr/afrique/20261226-%C3%A9pid%C3%A9mie-ebola-plus-7-000-morts-14-000-cas-confirm%C3%A9s-r%C3%A9publique-d%C3%A9mocratique-du-congo",
+      "category": "monde",
+      "seenAt": "2026-12-26T10:42:57.296Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "4678ec44445a": {
+      "title": "Guerre en Ukraine : reprise des bombardements russes dès la fin de la trêve",
+      "url": "https://www.france24.com/fr/vid%C3%A9o/20261226-guerre-en-ukraine-reprise-des-bombardements-russes-d%C3%A8s-la-fin-de-la-tr%C3%AAve",
+      "category": "monde",
+      "seenAt": "2026-12-26T10:42:57.296Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "79e28eec3a3d": {
+      "title": "Des glissements de terrain causés par El Niño font au moins 17 morts en Équateur",
+      "url": "https://www.france24.com/fr/am%C3%A9riques/20261226-des-glissements-de-terrain-caus%C3%A9s-par-el-nino-font-17-morts-en-equateur",
+      "category": "monde",
+      "seenAt": "2026-12-26T10:42:57.296Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "6ceca3ac7d9a": {
+      "title": "Santé mentale noire : briser les tabous",
+      "url": "https://www.france24.com/fr/%C3%A9missions/pas-2-quartier-au-micro/20261226-sant%C3%A9-mentale-noire-briser-les-tabous",
+      "category": "monde",
+      "seenAt": "2026-12-26T10:42:57.296Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "e52c99f4e22a": {
+      "title": "Au Bangladesh, des milliers de partisans de l’ex-première ministre renversée manifestent avant son possible retour d’exil",
+      "url": "https://www.lemonde.fr/international/article/2026/12/26/au-bangladesh-des-milliers-de-partisans-de-l-ex-premiere-ministre-renversee-manifestent-avant-son-possible-retour-d-exil_6825490_3210.html",
+      "category": "monde",
+      "seenAt": "2026-12-26T10:42:57.296Z",
+      "status": "used",
+      "usedAt": "2026-12-26T10:42:57.296Z"
     }
   },
   "slots": {
@@ -14490,18 +14563,21 @@
         "lastError": null
       },
       "4": {
-        "attempts": 1,
-        "status": "failed",
-        "startedAt": "2026-12-26T10:12:32.664Z",
-        "lastError": "gemini_unavailable: Gemini indisponible apres 2 tentatives (503): {\"error\":{\"code\":503,\"message\":\"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\"status\":\"UNAVAILABLE\"}}"
+        "attempts": 2,
+        "status": "published",
+        "startedAt": "2026-12-26T10:42:33.157Z",
+        "lastError": null,
+        "articleId": "603c332d8d54",
+        "publishedAt": "2026-12-26T10:42:33.157Z",
+        "topicId": "8daf3e74ee6d"
       }
     }
   },
   "lastRun": {
-    "at": "2026-12-26T10:12:32.246Z",
-    "runId": "20261226101232-66dc",
-    "published": 0,
-    "stopped": "gemini_unavailable"
+    "at": "2026-12-26T10:42:32.518Z",
+    "runId": "20261226104232-b0c4",
+    "published": 1,
+    "stopped": null
   },
   "caricatures": {
     "2026-10-27": {
@@ -14795,6 +14871,11 @@
       "lastError": "QuotaError: Quota Gemini epuise ou limite de debit (HTTP 429): {\"error\":{\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information on this error, head"
     },
     "2026-12-25": {
+      "status": "published",
+      "attempts": 1,
+      "lastError": null
+    },
+    "2026-12-26": {
       "status": "published",
       "attempts": 1,
       "lastError": null

@@ -112,3 +112,38 @@
 {"ts":"2026-12-26T10:12:37.506Z","runId":"20261226101232-66dc","level":"warn","event":"gemini.fallback_model","from":"gemini-3.6-flash","to":"gemini-3.8-flash"}
 {"ts":"2026-12-26T10:14:06.671Z","runId":"20261226101232-66dc","level":"warn","event":"gemini.retry","purpose":"generate","status":504,"attempt":1,"delayMs":4618}
 {"ts":"2026-12-26T10:15:40.247Z","runId":"20261226101232-66dc","level":"error","event":"cycle.stopped","reason":"gemini_unavailable","error":"Gemini indisponible apres 2 tentatives (503): {\"error\":{\"code\":503,\"message\":\"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\"status\":\"UNAVAILABLE\"}}"}
+{"ts":"2026-12-26T10:42:32.754Z","runId":"20261226104232-b0c4","level":"info","event":"cycle.start","date":"2026-12-26","due":["2026-12-26#4"],"remainingToday":1,"dryRun":false}
+{"ts":"2026-12-26T10:42:33.155Z","runId":"20261226104232-b0c4","level":"info","event":"collect.feed_ok","feed":"franceinfo-une","parsed":26,"kept":25}
+{"ts":"2026-12-26T10:42:33.155Z","runId":"20261226104232-b0c4","level":"info","event":"collect.feed_ok","feed":"lemonde-une","parsed":16,"kept":16}
+{"ts":"2026-12-26T10:42:33.155Z","runId":"20261226104232-b0c4","level":"info","event":"collect.feed_ok","feed":"liberation","parsed":20,"kept":19}
+{"ts":"2026-12-26T10:42:33.156Z","runId":"20261226104232-b0c4","level":"info","event":"collect.feed_ok","feed":"france24","parsed":24,"kept":23}
+{"ts":"2026-12-26T10:42:33.156Z","runId":"20261226104232-b0c4","level":"info","event":"collect.feed_ok","feed":"lemonde-politique","parsed":20,"kept":10}
+{"ts":"2026-12-26T10:42:33.156Z","runId":"20261226104232-b0c4","level":"info","event":"collect.feed_ok","feed":"franceinfo-politique","parsed":20,"kept":5}
+{"ts":"2026-12-26T10:42:33.156Z","runId":"20261226104232-b0c4","level":"info","event":"collect.feed_ok","feed":"lemonde-international","parsed":20,"kept":16}
+{"ts":"2026-12-26T10:42:33.156Z","runId":"20261226104232-b0c4","level":"info","event":"collect.feed_ok","feed":"lemonde-eco","parsed":20,"kept":5}
+{"ts":"2026-12-26T10:42:33.156Z","runId":"20261226104232-b0c4","level":"info","event":"collect.feed_ok","feed":"lemonde-pixels","parsed":20,"kept":4}
+{"ts":"2026-12-26T10:42:33.156Z","runId":"20261226104232-b0c4","level":"info","event":"collect.feed_ok","feed":"lemonde-culture","parsed":20,"kept":9}
+{"ts":"2026-12-26T10:42:33.156Z","runId":"20261226104232-b0c4","level":"info","event":"collect.feed_ok","feed":"lemonde-sport","parsed":20,"kept":1}
+{"ts":"2026-12-26T10:42:33.156Z","runId":"20261226104232-b0c4","level":"info","event":"collect.feed_ok","feed":"lemonde-planete","parsed":20,"kept":5}
+{"ts":"2026-12-26T10:42:33.156Z","runId":"20261226104232-b0c4","level":"info","event":"collect.done","items":138}
+{"ts":"2026-12-26T10:42:33.296Z","runId":"20261226104232-b0c4","level":"info","event":"topic.selection","slot":"2026-12-26#4","target":"politique","candidates":138,"rejected":0,"chosen":"Premier cercle cannois, famille libérale et figures médiatiques : on vous présente la galaxie David Lisnard pour la présidentielle","score":6.5}
+{"ts":"2026-12-26T10:42:55.914Z","runId":"20261226104232-b0c4","level":"info","event":"gemini.call","purpose":"generate","model":"gemini-3.6-flash","inputTokens":4698,"outputTokens":2087,"costUsd":0.0227}
+{"ts":"2026-12-26T10:42:56.934Z","runId":"20261226104232-b0c4","level":"info","event":"gemini.call","purpose":"judge","model":"gemini-3.5-flash-lite","inputTokens":958,"outputTokens":115,"costUsd":0.000575}
+{"ts":"2026-12-26T10:42:56.935Z","runId":"20261226104232-b0c4","level":"info","event":"judge.result","slot":"2026-12-26#4","attempt":1,"humor":7,"coherence":8,"risk":1,"issues":[]}
+{"ts":"2026-12-26T10:42:57.115Z","runId":"20261226104232-b0c4","level":"info","event":"publish.ok","slot":"2026-12-26#4","id":"603c332d8d54","slug":"presidentielle-2027-la-droite-liberale-teste-la-fusion","url":"/articles/presidentielle-2027-la-droite-liberale-teste-la-fusion/","attempt":1,"dryRun":false}
+{"ts":"2026-12-26T10:42:57.655Z","runId":"20261226104232-b0c4","level":"info","event":"collect.feed_ok","feed":"franceinfo-une","parsed":26,"kept":25}
+{"ts":"2026-12-26T10:42:57.655Z","runId":"20261226104232-b0c4","level":"info","event":"collect.feed_ok","feed":"lemonde-une","parsed":16,"kept":16}
+{"ts":"2026-12-26T10:42:57.655Z","runId":"20261226104232-b0c4","level":"info","event":"collect.feed_ok","feed":"liberation","parsed":20,"kept":19}
+{"ts":"2026-12-26T10:42:57.655Z","runId":"20261226104232-b0c4","level":"info","event":"collect.feed_ok","feed":"france24","parsed":24,"kept":23}
+{"ts":"2026-12-26T10:42:57.655Z","runId":"20261226104232-b0c4","level":"info","event":"collect.feed_ok","feed":"lemonde-politique","parsed":20,"kept":10}
+{"ts":"2026-12-26T10:42:57.655Z","runId":"20261226104232-b0c4","level":"info","event":"collect.feed_ok","feed":"franceinfo-politique","parsed":20,"kept":5}
+{"ts":"2026-12-26T10:42:57.655Z","runId":"20261226104232-b0c4","level":"info","event":"collect.feed_ok","feed":"lemonde-international","parsed":20,"kept":16}
+{"ts":"2026-12-26T10:42:57.655Z","runId":"20261226104232-b0c4","level":"info","event":"collect.feed_ok","feed":"lemonde-eco","parsed":20,"kept":5}
+{"ts":"2026-12-26T10:42:57.655Z","runId":"20261226104232-b0c4","level":"info","event":"collect.feed_ok","feed":"lemonde-pixels","parsed":20,"kept":4}
+{"ts":"2026-12-26T10:42:57.655Z","runId":"20261226104232-b0c4","level":"info","event":"collect.feed_ok","feed":"lemonde-culture","parsed":20,"kept":9}
+{"ts":"2026-12-26T10:42:57.655Z","runId":"20261226104232-b0c4","level":"info","event":"collect.feed_ok","feed":"lemonde-sport","parsed":20,"kept":1}
+{"ts":"2026-12-26T10:42:57.656Z","runId":"20261226104232-b0c4","level":"info","event":"collect.feed_ok","feed":"lemonde-planete","parsed":20,"kept":5}
+{"ts":"2026-12-26T10:44:13.437Z","runId":"20261226104232-b0c4","level":"info","event":"gemini.call","purpose":"caricature","model":"gemini-3.6-flash","inputTokens":271,"outputTokens":985,"costUsd":0.007794}
+{"ts":"2026-12-26T10:44:16.965Z","runId":"20261226104232-b0c4","level":"info","event":"gemini.call","purpose":"image_judge","model":"gemini-3.5-flash-lite","inputTokens":1264,"outputTokens":60,"costUsd":0.000529}
+{"ts":"2026-12-26T10:44:16.966Z","runId":"20261226104232-b0c4","level":"info","event":"image.ok","slot":"caricature#2026-12-26","bytes":60072,"costUsd":0}
+{"ts":"2026-12-26T10:44:16.974Z","runId":"20261226104232-b0c4","level":"info","event":"caricature.ok","date":"2026-12-26","titre":"Le grand retour à petits pas"}

@@ -5,6 +5,11 @@ Formats : `.jpg`, `.png`, `.webp` · paysage 16:9 conseillé, 1280 px de large m
 
 ## Sans image (40)
 
+### `261226-05` — Présidentielle 2027 : La droite libérale teste la fusion entre rigueur comptable et lancer de serviettes
+- Rubrique : politique
+- Description suggérée : Une grande table de réunion en bois verni recouverte de dossiers administratifs austères, d'un tableau blanc et de cotillons multicolores éparpillés, vue en plan large sans personnage.
+- Style conseillé : Illustration éditoriale de presse française, dessin à l'encre et aquarelle sur papier ivoire, trait expressif, palette sobre (noir, ivoire, rouge sombre, touches de couleur douce), composition lisible en format paysage.
+
 ### `261226-04` — Espace aérien : Une enquête de huit mois conclut qu’un avion en vol se trouvait bel et bien dans les airs
 - Rubrique : societe
 - Description suggérée : Un groupe d'experts en costume examinant une grande carte aérienne posée sur une table, armés de fils à plomb et de loupes géantes pour mesurer la hauteur du ciel dans une salle de réunion.
@@ -198,11 +203,6 @@ Formats : `.jpg`, `.png`, `.webp` · paysage 16:9 conseillé, 1280 px de large m
 ### `261217-05` — Archives Adèle Hugo et Netflix : le bilan chiffré très rigoureux des 4 812 cliffhangers détectés dans son journal
 - Rubrique : culture
 - Description suggérée : Un vieux cahier manuscrit du XIXe siècle ouvert sur une table en bois à côté d'un chronomètre numérique et d'un curseur de lecture rouge, dans une ambiance de bibliothèque obscure.
-- Style conseillé : Illustration éditoriale de presse française, dessin à l'encre et aquarelle sur papier ivoire, trait expressif, palette sobre (noir, ivoire, rouge sombre, touches de couleur douce), composition lisible en format paysage.
-
-### `261217-03` — Le PSG active un plan d'urgence pour faire entrer un nouveau trophée dans son armoire
-- Rubrique : sport
-- Description suggérée : Un employé en blouse grise mesurant avec un double mètre un imposant trophée doré posé sur une étagère métallique surchargée, ambiance bureau d'archives poussiéreux.
 - Style conseillé : Illustration éditoriale de presse française, dessin à l'encre et aquarelle sur papier ivoire, trait expressif, palette sobre (noir, ivoire, rouge sombre, touches de couleur douce), composition lisible en format paysage.
 
 ## Déjà illustrés (0)
