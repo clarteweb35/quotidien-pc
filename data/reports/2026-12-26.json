@@ -1,14 +1,28 @@
 {
   "date": "2026-12-26",
   "target": 5,
-  "publishedCount": 2,
+  "publishedCount": 4,
   "articles": [
+    {
+      "id": "c992250d1f8f",
+      "ref": "261226-03",
+      "title": "Droit animal : Deux heures d’audience solennelle pour notifier à un teckel son droit de garder le silence",
+      "category": "environnement",
+      "slug": "droit-animal-deux-heures-d-audience-solennelle-pour"
+    },
     {
       "id": "41fd850378de",
       "ref": "261226-01",
       "title": "ÉDITO – Pourquoi je réinvestis l’intégralité de mon PEL dans les monnaies périmées",
       "category": "editos",
       "slug": "edito-pourquoi-je-reinvestis-l-integralite-de-mon-pel-dans"
+    },
+    {
+      "id": "051fc7fa4c5d",
+      "ref": "261226-04",
+      "title": "Espace aérien : Une enquête de huit mois conclut qu’un avion en vol se trouvait bel et bien dans les airs",
+      "category": "societe",
+      "slug": "espace-aerien-une-enquete-de-huit-mois-conclut-qu-un-avion"
     },
     {
       "id": "f364e5d53a31",
@@ -44,16 +58,24 @@
     {
       "idx": 2,
       "hhmm": "10:10",
-      "attempts": 1,
-      "status": "failed",
-      "startedAt": "2026-12-26T09:12:38.598Z",
-      "lastError": "chapo_trop_long"
+      "attempts": 2,
+      "status": "published",
+      "startedAt": "2026-12-26T09:42:38.541Z",
+      "lastError": null,
+      "articleId": "c992250d1f8f",
+      "publishedAt": "2026-12-26T09:42:38.541Z",
+      "topicId": "e1accdabb10c"
     },
     {
       "idx": 3,
       "hhmm": "10:40",
-      "status": "pending",
-      "attempts": 0
+      "attempts": 1,
+      "status": "published",
+      "startedAt": "2026-12-26T09:45:55.567Z",
+      "articleId": "051fc7fa4c5d",
+      "publishedAt": "2026-12-26T09:45:55.567Z",
+      "topicId": "ddb1d9da283f",
+      "lastError": null
     },
     {
       "idx": 4,
@@ -65,19 +87,19 @@
   "rejections": 1,
   "quarantined": 35,
   "api": {
-    "calls": 9,
-    "inputTokens": 27106,
-    "outputTokens": 14528,
-    "costUsd": 0.144765,
+    "calls": 15,
+    "inputTokens": 47867,
+    "outputTokens": 26878,
+    "costUsd": 0.265365,
     "dailyCapUsd": 1,
-    "monthCostUsd": 6.614684,
+    "monthCostUsd": 6.735284,
     "monthlyCapUsd": 15
   },
   "paused": false,
   "lastRun": {
-    "at": "2026-12-26T09:12:37.651Z",
-    "runId": "20261226091237-f1b3",
-    "published": 0,
+    "at": "2026-12-26T09:42:37.720Z",
+    "runId": "20261226094237-a915",
+    "published": 2,
     "stopped": null
   }
 }

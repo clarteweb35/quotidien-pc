@@ -5,6 +5,16 @@ Formats : `.jpg`, `.png`, `.webp` · paysage 16:9 conseillé, 1280 px de large m
 
 ## Sans image (40)
 
+### `261226-04` — Espace aérien : Une enquête de huit mois conclut qu’un avion en vol se trouvait bel et bien dans les airs
+- Rubrique : societe
+- Description suggérée : Un groupe d'experts en costume examinant une grande carte aérienne posée sur une table, armés de fils à plomb et de loupes géantes pour mesurer la hauteur du ciel dans une salle de réunion.
+- Style conseillé : Illustration éditoriale de presse française, dessin à l'encre et aquarelle sur papier ivoire, trait expressif, palette sobre (noir, ivoire, rouge sombre, touches de couleur douce), composition lisible en format paysage.
+
+### `261226-03` — Droit animal : Deux heures d’audience solennelle pour notifier à un teckel son droit de garder le silence
+- Rubrique : environnement
+- Description suggérée : Une salle d'audience de tribunal en bois sombre vue de dos, où un juge en robe rouge fait face à un petit chien assis très dignement sur le banc des prévenus, style dessin de presse épuré.
+- Style conseillé : Illustration éditoriale de presse française, dessin à l'encre et aquarelle sur papier ivoire, trait expressif, palette sobre (noir, ivoire, rouge sombre, touches de couleur douce), composition lisible en format paysage.
+
 ### `261226-02` — Jeu vidéo : Un rapport dresse le bilan comptable effrayant de 28 ans d'infractions routières virtuelles
 - Rubrique : tech
 - Description suggérée : Un bureaucrate de dos en costume gris examine un immense graphique mural montrant l'explosion de feux rouges grillés à côté d'une manette de jeu vidéo posée sur un bureau, style dessin de presse satirique
@@ -193,16 +203,6 @@ Formats : `.jpg`, `.png`, `.webp` · paysage 16:9 conseillé, 1280 px de large m
 ### `261217-03` — Le PSG active un plan d'urgence pour faire entrer un nouveau trophée dans son armoire
 - Rubrique : sport
 - Description suggérée : Un employé en blouse grise mesurant avec un double mètre un imposant trophée doré posé sur une étagère métallique surchargée, ambiance bureau d'archives poussiéreux.
-- Style conseillé : Illustration éditoriale de presse française, dessin à l'encre et aquarelle sur papier ivoire, trait expressif, palette sobre (noir, ivoire, rouge sombre, touches de couleur douce), composition lisible en format paysage.
-
-### `261217-02` — Société : Une étude scientifique confirme que le mois de mars tombe chaque année juste avant avril
-- Rubrique : societe
-- Description suggérée : Dessin de presse montrant un immense calendrier mural accroché dans un laboratoire, devant lequel deux chercheurs vus de dos prennent des notes avec des loupes et des tasses de café.
-- Style conseillé : Illustration éditoriale de presse française, dessin à l'encre et aquarelle sur papier ivoire, trait expressif, palette sobre (noir, ivoire, rouge sombre, touches de couleur douce), composition lisible en format paysage.
-
-### `261217-01` — ÉDITO - Pourquoi il faut encourager l’isolation par le vide et les passoires thermiques
-- Rubrique : editos
-- Description suggérée : Dessin de presse montrant un appartement ancien vu en coupe avec du vent qui traverse le salon de part en part pendant qu'un bonhomme de neige est assis dans un fauteuil devant une fenêtre ouverte.
 - Style conseillé : Illustration éditoriale de presse française, dessin à l'encre et aquarelle sur papier ivoire, trait expressif, palette sobre (noir, ivoire, rouge sombre, touches de couleur douce), composition lisible en format paysage.
 
 ## Déjà illustrés (0)

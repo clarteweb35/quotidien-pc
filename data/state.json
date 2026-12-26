@@ -12154,8 +12154,41 @@
       "title": "Agnès Maatoug, la juriste du parquet de Tulle qui fait progresser le traitement des maltraitances animales",
       "url": "https://www.lemonde.fr/planete/article/2026/12/25/agnes-maatoug-la-juriste-du-parquet-de-tulle-qui-fait-progresser-le-traitement-des-maltraitances-animales_6825265_3244.html",
       "category": "environnement",
-      "seenAt": "2026-12-26T09:12:38.598Z",
-      "status": "rejected"
+      "seenAt": "2026-12-26T09:42:38.541Z",
+      "status": "used",
+      "usedAt": "2026-12-26T09:42:38.541Z"
+    },
+    "02cf986f7f43": {
+      "title": "Une adolescente de 15 ans disparue en Meurthe-et-Moselle, une battue organisée avec l'aide de centaines de bénévoles",
+      "url": "https://www.franceinfo.fr/faits-divers/une-adolescente-de-15-ans-disparue-en-meurthe-et-moselle-une-battue-organisee-avec-l-aide-de-centaines-de-benevoles_8345015.html#xtor=RSS-3-[lestitres]",
+      "category": "societe",
+      "seenAt": "2026-12-26T09:45:55.567Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "ee6d51ab8901": {
+      "title": "Au Brésil, au moins 14 morts dans l'incendie d'une maison de retraite",
+      "url": "https://www.franceinfo.fr/monde/bresil/au-bresil-au-moins-14-morts-dans-l-incendie-d-une-maison-de-retraite_8345045.html#xtor=RSS-3-[lestitres]",
+      "category": "societe",
+      "seenAt": "2026-12-26T09:45:55.567Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "875d2b440a39": {
+      "title": "Jumelles défenestrées à Pantin : le mis en cause va être mis en examen dans la journée",
+      "url": "https://www.liberation.fr/societe/police-justice/jumelles-defenestrees-a-pantin-le-mis-en-cause-va-etre-mis-en-examen-dans-la-journee-20261226_PQCUGRCFJNFN3HEANL3D4QOFOM/",
+      "category": "societe",
+      "seenAt": "2026-12-26T09:45:55.567Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "ddb1d9da283f": {
+      "title": "La Finlande suspecte la Russie d'une nouvelle violation de son espace aérien",
+      "url": "https://www.franceinfo.fr/monde/russie/la-finlande-suspecte-la-russie-d-une-nouvelle-violation-de-son-espace-aerien_8344979.html#xtor=RSS-3-[lestitres]",
+      "category": "societe",
+      "seenAt": "2026-12-26T09:45:55.567Z",
+      "status": "used",
+      "usedAt": "2026-12-26T09:45:55.567Z"
     }
   },
   "slots": {
@@ -14400,17 +14433,29 @@
         "lastError": null
       },
       "2": {
+        "attempts": 2,
+        "status": "published",
+        "startedAt": "2026-12-26T09:42:38.541Z",
+        "lastError": null,
+        "articleId": "c992250d1f8f",
+        "publishedAt": "2026-12-26T09:42:38.541Z",
+        "topicId": "e1accdabb10c"
+      },
+      "3": {
         "attempts": 1,
-        "status": "failed",
-        "startedAt": "2026-12-26T09:12:38.598Z",
-        "lastError": "chapo_trop_long"
+        "status": "published",
+        "startedAt": "2026-12-26T09:45:55.567Z",
+        "articleId": "051fc7fa4c5d",
+        "publishedAt": "2026-12-26T09:45:55.567Z",
+        "topicId": "ddb1d9da283f",
+        "lastError": null
       }
     }
   },
   "lastRun": {
-    "at": "2026-12-26T09:12:37.651Z",
-    "runId": "20261226091237-f1b3",
-    "published": 0,
+    "at": "2026-12-26T09:42:37.720Z",
+    "runId": "20261226094237-a915",
+    "published": 2,
     "stopped": null
   },
   "caricatures": {
