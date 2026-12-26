@@ -3127,6 +3127,95 @@
       "judge": null,
       "status": "quarantined",
       "retries": 0
+    },
+    {
+      "id": "c992250d1f8f",
+      "createdAt": "2026-12-26T09:12:38.598Z",
+      "slotKey": "2026-12-26#2",
+      "topic": {
+        "id": "e1accdabb10c",
+        "title": "Agnès Maatoug, la juriste du parquet de Tulle qui fait progresser le traitement des maltraitances animales",
+        "summary": "Cette attachée de justice en Corrèze a été récompensée, le 10 décembre, du prix de droit Louis-Schweitzer, remis par la Fondation Droit animal, éthique et sciences, pour avoir œuvré à améliorer la protection des animaux par la justice.",
+        "url": "https://www.lemonde.fr/planete/article/2026/12/25/agnes-maatoug-la-juriste-du-parquet-de-tulle-qui-fait-progresser-le-traitement-des-maltraitances-animales_6825265_3244.html",
+        "publishedAt": "2026-12-25T13:00:03.000Z",
+        "feedId": "lemonde-planete",
+        "sourceName": "Le Monde - Planète",
+        "category": "environnement",
+        "score": 3.5,
+        "kind": "news",
+        "forcedCategory": "environnement"
+      },
+      "article": {
+        "status": "ready_for_review",
+        "rejection_reason": "",
+        "title": "Justice animale : La commission de Corrèze s’accorde à l’unanimité pour ne rien affirmer de définitif sur les hérissons",
+        "chapo": "Réunis au tribunal de Tulle à la suite de travaux sur la protection de la faune, magistrats et experts ont siégé quatre heures afin d'élaborer une position officielle de précaution. Le compte-rendu final conclut que les bêtes sauvages ont sans doute une existence, sous réserve de vérification contradictoire.",
+        "category": "environnement",
+        "tags": [
+          "justice",
+          "environnement",
+          "bureaucratie",
+          "corrèze",
+          "animaux"
+        ],
+        "seo_description": "À Tulle, une commission sur la protection animale s'accorde pour adopter une position d'extrême prudence sur le statut des hérissons.",
+        "angle": "Lors d'une réunion judiciaire sur la faune, l'obsession de la nuance administrative réduit toute décision à un empilement de réserves virtuelles.",
+        "fictional_elements": [
+          "La commission de circonspection faunique de Tulle",
+          "Le protocole préfectoral de signalement d'effarouchement d'écureuil",
+          "Le procès-verbal sur la présomption de présence du blaireau"
+        ],
+        "author": "Éva Porée",
+        "image_prompt": "Dessin de presse montrant une grande salle d'audience solennelle où des magistrats en robe délibèrent gravement devant un tableau noir affichant le croquis d'un hérisson totalement flouté.",
+        "image_alt": "Des magistrats en robe discutent devant un dessin de hérisson dans une salle d'audience.",
+        "quality_checks": {
+          "facts_verified": true,
+          "fiction_clearly_satirical": true,
+          "no_invented_quotes": true,
+          "no_personal_attack": true,
+          "original_angle": true,
+          "no_known_duplicate": true
+        },
+        "body": [
+          {
+            "kind": "p",
+            "text": "La salle d’audience du parquet de Tulle accueillait ce vendredi une table ronde d’une gravité rare. À la suite des distinctions récemment décernées pour les progrès du traitement judiciaire des maltraitances animales, les représentants de l’appareil juridique corrézien s’étaient rassemblés autour d’un objectif ambitieux : fixer une doctrine claire sur la sensibilité de la faune locale, sans pour autant s’avancer sur le moindre fait avéré."
+          },
+          {
+            "kind": "h2",
+            "text": "Une prudente circonspection sur le statut du blaireau"
+          },
+          {
+            "kind": "p",
+            "text": "Dès l’ouverture des débats, la question du périmètre juridique du règne animal a suscité de vives prudences. Face au cas d’un blaireau aperçu en bordure de départementale, l’assemblée a préféré réserver son jugement. Il s'agissait de déterminer si l’animal se trouvait en situation de traversée active ou s’il s'agissait d'un déplacement d'opportunité sans intention manifeste. Après deux heures de délibération, la commission est convenue d'inscrire au procès-verbal que le blaireau était présumé présent jusqu'à preuve du contraire apportée par huissier."
+          },
+          {
+            "kind": "p",
+            "text": "Cette précaution oratoire a fait des émules autour de la table. Interrogé sur le bien-être des hérissons du secteur, le collège d'experts a unanimement préconisé l'usage du conditionnel le plus strict. Selon le document de travail adopté à mi-séance, il convient désormais d'évoquer des mammifères potentiellement épineux dont la tranquillité mériterait éventuellement de ne pas être exagérément altérée, évitant ainsi toute formulation contraignante susceptible de prêter à contestation."
+          },
+          {
+            "kind": "h2",
+            "text": "Un protocole d’intention pour les écureuils"
+          },
+          {
+            "kind": "p",
+            "text": "Le volet répressif a occupé la seconde partie de l'après-midi. Désireux de mettre au point un barème d’infractions d’une précision chirurgicale, les juristes ont planché sur le traitement des incivilités envers les petits rongeurs forestiers. Après plusieurs amendements neutralisant la portée du texte, le collège a validé la création d'un avertissement gradué. Tout effarouchement injustifié d’écureuil devra ainsi faire l’objet d’un signalement préalable en préfecture, accompagné de deux attestations sur l’honneur confirmant la présence de noisettes sur les lieux du litige."
+          },
+          {
+            "kind": "p",
+            "text": "Au terme de quatre heures de débats courtois et méthodiques, la réunion s'est achevée sur le vote d'une motion de synthèse. La commission s'est félicitée d'avoir atteint un consensus historique en convenant formellement qu'il existe sans doute une faune en Corrèze, tout en réservant sa position sur la nature exacte des oiseaux jusqu'à la prochaine session fixée au printemps."
+          }
+        ]
+      },
+      "issues": [
+        {
+          "code": "chapo_trop_long",
+          "msg": "Chapo: 309 caracteres (maximum 260)"
+        }
+      ],
+      "judge": null,
+      "status": "quarantined",
+      "retries": 0
     }
   ],
   "history": [
@@ -3569,6 +3658,18 @@
       ],
       "messages": [
         "Corps: 275 mots (minimum 280)"
+      ]
+    },
+    {
+      "ts": "2026-12-26T09:12:38.598Z",
+      "slot": "2026-12-26#2",
+      "topic": "Agnès Maatoug, la juriste du parquet de Tulle qui fait progresser le traitement des maltraitances animales",
+      "stage": "validation",
+      "reasons": [
+        "chapo_trop_long"
+      ],
+      "messages": [
+        "Chapo: 309 caracteres (maximum 260)"
       ]
     }
   ]

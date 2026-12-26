@@ -12141,6 +12141,21 @@
       "seenAt": "2026-12-26T08:42:34.398Z",
       "status": "used",
       "usedAt": "2026-12-26T08:42:34.398Z"
+    },
+    "74eca2bc27e7": {
+      "title": "Kinshasa : les images des inondations mortelles provoquées par les fortes pluies",
+      "url": "https://www.lemonde.fr/international/video/2026/12/25/kinshasa-les-images-des-inondations-mortelles-provoquees-par-les-fortes-pluies_6825269_3210.html",
+      "category": "environnement",
+      "seenAt": "2026-12-26T09:12:38.598Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "e1accdabb10c": {
+      "title": "Agnès Maatoug, la juriste du parquet de Tulle qui fait progresser le traitement des maltraitances animales",
+      "url": "https://www.lemonde.fr/planete/article/2026/12/25/agnes-maatoug-la-juriste-du-parquet-de-tulle-qui-fait-progresser-le-traitement-des-maltraitances-animales_6825265_3244.html",
+      "category": "environnement",
+      "seenAt": "2026-12-26T09:12:38.598Z",
+      "status": "rejected"
     }
   },
   "slots": {
@@ -14383,13 +14398,19 @@
         "publishedAt": "2026-12-26T08:42:34.398Z",
         "topicId": "c01d63692f2b",
         "lastError": null
+      },
+      "2": {
+        "attempts": 1,
+        "status": "failed",
+        "startedAt": "2026-12-26T09:12:38.598Z",
+        "lastError": "chapo_trop_long"
       }
     }
   },
   "lastRun": {
-    "at": "2026-12-26T08:42:33.321Z",
-    "runId": "20261226084233-bea0",
-    "published": 1,
+    "at": "2026-12-26T09:12:37.651Z",
+    "runId": "20261226091237-f1b3",
+    "published": 0,
     "stopped": null
   },
   "caricatures": {
