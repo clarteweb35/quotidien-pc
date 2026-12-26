@@ -12133,6 +12133,14 @@
       "seenAt": "2026-12-26T08:12:56.262Z",
       "status": "used",
       "usedAt": "2026-12-26T08:12:56.262Z"
+    },
+    "c01d63692f2b": {
+      "title": "« GTA » dans « Le Monde », des premiers scandales au phénomène mondial de la pop culture",
+      "url": "https://www.lemonde.fr/m-le-mag/article/2026/12/25/gta-dans-le-monde-des-premiers-scandales-au-phenomene-mondial-de-la-pop-culture_6825243_4500055.html",
+      "category": "tech",
+      "seenAt": "2026-12-26T08:42:34.398Z",
+      "status": "used",
+      "usedAt": "2026-12-26T08:42:34.398Z"
     }
   },
   "slots": {
@@ -14366,12 +14374,21 @@
         "publishedAt": "2026-12-26T08:12:56.262Z",
         "topicId": "ce28f65ced0e",
         "lastError": null
+      },
+      "1": {
+        "attempts": 1,
+        "status": "published",
+        "startedAt": "2026-12-26T08:42:34.398Z",
+        "articleId": "f364e5d53a31",
+        "publishedAt": "2026-12-26T08:42:34.398Z",
+        "topicId": "c01d63692f2b",
+        "lastError": null
       }
     }
   },
   "lastRun": {
-    "at": "2026-12-26T08:12:55.344Z",
-    "runId": "20261226081255-695d",
+    "at": "2026-12-26T08:42:33.321Z",
+    "runId": "20261226084233-bea0",
     "published": 1,
     "stopped": null
   },

@@ -1,7 +1,7 @@
 {
   "date": "2026-12-26",
   "target": 5,
-  "publishedCount": 1,
+  "publishedCount": 2,
   "articles": [
     {
       "id": "41fd850378de",
@@ -9,6 +9,13 @@
       "title": "ÉDITO – Pourquoi je réinvestis l’intégralité de mon PEL dans les monnaies périmées",
       "category": "editos",
       "slug": "edito-pourquoi-je-reinvestis-l-integralite-de-mon-pel-dans"
+    },
+    {
+      "id": "f364e5d53a31",
+      "ref": "261226-02",
+      "title": "Jeu vidéo : Un rapport dresse le bilan comptable effrayant de 28 ans d'infractions routières virtuelles",
+      "category": "tech",
+      "slug": "jeu-video-un-rapport-dresse-le-bilan-comptable-effrayant-de"
     }
   ],
   "slots": [
@@ -26,8 +33,13 @@
     {
       "idx": 1,
       "hhmm": "09:40",
-      "status": "pending",
-      "attempts": 0
+      "attempts": 1,
+      "status": "published",
+      "startedAt": "2026-12-26T08:42:34.398Z",
+      "articleId": "f364e5d53a31",
+      "publishedAt": "2026-12-26T08:42:34.398Z",
+      "topicId": "c01d63692f2b",
+      "lastError": null
     },
     {
       "idx": 2,
@@ -51,18 +63,18 @@
   "rejections": 0,
   "quarantined": 34,
   "api": {
-    "calls": 3,
-    "inputTokens": 10687,
-    "outputTokens": 5480,
-    "costUsd": 0.055567,
+    "calls": 7,
+    "inputTokens": 17665,
+    "outputTokens": 8763,
+    "costUsd": 0.087365,
     "dailyCapUsd": 1,
-    "monthCostUsd": 6.525486,
+    "monthCostUsd": 6.557284,
     "monthlyCapUsd": 15
   },
   "paused": false,
   "lastRun": {
-    "at": "2026-12-26T08:12:55.344Z",
-    "runId": "20261226081255-695d",
+    "at": "2026-12-26T08:42:33.321Z",
+    "runId": "20261226084233-bea0",
     "published": 1,
     "stopped": null
   }

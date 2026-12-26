@@ -5,6 +5,11 @@ Formats : `.jpg`, `.png`, `.webp` · paysage 16:9 conseillé, 1280 px de large m
 
 ## Sans image (40)
 
+### `261226-02` — Jeu vidéo : Un rapport dresse le bilan comptable effrayant de 28 ans d'infractions routières virtuelles
+- Rubrique : tech
+- Description suggérée : Un bureaucrate de dos en costume gris examine un immense graphique mural montrant l'explosion de feux rouges grillés à côté d'une manette de jeu vidéo posée sur un bureau, style dessin de presse satirique
+- Style conseillé : Illustration éditoriale de presse française, dessin à l'encre et aquarelle sur papier ivoire, trait expressif, palette sobre (noir, ivoire, rouge sombre, touches de couleur douce), composition lisible en format paysage.
+
 ### `261226-01` — ÉDITO – Pourquoi je réinvestis l’intégralité de mon PEL dans les monnaies périmées
 - Rubrique : editos
 - Description suggérée : Un meuble d'archiviste en bois précieux aux tiroirs ouverts remplis de vieilles pièces de monnaie oxydées, examinées avec une loupe par des mains gantées de velours.
@@ -198,11 +203,6 @@ Formats : `.jpg`, `.png`, `.webp` · paysage 16:9 conseillé, 1280 px de large m
 ### `261217-01` — ÉDITO - Pourquoi il faut encourager l’isolation par le vide et les passoires thermiques
 - Rubrique : editos
 - Description suggérée : Dessin de presse montrant un appartement ancien vu en coupe avec du vent qui traverse le salon de part en part pendant qu'un bonhomme de neige est assis dans un fauteuil devant une fenêtre ouverte.
-- Style conseillé : Illustration éditoriale de presse française, dessin à l'encre et aquarelle sur papier ivoire, trait expressif, palette sobre (noir, ivoire, rouge sombre, touches de couleur douce), composition lisible en format paysage.
-
-### `261216-05` — Démographie : Quatre heures de sommet pour saluer un léger ralentissement de courbe sans savoir quoi en faire
-- Rubrique : environnement
-- Description suggérée : Une grande salle de réunion institutionnelle moderne vue du fond, avec des silhouettes d'experts de dos regardant un écran affichant une courbe presque horizontale.
 - Style conseillé : Illustration éditoriale de presse française, dessin à l'encre et aquarelle sur papier ivoire, trait expressif, palette sobre (noir, ivoire, rouge sombre, touches de couleur douce), composition lisible en format paysage.
 
 ## Déjà illustrés (0)
