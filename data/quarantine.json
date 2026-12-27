@@ -3304,6 +3304,93 @@
       "judge": null,
       "status": "quarantined",
       "retries": 0
+    },
+    {
+      "id": "691c59c885c7",
+      "createdAt": "2026-12-27T09:13:29.113Z",
+      "slotKey": "2026-12-27#2",
+      "topic": {
+        "id": "6cf3d3ad7548",
+        "title": "« On ne remplacera jamais les mains d’une sténotypiste » : à l’Assemblée de Corse, la dernière transcriptrice des débats bientôt remplacée par une IA",
+        "summary": "Depuis la fin des années 1980, une équipe de sténotypistes prend en note l’intégralité des débats de l’institution installée à Ajaccio. La dernière encore en poste, qui a archivé tous les débats politiques de l’île, devrait être remplacée dans trois ans par un logiciel d’intelligence artificielle.",
+        "url": "https://www.lemonde.fr/politique/article/2026/12/27/on-ne-remplacera-jamais-les-mains-d-une-stenotypiste-a-l-assemblee-de-corse-la-derniere-transcriptrice-des-debats-bientot-remplacee-par-une-ia_6825625_823448.html",
+        "publishedAt": "2026-12-27T04:45:08.000Z",
+        "feedId": "lemonde-politique",
+        "sourceName": "Le Monde - Politique",
+        "category": "politique",
+        "score": 7.5,
+        "kind": "news"
+      },
+      "article": {
+        "status": "ready_for_review",
+        "rejection_reason": "",
+        "title": "Assemblée de Corse : l’IA de transcription menace de surchauffer dès sa première séance",
+        "chapo": "Alors que l'institution prépare la succession de sa dernière sténotypiste par un logiciel d'intelligence artificielle, l'outil numérique semble frôler la rupture de stock de mémoire vive après seulement quelques minutes de prise de parole.",
+        "category": "politique",
+        "tags": [
+          "assemblée de corse",
+          "sténotypie",
+          "intelligence artificielle",
+          "débats"
+        ],
+        "seo_description": "L'intelligence artificielle appelée à remplacer la sténotypiste de l'Assemblée de Corse surchauffe face à la ferveur des débats parlementaires.",
+        "angle": "L'intelligence artificielle de transcription capitule solennellement dès sa première confrontation avec la ferveur des débats politiques.",
+        "fictional_elements": [
+          "La surchauffe algorithmique au bout de sept minutes de séance",
+          "Le message d'erreur 'volume sonore et passion excessifs'",
+          "Le projet de remplacer les comptes rendus par un résumé automatique d'une seule phrase"
+        ],
+        "author": "Thomas Varenne",
+        "image_prompt": "Un serveur informatique dont s'échappe un filet de fumée, posé au centre d'un hémicycle politique vide, dans le style dessin de presse",
+        "image_alt": "Un serveur informatique fumant au centre d'un hémicycle politique.",
+        "quality_checks": {
+          "facts_verified": true,
+          "fiction_clearly_satirical": true,
+          "no_invented_quotes": true,
+          "no_personal_attack": true,
+          "original_angle": true,
+          "no_known_duplicate": true
+        },
+        "body": [
+          {
+            "kind": "p",
+            "text": "Présentée comme une transition technologique inévitable pour consigner les échanges au sein de l'Assemblée de Corse, l'introduction prévisionnelle de l'intelligence artificielle pour remplacer la prise de note manuelle se heurte déjà à la réalité du terrain oratoire."
+          },
+          {
+            "kind": "h2",
+            "text": "Une capacité de traitement rapidement saturée"
+          },
+          {
+            "kind": "p",
+            "text": "Conçu pour traduire en texte fluide les interventions les plus complexes, l'algorithme a montré ses limites lors des premiers essais à blanc subis par le système. Mis en présence d'enregistrements d'archives superposant trois rappels au règlement, deux interruptions hors micro et des applaudissements sur les bancs, le logiciel a immédiatement déclenché sa procédure d'urgence."
+          },
+          {
+            "kind": "p",
+            "text": "Selon les constatations techniques, le processeur central a tenté d'analyser simultanément dix-huit nuances d'ironie et six niveaux d'invectives parlementaires, provoquant une hausse subite de la température des serveurs."
+          },
+          {
+            "kind": "h2",
+            "text": "L'option d'un résumé automatique"
+          },
+          {
+            "kind": "p",
+            "text": "Face au risque d'amnésie Numérique, l'équipe de développement envisage désormais de brider les capacités d'écoute du programme. Plutôt que de retranscrire l'intégralité du verbatim mot à mot, le logiciel pourrait être programmé pour produire un compte rendu synthétique unique à la fin de chaque séance plénière."
+          },
+          {
+            "kind": "p",
+            "text": "La formule automatique retenue pour résumer sept heures d'échanges animés tiendrait en neuf mots : « Les élus ont délibéré avec une très grande véhémence ». Une solution de sobriété numérique qui permettrait de préserver les composants informatiques tout en assurant l'archivage légal."
+          }
+        ]
+      },
+      "issues": [
+        {
+          "code": "corps_trop_court",
+          "msg": "Corps: 218 mots (minimum 280)"
+        }
+      ],
+      "judge": null,
+      "status": "quarantined",
+      "retries": 0
     }
   ],
   "history": [
@@ -3770,6 +3857,18 @@
       ],
       "messages": [
         "Chapo: 265 caracteres (maximum 260)"
+      ]
+    },
+    {
+      "ts": "2026-12-27T09:13:29.113Z",
+      "slot": "2026-12-27#2",
+      "topic": "« On ne remplacera jamais les mains d’une sténotypiste » : à l’Assemblée de Corse, la dernière transcriptrice des débats bientôt remplacée par une IA",
+      "stage": "validation",
+      "reasons": [
+        "corps_trop_court"
+      ],
+      "messages": [
+        "Corps: 218 mots (minimum 280)"
       ]
     }
   ]

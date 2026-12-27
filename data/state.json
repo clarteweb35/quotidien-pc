@@ -12606,6 +12606,45 @@
       "seenAt": "2026-12-27T08:43:45.607Z",
       "status": "excluded",
       "reason": "sensitive"
+    },
+    "7253a978b31f": {
+      "title": "Un jeune homme de 17 ans décédé lors d'une partie de chasse dans la Somme",
+      "url": "https://france3-regions.franceinfo.fr/hauts-de-france/somme/un-jeune-homme-de-17-ans-decede-lors-d-une-partie-de-chasse-dans-la-somme-3471917.html#xtor=RSS-3-[lestitres]",
+      "category": "societe",
+      "seenAt": "2026-12-27T09:12:56.983Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "e2ac88b9e8c3": {
+      "title": "\"Prendre les séries au sérieux ?\", hommage aux séries qui changent notre regard sur le monde",
+      "url": "https://www.franceinfo.fr/replay-radio/livre-actu/prendre-les-series-au-serieux-hommage-aux-series-qui-changent-notre-regard-sur-le-monde_8305236.html#xtor=RSS-3-[lestitres]",
+      "category": "societe",
+      "seenAt": "2026-12-27T09:12:56.983Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "1a3da06545c4": {
+      "title": "Israël frappe le Liban et tue le chef militaire du Hezbollah, le président Aoun dénonce une «dangereuse escalade»",
+      "url": "https://www.liberation.fr/international/moyen-orient/israel-frappe-le-liban-et-tue-le-chef-militaire-du-hezbollah-le-president-aoun-denonce-une-dangereuse-escalade-20261227_TUNKIHYS4BB6DI2Q6VWXPQ2CCE/",
+      "category": "societe",
+      "seenAt": "2026-12-27T09:12:56.983Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "6a973a6e8552": {
+      "title": "Les sujets qui ont marqué l'année sur les réseaux sociaux : Le retour de 2016",
+      "url": "https://www.franceinfo.fr/replay-radio/l-il-de-julie/les-sujets-qui-ont-marque-l-annee-sur-les-reseaux-sociaux-le-retour-de-2016_8305248.html#xtor=RSS-3-[lestitres]",
+      "category": "editos",
+      "seenAt": "2026-12-27T09:12:56.983Z",
+      "status": "used",
+      "usedAt": "2026-12-27T09:12:56.983Z"
+    },
+    "6cf3d3ad7548": {
+      "title": "« On ne remplacera jamais les mains d’une sténotypiste » : à l’Assemblée de Corse, la dernière transcriptrice des débats bientôt remplacée par une IA",
+      "url": "https://www.lemonde.fr/politique/article/2026/12/27/on-ne-remplacera-jamais-les-mains-d-une-stenotypiste-a-l-assemblee-de-corse-la-derniere-transcriptrice-des-debats-bientot-remplacee-par-une-ia_6825625_823448.html",
+      "category": "politique",
+      "seenAt": "2026-12-27T09:13:29.113Z",
+      "status": "rejected"
     }
   },
   "slots": {
@@ -14844,10 +14883,13 @@
     },
     "2026-12-27": {
       "0": {
-        "attempts": 2,
-        "status": "failed",
-        "startedAt": "2026-12-27T08:42:32.388Z",
-        "lastError": "chapo_trop_long"
+        "attempts": 3,
+        "status": "published",
+        "startedAt": "2026-12-27T09:12:56.983Z",
+        "lastError": null,
+        "articleId": "0731d3f41a24",
+        "publishedAt": "2026-12-27T09:12:56.983Z",
+        "topicId": "6a973a6e8552"
       },
       "1": {
         "attempts": 1,
@@ -14857,12 +14899,18 @@
         "publishedAt": "2026-12-27T08:43:45.607Z",
         "topicId": "5323ac4f8d30",
         "lastError": null
+      },
+      "2": {
+        "attempts": 1,
+        "status": "failed",
+        "startedAt": "2026-12-27T09:13:29.113Z",
+        "lastError": "corps_trop_court"
       }
     }
   },
   "lastRun": {
-    "at": "2026-12-27T08:42:31.794Z",
-    "runId": "20261227084231-3162",
+    "at": "2026-12-27T09:12:56.709Z",
+    "runId": "20261227091256-d6ba",
     "published": 1,
     "stopped": null
   },

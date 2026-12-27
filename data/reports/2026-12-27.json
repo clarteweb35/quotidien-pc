@@ -1,8 +1,15 @@
 {
   "date": "2026-12-27",
   "target": 5,
-  "publishedCount": 1,
+  "publishedCount": 2,
   "articles": [
+    {
+      "id": "0731d3f41a24",
+      "ref": "261227-01",
+      "title": "ÉDITO – Pourquoi nous devons décréter l'année 2016 comme seule année légale",
+      "category": "editos",
+      "slug": "edito-pourquoi-nous-devons-decreter-l-annee-2016-comme"
+    },
     {
       "id": "175b0b1d7bdb",
       "ref": "261227-02",
@@ -15,10 +22,13 @@
     {
       "idx": 0,
       "hhmm": "09:10",
-      "attempts": 2,
-      "status": "failed",
-      "startedAt": "2026-12-27T08:42:32.388Z",
-      "lastError": "chapo_trop_long"
+      "attempts": 3,
+      "status": "published",
+      "startedAt": "2026-12-27T09:12:56.983Z",
+      "lastError": null,
+      "articleId": "0731d3f41a24",
+      "publishedAt": "2026-12-27T09:12:56.983Z",
+      "topicId": "6a973a6e8552"
     },
     {
       "idx": 1,
@@ -34,8 +44,10 @@
     {
       "idx": 2,
       "hhmm": "10:10",
-      "status": "pending",
-      "attempts": 0
+      "attempts": 1,
+      "status": "failed",
+      "startedAt": "2026-12-27T09:13:29.113Z",
+      "lastError": "corps_trop_court"
     },
     {
       "idx": 3,
@@ -50,21 +62,21 @@
       "attempts": 0
     }
   ],
-  "rejections": 1,
-  "quarantined": 36,
+  "rejections": 2,
+  "quarantined": 37,
   "api": {
-    "calls": 7,
-    "inputTokens": 21131,
-    "outputTokens": 12650,
-    "costUsd": 0.123515,
+    "calls": 11,
+    "inputTokens": 36269,
+    "outputTokens": 20103,
+    "costUsd": 0.200594,
     "dailyCapUsd": 1,
-    "monthCostUsd": 6.890397,
+    "monthCostUsd": 6.967476,
     "monthlyCapUsd": 15
   },
   "paused": false,
   "lastRun": {
-    "at": "2026-12-27T08:42:31.794Z",
-    "runId": "20261227084231-3162",
+    "at": "2026-12-27T09:12:56.709Z",
+    "runId": "20261227091256-d6ba",
     "published": 1,
     "stopped": null
   }

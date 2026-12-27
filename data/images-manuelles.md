@@ -5,6 +5,11 @@ Formats : `.jpg`, `.png`, `.webp` · paysage 16:9 conseillé, 1280 px de large m
 
 ## Sans image (40)
 
+### `261227-01` — ÉDITO – Pourquoi nous devons décréter l'année 2016 comme seule année légale
+- Rubrique : editos
+- Description suggérée : Dessin de presse humoristique montrant un homme d'affaires en costume vintage tenant un calendrier de l'année 2016 avec un air solennel devant une horloge géante dont les aiguilles tournent à l'envers.
+- Style conseillé : Illustration éditoriale de presse française, dessin à l'encre et aquarelle sur papier ivoire, trait expressif, palette sobre (noir, ivoire, rouge sombre, touches de couleur douce), composition lisible en format paysage.
+
 ### `261227-02` — Surveillance des IA : les experts déconcertés par des dérapages désormais trop bien élevés
 - Rubrique : societe
 - Description suggérée : Une rangée d'ordinateurs anciens et modernes dans un laboratoire calme, avec des ingénieurs vus de dos observant des écrans affichant des graphiques sobres.
@@ -198,11 +203,6 @@ Formats : `.jpg`, `.png`, `.webp` · paysage 16:9 conseillé, 1280 px de large m
 ### `261218-02` — Souveraineté numérique : la France inaugure son premier serveur d’IA 100 % artisanal à Roubaix
 - Rubrique : economie
 - Description suggérée : Un serveur informatique artisanal posé au centre d'un petit atelier nordiste, refroidi par un petit ventilateur de bureau oscillant, ambiance dessin de presse.
-- Style conseillé : Illustration éditoriale de presse française, dessin à l'encre et aquarelle sur papier ivoire, trait expressif, palette sobre (noir, ivoire, rouge sombre, touches de couleur douce), composition lisible en format paysage.
-
-### `261218-01` — ÉDITO - 120 % de dette publique : enfin un score qui dépasse la moyenne !
-- Rubrique : editos
-- Description suggérée : Un éditorialiste d'âge mûr en costume élégant pointe avec fierté un grand graphique en forme de camembert débordant largement de son cadre, style dessin de presse.
 - Style conseillé : Illustration éditoriale de presse française, dessin à l'encre et aquarelle sur papier ivoire, trait expressif, palette sobre (noir, ivoire, rouge sombre, touches de couleur douce), composition lisible en format paysage.
 
 ## Déjà illustrés (0)
