@@ -59,7 +59,7 @@
       "idx": 2,
       "hhmm": "10:10",
       "attempts": 3,
-      "status": "failed",
+      "status": "abandoned",
       "startedAt": "2026-12-27T10:12:34.229Z",
       "lastError": "gemini_unavailable: Gemini indisponible apres 2 tentatives (503): {\"error\":{\"code\":503,\"message\":\"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\"status\":\"UNAVAILABLE\"}}"
     },
