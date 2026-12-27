@@ -1,8 +1,15 @@
 {
   "date": "2026-12-27",
   "target": 5,
-  "publishedCount": 2,
+  "publishedCount": 3,
   "articles": [
+    {
+      "id": "668744254847",
+      "ref": "261227-04",
+      "title": "Assemblée de Corse : l’IA de transcription peine à retranscrire le poids des silences politiques",
+      "category": "politique",
+      "slug": "assemblee-de-corse-l-ia-de-transcription-peine-a"
+    },
     {
       "id": "0731d3f41a24",
       "ref": "261227-01",
@@ -44,16 +51,21 @@
     {
       "idx": 2,
       "hhmm": "10:10",
-      "attempts": 1,
+      "attempts": 2,
       "status": "failed",
-      "startedAt": "2026-12-27T09:13:29.113Z",
-      "lastError": "corps_trop_court"
+      "startedAt": "2026-12-27T09:42:34.338Z",
+      "lastError": "reponse_malformee"
     },
     {
       "idx": 3,
       "hhmm": "10:40",
-      "status": "pending",
-      "attempts": 0
+      "attempts": 1,
+      "status": "published",
+      "startedAt": "2026-12-27T09:44:06.483Z",
+      "articleId": "668744254847",
+      "publishedAt": "2026-12-27T09:44:06.483Z",
+      "topicId": "6cf3d3ad7548",
+      "lastError": null
     },
     {
       "idx": 4,
@@ -62,21 +74,21 @@
       "attempts": 0
     }
   ],
-  "rejections": 2,
-  "quarantined": 37,
+  "rejections": 3,
+  "quarantined": 38,
   "api": {
-    "calls": 11,
-    "inputTokens": 36269,
-    "outputTokens": 20103,
-    "costUsd": 0.200594,
+    "calls": 15,
+    "inputTokens": 51396,
+    "outputTokens": 30192,
+    "costUsd": 0.297491,
     "dailyCapUsd": 1,
-    "monthCostUsd": 6.967476,
+    "monthCostUsd": 7.064373,
     "monthlyCapUsd": 15
   },
   "paused": false,
   "lastRun": {
-    "at": "2026-12-27T09:12:56.709Z",
-    "runId": "20261227091256-d6ba",
+    "at": "2026-12-27T09:42:33.925Z",
+    "runId": "20261227094233-80b0",
     "published": 1,
     "stopped": null
   }

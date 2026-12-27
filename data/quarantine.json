@@ -3391,6 +3391,98 @@
       "judge": null,
       "status": "quarantined",
       "retries": 0
+    },
+    {
+      "id": "691c59c885c7",
+      "createdAt": "2026-12-27T09:42:34.338Z",
+      "slotKey": "2026-12-27#2",
+      "topic": {
+        "id": "6cf3d3ad7548",
+        "title": "« On ne remplacera jamais les mains d’une sténotypiste » : à l’Assemblée de Corse, la dernière transcriptrice des débats bientôt remplacée par une IA",
+        "summary": "Depuis la fin des années 1980, une équipe de sténotypistes prend en note l’intégralité des débats de l’institution installée à Ajaccio. La dernière encore en poste, qui a archivé tous les débats politiques de l’île, devrait être remplacée dans trois ans par un logiciel d’intelligence artificielle.",
+        "url": "https://www.lemonde.fr/politique/article/2026/12/27/on-ne-remplacera-jamais-les-mains-d-une-stenotypiste-a-l-assemblee-de-corse-la-derniere-transcriptrice-des-debats-bientot-remplacee-par-une-ia_6825625_823448.html",
+        "publishedAt": "2026-12-27T04:45:08.000Z",
+        "feedId": "lemonde-politique",
+        "sourceName": "Le Monde - Politique",
+        "category": "politique",
+        "score": 7.5,
+        "kind": "news"
+      },
+      "article": {
+        "status": "ready_for_review",
+        "rejection_reason": "",
+        "title": "Assemblée de Corse : le remplacement de la dernière sténotypiste par une IA menace d'archiver les débats avec beaucoup trop de précision",
+        "chapo": "Alors que la dernière transcriptrice humaine des séances de l'hémicycle corse doit céder sa place à un logiciel d'intelligence artificielle, les élus s'inquiètent de perdre près de quarante ans de savoir-faire dans la retranscription minutieuse des soupirs et des bruits de chaises.",
+        "category": "politique",
+        "tags": [
+          "corse",
+          "assemblée",
+          "sténotypie",
+          "intelligence artificielle",
+          "parlement"
+        ],
+        "seo_description": "L'Assemblée de Corse s'apprête à remplacer sa dernière sténotypiste par une IA, suscitant des inquiétudes sur la précision des archives parlementaires.",
+        "angle": "Le bilan comptable absurde des décennies de bruitages et d'interruptions parlementaires consignés par la dernière sténotypiste avant son remplacement par une IA.",
+        "fictional_elements": [
+          "Le décompte estimatif des soupirs et des raclements de gorge archivés dans les procès-verbaux",
+          "La crainte d'un logiciel traduisant les brouhahas de séance par des lignes d'erreurs informatiques",
+          "La création fictive d'un indicateur de fluidité des débats basé sur le nombre de frappes à la minute"
+        ],
+        "author": "Thomas Varenne",
+        "image_prompt": "Un sténotype ancien posé au centre d'un hémicycle parlementaire vide et baigné d'une lumière solennelle, style dessin de presse.",
+        "image_alt": "Un clavier de sténotypiste posé au centre d'un hémicycle parlementaire.",
+        "quality_checks": {
+          "facts_verified": true,
+          "fiction_clearly_satirical": true,
+          "no_invented_quotes": true,
+          "no_personal_attack": true,
+          "original_angle": true,
+          "no_known_duplicate": true
+        },
+        "body": [
+          {
+            "kind": "p",
+            "text": "L'annonce de la fin progressive de la transcription humaine au sein de l’institution régionale d’Ajaccio marque le terme d'une époque reculée où chaque parole prononcée dans un hémicycle laissait une trace mécanique sur du papier. Depuis la fin des années 1980, le suivi des interventions reposait sur les doigts agiles de spécialistes capables de saisir à la volée la grammaire parfois sinueuse des joutes verbales locales."
+          },
+          {
+            "kind": "h2",
+            "text": "Un bilan comptable d'interjections et de bruits de couloir"
+          },
+          {
+            "kind": "p",
+            "text": "La perspective du passage à un logiciel d'intelligence artificielle invite à dresser le bilan statistique d'une profession dont l'essentiel du travail consistait à traduire le tumulte en prose administrative. En près de quatre décennies, les transcriptions successives ont immortalisé une quantité impressionnante d'éléments non verbaux indispensable à la compréhension du travail parlementaire."
+          },
+          {
+            "kind": "p",
+            "text": "Les estimations font état de plusieurs milliers d'heures de raclements de gorge retranscrits avec une ponctuation stricte, ainsi que d'innombrables mentions indiquant des protestations confuses dans le fond de la salle. Le savoir-faire humain résidait précisément dans cette capacité à transformer un désaccord bruyant en une formule feutrée sans jamais déformer la pensée de l'orateur."
+          },
+          {
+            "kind": "h2",
+            "text": "La rigueur artificielle face à la nuance parlementaire"
+          },
+          {
+            "kind": "p",
+            "text": "Le principal défi du futur système automatisé tiendra dans la gestion des moments où plusieurs conseillers s'expriment en même temps à des volumes sonores différents. Là où la sténotypiste savait hiérarchiser les invectives et ignorer les bruits de stylos qui tombent, la machine risque d'enregistrer chaque battement de cil avec une ferveur algorithmique aveugle."
+          },
+          {
+            "kind": "p",
+            "text": "La transition s'échelonnant sur trois ans, les équipes de séance disposent d'un temps d'adaptation pour habituer l'outil aux spécificités du débat public. Il faudra notamment enseigner au logiciel la différence subtile entre une vraie proposition d'amendement et une simple remarque d'humeur murmurée loin des micros."
+          },
+          {
+            "kind": "p",
+            "text": "À terme, les archives parlementaires pourraient ainsi gagner en exactitude brute ce qu'elles perdront en élégance dactylographique. Les futurs historiens n'auront plus à deviner le climat d'une séance : il suffira de compter les interruptions directement converties en texte par un programme informatique impitoyable."
+          }
+        ]
+      },
+      "issues": [
+        {
+          "code": "reponse_malformee",
+          "msg": "Generation interrompue (finishReason=MAX_TOKENS)"
+        }
+      ],
+      "judge": null,
+      "status": "quarantined",
+      "retries": 0
     }
   ],
   "history": [
@@ -3869,6 +3961,18 @@
       ],
       "messages": [
         "Corps: 218 mots (minimum 280)"
+      ]
+    },
+    {
+      "ts": "2026-12-27T09:42:34.338Z",
+      "slot": "2026-12-27#2",
+      "topic": "« On ne remplacera jamais les mains d’une sténotypiste » : à l’Assemblée de Corse, la dernière transcriptrice des débats bientôt remplacée par une IA",
+      "stage": "validation",
+      "reasons": [
+        "reponse_malformee"
+      ],
+      "messages": [
+        "Generation interrompue (finishReason=MAX_TOKENS)"
       ]
     }
   ]

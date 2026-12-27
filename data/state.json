@@ -12643,8 +12643,17 @@
       "title": "« On ne remplacera jamais les mains d’une sténotypiste » : à l’Assemblée de Corse, la dernière transcriptrice des débats bientôt remplacée par une IA",
       "url": "https://www.lemonde.fr/politique/article/2026/12/27/on-ne-remplacera-jamais-les-mains-d-une-stenotypiste-a-l-assemblee-de-corse-la-derniere-transcriptrice-des-debats-bientot-remplacee-par-une-ia_6825625_823448.html",
       "category": "politique",
-      "seenAt": "2026-12-27T09:13:29.113Z",
-      "status": "rejected"
+      "seenAt": "2026-12-27T09:44:06.483Z",
+      "status": "used",
+      "usedAt": "2026-12-27T09:44:06.483Z"
+    },
+    "8caeed1da0fd": {
+      "title": "Cameroun : une bousculade fait au moins neuf morts avant un concert du rappeur Tiakola à Yaoundé",
+      "url": "https://www.france24.com/fr/afrique/20261227-cameroun-une-bousculade-fait-au-moins-9-morts-avant-un-concert-du-rappeur-tiakola-%C3%A0-yaound%C3%A9",
+      "category": "monde",
+      "seenAt": "2026-12-27T09:42:34.338Z",
+      "status": "excluded",
+      "reason": "sensitive"
     }
   },
   "slots": {
@@ -14901,16 +14910,25 @@
         "lastError": null
       },
       "2": {
-        "attempts": 1,
+        "attempts": 2,
         "status": "failed",
-        "startedAt": "2026-12-27T09:13:29.113Z",
-        "lastError": "corps_trop_court"
+        "startedAt": "2026-12-27T09:42:34.338Z",
+        "lastError": "reponse_malformee"
+      },
+      "3": {
+        "attempts": 1,
+        "status": "published",
+        "startedAt": "2026-12-27T09:44:06.483Z",
+        "articleId": "668744254847",
+        "publishedAt": "2026-12-27T09:44:06.483Z",
+        "topicId": "6cf3d3ad7548",
+        "lastError": null
       }
     }
   },
   "lastRun": {
-    "at": "2026-12-27T09:12:56.709Z",
-    "runId": "20261227091256-d6ba",
+    "at": "2026-12-27T09:42:33.925Z",
+    "runId": "20261227094233-80b0",
     "published": 1,
     "stopped": null
   },

@@ -5,6 +5,11 @@ Formats : `.jpg`, `.png`, `.webp` · paysage 16:9 conseillé, 1280 px de large m
 
 ## Sans image (40)
 
+### `261227-04` — Assemblée de Corse : l’IA de transcription peine à retranscrire le poids des silences politiques
+- Rubrique : politique
+- Description suggérée : Un pupitre d'assemblée régionale sous les projecteurs, avec une sténotype ancienne d'un côté et un petit boîtier noir d'ordinateur de l'autre, ambiance solennelle.
+- Style conseillé : Illustration éditoriale de presse française, dessin à l'encre et aquarelle sur papier ivoire, trait expressif, palette sobre (noir, ivoire, rouge sombre, touches de couleur douce), composition lisible en format paysage.
+
 ### `261227-01` — ÉDITO – Pourquoi nous devons décréter l'année 2016 comme seule année légale
 - Rubrique : editos
 - Description suggérée : Dessin de presse humoristique montrant un homme d'affaires en costume vintage tenant un calendrier de l'année 2016 avec un air solennel devant une horloge géante dont les aiguilles tournent à l'envers.
@@ -198,11 +203,6 @@ Formats : `.jpg`, `.png`, `.webp` · paysage 16:9 conseillé, 1280 px de large m
 ### `261218-03` — Justice : l'invalidation des chefs d'opposition consacrée comme modèle de gestion de la charge des greffes
 - Rubrique : monde
 - Description suggérée : Un grand bureau administratif garni de hautes piles de dossiers juridiques de couleur bleue avec un tampon en bois posé sur la table, style dessin de presse.
-- Style conseillé : Illustration éditoriale de presse française, dessin à l'encre et aquarelle sur papier ivoire, trait expressif, palette sobre (noir, ivoire, rouge sombre, touches de couleur douce), composition lisible en format paysage.
-
-### `261218-02` — Souveraineté numérique : la France inaugure son premier serveur d’IA 100 % artisanal à Roubaix
-- Rubrique : economie
-- Description suggérée : Un serveur informatique artisanal posé au centre d'un petit atelier nordiste, refroidi par un petit ventilateur de bureau oscillant, ambiance dessin de presse.
 - Style conseillé : Illustration éditoriale de presse française, dessin à l'encre et aquarelle sur papier ivoire, trait expressif, palette sobre (noir, ivoire, rouge sombre, touches de couleur douce), composition lisible en format paysage.
 
 ## Déjà illustrés (0)
