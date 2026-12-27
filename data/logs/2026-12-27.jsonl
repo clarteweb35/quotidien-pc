@@ -106,3 +106,23 @@
 {"ts":"2026-12-27T09:44:43.200Z","runId":"20261227094233-80b0","level":"info","event":"gemini.call","purpose":"judge","model":"gemini-3.5-flash-lite","inputTokens":985,"outputTokens":56,"costUsd":0.000436}
 {"ts":"2026-12-27T09:44:43.200Z","runId":"20261227094233-80b0","level":"info","event":"judge.result","slot":"2026-12-27#3","attempt":1,"humor":7,"coherence":9,"risk":0,"issues":[]}
 {"ts":"2026-12-27T09:44:43.211Z","runId":"20261227094233-80b0","level":"info","event":"publish.ok","slot":"2026-12-27#3","id":"668744254847","slug":"assemblee-de-corse-l-ia-de-transcription-peine-a","url":"/articles/assemblee-de-corse-l-ia-de-transcription-peine-a/","attempt":1,"dryRun":false}
+{"ts":"2026-12-27T10:12:33.418Z","runId":"20261227101233-89f2","level":"info","event":"cycle.start","date":"2026-12-27","due":["2026-12-27#2","2026-12-27#4"],"remainingToday":2,"dryRun":false}
+{"ts":"2026-12-27T10:12:34.227Z","runId":"20261227101233-89f2","level":"info","event":"collect.feed_ok","feed":"franceinfo-une","parsed":28,"kept":25}
+{"ts":"2026-12-27T10:12:34.227Z","runId":"20261227101233-89f2","level":"info","event":"collect.feed_ok","feed":"lemonde-une","parsed":16,"kept":16}
+{"ts":"2026-12-27T10:12:34.228Z","runId":"20261227101233-89f2","level":"info","event":"collect.feed_ok","feed":"liberation","parsed":20,"kept":18}
+{"ts":"2026-12-27T10:12:34.228Z","runId":"20261227101233-89f2","level":"info","event":"collect.feed_ok","feed":"france24","parsed":24,"kept":24}
+{"ts":"2026-12-27T10:12:34.228Z","runId":"20261227101233-89f2","level":"info","event":"collect.feed_ok","feed":"lemonde-politique","parsed":20,"kept":8}
+{"ts":"2026-12-27T10:12:34.228Z","runId":"20261227101233-89f2","level":"info","event":"collect.feed_ok","feed":"franceinfo-politique","parsed":20,"kept":2}
+{"ts":"2026-12-27T10:12:34.228Z","runId":"20261227101233-89f2","level":"info","event":"collect.feed_ok","feed":"lemonde-international","parsed":20,"kept":13}
+{"ts":"2026-12-27T10:12:34.228Z","runId":"20261227101233-89f2","level":"info","event":"collect.feed_ok","feed":"lemonde-eco","parsed":20,"kept":7}
+{"ts":"2026-12-27T10:12:34.228Z","runId":"20261227101233-89f2","level":"info","event":"collect.feed_ok","feed":"lemonde-pixels","parsed":20,"kept":2}
+{"ts":"2026-12-27T10:12:34.228Z","runId":"20261227101233-89f2","level":"info","event":"collect.feed_ok","feed":"lemonde-culture","parsed":20,"kept":7}
+{"ts":"2026-12-27T10:12:34.228Z","runId":"20261227101233-89f2","level":"info","event":"collect.feed_ok","feed":"lemonde-sport","parsed":20,"kept":1}
+{"ts":"2026-12-27T10:12:34.228Z","runId":"20261227101233-89f2","level":"info","event":"collect.feed_ok","feed":"lemonde-planete","parsed":20,"kept":3}
+{"ts":"2026-12-27T10:12:34.228Z","runId":"20261227101233-89f2","level":"info","event":"collect.done","items":126}
+{"ts":"2026-12-27T10:12:34.275Z","runId":"20261227101233-89f2","level":"info","event":"topic.selection","slot":"2026-12-27#2","target":"sport","candidates":126,"rejected":1,"chosen":null}
+{"ts":"2026-12-27T10:12:34.783Z","runId":"20261227101233-89f2","level":"info","event":"topic.selection","slot":"2026-12-27#2","target":null,"candidates":126,"rejected":17,"chosen":"En Israël, un nouveau samedi de manifestations à l’appel de Nétanyahou tourne à l’affrontement avec la police","score":6.8}
+{"ts":"2026-12-27T10:12:36.098Z","runId":"20261227101233-89f2","level":"warn","event":"gemini.retry","purpose":"generate","status":503,"attempt":1,"delayMs":4858}
+{"ts":"2026-12-27T10:12:46.216Z","runId":"20261227101233-89f2","level":"warn","event":"gemini.fallback_model","from":"gemini-3.6-flash","to":"gemini-3.8-flash"}
+{"ts":"2026-12-27T10:14:14.780Z","runId":"20261227101233-89f2","level":"warn","event":"gemini.retry","purpose":"generate","status":504,"attempt":1,"delayMs":4660}
+{"ts":"2026-12-27T10:15:48.033Z","runId":"20261227101233-89f2","level":"error","event":"cycle.stopped","reason":"gemini_unavailable","error":"Gemini indisponible apres 2 tentatives (503): {\"error\":{\"code\":503,\"message\":\"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\"status\":\"UNAVAILABLE\"}}"}

@@ -12654,6 +12654,29 @@
       "seenAt": "2026-12-27T09:42:34.338Z",
       "status": "excluded",
       "reason": "sensitive"
+    },
+    "ed5bc51359fb": {
+      "title": "Israël : manifestations contre le gouvernement, violents heurts avec la police",
+      "url": "https://www.france24.com/fr/vid%C3%A9o/20261227-isra%C3%ABl-manifestations-contre-le-gouvernement-violents-heurts-avec-la-police",
+      "category": "monde",
+      "seenAt": "2026-12-27T10:12:34.229Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "ae6a301b9e19": {
+      "title": "Au Cameroun, une bousculade avant un concert de Tiakola provoque la mort d’au moins neuf personnes",
+      "url": "https://www.lemonde.fr/afrique/article/2026/12/27/au-cameroun-une-bousculade-avant-un-concert-de-tiakola-provoque-la-mort-d-au-moins-neuf-personnes_6825862_3212.html",
+      "category": "monde",
+      "seenAt": "2026-12-27T10:12:34.229Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "00effe443724": {
+      "title": "En Israël, un nouveau samedi de manifestations à l’appel de Nétanyahou tourne à l’affrontement avec la police",
+      "url": "https://www.liberation.fr/international/moyen-orient/en-israel-un-nouveau-samedi-de-manifestations-a-lappel-de-netanyahou-tourne-a-laffrontement-avec-la-police-20261227_UPRPMRF2OZAITD5IHMPUYGO54A/",
+      "category": "societe",
+      "seenAt": "2026-12-27T10:12:34.229Z",
+      "status": "in_progress"
     }
   },
   "slots": {
@@ -14910,10 +14933,10 @@
         "lastError": null
       },
       "2": {
-        "attempts": 2,
+        "attempts": 3,
         "status": "failed",
-        "startedAt": "2026-12-27T09:42:34.338Z",
-        "lastError": "reponse_malformee"
+        "startedAt": "2026-12-27T10:12:34.229Z",
+        "lastError": "gemini_unavailable: Gemini indisponible apres 2 tentatives (503): {\"error\":{\"code\":503,\"message\":\"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\"status\":\"UNAVAILABLE\"}}"
       },
       "3": {
         "attempts": 1,
@@ -14927,10 +14950,10 @@
     }
   },
   "lastRun": {
-    "at": "2026-12-27T09:42:33.925Z",
-    "runId": "20261227094233-80b0",
-    "published": 1,
-    "stopped": null
+    "at": "2026-12-27T10:12:33.190Z",
+    "runId": "20261227101233-89f2",
+    "published": 0,
+    "stopped": "gemini_unavailable"
   },
   "caricatures": {
     "2026-10-27": {
