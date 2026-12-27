@@ -12675,8 +12675,65 @@
       "title": "En Israël, un nouveau samedi de manifestations à l’appel de Nétanyahou tourne à l’affrontement avec la police",
       "url": "https://www.liberation.fr/international/moyen-orient/en-israel-un-nouveau-samedi-de-manifestations-a-lappel-de-netanyahou-tourne-a-laffrontement-avec-la-police-20261227_UPRPMRF2OZAITD5IHMPUYGO54A/",
       "category": "societe",
-      "seenAt": "2026-12-27T10:12:34.229Z",
-      "status": "in_progress"
+      "seenAt": "2026-12-27T10:42:38.412Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "a5a478716139": {
+      "title": "Disparition de Joy : la thèse accidentelle est \"privilégiée\" et les recherches se poursuivent autour du canal qui va être vidé \"lentement\", explique la gendarmerie",
+      "url": "https://www.franceinfo.fr/faits-divers/disparition-de-joy-la-these-accidentelle-est-privilegiee-et-les-recherches-se-poursuivent-autour-du-canal-qui-va-etre-vide-lentement-explique-la-gendarmerie_8345894.html#xtor=RSS-3-[lestitres]",
+      "category": "societe",
+      "seenAt": "2026-12-27T10:42:38.412Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "64536e94bc42": {
+      "title": "Les parents d'un enfant handicapé vont pouvoir débloquer leur Plan d'épargne-retraite",
+      "url": "https://www.franceinfo.fr/economie/les-parents-d-un-enfant-handicape-vont-pouvoir-debloquer-leur-plan-d-epargne-retraite_8345867.html#xtor=RSS-3-[lestitres]",
+      "category": "societe",
+      "seenAt": "2026-12-27T10:42:38.412Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "0ffdd318226d": {
+      "title": "Disparition de Joy Valentin en Meurthe-et-Moselle : les recherches ont repris afin de retrouver l’adolescente portée disparue",
+      "url": "https://www.lemonde.fr/societe/article/2026/12/27/disparition-de-joy-valentin-en-meurthe-et-moselle-les-recherches-ont-repris-afin-de-retrouver-l-adolescente-portee-disparue_6825864_3224.html",
+      "category": "societe",
+      "seenAt": "2026-12-27T10:42:38.412Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "5dbf20c48f36": {
+      "title": "Disparition de Joy : affaires retrouvées, canal vidé... Ce que l’on sait sur les recherches menées en Meurthe-et-Moselle",
+      "url": "https://www.liberation.fr/societe/police-justice/meurthe-et-moselle-mobilisation-pour-retrouver-joy-une-adolescente-disparue-la-nuit-de-noel-20261226_HSVFRAXVTVA3ZCD6UEKE5VAIOA/",
+      "category": "societe",
+      "seenAt": "2026-12-27T10:42:38.412Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "6f531ff0c26d": {
+      "title": "Le Hezbollah annonce la levée du blocage de l'aéroport de Beyrouth",
+      "url": "https://www.france24.com/fr/vid%C3%A9o/20261227-le-hezbollah-annonce-la-lev%C3%A9e-du-blocage-de-l-a%C3%A9roport-de-beyrouth",
+      "category": "monde",
+      "seenAt": "2026-12-27T10:42:38.412Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "82800d768569": {
+      "title": "A Paris, 28 personnes interpellées après des dégradations lors de « manifestations sauvages », annonce la Préfecture de police",
+      "url": "https://www.lemonde.fr/societe/article/2026/12/26/a-paris-28-personnes-interpellees-apres-des-degradations-lors-de-manifestations-sauvages-annonce-la-prefecture-de-police_6825520_3224.html",
+      "category": "politique",
+      "seenAt": "2026-12-27T10:42:38.412Z",
+      "status": "used",
+      "usedAt": "2026-12-27T10:42:38.412Z"
+    },
+    "9eaf77033fcb": {
+      "title": "En Guadeloupe, Teddy Riner tente de relancer sa campagne lors d'un premier meeting",
+      "url": "https://www.france24.com/fr/france/20261227-en-guadeloupe-teddy-riner-tente-de-relancer-sa-campagne-lors-d-un-premier-meeting",
+      "category": "monde",
+      "seenAt": "2026-12-27T10:43:00.922Z",
+      "status": "used",
+      "usedAt": "2026-12-27T10:43:00.922Z"
     }
   },
   "slots": {
@@ -14946,14 +15003,23 @@
         "publishedAt": "2026-12-27T09:44:06.483Z",
         "topicId": "6cf3d3ad7548",
         "lastError": null
+      },
+      "4": {
+        "attempts": 1,
+        "status": "published",
+        "startedAt": "2026-12-27T10:42:38.412Z",
+        "articleId": "72c28ab2dcb3",
+        "publishedAt": "2026-12-27T10:42:38.412Z",
+        "topicId": "82800d768569",
+        "lastError": null
       }
     }
   },
   "lastRun": {
-    "at": "2026-12-27T10:12:33.190Z",
-    "runId": "20261227101233-89f2",
-    "published": 0,
-    "stopped": "gemini_unavailable"
+    "at": "2026-12-27T10:42:37.925Z",
+    "runId": "20261227104237-f819",
+    "published": 1,
+    "stopped": null
   },
   "caricatures": {
     "2026-10-27": {
@@ -15252,6 +15318,11 @@
       "lastError": null
     },
     "2026-12-26": {
+      "status": "published",
+      "attempts": 1,
+      "lastError": null
+    },
+    "2026-12-27": {
       "status": "published",
       "attempts": 1,
       "lastError": null

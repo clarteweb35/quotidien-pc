@@ -1,7 +1,7 @@
 {
   "date": "2026-12-27",
   "target": 5,
-  "publishedCount": 3,
+  "publishedCount": 4,
   "articles": [
     {
       "id": "668744254847",
@@ -16,6 +16,13 @@
       "title": "ÉDITO – Pourquoi nous devons décréter l'année 2016 comme seule année légale",
       "category": "editos",
       "slug": "edito-pourquoi-nous-devons-decreter-l-annee-2016-comme"
+    },
+    {
+      "id": "72c28ab2dcb3",
+      "ref": "261227-05",
+      "title": "Préfecture de police : Vers un plan de réintroduction des manifestations domestiques à Paris",
+      "category": "politique",
+      "slug": "prefecture-de-police-vers-un-plan-de-reintroduction-des"
     },
     {
       "id": "175b0b1d7bdb",
@@ -70,26 +77,31 @@
     {
       "idx": 4,
       "hhmm": "11:10",
-      "status": "pending",
-      "attempts": 0
+      "attempts": 1,
+      "status": "published",
+      "startedAt": "2026-12-27T10:42:38.412Z",
+      "articleId": "72c28ab2dcb3",
+      "publishedAt": "2026-12-27T10:42:38.412Z",
+      "topicId": "82800d768569",
+      "lastError": null
     }
   ],
   "rejections": 3,
   "quarantined": 38,
   "api": {
-    "calls": 15,
-    "inputTokens": 51396,
-    "outputTokens": 30192,
-    "costUsd": 0.297491,
+    "calls": 20,
+    "inputTokens": 58488,
+    "outputTokens": 33197,
+    "costUsd": 0.327502,
     "dailyCapUsd": 1,
-    "monthCostUsd": 7.064373,
+    "monthCostUsd": 7.094384,
     "monthlyCapUsd": 15
   },
   "paused": false,
   "lastRun": {
-    "at": "2026-12-27T10:12:33.190Z",
-    "runId": "20261227101233-89f2",
-    "published": 0,
-    "stopped": "gemini_unavailable"
+    "at": "2026-12-27T10:42:37.925Z",
+    "runId": "20261227104237-f819",
+    "published": 1,
+    "stopped": null
   }
 }

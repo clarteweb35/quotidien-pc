@@ -11084,6 +11084,81 @@
       "inputTokens": 985,
       "outputTokens": 56,
       "costUsd": 0.000436
+    },
+    {
+      "ts": "2026-12-27T10:42:57.856Z",
+      "date": "2026-12-27",
+      "month": "2026-12",
+      "runId": "20261227104237-f819",
+      "purpose": "generate",
+      "model": "gemini-3.6-flash",
+      "params": {
+        "temperature": 1,
+        "maxOutputTokens": 4096
+      },
+      "inputTokens": 4639,
+      "outputTokens": 1988,
+      "costUsd": 0.021869
+    },
+    {
+      "ts": "2026-12-27T10:43:00.903Z",
+      "date": "2026-12-27",
+      "month": "2026-12",
+      "runId": "20261227104237-f819",
+      "purpose": "judge",
+      "model": "gemini-3.5-flash-lite",
+      "params": {
+        "temperature": 0.2,
+        "maxOutputTokens": 1024
+      },
+      "inputTokens": 885,
+      "outputTokens": 56,
+      "costUsd": 0.000406
+    },
+    {
+      "ts": "2026-12-27T10:43:15.416Z",
+      "date": "2026-12-27",
+      "month": "2026-12",
+      "runId": "20261227104237-f819",
+      "purpose": "caricature",
+      "model": "gemini-3.6-flash",
+      "params": {
+        "temperature": 1,
+        "maxOutputTokens": 4096
+      },
+      "inputTokens": 298,
+      "outputTokens": 901,
+      "costUsd": 0.007205
+    },
+    {
+      "ts": "2026-12-27T10:43:17.403Z",
+      "date": "2026-12-27",
+      "month": "2026-12",
+      "runId": "20261227104237-f819",
+      "purpose": "image",
+      "model": "@cf/black-forest-labs/flux-1-schnell",
+      "params": {
+        "aspectRatio": "16:9",
+        "imageSize": "1K"
+      },
+      "inputTokens": 0,
+      "outputTokens": 0,
+      "costUsd": 0
+    },
+    {
+      "ts": "2026-12-27T10:43:25.687Z",
+      "date": "2026-12-27",
+      "month": "2026-12",
+      "runId": "20261227104237-f819",
+      "purpose": "image_judge",
+      "model": "gemini-3.5-flash-lite",
+      "params": {
+        "temperature": 0.2,
+        "maxOutputTokens": 1024
+      },
+      "inputTokens": 1270,
+      "outputTokens": 60,
+      "costUsd": 0.000531
     }
   ],
   "monthly": {
@@ -11100,10 +11175,10 @@
       "calls": 188
     },
     "2026-12": {
-      "costUsd": 7.064373,
-      "inputTokens": 1315060,
-      "outputTokens": 716233,
-      "calls": 508
+      "costUsd": 7.094384,
+      "inputTokens": 1322152,
+      "outputTokens": 719238,
+      "calls": 513
     }
   }
 }
