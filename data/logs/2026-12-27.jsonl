@@ -1,1 +1,20 @@
 {"ts":"2026-12-27T00:34:14.748Z","runId":"20261227003414-432b","level":"info","event":"cycle.start","date":"2026-12-27","due":[],"remainingToday":5,"dryRun":false}
+{"ts":"2026-12-27T08:12:54.483Z","runId":"20261227081253-22f6","level":"info","event":"cycle.start","date":"2026-12-27","due":["2026-12-27#0"],"remainingToday":5,"dryRun":false}
+{"ts":"2026-12-27T08:12:55.476Z","runId":"20261227081253-22f6","level":"info","event":"collect.feed_ok","feed":"franceinfo-une","parsed":27,"kept":25}
+{"ts":"2026-12-27T08:12:55.476Z","runId":"20261227081253-22f6","level":"info","event":"collect.feed_ok","feed":"lemonde-une","parsed":16,"kept":16}
+{"ts":"2026-12-27T08:12:55.477Z","runId":"20261227081253-22f6","level":"info","event":"collect.feed_ok","feed":"liberation","parsed":20,"kept":17}
+{"ts":"2026-12-27T08:12:55.477Z","runId":"20261227081253-22f6","level":"info","event":"collect.feed_ok","feed":"france24","parsed":24,"kept":24}
+{"ts":"2026-12-27T08:12:55.477Z","runId":"20261227081253-22f6","level":"info","event":"collect.feed_ok","feed":"lemonde-politique","parsed":20,"kept":7}
+{"ts":"2026-12-27T08:12:55.477Z","runId":"20261227081253-22f6","level":"info","event":"collect.feed_ok","feed":"franceinfo-politique","parsed":20,"kept":2}
+{"ts":"2026-12-27T08:12:55.477Z","runId":"20261227081253-22f6","level":"info","event":"collect.feed_ok","feed":"lemonde-international","parsed":20,"kept":13}
+{"ts":"2026-12-27T08:12:55.477Z","runId":"20261227081253-22f6","level":"info","event":"collect.feed_ok","feed":"lemonde-eco","parsed":20,"kept":7}
+{"ts":"2026-12-27T08:12:55.477Z","runId":"20261227081253-22f6","level":"info","event":"collect.feed_ok","feed":"lemonde-pixels","parsed":20,"kept":2}
+{"ts":"2026-12-27T08:12:55.477Z","runId":"20261227081253-22f6","level":"info","event":"collect.feed_ok","feed":"lemonde-culture","parsed":20,"kept":7}
+{"ts":"2026-12-27T08:12:55.477Z","runId":"20261227081253-22f6","level":"info","event":"collect.feed_ok","feed":"lemonde-sport","parsed":20,"kept":1}
+{"ts":"2026-12-27T08:12:55.477Z","runId":"20261227081253-22f6","level":"info","event":"collect.feed_ok","feed":"lemonde-planete","parsed":20,"kept":3}
+{"ts":"2026-12-27T08:12:55.477Z","runId":"20261227081253-22f6","level":"info","event":"collect.done","items":124}
+{"ts":"2026-12-27T08:12:55.823Z","runId":"20261227081253-22f6","level":"info","event":"topic.selection","slot":"2026-12-27#0","target":"editos","candidates":124,"rejected":50,"chosen":"Une nouvelle étude montre que les dérapages des intelligences artificielles sont de plus en plus difficiles à détecter","score":7.5}
+{"ts":"2026-12-27T08:12:59.520Z","runId":"20261227081253-22f6","level":"warn","event":"gemini.retry","purpose":"generate","status":503,"attempt":1,"delayMs":4847}
+{"ts":"2026-12-27T08:13:05.068Z","runId":"20261227081253-22f6","level":"warn","event":"gemini.fallback_model","from":"gemini-3.6-flash","to":"gemini-3.8-flash"}
+{"ts":"2026-12-27T08:14:13.206Z","runId":"20261227081253-22f6","level":"warn","event":"gemini.retry","purpose":"generate","status":503,"attempt":1,"delayMs":4615}
+{"ts":"2026-12-27T08:15:46.398Z","runId":"20261227081253-22f6","level":"error","event":"cycle.stopped","reason":"gemini_unavailable","error":"Gemini indisponible apres 2 tentatives (503): {\"error\":{\"code\":503,\"message\":\"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\"status\":\"UNAVAILABLE\"}}"}
