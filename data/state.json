@@ -12554,9 +12554,58 @@
     "5323ac4f8d30": {
       "title": "Une nouvelle étude montre que les dérapages des intelligences artificielles sont de plus en plus difficiles à détecter",
       "url": "https://www.franceinfo.fr/internet/intelligence-artificielle/une-nouvelle-etude-montre-que-les-derapages-des-intelligences-artificielles-sont-de-plus-en-plus-difficiles-a-detecter_8345222.html#xtor=RSS-3-[lestitres]",
-      "category": "editos",
-      "seenAt": "2026-12-27T08:12:55.478Z",
-      "status": "in_progress"
+      "category": "societe",
+      "seenAt": "2026-12-27T08:43:45.607Z",
+      "status": "used",
+      "usedAt": "2026-12-27T08:43:45.607Z"
+    },
+    "6d07db0ab2e5": {
+      "title": "Plusieurs milliers de manifestants à Tel-Aviv pour une nouvelle mobilisation antigouvernementale à l'appel de Benyamin Nétanyahou, 31 policiers blessés",
+      "url": "https://www.franceinfo.fr/monde/israel/plusieurs-milliers-de-manifestants-a-tel-aviv-pour-une-nouvelle-mobilisation-antigouvernementale-a-l-appel-de-benyamin-netanyahou_8345474.html#xtor=RSS-3-[lestitres]",
+      "category": "societe",
+      "seenAt": "2026-12-27T08:42:32.388Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "5aedb6303df6": {
+      "title": "« Nous, associations d’anciens combattants issues de la Résistance et de la déportation, n’acceptons plus la présence de personnes dont nos parents ou grands-parents ont combattu les idées »",
+      "url": "https://www.lemonde.fr/idees/article/2026/12/27/nous-associations-d-anciens-combattants-issues-de-la-resistance-et-de-la-deportation-n-acceptons-plus-la-presence-de-personnes-dont-nos-parents-ou-grands-parents-ont-combattu-les-idees_6825856_3232.html",
+      "category": "societe",
+      "seenAt": "2026-12-27T08:42:32.388Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "0bc707485c85": {
+      "title": "Le plaidoyer de Dominique Sopo pour replacer la lutte contre le racisme au cœur des préoccupations politiques",
+      "url": "https://www.lemonde.fr/idees/article/2026/12/26/le-plaidoyer-de-dominique-sopo-pour-replacer-la-lutte-contre-le-racisme-au-c-ur-des-preoccupations-politiques_6825519_3232.html",
+      "category": "politique",
+      "seenAt": "2026-12-27T08:43:45.607Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "f016ba7cc205": {
+      "title": "Quand le coût de l’essence impose de changer de travail ou d’en refuser : « On ne peut pas faire des kilomètres et des kilomètres pour ne rien gagner »",
+      "url": "https://www.lemonde.fr/economie/article/2026/12/26/quand-le-cout-de-l-essence-impose-de-changer-de-travail-ou-d-en-refuser-on-ne-peut-pas-faire-des-kilometres-et-des-kilometres-pour-ne-rien-gagner_6825466_3234.html",
+      "category": "economie",
+      "seenAt": "2026-12-27T08:43:45.607Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "b81e907b730a": {
+      "title": "« Je suis noir et gay, mon identité est politique » : Noam Sinseau, l’humour tête haute",
+      "url": "https://www.lemonde.fr/m-le-mag/article/2026/12/27/je-suis-noir-et-gay-mon-identite-est-politique-noam-sinseau-l-humour-tete-haute_6825790_4500055.html",
+      "category": "culture",
+      "seenAt": "2026-12-27T08:43:45.607Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "010332d4c4ce": {
+      "title": "« Les gens hurlaient en appelant leurs enfants emportés par l’eau » : en RDC, la désolation à Kinshasa, balayée par des pluies meurtrières",
+      "url": "https://www.lemonde.fr/international/article/2026/12/26/les-gens-hurlaient-en-appelant-leurs-enfants-emportes-par-l-eau-en-rdc-la-desolation-dans-la-capitale-balayee-par-des-pluies-meurtrieres_6825491_3210.html",
+      "category": "environnement",
+      "seenAt": "2026-12-27T08:43:45.607Z",
+      "status": "excluded",
+      "reason": "sensitive"
     }
   },
   "slots": {
@@ -14795,18 +14844,27 @@
     },
     "2026-12-27": {
       "0": {
-        "attempts": 1,
+        "attempts": 2,
         "status": "failed",
-        "startedAt": "2026-12-27T08:12:55.478Z",
-        "lastError": "gemini_unavailable: Gemini indisponible apres 2 tentatives (503): {\"error\":{\"code\":503,\"message\":\"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\"status\":\"UNAVAILABLE\"}}"
+        "startedAt": "2026-12-27T08:42:32.388Z",
+        "lastError": "chapo_trop_long"
+      },
+      "1": {
+        "attempts": 1,
+        "status": "published",
+        "startedAt": "2026-12-27T08:43:45.607Z",
+        "articleId": "175b0b1d7bdb",
+        "publishedAt": "2026-12-27T08:43:45.607Z",
+        "topicId": "5323ac4f8d30",
+        "lastError": null
       }
     }
   },
   "lastRun": {
-    "at": "2026-12-27T08:12:53.971Z",
-    "runId": "20261227081253-22f6",
-    "published": 0,
-    "stopped": "gemini_unavailable"
+    "at": "2026-12-27T08:42:31.794Z",
+    "runId": "20261227084231-3162",
+    "published": 1,
+    "stopped": null
   },
   "caricatures": {
     "2026-10-27": {

@@ -5,6 +5,11 @@ Formats : `.jpg`, `.png`, `.webp` · paysage 16:9 conseillé, 1280 px de large m
 
 ## Sans image (40)
 
+### `261227-02` — Surveillance des IA : les experts déconcertés par des dérapages désormais trop bien élevés
+- Rubrique : societe
+- Description suggérée : Une rangée d'ordinateurs anciens et modernes dans un laboratoire calme, avec des ingénieurs vus de dos observant des écrans affichant des graphiques sobres.
+- Style conseillé : Illustration éditoriale de presse française, dessin à l'encre et aquarelle sur papier ivoire, trait expressif, palette sobre (noir, ivoire, rouge sombre, touches de couleur douce), composition lisible en format paysage.
+
 ### `261226-05` — Présidentielle 2027 : La droite libérale teste la fusion entre rigueur comptable et lancer de serviettes
 - Rubrique : politique
 - Description suggérée : Une grande table de réunion en bois verni recouverte de dossiers administratifs austères, d'un tableau blanc et de cotillons multicolores éparpillés, vue en plan large sans personnage.
@@ -198,11 +203,6 @@ Formats : `.jpg`, `.png`, `.webp` · paysage 16:9 conseillé, 1280 px de large m
 ### `261218-01` — ÉDITO - 120 % de dette publique : enfin un score qui dépasse la moyenne !
 - Rubrique : editos
 - Description suggérée : Un éditorialiste d'âge mûr en costume élégant pointe avec fierté un grand graphique en forme de camembert débordant largement de son cadre, style dessin de presse.
-- Style conseillé : Illustration éditoriale de presse française, dessin à l'encre et aquarelle sur papier ivoire, trait expressif, palette sobre (noir, ivoire, rouge sombre, touches de couleur douce), composition lisible en format paysage.
-
-### `261217-05` — Archives Adèle Hugo et Netflix : le bilan chiffré très rigoureux des 4 812 cliffhangers détectés dans son journal
-- Rubrique : culture
-- Description suggérée : Un vieux cahier manuscrit du XIXe siècle ouvert sur une table en bois à côté d'un chronomètre numérique et d'un curseur de lecture rouge, dans une ambiance de bibliothèque obscure.
 - Style conseillé : Illustration éditoriale de presse française, dessin à l'encre et aquarelle sur papier ivoire, trait expressif, palette sobre (noir, ivoire, rouge sombre, touches de couleur douce), composition lisible en format paysage.
 
 ## Déjà illustrés (0)

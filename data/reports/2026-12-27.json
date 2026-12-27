@@ -1,22 +1,35 @@
 {
   "date": "2026-12-27",
   "target": 5,
-  "publishedCount": 0,
-  "articles": [],
+  "publishedCount": 1,
+  "articles": [
+    {
+      "id": "175b0b1d7bdb",
+      "ref": "261227-02",
+      "title": "Surveillance des IA : les experts déconcertés par des dérapages désormais trop bien élevés",
+      "category": "societe",
+      "slug": "surveillance-des-ia-les-experts-deconcertes-par-des"
+    }
+  ],
   "slots": [
     {
       "idx": 0,
       "hhmm": "09:10",
-      "attempts": 1,
+      "attempts": 2,
       "status": "failed",
-      "startedAt": "2026-12-27T08:12:55.478Z",
-      "lastError": "gemini_unavailable: Gemini indisponible apres 2 tentatives (503): {\"error\":{\"code\":503,\"message\":\"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\"status\":\"UNAVAILABLE\"}}"
+      "startedAt": "2026-12-27T08:42:32.388Z",
+      "lastError": "chapo_trop_long"
     },
     {
       "idx": 1,
       "hhmm": "09:40",
-      "status": "pending",
-      "attempts": 0
+      "attempts": 1,
+      "status": "published",
+      "startedAt": "2026-12-27T08:43:45.607Z",
+      "articleId": "175b0b1d7bdb",
+      "publishedAt": "2026-12-27T08:43:45.607Z",
+      "topicId": "5323ac4f8d30",
+      "lastError": null
     },
     {
       "idx": 2,
@@ -37,22 +50,22 @@
       "attempts": 0
     }
   ],
-  "rejections": 0,
-  "quarantined": 35,
+  "rejections": 1,
+  "quarantined": 36,
   "api": {
-    "calls": 0,
-    "inputTokens": 0,
-    "outputTokens": 0,
-    "costUsd": 0,
+    "calls": 7,
+    "inputTokens": 21131,
+    "outputTokens": 12650,
+    "costUsd": 0.123515,
     "dailyCapUsd": 1,
-    "monthCostUsd": 6.766882,
+    "monthCostUsd": 6.890397,
     "monthlyCapUsd": 15
   },
   "paused": false,
   "lastRun": {
-    "at": "2026-12-27T08:12:53.971Z",
-    "runId": "20261227081253-22f6",
-    "published": 0,
-    "stopped": "gemini_unavailable"
+    "at": "2026-12-27T08:42:31.794Z",
+    "runId": "20261227084231-3162",
+    "published": 1,
+    "stopped": null
   }
 }
