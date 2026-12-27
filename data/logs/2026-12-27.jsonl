@@ -163,3 +163,4 @@
 {"ts":"2026-12-27T10:43:25.693Z","runId":"20261227104237-f819","level":"info","event":"gemini.call","purpose":"image_judge","model":"gemini-3.5-flash-lite","inputTokens":1270,"outputTokens":60,"costUsd":0.000531}
 {"ts":"2026-12-27T10:43:25.693Z","runId":"20261227104237-f819","level":"info","event":"image.ok","slot":"caricature#2026-12-27","bytes":89174,"costUsd":0}
 {"ts":"2026-12-27T10:43:25.702Z","runId":"20261227104237-f819","level":"info","event":"caricature.ok","date":"2026-12-27","titre":"Prise de Judo Électorale"}
+{"ts":"2026-12-27T11:12:35.906Z","runId":"20261227111235-262d","level":"info","event":"cycle.start","date":"2026-12-27","due":[],"remainingToday":1,"dryRun":false}
