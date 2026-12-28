@@ -70,3 +70,31 @@
 {"ts":"2026-12-28T09:17:15.588Z","runId":"20261228091239-f646","level":"warn","event":"gemini.fallback_model","from":"gemini-3.6-flash","to":"gemini-3.8-flash"}
 {"ts":"2026-12-28T09:17:19.277Z","runId":"20261228091239-f646","level":"warn","event":"gemini.retry","purpose":"generate","status":503,"attempt":1,"delayMs":4149}
 {"ts":"2026-12-28T09:17:25.985Z","runId":"20261228091239-f646","level":"error","event":"cycle.stopped","reason":"gemini_unavailable","error":"Gemini indisponible apres 2 tentatives (503): {\"error\":{\"code\":503,\"message\":\"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\"status\":\"UNAVAILABLE\"}}"}
+{"ts":"2026-12-28T09:42:34.466Z","runId":"20261228094234-0caf","level":"info","event":"cycle.start","date":"2026-12-28","due":["2026-12-28#1","2026-12-28#2"],"remainingToday":4,"dryRun":false}
+{"ts":"2026-12-28T09:42:35.049Z","runId":"20261228094234-0caf","level":"info","event":"collect.feed_ok","feed":"franceinfo-une","parsed":30,"kept":25}
+{"ts":"2026-12-28T09:42:35.050Z","runId":"20261228094234-0caf","level":"info","event":"collect.feed_ok","feed":"lemonde-une","parsed":16,"kept":16}
+{"ts":"2026-12-28T09:42:35.050Z","runId":"20261228094234-0caf","level":"info","event":"collect.feed_ok","feed":"liberation","parsed":20,"kept":20}
+{"ts":"2026-12-28T09:42:35.050Z","runId":"20261228094234-0caf","level":"info","event":"collect.feed_ok","feed":"france24","parsed":24,"kept":21}
+{"ts":"2026-12-28T09:42:35.050Z","runId":"20261228094234-0caf","level":"info","event":"collect.feed_ok","feed":"lemonde-politique","parsed":20,"kept":10}
+{"ts":"2026-12-28T09:42:35.050Z","runId":"20261228094234-0caf","level":"info","event":"collect.feed_ok","feed":"franceinfo-politique","parsed":20,"kept":3}
+{"ts":"2026-12-28T09:42:35.050Z","runId":"20261228094234-0caf","level":"info","event":"collect.feed_ok","feed":"lemonde-international","parsed":20,"kept":11}
+{"ts":"2026-12-28T09:42:35.050Z","runId":"20261228094234-0caf","level":"info","event":"collect.feed_ok","feed":"lemonde-eco","parsed":20,"kept":3}
+{"ts":"2026-12-28T09:42:35.050Z","runId":"20261228094234-0caf","level":"info","event":"collect.feed_ok","feed":"lemonde-pixels","parsed":20,"kept":1}
+{"ts":"2026-12-28T09:42:35.050Z","runId":"20261228094234-0caf","level":"info","event":"collect.feed_ok","feed":"lemonde-culture","parsed":20,"kept":6}
+{"ts":"2026-12-28T09:42:35.050Z","runId":"20261228094234-0caf","level":"info","event":"collect.feed_ok","feed":"lemonde-sport","parsed":20,"kept":1}
+{"ts":"2026-12-28T09:42:35.050Z","runId":"20261228094234-0caf","level":"info","event":"collect.feed_ok","feed":"lemonde-planete","parsed":20,"kept":4}
+{"ts":"2026-12-28T09:42:35.050Z","runId":"20261228094234-0caf","level":"info","event":"collect.done","items":121}
+{"ts":"2026-12-28T09:42:35.086Z","runId":"20261228094234-0caf","level":"info","event":"topic.selection","slot":"2026-12-28#1","target":"sport","candidates":121,"rejected":1,"chosen":null}
+{"ts":"2026-12-28T09:42:35.511Z","runId":"20261228094234-0caf","level":"info","event":"topic.selection","slot":"2026-12-28#1","target":null,"candidates":121,"rejected":12,"chosen":"\"Si on ne peut donner que 5 euros…\" : la tradition des étrennes est-elle en train de se perdre ?","score":6.5}
+{"ts":"2026-12-28T09:43:11.185Z","runId":"20261228094234-0caf","level":"info","event":"gemini.call","purpose":"generate","model":"gemini-3.6-flash","inputTokens":4640,"outputTokens":2278,"costUsd":0.024045}
+{"ts":"2026-12-28T09:43:12.043Z","runId":"20261228094234-0caf","level":"info","event":"gemini.call","purpose":"judge","model":"gemini-3.5-flash-lite","inputTokens":862,"outputTokens":56,"costUsd":0.000399}
+{"ts":"2026-12-28T09:43:12.044Z","runId":"20261228094234-0caf","level":"info","event":"judge.result","slot":"2026-12-28#1","attempt":1,"humor":8,"coherence":9,"risk":0,"issues":[]}
+{"ts":"2026-12-28T09:43:15.324Z","runId":"20261228094234-0caf","level":"info","event":"gemini.call","purpose":"image_judge","model":"gemini-3.5-flash-lite","inputTokens":1252,"outputTokens":60,"costUsd":0.000526}
+{"ts":"2026-12-28T09:43:15.324Z","runId":"20261228094234-0caf","level":"info","event":"image.ok","slot":"2026-12-28#1","bytes":37440,"costUsd":0}
+{"ts":"2026-12-28T09:43:15.346Z","runId":"20261228094234-0caf","level":"info","event":"publish.ok","slot":"2026-12-28#1","id":"6aacccdddace","slug":"etrennes-de-fin-d-annee-le-gouvernement-publie-un-bareme-d","url":"/articles/etrennes-de-fin-d-annee-le-gouvernement-publie-un-bareme-d/","attempt":1,"dryRun":false}
+{"ts":"2026-12-28T09:43:15.374Z","runId":"20261228094234-0caf","level":"info","event":"topic.selection","slot":"2026-12-28#2","target":"sport","candidates":121,"rejected":1,"chosen":null}
+{"ts":"2026-12-28T09:43:15.790Z","runId":"20261228094234-0caf","level":"info","event":"topic.selection","slot":"2026-12-28#2","target":null,"candidates":121,"rejected":8,"chosen":"Restreindre l'exportation de puces : Trump ne signera pas la loi mais la laissera entrer en vigueur","score":6.5}
+{"ts":"2026-12-28T09:43:16.477Z","runId":"20261228094234-0caf","level":"warn","event":"gemini.retry","purpose":"generate","status":503,"attempt":1,"delayMs":4150}
+{"ts":"2026-12-28T09:44:27.134Z","runId":"20261228094234-0caf","level":"info","event":"gemini.call","purpose":"generate","model":"gemini-3.6-flash","inputTokens":4664,"outputTokens":2468,"costUsd":0.025506}
+{"ts":"2026-12-28T09:44:27.709Z","runId":"20261228094234-0caf","level":"warn","event":"gemini.retry","purpose":"judge","status":503,"attempt":1,"delayMs":4984}
+{"ts":"2026-12-28T09:44:33.542Z","runId":"20261228094234-0caf","level":"error","event":"cycle.stopped","reason":"gemini_unavailable","error":"Gemini indisponible apres 2 tentatives (503): {\"error\":{\"code\":503,\"message\":\"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\"status\":\"UNAVAILABLE\"}}"}

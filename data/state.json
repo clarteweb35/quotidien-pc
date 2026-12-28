@@ -12844,7 +12844,47 @@
       "title": "\"Si on ne peut donner que 5 euros…\" : la tradition des étrennes est-elle en train de se perdre ?",
       "url": "https://www.franceinfo.fr/societe/si-on-ne-peut-donner-que-5-euros-la-tradition-des-etrennes-est-elle-en-train-de-se-perdre_8346068.html#xtor=RSS-3-[lestitres]",
       "category": "societe",
-      "seenAt": "2026-12-28T09:15:07.854Z",
+      "seenAt": "2026-12-28T09:42:35.051Z",
+      "status": "used",
+      "usedAt": "2026-12-28T09:42:35.051Z"
+    },
+    "bbc526ea7784": {
+      "title": "\"15 millions de photos\" : Brigitte Bardot, Lady Diana… Découvrez les trésors des archives de \"Paris Match\"",
+      "url": "https://www.franceinfo.fr/culture/15-millions-de-photos-brigitte-bardot-lady-diana-decouvrez-les-tresors-des-archives-de-paris-match_8346374.html#xtor=RSS-3-[lestitres]",
+      "category": "societe",
+      "seenAt": "2026-12-28T09:42:35.051Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "bd422c603f18": {
+      "title": "Cuba : les Etats-Unis bombardent le port de La Havane, la première offensive américaine contre l’île depuis 1961",
+      "url": "https://www.lemonde.fr/international/article/2026/12/28/cuba-les-etats-unis-bombardent-le-port-de-la-havane-la-premiere-offensive-americaine-depuis-1961_6826044_3210.html",
+      "category": "societe",
+      "seenAt": "2026-12-28T09:42:35.051Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "08508a9b55e3": {
+      "title": "A Leverkusen en Allemagne, 11 personnes portées disparues après l’effondrement d’un immeuble",
+      "url": "https://www.lemonde.fr/international/article/2026/12/28/en-allemagne-11-personnes-portees-disparues-apres-l-effondrement-d-un-immeuble_6826045_3210.html",
+      "category": "societe",
+      "seenAt": "2026-12-28T09:42:35.051Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "cb71dda38397": {
+      "title": "Manchester United respire, Pau champion d'automne, Wemby blessé : les infos sport du week-end",
+      "url": "https://www.france24.com/fr/sports/20261228-pau-champion-automne-wemby-blessure-manchester-united-premier-league",
+      "category": "monde",
+      "seenAt": "2026-12-28T09:42:35.051Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "58a4199db888": {
+      "title": "Restreindre l'exportation de puces : Trump ne signera pas la loi mais la laissera entrer en vigueur",
+      "url": "https://www.france24.com/fr/%C3%A9co-tech/20261227-ia-restriction-exportation-puces-trump-ne-signera-pas-loi-mais-laissera-entrer-en-vigueur-chine",
+      "category": "monde",
+      "seenAt": "2026-12-28T09:43:15.346Z",
       "status": "in_progress"
     }
   },
@@ -15105,16 +15145,25 @@
         "topicId": "a72439f001ab"
       },
       "1": {
+        "attempts": 2,
+        "status": "published",
+        "startedAt": "2026-12-28T09:42:35.051Z",
+        "lastError": null,
+        "articleId": "6aacccdddace",
+        "publishedAt": "2026-12-28T09:42:35.051Z",
+        "topicId": "4f5da7413a40"
+      },
+      "2": {
         "attempts": 1,
         "status": "failed",
-        "startedAt": "2026-12-28T09:15:07.854Z",
+        "startedAt": "2026-12-28T09:43:15.346Z",
         "lastError": "gemini_unavailable: Gemini indisponible apres 2 tentatives (503): {\"error\":{\"code\":503,\"message\":\"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\"status\":\"UNAVAILABLE\"}}"
       }
     }
   },
   "lastRun": {
-    "at": "2026-12-28T09:12:39.272Z",
-    "runId": "20261228091239-f646",
+    "at": "2026-12-28T09:42:34.252Z",
+    "runId": "20261228094234-0caf",
     "published": 1,
     "stopped": "gemini_unavailable"
   },

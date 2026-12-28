@@ -1,7 +1,7 @@
 {
   "date": "2026-12-28",
   "target": 5,
-  "publishedCount": 1,
+  "publishedCount": 2,
   "articles": [
     {
       "id": "626c6c9b6860",
@@ -9,6 +9,13 @@
       "title": "ÉDITO – La géométrie à grande distance : enfin une politique étrangère basée sur des lignes droites",
       "category": "editos",
       "slug": "edito-la-geometrie-a-grande-distance-enfin-une-politique"
+    },
+    {
+      "id": "6aacccdddace",
+      "ref": "261228-02",
+      "title": "Étrennes de fin d’année : le gouvernement publie un barème d’équivalence pour les enveloppes de 5 euros",
+      "category": "societe",
+      "slug": "etrennes-de-fin-d-annee-le-gouvernement-publie-un-bareme-d"
     }
   ],
   "slots": [
@@ -26,16 +33,21 @@
     {
       "idx": 1,
       "hhmm": "09:40",
-      "attempts": 1,
-      "status": "failed",
-      "startedAt": "2026-12-28T09:15:07.854Z",
-      "lastError": "gemini_unavailable: Gemini indisponible apres 2 tentatives (503): {\"error\":{\"code\":503,\"message\":\"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\"status\":\"UNAVAILABLE\"}}"
+      "attempts": 2,
+      "status": "published",
+      "startedAt": "2026-12-28T09:42:35.051Z",
+      "lastError": null,
+      "articleId": "6aacccdddace",
+      "publishedAt": "2026-12-28T09:42:35.051Z",
+      "topicId": "4f5da7413a40"
     },
     {
       "idx": 2,
       "hhmm": "10:10",
-      "status": "pending",
-      "attempts": 0
+      "attempts": 1,
+      "status": "failed",
+      "startedAt": "2026-12-28T09:43:15.346Z",
+      "lastError": "gemini_unavailable: Gemini indisponible apres 2 tentatives (503): {\"error\":{\"code\":503,\"message\":\"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\"status\":\"UNAVAILABLE\"}}"
     },
     {
       "idx": 3,
@@ -53,18 +65,18 @@
   "rejections": 1,
   "quarantined": 39,
   "api": {
-    "calls": 6,
-    "inputTokens": 24777,
-    "outputTokens": 11894,
-    "costUsd": 0.124707,
+    "calls": 11,
+    "inputTokens": 36195,
+    "outputTokens": 16756,
+    "costUsd": 0.175183,
     "dailyCapUsd": 1,
-    "monthCostUsd": 7.219091,
+    "monthCostUsd": 7.269567,
     "monthlyCapUsd": 15
   },
   "paused": false,
   "lastRun": {
-    "at": "2026-12-28T09:12:39.272Z",
-    "runId": "20261228091239-f646",
+    "at": "2026-12-28T09:42:34.252Z",
+    "runId": "20261228094234-0caf",
     "published": 1,
     "stopped": "gemini_unavailable"
   }

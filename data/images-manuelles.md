@@ -5,6 +5,11 @@ Formats : `.jpg`, `.png`, `.webp` · paysage 16:9 conseillé, 1280 px de large m
 
 ## Sans image (40)
 
+### `261228-02` — Étrennes de fin d’année : le gouvernement publie un barème d’équivalence pour les enveloppes de 5 euros
+- Rubrique : societe
+- Description suggérée : Une enveloppe en papier beige fermée de façon bancale avec un petit billet de 5 euros qui dépasse à côté de deux clémentines et un jeton de caddie sur une table en bois, dessin de presse satirique
+- Style conseillé : Illustration éditoriale de presse française, dessin à l'encre et aquarelle sur papier ivoire, trait expressif, palette sobre (noir, ivoire, rouge sombre, touches de couleur douce), composition lisible en format paysage.
+
 ### `261228-01` — ÉDITO – La géométrie à grande distance : enfin une politique étrangère basée sur des lignes droites
 - Rubrique : editos
 - Description suggérée : Un globe terrestre posé sur un grand bureau en bois précieux, entouré d'une règle graduée et d'un compas géant. Style dessin de presse satirique.
@@ -198,11 +203,6 @@ Formats : `.jpg`, `.png`, `.webp` · paysage 16:9 conseillé, 1280 px de large m
 ### `261219-01` — ÉDITO - Face aux théorèmes inventés par l’IA, le rigoureux bilan des 94 % d’inconnues inutiles
 - Rubrique : editos
 - Description suggérée : Un bureau en acajou encombré d'un boulier traditionnel poussiéreux, d'un tableau noir couvert de gribouillages absurdes et d'une vieille calculatrice de poche, vus dans une ambiance solennelle feutrée.
-- Style conseillé : Illustration éditoriale de presse française, dessin à l'encre et aquarelle sur papier ivoire, trait expressif, palette sobre (noir, ivoire, rouge sombre, touches de couleur douce), composition lisible en format paysage.
-
-### `261218-05` — Présidentielle 2027 : l’alignement des dates sur le calendrier officiel élevé au rang de crise majeure
-- Rubrique : politique
-- Description suggérée : Un grand calendrier mural suspendu entre deux palmiers sous le soleil des Antilles, avec une loupe géante orientée vers le mois de mai. Style dessin de presse, sans texte ni visage reconnaissable.
 - Style conseillé : Illustration éditoriale de presse française, dessin à l'encre et aquarelle sur papier ivoire, trait expressif, palette sobre (noir, ivoire, rouge sombre, touches de couleur douce), composition lisible en format paysage.
 
 ## Déjà illustrés (0)
