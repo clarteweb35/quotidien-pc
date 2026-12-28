@@ -5,6 +5,16 @@ Formats : `.jpg`, `.png`, `.webp` · paysage 16:9 conseillé, 1280 px de large m
 
 ## Sans image (40)
 
+### `261228-04` — Tensions internationales : Quand la géopolitique mondiale s'inspire enfin des querelles de copropriété
+- Rubrique : societe
+- Description suggérée : Un petit drone miniature en plastique posé sur une clôture en bois séparant deux jardins de pavillon, style dessin de presse humoristique.
+- Style conseillé : Illustration éditoriale de presse française, dessin à l'encre et aquarelle sur papier ivoire, trait expressif, palette sobre (noir, ivoire, rouge sombre, touches de couleur douce), composition lisible en format paysage.
+
+### `261228-03` — Espace aérien finlandais : les candidats à la présidentielle désormais contraints de passer un test de détection radar
+- Rubrique : politique
+- Description suggérée : Un candidat en costume sombre, vu de dos, assis dans son bureau de campagne devant un écran radar vert clignotant entouré de dossiers et de cartes géographiques.
+- Style conseillé : Illustration éditoriale de presse française, dessin à l'encre et aquarelle sur papier ivoire, trait expressif, palette sobre (noir, ivoire, rouge sombre, touches de couleur douce), composition lisible en format paysage.
+
 ### `261228-02` — Étrennes de fin d’année : le gouvernement publie un barème d’équivalence pour les enveloppes de 5 euros
 - Rubrique : societe
 - Description suggérée : Une enveloppe en papier beige fermée de façon bancale avec un petit billet de 5 euros qui dépasse à côté de deux clémentines et un jeton de caddie sur une table en bois, dessin de presse satirique
@@ -193,16 +203,6 @@ Formats : `.jpg`, `.png`, `.webp` · paysage 16:9 conseillé, 1280 px de large m
 ### `261219-03` — Société : Pour favoriser la concurrence, une commune met aux enchères les autorisations de circuler en règle
 - Rubrique : societe
 - Description suggérée : Dessin de presse représentant des piétons en file d'attente devant un portique de sécurité avec des écrans lumineux affichant le cours boursier variable du droit de passer au vert.
-- Style conseillé : Illustration éditoriale de presse française, dessin à l'encre et aquarelle sur papier ivoire, trait expressif, palette sobre (noir, ivoire, rouge sombre, touches de couleur douce), composition lisible en format paysage.
-
-### `261219-02` — Nucléaire : les six futurs réacteurs EPR2 livrés avec option ravalement et plots de chantier jusqu'en 2043
-- Rubrique : environnement
-- Description suggérée : Un chantier immense avec des cônes de signalisation orange et blancs alignés à perte de vue devant la silhouette imposante d'un dôme en béton gris sous un ciel nuageux.
-- Style conseillé : Illustration éditoriale de presse française, dessin à l'encre et aquarelle sur papier ivoire, trait expressif, palette sobre (noir, ivoire, rouge sombre, touches de couleur douce), composition lisible en format paysage.
-
-### `261219-01` — ÉDITO - Face aux théorèmes inventés par l’IA, le rigoureux bilan des 94 % d’inconnues inutiles
-- Rubrique : editos
-- Description suggérée : Un bureau en acajou encombré d'un boulier traditionnel poussiéreux, d'un tableau noir couvert de gribouillages absurdes et d'une vieille calculatrice de poche, vus dans une ambiance solennelle feutrée.
 - Style conseillé : Illustration éditoriale de presse française, dessin à l'encre et aquarelle sur papier ivoire, trait expressif, palette sobre (noir, ivoire, rouge sombre, touches de couleur douce), composition lisible en format paysage.
 
 ## Déjà illustrés (0)

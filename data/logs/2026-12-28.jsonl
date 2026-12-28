@@ -98,3 +98,33 @@
 {"ts":"2026-12-28T09:44:27.134Z","runId":"20261228094234-0caf","level":"info","event":"gemini.call","purpose":"generate","model":"gemini-3.6-flash","inputTokens":4664,"outputTokens":2468,"costUsd":0.025506}
 {"ts":"2026-12-28T09:44:27.709Z","runId":"20261228094234-0caf","level":"warn","event":"gemini.retry","purpose":"judge","status":503,"attempt":1,"delayMs":4984}
 {"ts":"2026-12-28T09:44:33.542Z","runId":"20261228094234-0caf","level":"error","event":"cycle.stopped","reason":"gemini_unavailable","error":"Gemini indisponible apres 2 tentatives (503): {\"error\":{\"code\":503,\"message\":\"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\"status\":\"UNAVAILABLE\"}}"}
+{"ts":"2026-12-28T10:12:33.161Z","runId":"20261228101232-c2d0","level":"info","event":"cycle.start","date":"2026-12-28","due":["2026-12-28#2","2026-12-28#3"],"remainingToday":3,"dryRun":false}
+{"ts":"2026-12-28T10:12:33.656Z","runId":"20261228101232-c2d0","level":"info","event":"collect.feed_ok","feed":"franceinfo-une","parsed":31,"kept":25}
+{"ts":"2026-12-28T10:12:33.657Z","runId":"20261228101232-c2d0","level":"info","event":"collect.feed_ok","feed":"lemonde-une","parsed":16,"kept":16}
+{"ts":"2026-12-28T10:12:33.657Z","runId":"20261228101232-c2d0","level":"info","event":"collect.feed_ok","feed":"liberation","parsed":20,"kept":20}
+{"ts":"2026-12-28T10:12:33.657Z","runId":"20261228101232-c2d0","level":"warn","event":"collect.feed_failed","feed":"france24","error":"HTTP 403"}
+{"ts":"2026-12-28T10:12:33.657Z","runId":"20261228101232-c2d0","level":"info","event":"collect.feed_ok","feed":"lemonde-politique","parsed":20,"kept":10}
+{"ts":"2026-12-28T10:12:33.657Z","runId":"20261228101232-c2d0","level":"info","event":"collect.feed_ok","feed":"franceinfo-politique","parsed":20,"kept":3}
+{"ts":"2026-12-28T10:12:33.657Z","runId":"20261228101232-c2d0","level":"info","event":"collect.feed_ok","feed":"lemonde-international","parsed":20,"kept":11}
+{"ts":"2026-12-28T10:12:33.657Z","runId":"20261228101232-c2d0","level":"info","event":"collect.feed_ok","feed":"lemonde-eco","parsed":20,"kept":3}
+{"ts":"2026-12-28T10:12:33.657Z","runId":"20261228101232-c2d0","level":"info","event":"collect.feed_ok","feed":"lemonde-pixels","parsed":20,"kept":1}
+{"ts":"2026-12-28T10:12:33.657Z","runId":"20261228101232-c2d0","level":"info","event":"collect.feed_ok","feed":"lemonde-culture","parsed":20,"kept":6}
+{"ts":"2026-12-28T10:12:33.657Z","runId":"20261228101232-c2d0","level":"info","event":"collect.feed_ok","feed":"lemonde-sport","parsed":20,"kept":1}
+{"ts":"2026-12-28T10:12:33.657Z","runId":"20261228101232-c2d0","level":"info","event":"collect.feed_ok","feed":"lemonde-planete","parsed":20,"kept":4}
+{"ts":"2026-12-28T10:12:33.657Z","runId":"20261228101232-c2d0","level":"info","event":"collect.done","items":100}
+{"ts":"2026-12-28T10:12:33.696Z","runId":"20261228101232-c2d0","level":"info","event":"topic.selection","slot":"2026-12-28#2","target":"sport","candidates":100,"rejected":1,"chosen":null}
+{"ts":"2026-12-28T10:12:34.069Z","runId":"20261228101232-c2d0","level":"info","event":"topic.selection","slot":"2026-12-28#2","target":null,"candidates":100,"rejected":11,"chosen":"Raphaël Glucksmann met en garde contre les candidats qui veulent \"soumettre\" la France à Poutine après les violations de l'espace aérien finlandais","score":6}
+{"ts":"2026-12-28T10:13:03.779Z","runId":"20261228101232-c2d0","level":"info","event":"gemini.call","purpose":"generate","model":"gemini-3.6-flash","inputTokens":4637,"outputTokens":2074,"costUsd":0.022511}
+{"ts":"2026-12-28T10:13:03.849Z","runId":"20261228101232-c2d0","level":"warn","event":"validate.deterministic_failed","slot":"2026-12-28#2","attempt":1,"issues":["chapo_trop_long"]}
+{"ts":"2026-12-28T10:13:41.146Z","runId":"20261228101232-c2d0","level":"info","event":"gemini.call","purpose":"generate","model":"gemini-3.6-flash","inputTokens":4687,"outputTokens":2582,"costUsd":0.026396}
+{"ts":"2026-12-28T10:13:42.667Z","runId":"20261228101232-c2d0","level":"info","event":"gemini.call","purpose":"judge","model":"gemini-3.5-flash-lite","inputTokens":896,"outputTokens":102,"costUsd":0.000524}
+{"ts":"2026-12-28T10:13:42.668Z","runId":"20261228101232-c2d0","level":"info","event":"judge.result","slot":"2026-12-28#2","attempt":2,"humor":7,"coherence":8,"risk":1,"issues":[]}
+{"ts":"2026-12-28T10:13:42.675Z","runId":"20261228101232-c2d0","level":"info","event":"publish.ok","slot":"2026-12-28#2","id":"3e89a43838bd","slug":"espace-aerien-finlandais-les-candidats-a-la-presidentielle","url":"/articles/espace-aerien-finlandais-les-candidats-a-la-presidentielle/","attempt":2,"dryRun":false}
+{"ts":"2026-12-28T10:13:42.700Z","runId":"20261228101232-c2d0","level":"info","event":"topic.selection","slot":"2026-12-28#3","target":"sport","candidates":100,"rejected":1,"chosen":null}
+{"ts":"2026-12-28T10:13:43.062Z","runId":"20261228101232-c2d0","level":"info","event":"topic.selection","slot":"2026-12-28#3","target":null,"candidates":100,"rejected":7,"chosen":"Une installation militaire et un chantier naval visés par des chasseurs F-35… Ce que l'on sait des frappes américaines menées sur Cuba","score":5.8}
+{"ts":"2026-12-28T10:14:23.557Z","runId":"20261228101232-c2d0","level":"info","event":"gemini.call","purpose":"generate","model":"gemini-3.6-flash","inputTokens":4632,"outputTokens":2940,"costUsd":0.028998}
+{"ts":"2026-12-28T10:14:23.626Z","runId":"20261228101232-c2d0","level":"warn","event":"validate.deterministic_failed","slot":"2026-12-28#3","attempt":1,"issues":["chapo_trop_long"]}
+{"ts":"2026-12-28T10:15:21.915Z","runId":"20261228101232-c2d0","level":"info","event":"gemini.call","purpose":"generate","model":"gemini-3.6-flash","inputTokens":4682,"outputTokens":3318,"costUsd":0.031908}
+{"ts":"2026-12-28T10:15:22.870Z","runId":"20261228101232-c2d0","level":"info","event":"gemini.call","purpose":"judge","model":"gemini-3.5-flash-lite","inputTokens":994,"outputTokens":104,"costUsd":0.000558}
+{"ts":"2026-12-28T10:15:22.870Z","runId":"20261228101232-c2d0","level":"info","event":"judge.result","slot":"2026-12-28#3","attempt":2,"humor":7,"coherence":9,"risk":1,"issues":[]}
+{"ts":"2026-12-28T10:15:22.877Z","runId":"20261228101232-c2d0","level":"info","event":"publish.ok","slot":"2026-12-28#3","id":"5ef4a84f223c","slug":"tensions-internationales-quand-la-geopolitique-mondiale-s","url":"/articles/tensions-internationales-quand-la-geopolitique-mondiale-s/","attempt":2,"dryRun":false}
