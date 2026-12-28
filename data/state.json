@@ -12942,6 +12942,30 @@
       "seenAt": "2026-12-28T10:42:38.208Z",
       "status": "used",
       "usedAt": "2026-12-28T10:42:38.208Z"
+    },
+    "8f8e7d5b842a": {
+      "title": "Liban : explosions au sud de Beyrouth, le Hezbollah invoque un accident industriel",
+      "url": "https://www.france24.com/fr/vid%C3%A9o/20261228-liban-explosions-au-sud-de-beyrouth-le-hezbollah-invoque-un-accident-industriel",
+      "category": "monde",
+      "seenAt": "2026-12-28T11:12:38.285Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "a04cf72d2db4": {
+      "title": "Cameroun : le concert de Tiakola tourne au drame, sa tournée africaine annulée",
+      "url": "https://www.france24.com/fr/vid%C3%A9o/20261228-cameroun-le-concert-de-tiakola-tourne-au-drame-sa-tourn%C3%A9e-africaine-annul%C3%A9e",
+      "category": "monde",
+      "seenAt": "2026-12-28T11:12:38.285Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "a227f2fb8eb2": {
+      "title": "Cuba : une population prise entre crise économique et menace américaine",
+      "url": "https://www.france24.com/fr/vid%C3%A9o/20261228-cuba-une-population-prise-entre-crise-%C3%A9conomique-et-menace-am%C3%A9ricaine",
+      "category": "monde",
+      "seenAt": "2026-12-28T11:12:38.285Z",
+      "status": "used",
+      "usedAt": "2026-12-28T11:12:38.285Z"
     }
   },
   "slots": {
@@ -15551,9 +15575,9 @@
       "lastError": null
     },
     "2026-12-28": {
-      "status": "failed",
-      "attempts": 1,
-      "lastError": "image_indisponible"
+      "status": "published",
+      "attempts": 2,
+      "lastError": null
     }
   }
 }

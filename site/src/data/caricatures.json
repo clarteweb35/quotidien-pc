@@ -1,5 +1,19 @@
 [
   {
+    "date": "2026-12-28",
+    "titre": "Énergie alternative",
+    "legende": "Faute de courant sur l'île, les habitants tentent de capter la seule source d'éclairage disponible à l'horizon.",
+    "alt": "Un habitant d'une île tente de brancher son réfrigérateur sur le puissant projecteur d'un navire de guerre à l'horizon.",
+    "image": "images/caricatures/2026-12-28.webp",
+    "credit": "Dessin généré par IA · Le Quotidien Presque Certain",
+    "publishedAt": "2026-12-28T11:12:38.285Z",
+    "source": {
+      "name": "France 24",
+      "title": "Cuba : une population prise entre crise économique et menace américaine",
+      "url": "https://www.france24.com/fr/vid%C3%A9o/20261228-cuba-une-population-prise-entre-crise-%C3%A9conomique-et-menace-am%C3%A9ricaine"
+    }
+  },
+  {
     "date": "2026-12-27",
     "titre": "Prise de Judo Électorale",
     "legende": "Face à des sondages récalcitrants, le programme idéal consiste d'abord à terrasser l'adversité à mains nues.",
