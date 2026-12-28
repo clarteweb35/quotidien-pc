@@ -38,3 +38,35 @@
 {"ts":"2026-12-28T08:42:43.041Z","runId":"20261228084236-b9ac","level":"warn","event":"gemini.fallback_model","from":"gemini-3.6-flash","to":"gemini-3.8-flash"}
 {"ts":"2026-12-28T08:44:12.422Z","runId":"20261228084236-b9ac","level":"warn","event":"gemini.retry","purpose":"generate","status":504,"attempt":1,"delayMs":4239}
 {"ts":"2026-12-28T08:45:45.430Z","runId":"20261228084236-b9ac","level":"error","event":"cycle.stopped","reason":"gemini_unavailable","error":"Gemini indisponible apres 2 tentatives (503): {\"error\":{\"code\":503,\"message\":\"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\"status\":\"UNAVAILABLE\"}}"}
+{"ts":"2026-12-28T09:12:39.370Z","runId":"20261228091239-f646","level":"info","event":"cycle.start","date":"2026-12-28","due":["2026-12-28#0","2026-12-28#1"],"remainingToday":5,"dryRun":false}
+{"ts":"2026-12-28T09:12:39.797Z","runId":"20261228091239-f646","level":"info","event":"collect.feed_ok","feed":"franceinfo-une","parsed":30,"kept":25}
+{"ts":"2026-12-28T09:12:39.797Z","runId":"20261228091239-f646","level":"info","event":"collect.feed_ok","feed":"lemonde-une","parsed":16,"kept":16}
+{"ts":"2026-12-28T09:12:39.797Z","runId":"20261228091239-f646","level":"info","event":"collect.feed_ok","feed":"liberation","parsed":20,"kept":20}
+{"ts":"2026-12-28T09:12:39.797Z","runId":"20261228091239-f646","level":"info","event":"collect.feed_ok","feed":"france24","parsed":24,"kept":22}
+{"ts":"2026-12-28T09:12:39.798Z","runId":"20261228091239-f646","level":"info","event":"collect.feed_ok","feed":"lemonde-politique","parsed":20,"kept":11}
+{"ts":"2026-12-28T09:12:39.798Z","runId":"20261228091239-f646","level":"info","event":"collect.feed_ok","feed":"franceinfo-politique","parsed":20,"kept":2}
+{"ts":"2026-12-28T09:12:39.798Z","runId":"20261228091239-f646","level":"info","event":"collect.feed_ok","feed":"lemonde-international","parsed":20,"kept":8}
+{"ts":"2026-12-28T09:12:39.798Z","runId":"20261228091239-f646","level":"info","event":"collect.feed_ok","feed":"lemonde-eco","parsed":20,"kept":3}
+{"ts":"2026-12-28T09:12:39.798Z","runId":"20261228091239-f646","level":"info","event":"collect.feed_ok","feed":"lemonde-pixels","parsed":20,"kept":1}
+{"ts":"2026-12-28T09:12:39.798Z","runId":"20261228091239-f646","level":"info","event":"collect.feed_ok","feed":"lemonde-culture","parsed":20,"kept":5}
+{"ts":"2026-12-28T09:12:39.798Z","runId":"20261228091239-f646","level":"info","event":"collect.feed_ok","feed":"lemonde-sport","parsed":20,"kept":1}
+{"ts":"2026-12-28T09:12:39.798Z","runId":"20261228091239-f646","level":"info","event":"collect.feed_ok","feed":"lemonde-planete","parsed":20,"kept":4}
+{"ts":"2026-12-28T09:12:39.798Z","runId":"20261228091239-f646","level":"info","event":"collect.done","items":118}
+{"ts":"2026-12-28T09:12:40.338Z","runId":"20261228091239-f646","level":"info","event":"topic.selection","slot":"2026-12-28#0","target":"editos","candidates":118,"rejected":3,"chosen":"Les Etats-Unis ont lancé \"une frappe de précision\" contre Cuba, annonce Donald Trump","score":7.5}
+{"ts":"2026-12-28T09:13:04.458Z","runId":"20261228091239-f646","level":"info","event":"gemini.call","purpose":"generate","model":"gemini-3.6-flash","inputTokens":4805,"outputTokens":2322,"costUsd":0.024623}
+{"ts":"2026-12-28T09:13:04.565Z","runId":"20261228091239-f646","level":"warn","event":"validate.deterministic_failed","slot":"2026-12-28#0","attempt":1,"issues":["citation_personne_reelle"]}
+{"ts":"2026-12-28T09:14:33.581Z","runId":"20261228091239-f646","level":"warn","event":"gemini.retry","purpose":"generate","status":504,"attempt":1,"delayMs":4553}
+{"ts":"2026-12-28T09:15:01.258Z","runId":"20261228091239-f646","level":"info","event":"gemini.call","purpose":"generate","model":"gemini-3.6-flash","inputTokens":4861,"outputTokens":2590,"costUsd":0.026717}
+{"ts":"2026-12-28T09:15:02.244Z","runId":"20261228091239-f646","level":"warn","event":"gemini.retry","purpose":"judge","status":503,"attempt":1,"delayMs":4547}
+{"ts":"2026-12-28T09:15:07.843Z","runId":"20261228091239-f646","level":"info","event":"gemini.call","purpose":"judge","model":"gemini-3.5-flash-lite","inputTokens":821,"outputTokens":136,"costUsd":0.000586}
+{"ts":"2026-12-28T09:15:07.844Z","runId":"20261228091239-f646","level":"info","event":"judge.result","slot":"2026-12-28#0","attempt":2,"humor":7,"coherence":8,"risk":3,"issues":[]}
+{"ts":"2026-12-28T09:15:07.854Z","runId":"20261228091239-f646","level":"info","event":"publish.ok","slot":"2026-12-28#0","id":"626c6c9b6860","slug":"edito-la-geometrie-a-grande-distance-enfin-une-politique","url":"/articles/edito-la-geometrie-a-grande-distance-enfin-une-politique/","attempt":2,"dryRun":false}
+{"ts":"2026-12-28T09:15:07.905Z","runId":"20261228091239-f646","level":"info","event":"topic.selection","slot":"2026-12-28#1","target":"sport","candidates":118,"rejected":1,"chosen":null}
+{"ts":"2026-12-28T09:15:08.582Z","runId":"20261228091239-f646","level":"info","event":"topic.selection","slot":"2026-12-28#1","target":null,"candidates":118,"rejected":11,"chosen":"\"Si on ne peut donner que 5 euros…\" : la tradition des étrennes est-elle en train de se perdre ?","score":6.5}
+{"ts":"2026-12-28T09:15:09.333Z","runId":"20261228091239-f646","level":"warn","event":"gemini.retry","purpose":"generate","status":503,"attempt":1,"delayMs":4852}
+{"ts":"2026-12-28T09:15:41.477Z","runId":"20261228091239-f646","level":"info","event":"gemini.call","purpose":"generate","model":"gemini-3.6-flash","inputTokens":4646,"outputTokens":2201,"costUsd":0.023477}
+{"ts":"2026-12-28T09:15:41.575Z","runId":"20261228091239-f646","level":"warn","event":"validate.deterministic_failed","slot":"2026-12-28#1","attempt":1,"issues":["titre_trop_long","chapo_trop_long"]}
+{"ts":"2026-12-28T09:17:10.751Z","runId":"20261228091239-f646","level":"warn","event":"gemini.retry","purpose":"generate","status":504,"attempt":1,"delayMs":4599}
+{"ts":"2026-12-28T09:17:15.588Z","runId":"20261228091239-f646","level":"warn","event":"gemini.fallback_model","from":"gemini-3.6-flash","to":"gemini-3.8-flash"}
+{"ts":"2026-12-28T09:17:19.277Z","runId":"20261228091239-f646","level":"warn","event":"gemini.retry","purpose":"generate","status":503,"attempt":1,"delayMs":4149}
+{"ts":"2026-12-28T09:17:25.985Z","runId":"20261228091239-f646","level":"error","event":"cycle.stopped","reason":"gemini_unavailable","error":"Gemini indisponible apres 2 tentatives (503): {\"error\":{\"code\":503,\"message\":\"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\"status\":\"UNAVAILABLE\"}}"}

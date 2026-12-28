@@ -5,6 +5,11 @@ Formats : `.jpg`, `.png`, `.webp` · paysage 16:9 conseillé, 1280 px de large m
 
 ## Sans image (40)
 
+### `261228-01` — ÉDITO – La géométrie à grande distance : enfin une politique étrangère basée sur des lignes droites
+- Rubrique : editos
+- Description suggérée : Un globe terrestre posé sur un grand bureau en bois précieux, entouré d'une règle graduée et d'un compas géant. Style dessin de presse satirique.
+- Style conseillé : Illustration éditoriale de presse française, dessin à l'encre et aquarelle sur papier ivoire, trait expressif, palette sobre (noir, ivoire, rouge sombre, touches de couleur douce), composition lisible en format paysage.
+
 ### `261227-05` — Préfecture de police : Vers un plan de réintroduction des manifestations domestiques à Paris
 - Rubrique : politique
 - Description suggérée : Un panneau de signalisation urbain à Paris indiquant une zone de passage de manifestations sauvages avec une silhouette de foule stylisée et une barrière en bois sous une pluie fine.
@@ -198,11 +203,6 @@ Formats : `.jpg`, `.png`, `.webp` · paysage 16:9 conseillé, 1280 px de large m
 ### `261218-05` — Présidentielle 2027 : l’alignement des dates sur le calendrier officiel élevé au rang de crise majeure
 - Rubrique : politique
 - Description suggérée : Un grand calendrier mural suspendu entre deux palmiers sous le soleil des Antilles, avec une loupe géante orientée vers le mois de mai. Style dessin de presse, sans texte ni visage reconnaissable.
-- Style conseillé : Illustration éditoriale de presse française, dessin à l'encre et aquarelle sur papier ivoire, trait expressif, palette sobre (noir, ivoire, rouge sombre, touches de couleur douce), composition lisible en format paysage.
-
-### `261218-04` — Santé : Les IA de diagnostic désormais soumises à deux ans de tests cliniques contre un comprimé de sucre
-- Rubrique : tech
-- Description suggérée : Un ordinateur serveur posé dans un lit d'hôpital sous une couverture bleue, avec un stéthoscope posé sur son boîtier en métal et un thermomètre glissé dans une prise USB, style dessin de presse.
 - Style conseillé : Illustration éditoriale de presse française, dessin à l'encre et aquarelle sur papier ivoire, trait expressif, palette sobre (noir, ivoire, rouge sombre, touches de couleur douce), composition lisible en format paysage.
 
 ## Déjà illustrés (0)

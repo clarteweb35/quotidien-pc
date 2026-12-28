@@ -1,22 +1,35 @@
 {
   "date": "2026-12-28",
   "target": 5,
-  "publishedCount": 0,
-  "articles": [],
+  "publishedCount": 1,
+  "articles": [
+    {
+      "id": "626c6c9b6860",
+      "ref": "261228-01",
+      "title": "ÉDITO – La géométrie à grande distance : enfin une politique étrangère basée sur des lignes droites",
+      "category": "editos",
+      "slug": "edito-la-geometrie-a-grande-distance-enfin-une-politique"
+    }
+  ],
   "slots": [
     {
       "idx": 0,
       "hhmm": "09:10",
-      "attempts": 2,
-      "status": "failed",
-      "startedAt": "2026-12-28T08:42:37.374Z",
-      "lastError": "gemini_unavailable: Gemini indisponible apres 2 tentatives (503): {\"error\":{\"code\":503,\"message\":\"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\"status\":\"UNAVAILABLE\"}}"
+      "attempts": 3,
+      "status": "published",
+      "startedAt": "2026-12-28T09:12:39.799Z",
+      "lastError": null,
+      "articleId": "626c6c9b6860",
+      "publishedAt": "2026-12-28T09:12:39.799Z",
+      "topicId": "a72439f001ab"
     },
     {
       "idx": 1,
       "hhmm": "09:40",
-      "status": "pending",
-      "attempts": 0
+      "attempts": 1,
+      "status": "failed",
+      "startedAt": "2026-12-28T09:15:07.854Z",
+      "lastError": "gemini_unavailable: Gemini indisponible apres 2 tentatives (503): {\"error\":{\"code\":503,\"message\":\"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\"status\":\"UNAVAILABLE\"}}"
     },
     {
       "idx": 2,
@@ -40,19 +53,19 @@
   "rejections": 1,
   "quarantined": 39,
   "api": {
-    "calls": 2,
-    "inputTokens": 9644,
-    "outputTokens": 4645,
-    "costUsd": 0.049304,
+    "calls": 6,
+    "inputTokens": 24777,
+    "outputTokens": 11894,
+    "costUsd": 0.124707,
     "dailyCapUsd": 1,
-    "monthCostUsd": 7.143688,
+    "monthCostUsd": 7.219091,
     "monthlyCapUsd": 15
   },
   "paused": false,
   "lastRun": {
-    "at": "2026-12-28T08:42:36.378Z",
-    "runId": "20261228084236-b9ac",
-    "published": 0,
+    "at": "2026-12-28T09:12:39.272Z",
+    "runId": "20261228091239-f646",
+    "published": 1,
     "stopped": "gemini_unavailable"
   }
 }
