@@ -12812,8 +12812,16 @@
       "title": "Les Etats-Unis ont lancé \"une frappe de précision\" contre Cuba, annonce Donald Trump",
       "url": "https://www.franceinfo.fr/monde/cuba/les-etats-unis-ont-lance-une-frappe-de-precision-contre-cuba-annonce-donald-trump_8346746.html#xtor=RSS-3-[lestitres]",
       "category": "editos",
-      "seenAt": "2026-12-28T08:12:37.581Z",
-      "status": "rejected"
+      "seenAt": "2026-12-28T08:42:37.374Z",
+      "status": "in_progress"
+    },
+    "5cd314a2dc75": {
+      "title": "En frappant le Hezbollah, Israël s’invite au cœur de la crise libanaise",
+      "url": "https://www.lemonde.fr/international/article/2026/12/28/en-frappant-le-hezbollah-israel-s-invite-au-c-ur-de-la-crise-libanaise_6826041_3210.html",
+      "category": "societe",
+      "seenAt": "2026-12-28T08:42:37.374Z",
+      "status": "excluded",
+      "reason": "sensitive"
     }
   },
   "slots": {
@@ -15064,18 +15072,18 @@
     },
     "2026-12-28": {
       "0": {
-        "attempts": 1,
+        "attempts": 2,
         "status": "failed",
-        "startedAt": "2026-12-28T08:12:37.581Z",
-        "lastError": "corps_trop_court"
+        "startedAt": "2026-12-28T08:42:37.374Z",
+        "lastError": "gemini_unavailable: Gemini indisponible apres 2 tentatives (503): {\"error\":{\"code\":503,\"message\":\"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\"status\":\"UNAVAILABLE\"}}"
       }
     }
   },
   "lastRun": {
-    "at": "2026-12-28T08:12:36.751Z",
-    "runId": "20261228081236-7407",
+    "at": "2026-12-28T08:42:36.378Z",
+    "runId": "20261228084236-b9ac",
     "published": 0,
-    "stopped": null
+    "stopped": "gemini_unavailable"
   },
   "caricatures": {
     "2026-10-27": {
