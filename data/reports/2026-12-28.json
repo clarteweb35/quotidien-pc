@@ -1,7 +1,7 @@
 {
   "date": "2026-12-28",
   "target": 5,
-  "publishedCount": 4,
+  "publishedCount": 5,
   "articles": [
     {
       "id": "626c6c9b6860",
@@ -23,6 +23,13 @@
       "title": "Étrennes de fin d’année : le gouvernement publie un barème d’équivalence pour les enveloppes de 5 euros",
       "category": "societe",
       "slug": "etrennes-de-fin-d-annee-le-gouvernement-publie-un-bareme-d"
+    },
+    {
+      "id": "91d3760b9c8c",
+      "ref": "261228-05",
+      "title": "Serbie : Un professeur de chimie élu président avec 84 % des voix et deux tiers d'abstentionnaires polis",
+      "category": "monde",
+      "slug": "serbie-un-professeur-de-chimie-elu-president-avec-84-des"
     },
     {
       "id": "5ef4a84f223c",
@@ -80,26 +87,31 @@
     {
       "idx": 4,
       "hhmm": "11:10",
-      "status": "pending",
-      "attempts": 0
+      "attempts": 1,
+      "status": "published",
+      "startedAt": "2026-12-28T10:42:38.208Z",
+      "articleId": "91d3760b9c8c",
+      "publishedAt": "2026-12-28T10:42:38.208Z",
+      "topicId": "5178d7a8904e",
+      "lastError": null
     }
   ],
   "rejections": 1,
   "quarantined": 39,
   "api": {
-    "calls": 17,
-    "inputTokens": 56723,
-    "outputTokens": 27876,
-    "costUsd": 0.286078,
+    "calls": 23,
+    "inputTokens": 68513,
+    "outputTokens": 35051,
+    "costUsd": 0.354069,
     "dailyCapUsd": 1,
-    "monthCostUsd": 7.380462,
+    "monthCostUsd": 7.448453,
     "monthlyCapUsd": 15
   },
   "paused": false,
   "lastRun": {
-    "at": "2026-12-28T10:12:32.883Z",
-    "runId": "20261228101232-c2d0",
-    "published": 2,
+    "at": "2026-12-28T10:42:37.428Z",
+    "runId": "20261228104237-2cc2",
+    "published": 1,
     "stopped": null
   }
 }

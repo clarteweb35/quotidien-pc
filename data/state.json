@@ -12934,6 +12934,14 @@
       "seenAt": "2026-12-28T10:13:42.675Z",
       "status": "used",
       "usedAt": "2026-12-28T10:13:42.675Z"
+    },
+    "5178d7a8904e": {
+      "title": "En Serbie, Radomir Saicic, le candidat des étudiants, élu président au terme d’un scrutin sans suspense",
+      "url": "https://www.lemonde.fr/international/article/2026/12/27/en-serbie-radomir-saicic-le-candidat-des-etudiants-elu-president-selon-des-resultats-preliminaires_6825908_3210.html",
+      "category": "monde",
+      "seenAt": "2026-12-28T10:42:38.208Z",
+      "status": "used",
+      "usedAt": "2026-12-28T10:42:38.208Z"
     }
   },
   "slots": {
@@ -15218,13 +15226,22 @@
         "publishedAt": "2026-12-28T10:13:42.675Z",
         "topicId": "1237829bea93",
         "lastError": null
+      },
+      "4": {
+        "attempts": 1,
+        "status": "published",
+        "startedAt": "2026-12-28T10:42:38.208Z",
+        "articleId": "91d3760b9c8c",
+        "publishedAt": "2026-12-28T10:42:38.208Z",
+        "topicId": "5178d7a8904e",
+        "lastError": null
       }
     }
   },
   "lastRun": {
-    "at": "2026-12-28T10:12:32.883Z",
-    "runId": "20261228101232-c2d0",
-    "published": 2,
+    "at": "2026-12-28T10:42:37.428Z",
+    "runId": "20261228104237-2cc2",
+    "published": 1,
     "stopped": null
   },
   "caricatures": {
@@ -15532,6 +15549,11 @@
       "status": "published",
       "attempts": 1,
       "lastError": null
+    },
+    "2026-12-28": {
+      "status": "failed",
+      "attempts": 1,
+      "lastError": "image_indisponible"
     }
   }
 }

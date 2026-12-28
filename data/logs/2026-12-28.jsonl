@@ -128,3 +128,40 @@
 {"ts":"2026-12-28T10:15:22.870Z","runId":"20261228101232-c2d0","level":"info","event":"gemini.call","purpose":"judge","model":"gemini-3.5-flash-lite","inputTokens":994,"outputTokens":104,"costUsd":0.000558}
 {"ts":"2026-12-28T10:15:22.870Z","runId":"20261228101232-c2d0","level":"info","event":"judge.result","slot":"2026-12-28#3","attempt":2,"humor":7,"coherence":9,"risk":1,"issues":[]}
 {"ts":"2026-12-28T10:15:22.877Z","runId":"20261228101232-c2d0","level":"info","event":"publish.ok","slot":"2026-12-28#3","id":"5ef4a84f223c","slug":"tensions-internationales-quand-la-geopolitique-mondiale-s","url":"/articles/tensions-internationales-quand-la-geopolitique-mondiale-s/","attempt":2,"dryRun":false}
+{"ts":"2026-12-28T10:42:37.443Z","runId":"20261228104237-2cc2","level":"info","event":"cycle.start","date":"2026-12-28","due":["2026-12-28#4"],"remainingToday":1,"dryRun":false}
+{"ts":"2026-12-28T10:42:38.206Z","runId":"20261228104237-2cc2","level":"info","event":"collect.feed_ok","feed":"franceinfo-une","parsed":30,"kept":25}
+{"ts":"2026-12-28T10:42:38.206Z","runId":"20261228104237-2cc2","level":"info","event":"collect.feed_ok","feed":"lemonde-une","parsed":16,"kept":16}
+{"ts":"2026-12-28T10:42:38.206Z","runId":"20261228104237-2cc2","level":"info","event":"collect.feed_ok","feed":"liberation","parsed":20,"kept":20}
+{"ts":"2026-12-28T10:42:38.207Z","runId":"20261228104237-2cc2","level":"warn","event":"collect.feed_failed","feed":"france24","error":"HTTP 403"}
+{"ts":"2026-12-28T10:42:38.207Z","runId":"20261228104237-2cc2","level":"info","event":"collect.feed_ok","feed":"lemonde-politique","parsed":20,"kept":10}
+{"ts":"2026-12-28T10:42:38.207Z","runId":"20261228104237-2cc2","level":"info","event":"collect.feed_ok","feed":"franceinfo-politique","parsed":20,"kept":3}
+{"ts":"2026-12-28T10:42:38.207Z","runId":"20261228104237-2cc2","level":"info","event":"collect.feed_ok","feed":"lemonde-international","parsed":20,"kept":11}
+{"ts":"2026-12-28T10:42:38.207Z","runId":"20261228104237-2cc2","level":"info","event":"collect.feed_ok","feed":"lemonde-eco","parsed":20,"kept":3}
+{"ts":"2026-12-28T10:42:38.207Z","runId":"20261228104237-2cc2","level":"info","event":"collect.feed_ok","feed":"lemonde-pixels","parsed":20,"kept":1}
+{"ts":"2026-12-28T10:42:38.207Z","runId":"20261228104237-2cc2","level":"info","event":"collect.feed_ok","feed":"lemonde-culture","parsed":20,"kept":6}
+{"ts":"2026-12-28T10:42:38.207Z","runId":"20261228104237-2cc2","level":"info","event":"collect.feed_ok","feed":"lemonde-sport","parsed":20,"kept":1}
+{"ts":"2026-12-28T10:42:38.207Z","runId":"20261228104237-2cc2","level":"info","event":"collect.feed_ok","feed":"lemonde-planete","parsed":20,"kept":4}
+{"ts":"2026-12-28T10:42:38.208Z","runId":"20261228104237-2cc2","level":"info","event":"collect.done","items":100}
+{"ts":"2026-12-28T10:42:38.270Z","runId":"20261228104237-2cc2","level":"info","event":"topic.selection","slot":"2026-12-28#4","target":"sport","candidates":100,"rejected":1,"chosen":null}
+{"ts":"2026-12-28T10:42:38.931Z","runId":"20261228104237-2cc2","level":"info","event":"topic.selection","slot":"2026-12-28#4","target":null,"candidates":100,"rejected":15,"chosen":"En Serbie, Radomir Saicic, le candidat des étudiants, élu président au terme d’un scrutin sans suspense","score":5.5}
+{"ts":"2026-12-28T10:42:55.245Z","runId":"20261228104237-2cc2","level":"info","event":"gemini.call","purpose":"generate","model":"gemini-3.6-flash","inputTokens":4626,"outputTokens":2045,"costUsd":0.022277}
+{"ts":"2026-12-28T10:42:55.357Z","runId":"20261228104237-2cc2","level":"warn","event":"validate.deterministic_failed","slot":"2026-12-28#4","attempt":1,"issues":["chapo_trop_long"]}
+{"ts":"2026-12-28T10:43:36.580Z","runId":"20261228104237-2cc2","level":"info","event":"gemini.call","purpose":"generate","model":"gemini-3.6-flash","inputTokens":4676,"outputTokens":3565,"costUsd":0.033752}
+{"ts":"2026-12-28T10:43:37.530Z","runId":"20261228104237-2cc2","level":"info","event":"gemini.call","purpose":"judge","model":"gemini-3.5-flash-lite","inputTokens":952,"outputTokens":93,"costUsd":0.000518}
+{"ts":"2026-12-28T10:43:37.531Z","runId":"20261228104237-2cc2","level":"info","event":"judge.result","slot":"2026-12-28#4","attempt":2,"humor":8,"coherence":9,"risk":1,"issues":[]}
+{"ts":"2026-12-28T10:43:37.541Z","runId":"20261228104237-2cc2","level":"info","event":"publish.ok","slot":"2026-12-28#4","id":"91d3760b9c8c","slug":"serbie-un-professeur-de-chimie-elu-president-avec-84-des","url":"/articles/serbie-un-professeur-de-chimie-elu-president-avec-84-des/","attempt":2,"dryRun":false}
+{"ts":"2026-12-28T10:43:38.012Z","runId":"20261228104237-2cc2","level":"info","event":"collect.feed_ok","feed":"franceinfo-une","parsed":30,"kept":25}
+{"ts":"2026-12-28T10:43:38.012Z","runId":"20261228104237-2cc2","level":"info","event":"collect.feed_ok","feed":"lemonde-une","parsed":16,"kept":16}
+{"ts":"2026-12-28T10:43:38.012Z","runId":"20261228104237-2cc2","level":"info","event":"collect.feed_ok","feed":"liberation","parsed":20,"kept":20}
+{"ts":"2026-12-28T10:43:38.012Z","runId":"20261228104237-2cc2","level":"warn","event":"collect.feed_failed","feed":"france24","error":"HTTP 403"}
+{"ts":"2026-12-28T10:43:38.012Z","runId":"20261228104237-2cc2","level":"info","event":"collect.feed_ok","feed":"lemonde-politique","parsed":20,"kept":10}
+{"ts":"2026-12-28T10:43:38.012Z","runId":"20261228104237-2cc2","level":"info","event":"collect.feed_ok","feed":"franceinfo-politique","parsed":20,"kept":3}
+{"ts":"2026-12-28T10:43:38.012Z","runId":"20261228104237-2cc2","level":"info","event":"collect.feed_ok","feed":"lemonde-international","parsed":20,"kept":11}
+{"ts":"2026-12-28T10:43:38.012Z","runId":"20261228104237-2cc2","level":"info","event":"collect.feed_ok","feed":"lemonde-eco","parsed":20,"kept":3}
+{"ts":"2026-12-28T10:43:38.012Z","runId":"20261228104237-2cc2","level":"info","event":"collect.feed_ok","feed":"lemonde-pixels","parsed":20,"kept":1}
+{"ts":"2026-12-28T10:43:38.012Z","runId":"20261228104237-2cc2","level":"info","event":"collect.feed_ok","feed":"lemonde-culture","parsed":20,"kept":6}
+{"ts":"2026-12-28T10:43:38.012Z","runId":"20261228104237-2cc2","level":"info","event":"collect.feed_ok","feed":"lemonde-sport","parsed":20,"kept":1}
+{"ts":"2026-12-28T10:43:38.012Z","runId":"20261228104237-2cc2","level":"info","event":"collect.feed_ok","feed":"lemonde-planete","parsed":20,"kept":4}
+{"ts":"2026-12-28T10:44:11.981Z","runId":"20261228104237-2cc2","level":"info","event":"gemini.call","purpose":"caricature","model":"gemini-3.6-flash","inputTokens":290,"outputTokens":1391,"costUsd":0.010868}
+{"ts":"2026-12-28T10:44:16.185Z","runId":"20261228104237-2cc2","level":"info","event":"gemini.call","purpose":"image_judge","model":"gemini-3.5-flash-lite","inputTokens":1246,"outputTokens":81,"costUsd":0.000576}
+{"ts":"2026-12-28T10:44:16.185Z","runId":"20261228104237-2cc2","level":"warn","event":"image.rejected","slot":"caricature#2026-12-28","problems":["Presence of unreadable or fake text/signature at the bottom right corner."],"flags":{"person":false,"text":true,"photo":false,"disturbing":false}}

@@ -5,6 +5,11 @@ Formats : `.jpg`, `.png`, `.webp` · paysage 16:9 conseillé, 1280 px de large m
 
 ## Sans image (40)
 
+### `261228-05` — Serbie : Un professeur de chimie élu président avec 84 % des voix et deux tiers d'abstentionnaires polis
+- Rubrique : monde
+- Description suggérée : Un bureau de vote moderne en Serbie avec une urne transparente posée sur une table au milieu de béchers et d'éprouvettes de laboratoire. La salle est vaste et presque vide avec seulement deux électeurs aperçus de dos. Dessin de presse satirique.
+- Style conseillé : Illustration éditoriale de presse française, dessin à l'encre et aquarelle sur papier ivoire, trait expressif, palette sobre (noir, ivoire, rouge sombre, touches de couleur douce), composition lisible en format paysage.
+
 ### `261228-04` — Tensions internationales : Quand la géopolitique mondiale s'inspire enfin des querelles de copropriété
 - Rubrique : societe
 - Description suggérée : Un petit drone miniature en plastique posé sur une clôture en bois séparant deux jardins de pavillon, style dessin de presse humoristique.
@@ -198,11 +203,6 @@ Formats : `.jpg`, `.png`, `.webp` · paysage 16:9 conseillé, 1280 px de large m
 ### `261219-04` — Euro de handball : Le Centre du chaos appliqué valide la qualification des Bleues comme « modèle de désordre certifié »
 - Rubrique : sport
 - Description suggérée : Un tableau noir de vestiaire sportif recouvert d'un gribouillage inextricable de flèches rouges et bleues s'entrecroisant dans tous les sens, observé de dos par des joueuses de handball perplexes.
-- Style conseillé : Illustration éditoriale de presse française, dessin à l'encre et aquarelle sur papier ivoire, trait expressif, palette sobre (noir, ivoire, rouge sombre, touches de couleur douce), composition lisible en format paysage.
-
-### `261219-03` — Société : Pour favoriser la concurrence, une commune met aux enchères les autorisations de circuler en règle
-- Rubrique : societe
-- Description suggérée : Dessin de presse représentant des piétons en file d'attente devant un portique de sécurité avec des écrans lumineux affichant le cours boursier variable du droit de passer au vert.
 - Style conseillé : Illustration éditoriale de presse française, dessin à l'encre et aquarelle sur papier ivoire, trait expressif, palette sobre (noir, ivoire, rouge sombre, touches de couleur douce), composition lisible en format paysage.
 
 ## Déjà illustrés (0)
