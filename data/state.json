@@ -1,205 +1,6 @@
 {
   "version": 1,
   "topics": {
-    "28c0030b430b": {
-      "title": "Victime d'une cyberattaque, Maileva, une filiale du groupe La Poste, annonce un vol de données touchant 22 millions de personnes",
-      "url": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/victime-d-une-cyberattaque-maileva-une-filiale-du-groupe-la-poste-annonce-un-vol-de-donnees-touchant-22-millions-de-personnes_8282825.html#xtor=RSS-3-[lestitres]",
-      "category": "societe",
-      "seenAt": "2026-11-15T12:38:50.943Z",
-      "status": "excluded",
-      "reason": "sensitive"
-    },
-    "70d78d862f2f": {
-      "title": "Trois personnes placées en garde à vue après la découverte du corps d'une femme dans un garage en Seine-Saint-Denis",
-      "url": "https://www.franceinfo.fr/faits-divers/trois-personnes-placees-en-garde-a-vue-apres-la-decouverte-du-corps-d-une-femme-dans-un-garage-en-seine-saint-denis_8283485.html#xtor=RSS-3-[lestitres]",
-      "category": "societe",
-      "seenAt": "2026-11-15T12:38:50.943Z",
-      "status": "excluded",
-      "reason": "sensitive"
-    },
-    "1f2e24c5e916": {
-      "title": "Adolescent mortellement fauché dans le Puy-de-Dôme : le conducteur en fuite placé en garde à vue",
-      "url": "https://www.franceinfo.fr/faits-divers/adolescent-mortellement-fauche-dans-le-puy-de-dome-le-conducteur-en-fuite-place-en-garde-a-vue_8283338.html#xtor=RSS-3-[lestitres]",
-      "category": "societe",
-      "seenAt": "2026-11-15T12:38:50.943Z",
-      "status": "excluded",
-      "reason": "sensitive"
-    },
-    "f777e0d47e6f": {
-      "title": "Un important site industriel russe touché par des frappes attribuées à Kiev",
-      "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/un-important-site-industriel-russe-touche-par-des-frappes-attribuees-a-kiev_8283350.html#xtor=RSS-3-[lestitres]",
-      "category": "societe",
-      "seenAt": "2026-11-15T12:38:50.943Z",
-      "status": "excluded",
-      "reason": "sensitive"
-    },
-    "85e50c782fd2": {
-      "title": "Un feu se déclare dans une entreprise de peintures en Loire-Atlantique, les riverains invités à rester chez eux",
-      "url": "https://www.franceinfo.fr/faits-divers/incendie/un-feu-se-declare-dans-une-entreprise-de-peintures-en-loire-atlantique-les-riverains-invites-a-rester-chez-eux_8283464.html#xtor=RSS-3-[lestitres]",
-      "category": "societe",
-      "seenAt": "2026-11-15T12:38:50.943Z",
-      "status": "excluded",
-      "reason": "sensitive"
-    },
-    "8f478c4e4086": {
-      "title": "Matthieu Jalibert de retour dans le groupe du XV de France pour préparer le match du Championnat des nations contre l'Argentine",
-      "url": "https://www.franceinfo.fr/sports/rugby/coupe-d-automne-des-nations/matthieu-jalibert-de-retour-dans-le-groupe-du-xv-de-france-pour-preparer-le-match-du-championnat-des-nations-contre-l-argentine_8282549.html#xtor=RSS-3-[lestitres]",
-      "category": "societe",
-      "seenAt": "2026-11-15T12:38:50.943Z",
-      "status": "excluded",
-      "reason": "sensitive"
-    },
-    "b97027e6a9e3": {
-      "title": "Un homme de 19 ans tué par balle dans le quartier Montaudran à Toulouse",
-      "url": "https://www.franceinfo.fr/faits-divers/un-homme-de-19-ans-tue-par-balle-dans-le-quartier-montaudran-a-toulouse_8283344.html#xtor=RSS-3-[lestitres]",
-      "category": "societe",
-      "seenAt": "2026-11-15T12:38:50.943Z",
-      "status": "excluded",
-      "reason": "sensitive"
-    },
-    "16a228197b2e": {
-      "title": "Michel Destot, ancien maire PS de Grenoble et député de l'Isère, est mort à l'âge de 80ans",
-      "url": "https://france3-regions.franceinfo.fr/auvergne-rhone-alpes/isere/grenoble/michel-destot-ancien-maire-de-grenoble-est-mort-c-etait-un-passionne-un-homme-de-projet-un-pragmatique-3449853.html#xtor=RSS-3-[lestitres]",
-      "category": "societe",
-      "seenAt": "2026-11-15T12:38:50.943Z",
-      "status": "excluded",
-      "reason": "sensitive"
-    },
-    "5f01585af82c": {
-      "title": "Manifestation du 14 novembre : à Paris, 108 personnes placées en garde à vue, dont 38 mineurs",
-      "url": "https://www.franceinfo.fr/societe/manifestations/manifestation-du-14-novembre-a-paris-108-personnes-placees-en-garde-a-vue-dont-38-mineurs_8283458.html#xtor=RSS-3-[lestitres]",
-      "category": "societe",
-      "seenAt": "2026-11-15T12:38:50.943Z",
-      "status": "excluded",
-      "reason": "sensitive"
-    },
-    "71de3b43e450": {
-      "title": "EN DIRECT, guerre en Ukraine : les restrictions d’accès à Starshield persistent et empêchent Kiev de se protéger des attaques russes, dit Volodymyr Zelensky",
-      "url": "https://www.lemonde.fr/international/live/2026/11/15/en-direct-guerre-en-ukraine-l-emissaire-americain-jared-kushner-regrette-la-diffusion-de-positions-maximalistes-apres-les-negociations-avec-l-ukraine-et-la-russie_6810982_3210.html",
-      "category": "societe",
-      "seenAt": "2026-11-15T12:38:50.943Z",
-      "status": "excluded",
-      "reason": "sensitive"
-    },
-    "4c8c331d5d2d": {
-      "title": "« On reçoit des coups de fil avec des menaces de saisir un avocat » : quand les parents contestent les décisions scolaires dans les grandes écoles",
-      "url": "https://www.lemonde.fr/campus/article/2026/11/15/on-recoit-des-coups-de-fil-avec-des-menaces-de-saisir-un-avocat-quand-les-parents-contestent-les-decisions-scolaires-dans-les-grandes-ecoles_6811012_4401467.html",
-      "category": "societe",
-      "seenAt": "2026-11-15T12:38:50.943Z",
-      "status": "excluded",
-      "reason": "sensitive"
-    },
-    "7ab0603e925b": {
-      "title": "Menacée de disparition, l’UNRWA fait profil bas et prépare des coupes drastiques",
-      "url": "https://www.lemonde.fr/international/article/2026/11/15/menacee-de-disparition-l-unrwa-fait-profil-bas-et-prepare-des-coupes-drastiques_6810977_3210.html",
-      "category": "societe",
-      "seenAt": "2026-11-15T12:38:50.943Z",
-      "status": "excluded",
-      "reason": "sensitive"
-    },
-    "2d16409d3b0e": {
-      "title": "« Sans les thermes, Royat est morte » : le possible déremboursement des cures thermales menace un modèle déjà fragilisé",
-      "url": "https://www.lemonde.fr/economie/article/2026/11/15/sans-les-thermes-royat-est-morte-le-possible-deremboursement-des-cures-thermales-menace-un-modele-deja-fragilise_6811001_3234.html",
-      "category": "societe",
-      "seenAt": "2026-11-15T12:38:50.943Z",
-      "status": "excluded",
-      "reason": "sensitive"
-    },
-    "f951f7841ac4": {
-      "title": "A Moissac, la maison des enfants juifs est à vendre : « C’est grâce à elle qu’on a survécu. Vous n’imaginez pas comme on a été heureux ici »",
-      "url": "https://www.lemonde.fr/m-le-mag/article/2026/11/15/a-moissac-la-maison-des-enfants-juifs-est-a-vendre-c-est-grace-a-elle-qu-on-a-survecu-vous-n-imaginez-pas-comme-on-a-ete-heureux-ici_6810975_4500055.html",
-      "category": "societe",
-      "seenAt": "2026-11-15T12:38:50.943Z",
-      "status": "excluded",
-      "reason": "sensitive"
-    },
-    "8563886ce5b3": {
-      "title": "Sandra Wollner, réalisatrice d’« Everytime », une redoutable conteuse et artiste touche-à-tout",
-      "url": "https://www.lemonde.fr/culture/article/2026/11/15/sandra-wollner-realisatrice-d-everytime-une-redoutable-conteuse-et-artiste-touche-a-tout_6811011_3246.html",
-      "category": "societe",
-      "seenAt": "2026-11-15T12:38:50.943Z",
-      "status": "excluded",
-      "reason": "sensitive"
-    },
-    "82da54fd4096": {
-      "title": "Une filiale de la Poste piratée, 22 millions de personnes concernées",
-      "url": "https://www.liberation.fr/economie/une-filiale-de-la-poste-piratee-22-millions-de-personnes-concernees-20261115_YHARNQX345BADFNXBPGKU2FY6Y/",
-      "category": "societe",
-      "seenAt": "2026-11-15T12:38:50.943Z",
-      "status": "excluded",
-      "reason": "sensitive"
-    },
-    "836c48fc5f18": {
-      "title": "\"Inside Gaza\" de la réalisatrice Hélène Lam Trong prix du meilleur documentaire au festival Cinemania",
-      "url": "https://www.franceinfo.fr/culture/cinema/inside-gaza-de-la-realisatrice-helene-lam-trong-prix-du-meilleur-documentaire-au-festival-cinemania_8283296.html#xtor=RSS-3-[lestitres]",
-      "category": "societe",
-      "seenAt": "2026-11-15T12:38:50.943Z",
-      "status": "rejected"
-    },
-    "d02cc5d8df38": {
-      "title": "Jordanie : les assaillants de l'attaque contre l'église orthodoxe de Karak condamnés à mort",
-      "url": "https://www.france24.com/fr/moyen-orient/20261115-jordanie-assaillants-attaque-%C3%A9glise-orthodoxe-karak-peine-de-mort",
-      "category": "monde",
-      "seenAt": "2026-11-15T12:39:58.265Z",
-      "status": "excluded",
-      "reason": "sensitive"
-    },
-    "5ed7b251f36f": {
-      "title": "La cyberattaque d'une filiale de La Poste entraîne un vol de données touchant 22 millions de personnes",
-      "url": "https://www.france24.com/fr/france/20261114-la-cyberattaque-d-une-filiale-de-la-poste-entra%C3%AEne-un-vol-de-donn%C3%A9es-touchant-22-millions-de-personnes",
-      "category": "monde",
-      "seenAt": "2026-11-15T12:39:58.265Z",
-      "status": "excluded",
-      "reason": "sensitive"
-    },
-    "dd3ceb7b0e7e": {
-      "title": "Macron dénonce \"ceux qui veulent rationner\" l’aide à l’Ukraine et \"l’obliger à une paix injuste\"",
-      "url": "https://www.france24.com/fr/france/20261114-macron-d%C3%A9nonce-ceux-qui-veulent-rationner-l-aide-%C3%A0-l-ukraine-et-l-obliger-%C3%A0-une-paix-injuste",
-      "category": "monde",
-      "seenAt": "2026-11-15T12:39:58.265Z",
-      "status": "excluded",
-      "reason": "sensitive"
-    },
-    "2bdb7c6e6c33": {
-      "title": "Jordanie : trois hommes condamnés à mort pour l’attaque meurtrière d’une église orthodoxe en octobre",
-      "url": "https://www.lemonde.fr/international/article/2026/11/15/jordanie-trois-hommes-condamnes-a-mort-pour-l-attaque-meurtriere-d-une-eglise-orthodoxe-en-octobre_6810998_3210.html",
-      "category": "monde",
-      "seenAt": "2026-11-15T12:39:58.265Z",
-      "status": "excluded",
-      "reason": "sensitive"
-    },
-    "c4de47369d6c": {
-      "title": "Six mois d’épidémie d’Ebola en RDC : ils racontent leur vie en première ligne face au virus",
-      "url": "https://www.lemonde.fr/afrique/article/2026/11/15/six-mois-d-epidemie-d-ebola-en-rdc-ils-racontent-leur-vie-en-premiere-ligne-face-au-virus_6810987_3212.html",
-      "category": "monde",
-      "seenAt": "2026-11-15T12:39:58.265Z",
-      "status": "excluded",
-      "reason": "sensitive"
-    },
-    "20dc7ba1186c": {
-      "title": "L’Arabie saoudite, un royaume pris en étau entre deux guerres, débordé par l’escalade des rivalités régionales",
-      "url": "https://www.lemonde.fr/international/article/2026/11/15/l-arabie-saoudite-un-royaume-pris-en-etau-entre-deux-guerres-deborde-par-l-escalade-des-rivalites-regionales_6810988_3210.html",
-      "category": "monde",
-      "seenAt": "2026-11-15T12:39:58.265Z",
-      "status": "excluded",
-      "reason": "sensitive"
-    },
-    "498540ccd508": {
-      "title": "Un commandant de la branche militaire du Hamas tué dans une frappe dans le sud de la bande de Gaza",
-      "url": "https://www.lemonde.fr/international/article/2026/11/15/un-commandant-de-la-branche-militaire-du-hamas-tue-dans-une-frappe-dans-le-sud-de-la-bande-de-gaza_6810874_3210.html",
-      "category": "monde",
-      "seenAt": "2026-11-15T12:39:58.265Z",
-      "status": "excluded",
-      "reason": "sensitive"
-    },
-    "db1f0a9addf8": {
-      "title": "Guerre en Ukraine : Emmanuel Macron dénonce « ceux qui veulent rationner » l’aide à Kiev et « l’obliger à une paix injuste ». Retrouvez nos informations du 9 au 14 novembre.",
-      "url": "https://www.lemonde.fr/international/live/2026/11/14/en-direct-guerre-en-ukraine-emmanuel-macron-denonce-ceux-qui-veulent-rationner-l-aide-a-kiev-et-l-obliger-a-une-paix-injuste_6808609_3210.html",
-      "category": "monde",
-      "seenAt": "2026-11-15T12:39:58.265Z",
-      "status": "excluded",
-      "reason": "sensitive"
-    },
     "fb5a8472e978": {
       "title": "Ebola en RDC : l'épidémie a fait plus de 5400 mort en six mois",
       "url": "https://www.france24.com/fr/vid%C3%A9o/20261116-ebola-en-rdc-l-%C3%A9pid%C3%A9mie-a-fait-plus-de-5400-mort-en-six-mois",
@@ -12734,41 +12535,288 @@
       "seenAt": "2026-12-27T10:43:00.922Z",
       "status": "used",
       "usedAt": "2026-12-27T10:43:00.922Z"
+    },
+    "158438da700d": {
+      "title": "La vidange d'un canal en Meurthe-et-Moselle se poursuit pour retrouver Joy Valentin, une adolescente disparue",
+      "url": "https://www.franceinfo.fr/faits-divers/l-operation-de-vidange-d-un-canal-en-meurthe-et-moselle-se-poursuit-pour-retrouver-joy-valentin-une-adolescente-disparue_8346713.html#xtor=RSS-3-[lestitres]",
+      "category": "societe",
+      "seenAt": "2026-12-28T08:12:37.581Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "dc8d8860f9ca": {
+      "title": "\"Une ligne peu éloignée de celle de Benyamin Nétanyahou\" : quelle est la politique militaire de Gadi Eisenkot au Liban après la mort du chef militaire du Hezbollah ?",
+      "url": "https://www.franceinfo.fr/monde/proche-orient/liban/une-ligne-peu-eloignee-de-celle-de-benyamin-netanyahou-quelle-est-la-politique-militaire-de-gadi-eisenkot-au-liban-apres-la-mort-du-chef-militaire-du-hezbollah_8345843.html#xtor=RSS-3-[lestitres]",
+      "category": "societe",
+      "seenAt": "2026-12-28T08:12:37.581Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "2038d1e2b917": {
+      "title": "Un immeuble s'effondre en Allemagne, onze personnes portées disparues",
+      "url": "https://www.franceinfo.fr/monde/europe/allemagne/un-immeuble-s-effondre-en-allemagne-onze-personnes-portees-disparues_8346791.html#xtor=RSS-3-[lestitres]",
+      "category": "societe",
+      "seenAt": "2026-12-28T08:12:37.581Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "b8ce2cd377f1": {
+      "title": "En Ukraine, trois morts dans une frappe russe à Zaporijjia",
+      "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/en-ukraine-trois-morts-dans-une-frappe-russe-a-zaporijjia_8346758.html#xtor=RSS-3-[lestitres]",
+      "category": "societe",
+      "seenAt": "2026-12-28T08:12:37.581Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "8a6661563984": {
+      "title": "Une jeune baleine morte s'est échouée sur la plage de Bidart, dans les Pyrénées-Atlantiques",
+      "url": "https://www.franceinfo.fr/environnement/biodiversite/animaux/une-jeune-baleine-morte-s-est-echouee-sur-la-plage-de-bidart-dans-les-pyrenees-atlantiques_8346596.html#xtor=RSS-3-[lestitres]",
+      "category": "societe",
+      "seenAt": "2026-12-28T08:12:37.581Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "d659a0198d79": {
+      "title": "Faux billets, argent réclamé par des militaires chargés de la sécurité… Les premiers éléments de l'enquête après la bousculade mortelle au concert de Tiakola au Cameroun",
+      "url": "https://www.franceinfo.fr/monde/afrique/cameroun/faux-billets-argent-reclame-par-des-militaires-charges-de-la-securite-les-premiers-elements-de-l-enquete-apres-la-bousculade-mortelle-au-concert-de-tiakola-au-cameroun_8346686.html#xtor=RSS-3-[lestitres]",
+      "category": "societe",
+      "seenAt": "2026-12-28T08:12:37.581Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "0c18e0a4af55": {
+      "title": "La Grande-Motte : une fillette de 7 ans meurt après avoir été projetée d'un manège",
+      "url": "https://www.franceinfo.fr/replay-jt/france-2/20-heures/la-grande-motte-une-fillette-de-7-ans-meurt-apres-avoir-ete-projetee-d-un-manege_8346293.html#xtor=RSS-3-[lestitres]",
+      "category": "societe",
+      "seenAt": "2026-12-28T08:12:37.581Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "e746aee9163e": {
+      "title": "\"Je n'arrive pas à croire qu’on recule à ce point\" : aux Etats-Unis, la défiance vaccinale favorise le retour de la rougeole",
+      "url": "https://www.franceinfo.fr/replay-radio/le-choix-franceinfo/reportage-je-n-arrive-pas-a-croire-qu-on-recule-a-ce-point-aux-etats-unis-la-defiance-vaccinale-favorise-le-retour-de-la-rougeole_8318085.html#xtor=RSS-3-[lestitres]",
+      "category": "societe",
+      "seenAt": "2026-12-28T08:12:37.581Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "06409199c0a9": {
+      "title": "\"C'est le piéton qui est victime\" : à Lyon, ces places de stationnement, trop proches des passages piétons, vont bientôt devenir illégales",
+      "url": "https://www.franceinfo.fr/societe/securite-routiere/c-est-le-pieton-qui-est-victime-a-lyon-ces-places-de-stationnement-trop-proches-des-passages-pietons-vont-bientot-devenir-illegales_8346149.html#xtor=RSS-3-[lestitres]",
+      "category": "societe",
+      "seenAt": "2026-12-28T08:12:37.581Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "6623fb79f3dc": {
+      "title": "Le Japon exécute par pendaison deux condamnés à mort",
+      "url": "https://www.franceinfo.fr/monde/japon/le-japon-execute-par-pendaison-deux-condamnes-a-mort_8346638.html#xtor=RSS-3-[lestitres]",
+      "category": "societe",
+      "seenAt": "2026-12-28T08:12:37.581Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "437e0f1d3580": {
+      "title": "L’UE s’apprête à bannir le GNL russe, un embargo aux enjeux conséquents pour l’Europe et la Russie",
+      "url": "https://www.lemonde.fr/economie/article/2026/12/28/l-ue-s-apprete-a-bannir-le-gnl-russe-un-embargo-aux-enjeux-consequents-pour-l-europe-et-la-russie_6826031_3234.html",
+      "category": "societe",
+      "seenAt": "2026-12-28T08:12:37.581Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "707556a2dfaa": {
+      "title": "Les Etats-Unis relancent la « guerre des fromages » en encourageant les imitations américaines de produits européens dans les pays tiers",
+      "url": "https://www.lemonde.fr/economie/article/2026/12/28/les-etats-unis-relancent-la-guerre-des-fromages-en-encourageant-les-imitations-americaines-de-produits-europeens-dans-les-pays-tiers_6826029_3234.html",
+      "category": "societe",
+      "seenAt": "2026-12-28T08:12:37.581Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "f81b1ffe79b3": {
+      "title": "Au Liban, le Hezbollah jure de poursuivre le combat après la mort de son chef militaire ; des routes de nouveau bloquées",
+      "url": "https://www.lemonde.fr/international/article/2026/12/27/au-liban-le-hezbollah-jure-de-poursuivre-le-combat-apres-la-mort-de-son-commandant-tue-par-une-frappe-israelienne_6825907_3210.html",
+      "category": "societe",
+      "seenAt": "2026-12-28T08:12:37.581Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "d5f63e444c7f": {
+      "title": "Le Cameroun sidéré après la bousculade meurtrière lors d’un concert du rappeur français Tiakola",
+      "url": "https://www.lemonde.fr/international/article/2026/12/27/le-cameroun-sidere-apres-la-bousculade-meurtriere-lors-d-un-concert-du-rappeur-francais-tiakola_6825902_3210.html",
+      "category": "societe",
+      "seenAt": "2026-12-28T08:12:37.581Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "dbf72d1e63b5": {
+      "title": "Disparition de Joy Valentin en Meurthe-et-Moselle : les recherches se poursuivent avec une vaste opération de vidange d’un canal",
+      "url": "https://www.lemonde.fr/societe/article/2026/12/27/disparition-de-joy-valentin-en-meurthe-et-moselle-les-recherches-se-poursuivent-avec-une-vaste-operation-de-vidange-d-un-canal_6825864_3225.html",
+      "category": "societe",
+      "seenAt": "2026-12-28T08:12:37.581Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "a240f904ff22": {
+      "title": "Bangladesh : Sheikh Hasina, ancienne première ministre exilée en Inde, déclare vouloir rentrer dans son pays pour « rétablir la démocratie »",
+      "url": "https://www.lemonde.fr/international/article/2026/12/28/bangladesh-sheikh-hasina-ancienne-premiere-ministre-exilee-en-inde-declare-vouloir-rentrer-dans-son-pays-pour-retablir-la-democratie_6826039_3210.html",
+      "category": "societe",
+      "seenAt": "2026-12-28T08:12:37.581Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "9190b331cab7": {
+      "title": "Cyberattaque contre Mistral AI : enquête en cours à la section cybercriminalité du parquet de Paris",
+      "url": "https://www.liberation.fr/economie/economie-numerique/le-champion-francais-de-lintelligence-artificielle-mistral-ai-victime-dune-cyberattaque-20261227_RJ4GHAD7QZELFAG5DJ5K47J3FM/",
+      "category": "societe",
+      "seenAt": "2026-12-28T08:12:37.581Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "cc023e8915f4": {
+      "title": "Ghosting : «Cette disparition réveille une blessure ancienne, vieille de quarante ans»",
+      "url": "https://www.liberation.fr/lifestyle/intimites/ghosting-cette-disparition-reveille-une-blessure-ancienne-vieille-de-quarante-ans-20261228_43BLXELZG5HMZMTORELOESTNQM/",
+      "category": "societe",
+      "seenAt": "2026-12-28T08:12:37.581Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "c3c0270073f2": {
+      "title": "Frappes israéliennes au Liban : «Le Hezbollah est très affaibli»",
+      "url": "https://www.liberation.fr/international/moyen-orient/frappes-israeliennes-au-liban-le-hezbollah-est-tres-affaibli-20261227_AOGCRGXY3FFKHENGCUDZJP7BQQ/",
+      "category": "societe",
+      "seenAt": "2026-12-28T08:12:37.581Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "78c3f0a6120a": {
+      "title": "Concert de Tiakola au Cameroun : le bilan de la bousculade grimpe à au moins 21 morts et 31 blessés",
+      "url": "https://www.liberation.fr/international/afrique/concert-de-tiakola-au-cameroun-une-bousculade-fait-au-moins-neuf-morts-20261227_KSHSZWHGANACXHA6AHIXWXLXUQ/",
+      "category": "societe",
+      "seenAt": "2026-12-28T08:12:37.581Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "341a2d838f9e": {
+      "title": "«On a éveillé des consciences qui étaient en dormance» : la marche antiraciste entamée à Marseille est arrivée à Trappes",
+      "url": "https://www.liberation.fr/societe/on-a-eveille-des-consciences-qui-etaient-en-dormance-la-marche-antiraciste-de-800-kilometres-entamee-a-marseille-est-arrivee-a-trappes-20261227_AHCU7YTOHBFPZEHPSRWBP4MBJ4/",
+      "category": "societe",
+      "seenAt": "2026-12-28T08:12:37.581Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "09356e1776d9": {
+      "title": "17 octobre, affaire Lyhanna, éclipse, municipales… Ce qui a marqué l’année 2026 en France",
+      "url": "https://www.liberation.fr/plus/numeros-speciaux/17-octobre-affaire-lyhanna-eclipse-municipales-ce-qui-a-marque-lannee-2026-en-france-20261227_OT3VBS2N4NH2RABYGD5IIN22BA/",
+      "category": "societe",
+      "seenAt": "2026-12-28T08:12:37.581Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "f99f9d4e8070": {
+      "title": "\"Marcher, c'est faire nation\" : la marche de 800 km contre le racisme est arrivée à Trappes",
+      "url": "https://www.france24.com/fr/france/20261228-marcher-c-est-faire-nation-la-marche-de-800-km-contre-le-racisme-est-arriv%C3%A9e-%C3%A0-trappes",
+      "category": "monde",
+      "seenAt": "2026-12-28T08:12:37.581Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "855cf540ad5a": {
+      "title": "Après la bousculade mortelle au Cameroun, les organisateurs du concert de Tiakola appréhendés",
+      "url": "https://www.france24.com/fr/afrique/20261228-apr%C3%A8s-la-bousculade-mortelle-au-cameroun-les-organisateurs-du-concert-de-tiakola-appr%C3%A9hend%C3%A9s",
+      "category": "monde",
+      "seenAt": "2026-12-28T08:12:37.581Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "091fb1c7004f": {
+      "title": "L'ex-dirigeante exilée Sheikh Hasina dit s'être vu refuser l'entrée au Bangladesh",
+      "url": "https://www.france24.com/fr/asie-pacifique/20261228-bangladesh-apres-plus-de-deux-ans-exil-ex-premiere-ministre-sheikh-hasina-arrive-frontiere",
+      "category": "monde",
+      "seenAt": "2026-12-28T08:12:37.581Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "3937c683d7ba": {
+      "title": "En Haïti, deux ex-présidents et la veuve de Jovenel Moïse écartés de la course présidentielle",
+      "url": "https://www.france24.com/fr/am%C3%A9riques/20261228-haiti-candidats-michel-matelly-jocelerme-privert-martine-moise-ecartes-course-presidentielle",
+      "category": "monde",
+      "seenAt": "2026-12-28T08:12:37.581Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "dfa68c275468": {
+      "title": "Tiakola annule sa tournée africaine après la mort de 21 personnes avant son concert",
+      "url": "https://www.france24.com/fr/%C3%A9missions/journal-de-l-afrique/20261227-tiakola-annule-sa-tourn%C3%A9e-africaine-apr%C3%A8s-la-mort-de-21-personnes-avant-son-concert",
+      "category": "monde",
+      "seenAt": "2026-12-28T08:12:37.581Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "e06785b0b408": {
+      "title": "Guerre en Ukraine : la Russie frappe Kiev en plein jour, au moins un mort",
+      "url": "https://www.france24.com/fr/europe/20261227-guerre-ukraine-russie-frappe-kiev-en-plein-jour-mort-arm%C3%A9e-missiles-balistiques-escalade",
+      "category": "monde",
+      "seenAt": "2026-12-28T08:12:37.581Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "3c3fbe90d6e6": {
+      "title": "En Serbie, faible participation à la présidentielle après les explosions",
+      "url": "https://www.france24.com/fr/vid%C3%A9o/20261227-en-serbie-faible-participation-%C3%A0-la-pr%C3%A9sidentielle-apr%C3%A8s-les-explosions",
+      "category": "monde",
+      "seenAt": "2026-12-28T08:12:37.581Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "53c7ab0de19e": {
+      "title": "France : une marche Marseille-Trappes de 800km en hommage à Pengo Bossio Wangi",
+      "url": "https://www.france24.com/fr/vid%C3%A9o/20261227-france-une-marche-marseille-trappes-de-800km-en-hommage-%C3%A0-pengo-bossio-wangi",
+      "category": "monde",
+      "seenAt": "2026-12-28T08:12:37.581Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "fa2693237e23": {
+      "title": "Sheikh Hasina, ex-Première ministre du Bangladesh, menacée d'arrestation à son retour",
+      "url": "https://www.france24.com/fr/asie-pacifique/20261227-sheikh-hasina-ex-premi%C3%A8re-ministre-du-bangladesh-menac%C3%A9e-d-arrestation-%C3%A0-son-retour",
+      "category": "monde",
+      "seenAt": "2026-12-28T08:12:37.581Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "d34445b62128": {
+      "title": "EN DIRECT, guerre en Ukraine : trois personnes tuées dans une frappe russe à Zaporijia au cours de la nuit",
+      "url": "https://www.lemonde.fr/international/live/2026/12/28/en-direct-guerre-en-ukraine-trois-personnes-tuees-dans-une-frappe-russe-a-zaporijia-au-cours-de-la-nuit_6825724_3210.html",
+      "category": "monde",
+      "seenAt": "2026-12-28T08:12:37.581Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "efcfb41fd088": {
+      "title": "A Gaza, des bombardements israéliens tuent quatre Palestiniens, selon la défense civile",
+      "url": "https://www.lemonde.fr/international/article/2026/12/27/a-gaza-des-bombardements-israeliens-tuent-quatre-palestiniens-selon-la-defense-civile_6825899_3210.html",
+      "category": "monde",
+      "seenAt": "2026-12-28T08:12:37.581Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "0ed1859020c4": {
+      "title": "En images. Au concert de Tiakola à Yaoundé, au moins 21 personnes décèdent dans une bousculade",
+      "url": "https://www.lemonde.fr/flux-video-immersif/video/2026/12/27/en-images-au-concert-de-tiakola-au-moins-21-personnes-decedent-dans-une-bousculade_6825893_6717263.html",
+      "category": "monde",
+      "seenAt": "2026-12-28T08:12:37.581Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "a72439f001ab": {
+      "title": "Les Etats-Unis ont lancé \"une frappe de précision\" contre Cuba, annonce Donald Trump",
+      "url": "https://www.franceinfo.fr/monde/cuba/les-etats-unis-ont-lance-une-frappe-de-precision-contre-cuba-annonce-donald-trump_8346746.html#xtor=RSS-3-[lestitres]",
+      "category": "editos",
+      "seenAt": "2026-12-28T08:12:37.581Z",
+      "status": "rejected"
     }
   },
   "slots": {
-    "2026-10-28": {
-      "0": {
-        "attempts": 0,
-        "status": "abandoned",
-        "lastError": "fenetre_de_rattrapage_depassee"
-      },
-      "1": {
-        "attempts": 0,
-        "status": "abandoned",
-        "lastError": "fenetre_de_rattrapage_depassee"
-      },
-      "2": {
-        "attempts": 1,
-        "status": "published",
-        "startedAt": "2026-10-28T11:14:22.525Z",
-        "articleId": "91c0de4493bc",
-        "publishedAt": "2026-10-28T11:14:22.525Z",
-        "topicId": "eba76356a3fe",
-        "lastError": null
-      },
-      "3": {
-        "attempts": 1,
-        "status": "abandoned",
-        "startedAt": "2026-10-28T11:14:48.455Z",
-        "lastError": "gemini_unavailable: Gemini indisponible apres 2 tentatives (503): {\"error\":{\"code\":503,\"message\":\"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\"status\":\"UNAVAILABLE\"}}"
-      },
-      "4": {
-        "attempts": 0,
-        "status": "abandoned",
-        "lastError": "fenetre_de_rattrapage_depassee"
-      }
-    },
     "2026-10-29": {
       "0": {
         "attempts": 0,
@@ -15013,12 +15061,20 @@
         "topicId": "82800d768569",
         "lastError": null
       }
+    },
+    "2026-12-28": {
+      "0": {
+        "attempts": 1,
+        "status": "failed",
+        "startedAt": "2026-12-28T08:12:37.581Z",
+        "lastError": "corps_trop_court"
+      }
     }
   },
   "lastRun": {
-    "at": "2026-12-27T10:42:37.925Z",
-    "runId": "20261227104237-f819",
-    "published": 1,
+    "at": "2026-12-28T08:12:36.751Z",
+    "runId": "20261228081236-7407",
+    "published": 0,
     "stopped": null
   },
   "caricatures": {

@@ -3483,6 +3483,94 @@
       "judge": null,
       "status": "quarantined",
       "retries": 0
+    },
+    {
+      "id": "626c6c9b6860",
+      "createdAt": "2026-12-28T08:12:37.581Z",
+      "slotKey": "2026-12-28#0",
+      "topic": {
+        "id": "a72439f001ab",
+        "title": "Les Etats-Unis ont lancé \"une frappe de précision\" contre Cuba, annonce Donald Trump",
+        "summary": "En cas de réplique cubaine, \"une attaque beaucoup plus puissante et grave leur sera imposée\", ajoute le président américain, qui précise que la frappe a \"détruit l'installation militaire et le chantier naval dans le port de La Havane\".",
+        "url": "https://www.franceinfo.fr/monde/cuba/les-etats-unis-ont-lance-une-frappe-de-precision-contre-cuba-annonce-donald-trump_8346746.html#xtor=RSS-3-[lestitres]",
+        "publishedAt": "2026-12-28T07:41:36.000Z",
+        "feedId": "franceinfo-une",
+        "sourceName": "franceinfo",
+        "category": "editos",
+        "score": 7.5,
+        "kind": "news",
+        "forcedCategory": "editos"
+      },
+      "article": {
+        "status": "ready_for_review",
+        "rejection_reason": "",
+        "title": "ÉDITO – Saluons la rigueur typographique des communiqués de frappes ciblées",
+        "chapo": "Lorsqu'un communiqué présidentiel annonce une frappe de précision, le monde civilisé se doit de valider l'alignement géométrique des mots plutôt que d'en discuter la pertinence. Une démonstration de clarté administrative qui force le respect.",
+        "category": "editos",
+        "tags": [
+          "édito",
+          "diplomatie",
+          "communiqué",
+          "états-unis",
+          "cuba"
+        ],
+        "seo_description": "Jean-Eudes de la Manchette décrypte l'importance cruciale de la grammaire et des communiqués officiels dans la diplomatie internationale contemporaine.",
+        "angle": "Soutenir que l'élément le plus remarquable d'une frappe militaire est la concision synthétique du communiqué officiel qui l'annonce.",
+        "fictional_elements": [
+          "L'évaluation de la politique internationale sous l'angle de la ponctuation et du découpage en paragraphes",
+          "La proposition de faire relire les annonces de diplomatie par le comité de rédaction du journal"
+        ],
+        "author": "Jean-Eudes de la Manchette",
+        "image_prompt": "Un éditorialiste en costume ajusté ajustant son nœud papillon devant une grande carte du monde couverte de ratures au crayon rouge, style dessin de presse.",
+        "image_alt": "Dessin de presse montrant un homme en costume annotant une carte du monde avec un crayon.",
+        "quality_checks": {
+          "facts_verified": true,
+          "fiction_clearly_satirical": true,
+          "no_invented_quotes": true,
+          "no_personal_attack": true,
+          "original_angle": true,
+          "no_known_duplicate": true
+        },
+        "body": [
+          {
+            "kind": "p",
+            "text": "Il y a des matins où les affaires du monde retrouvent enfin une élégance formelle que l'on croyait perdue sous le poids des circonvolutions de la diplomatie à l'ancienne. En découvrant la publication d'un communiqué annonçant une frappe militaire ciblée dans les Caraïbes, mon sang d'éditorialiste n'a fait qu'un tour. Enfin une communication d'État qui va droit au but, débarrassée des métaphores douteuses et des adjectifs de remplissage."
+          },
+          {
+            "kind": "h2",
+            "text": "La victoire de la concision sur le bavardage"
+          },
+          {
+            "kind": "p",
+            "text": "Pendant des décennies, nous avons subi des dépêches maritimes interminables, rédigées dans une syntaxe hésitante par des comités de rédaction anxieux. Ici, la proposition est claire, le verbe est à l'action et le sujet ne tremble pas. On appréciera tout particulièrement l'emploi de phrases courtes qui permettent aux commentateurs de plateau de respirer entre deux affirmations péremptoires."
+          },
+          {
+            "kind": "p",
+            "text": "Certains esprits chagrins chercheront sans doute à analyser les enjeux géopolitiques sous-jacents ou la géographie du port concerné. Mais ce serait passer à côté de l'essentiel : la perfection de l'alignement des paragraphes. Une frappe qualifiée de précision est avant tout une annonce dont la mise en page ne souffre aucun espace superflu."
+          },
+          {
+            "kind": "h2",
+            "text": "Vers un barème de notation de la syntaxe diplomatique"
+          },
+          {
+            "kind": "p",
+            "text": "J'exhorte l'ensemble des grandes puissances à adopter ce standard minimal. Si chaque annonce officielle se tenait désormais en trois phrases bien balancées, la planète économiserait un temps précieux en débats de fin de soirée."
+          },
+          {
+            "kind": "p",
+            "text": "Soyons lucides : en diplomatie comme au Quotidien Presque Certain, le style prime toujours sur les circonstances. Quand la forme atteint une telle sobriété rédactionnelle, il convient de poser son stylo et de saluer l'effort de brièveté."
+          }
+        ]
+      },
+      "issues": [
+        {
+          "code": "corps_trop_court",
+          "msg": "Corps: 266 mots (minimum 280)"
+        }
+      ],
+      "judge": null,
+      "status": "quarantined",
+      "retries": 0
     }
   ],
   "history": [
@@ -3973,6 +4061,18 @@
       ],
       "messages": [
         "Generation interrompue (finishReason=MAX_TOKENS)"
+      ]
+    },
+    {
+      "ts": "2026-12-28T08:12:37.581Z",
+      "slot": "2026-12-28#0",
+      "topic": "Les Etats-Unis ont lancé \"une frappe de précision\" contre Cuba, annonce Donald Trump",
+      "stage": "validation",
+      "reasons": [
+        "corps_trop_court"
+      ],
+      "messages": [
+        "Corps: 266 mots (minimum 280)"
       ]
     }
   ]

@@ -1,0 +1,58 @@
+{
+  "date": "2026-12-28",
+  "target": 5,
+  "publishedCount": 0,
+  "articles": [],
+  "slots": [
+    {
+      "idx": 0,
+      "hhmm": "09:10",
+      "attempts": 1,
+      "status": "failed",
+      "startedAt": "2026-12-28T08:12:37.581Z",
+      "lastError": "corps_trop_court"
+    },
+    {
+      "idx": 1,
+      "hhmm": "09:40",
+      "status": "pending",
+      "attempts": 0
+    },
+    {
+      "idx": 2,
+      "hhmm": "10:10",
+      "status": "pending",
+      "attempts": 0
+    },
+    {
+      "idx": 3,
+      "hhmm": "10:40",
+      "status": "pending",
+      "attempts": 0
+    },
+    {
+      "idx": 4,
+      "hhmm": "11:10",
+      "status": "pending",
+      "attempts": 0
+    }
+  ],
+  "rejections": 1,
+  "quarantined": 39,
+  "api": {
+    "calls": 2,
+    "inputTokens": 9644,
+    "outputTokens": 4645,
+    "costUsd": 0.049304,
+    "dailyCapUsd": 1,
+    "monthCostUsd": 7.143688,
+    "monthlyCapUsd": 15
+  },
+  "paused": false,
+  "lastRun": {
+    "at": "2026-12-28T08:12:36.751Z",
+    "runId": "20261228081236-7407",
+    "published": 0,
+    "stopped": null
+  }
+}
