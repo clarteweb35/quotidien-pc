@@ -13298,7 +13298,7 @@
       "title": "Dans « Les Cœurs affamés », Nanni Moretti renoue avec la fantaisie en faisant le plein de sentiments",
       "url": "https://www.lemonde.fr/culture/article/2026/12/29/dans-les-c-urs-affames-nanni-moretti-renoue-avec-la-fantaisie-en-faisant-le-plein-de-sentiments_6826202_3246.html",
       "category": "culture",
-      "seenAt": "2026-12-29T11:42:34.005Z",
+      "seenAt": "2026-12-29T13:26:32.699Z",
       "status": "in_progress"
     },
     "e72aa989700c": {
@@ -15606,16 +15606,16 @@
         "topicId": "f080b39bd1d9"
       },
       "4": {
-        "attempts": 2,
+        "attempts": 3,
         "status": "failed",
-        "startedAt": "2026-12-29T11:42:34.005Z",
+        "startedAt": "2026-12-29T13:26:32.699Z",
         "lastError": "quota: Quota Gemini epuise ou limite de debit (HTTP 429): {\"error\":{\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. "
       }
     }
   },
   "lastRun": {
-    "at": "2026-12-29T11:42:33.392Z",
-    "runId": "20261229114233-60d9",
+    "at": "2026-12-29T13:26:32.302Z",
+    "runId": "20261229132632-8aaa",
     "published": 0,
     "stopped": "quota"
   },

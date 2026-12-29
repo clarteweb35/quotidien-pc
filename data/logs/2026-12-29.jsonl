@@ -238,3 +238,20 @@
 {"ts":"2026-12-29T11:43:25.131Z","runId":"20261229114233-60d9","level":"warn","event":"caricature.fallback_model","from":"gemini-3.6-flash","to":"gemini-3.8-flash"}
 {"ts":"2026-12-29T11:43:26.565Z","runId":"20261229114233-60d9","level":"warn","event":"gemini.retry","purpose":"caricature","status":503,"attempt":1,"delayMs":4309}
 {"ts":"2026-12-29T11:43:44.216Z","runId":"20261229114233-60d9","level":"warn","event":"caricature.error","date":"2026-12-29","error":"Gemini indisponible apres 2 tentatives (503): {\"error\":{\"code\":503,\"message\":\"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\"status"}
+{"ts":"2026-12-29T13:26:32.328Z","runId":"20261229132632-8aaa","level":"info","event":"cycle.start","date":"2026-12-29","due":["2026-12-29#4"],"remainingToday":1,"dryRun":false}
+{"ts":"2026-12-29T13:26:32.697Z","runId":"20261229132632-8aaa","level":"info","event":"collect.feed_ok","feed":"franceinfo-une","parsed":29,"kept":25}
+{"ts":"2026-12-29T13:26:32.697Z","runId":"20261229132632-8aaa","level":"info","event":"collect.feed_ok","feed":"lemonde-une","parsed":16,"kept":15}
+{"ts":"2026-12-29T13:26:32.697Z","runId":"20261229132632-8aaa","level":"info","event":"collect.feed_ok","feed":"liberation","parsed":20,"kept":20}
+{"ts":"2026-12-29T13:26:32.697Z","runId":"20261229132632-8aaa","level":"info","event":"collect.feed_ok","feed":"france24","parsed":24,"kept":24}
+{"ts":"2026-12-29T13:26:32.697Z","runId":"20261229132632-8aaa","level":"info","event":"collect.feed_ok","feed":"lemonde-politique","parsed":20,"kept":15}
+{"ts":"2026-12-29T13:26:32.698Z","runId":"20261229132632-8aaa","level":"info","event":"collect.feed_ok","feed":"franceinfo-politique","parsed":20,"kept":7}
+{"ts":"2026-12-29T13:26:32.698Z","runId":"20261229132632-8aaa","level":"info","event":"collect.feed_ok","feed":"lemonde-international","parsed":20,"kept":13}
+{"ts":"2026-12-29T13:26:32.698Z","runId":"20261229132632-8aaa","level":"info","event":"collect.feed_ok","feed":"lemonde-eco","parsed":20,"kept":14}
+{"ts":"2026-12-29T13:26:32.698Z","runId":"20261229132632-8aaa","level":"info","event":"collect.feed_ok","feed":"lemonde-pixels","parsed":20,"kept":2}
+{"ts":"2026-12-29T13:26:32.698Z","runId":"20261229132632-8aaa","level":"info","event":"collect.feed_ok","feed":"lemonde-culture","parsed":20,"kept":7}
+{"ts":"2026-12-29T13:26:32.698Z","runId":"20261229132632-8aaa","level":"info","event":"collect.feed_ok","feed":"lemonde-sport","parsed":20,"kept":2}
+{"ts":"2026-12-29T13:26:32.698Z","runId":"20261229132632-8aaa","level":"info","event":"collect.feed_ok","feed":"lemonde-planete","parsed":20,"kept":7}
+{"ts":"2026-12-29T13:26:32.698Z","runId":"20261229132632-8aaa","level":"info","event":"collect.done","items":151}
+{"ts":"2026-12-29T13:26:32.842Z","runId":"20261229132632-8aaa","level":"info","event":"topic.selection","slot":"2026-12-29#4","target":"culture","candidates":151,"rejected":3,"chosen":"Dans « Les Cœurs affamés », Nanni Moretti renoue avec la fantaisie en faisant le plein de sentiments","score":4.5}
+{"ts":"2026-12-29T13:26:35.628Z","runId":"20261229132632-8aaa","level":"warn","event":"gemini.retry","purpose":"generate","status":503,"attempt":1,"delayMs":4114}
+{"ts":"2026-12-29T13:26:39.837Z","runId":"20261229132632-8aaa","level":"error","event":"cycle.stopped","reason":"quota","error":"Quota Gemini epuise ou limite de debit (HTTP 429): {\"error\":{\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. "}
