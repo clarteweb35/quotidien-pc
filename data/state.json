@@ -13211,8 +13211,24 @@
       "title": "Dans les Yvelines, des retraités expulsés de leur résidence pour seniors",
       "url": "https://www.franceinfo.fr/sante/senior/dans-les-yvelines-des-retraites-expulses-de-leur-residence-pour-seniors_8347613.html#xtor=RSS-3-[lestitres]",
       "category": "societe",
-      "seenAt": "2026-12-29T08:42:40.142Z",
+      "seenAt": "2026-12-29T09:12:38.605Z",
       "status": "in_progress"
+    },
+    "44379a1b0f2e": {
+      "title": "Le narcotrafiquant Mouez Kattoursi, remis en liberté à la suite d'une erreur des magistrats, a disparu",
+      "url": "https://www.franceinfo.fr/societe/justice/le-narcotrafiquant-mouez-kattoursi-remis-en-liberte-a-la-suite-d-une-erreur-de-la-justice-a-disparu_8347511.html#xtor=RSS-3-[lestitres]",
+      "category": "societe",
+      "seenAt": "2026-12-29T09:12:38.605Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "5779aa72ef42": {
+      "title": "Le Royaume-Uni interdit à vie la vente de tabac aux générations nées à partir de 2009",
+      "url": "https://www.franceinfo.fr/replay-radio/le-tour-de-la-question/le-royaume-uni-interdit-a-vie-la-vente-de-tabac-aux-generations-nees-a-partir-de-2009_8346674.html#xtor=RSS-3-[lestitres]",
+      "category": "societe",
+      "seenAt": "2026-12-29T09:12:38.605Z",
+      "status": "excluded",
+      "reason": "sensitive"
     }
   },
   "slots": {
@@ -15484,16 +15500,16 @@
         "lastError": null
       },
       "1": {
-        "attempts": 1,
+        "attempts": 2,
         "status": "failed",
-        "startedAt": "2026-12-29T08:42:40.142Z",
+        "startedAt": "2026-12-29T09:12:38.605Z",
         "lastError": "gemini_unavailable: Gemini indisponible apres 2 tentatives (503): {\"error\":{\"code\":503,\"message\":\"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\"status\":\"UNAVAILABLE\"}}"
       }
     }
   },
   "lastRun": {
-    "at": "2026-12-29T08:42:39.379Z",
-    "runId": "20261229084239-d55b",
+    "at": "2026-12-29T09:12:37.774Z",
+    "runId": "20261229091237-9a1a",
     "published": 0,
     "stopped": "gemini_unavailable"
   },
