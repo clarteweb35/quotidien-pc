@@ -20,3 +20,23 @@
 {"ts":"2026-12-29T08:14:36.703Z","runId":"20261229081250-eb3c","level":"info","event":"gemini.call","purpose":"judge","model":"gemini-3.5-flash-lite","inputTokens":1008,"outputTokens":104,"costUsd":0.000562}
 {"ts":"2026-12-29T08:14:36.703Z","runId":"20261229081250-eb3c","level":"info","event":"judge.result","slot":"2026-12-29#0","attempt":1,"humor":7,"coherence":8,"risk":2,"issues":[]}
 {"ts":"2026-12-29T08:14:36.712Z","runId":"20261229081250-eb3c","level":"info","event":"publish.ok","slot":"2026-12-29#0","id":"683b906481b4","slug":"edito-la-liberte-totale-sous-haute-surveillance-militaire","url":"/articles/edito-la-liberte-totale-sous-haute-surveillance-militaire/","attempt":1,"dryRun":false}
+{"ts":"2026-12-29T08:42:39.405Z","runId":"20261229084239-d55b","level":"info","event":"cycle.start","date":"2026-12-29","due":["2026-12-29#1"],"remainingToday":4,"dryRun":false}
+{"ts":"2026-12-29T08:42:40.140Z","runId":"20261229084239-d55b","level":"info","event":"collect.feed_ok","feed":"franceinfo-une","parsed":31,"kept":25}
+{"ts":"2026-12-29T08:42:40.140Z","runId":"20261229084239-d55b","level":"info","event":"collect.feed_ok","feed":"lemonde-une","parsed":16,"kept":16}
+{"ts":"2026-12-29T08:42:40.140Z","runId":"20261229084239-d55b","level":"info","event":"collect.feed_ok","feed":"liberation","parsed":20,"kept":20}
+{"ts":"2026-12-29T08:42:40.140Z","runId":"20261229084239-d55b","level":"info","event":"collect.feed_ok","feed":"france24","parsed":24,"kept":24}
+{"ts":"2026-12-29T08:42:40.141Z","runId":"20261229084239-d55b","level":"info","event":"collect.feed_ok","feed":"lemonde-politique","parsed":20,"kept":10}
+{"ts":"2026-12-29T08:42:40.141Z","runId":"20261229084239-d55b","level":"info","event":"collect.feed_ok","feed":"franceinfo-politique","parsed":20,"kept":6}
+{"ts":"2026-12-29T08:42:40.141Z","runId":"20261229084239-d55b","level":"info","event":"collect.feed_ok","feed":"lemonde-international","parsed":20,"kept":15}
+{"ts":"2026-12-29T08:42:40.141Z","runId":"20261229084239-d55b","level":"info","event":"collect.feed_ok","feed":"lemonde-eco","parsed":20,"kept":13}
+{"ts":"2026-12-29T08:42:40.141Z","runId":"20261229084239-d55b","level":"info","event":"collect.feed_ok","feed":"lemonde-pixels","parsed":20,"kept":1}
+{"ts":"2026-12-29T08:42:40.141Z","runId":"20261229084239-d55b","level":"info","event":"collect.feed_ok","feed":"lemonde-culture","parsed":20,"kept":5}
+{"ts":"2026-12-29T08:42:40.141Z","runId":"20261229084239-d55b","level":"info","event":"collect.feed_ok","feed":"lemonde-sport","parsed":20,"kept":1}
+{"ts":"2026-12-29T08:42:40.141Z","runId":"20261229084239-d55b","level":"info","event":"collect.feed_ok","feed":"lemonde-planete","parsed":20,"kept":3}
+{"ts":"2026-12-29T08:42:40.142Z","runId":"20261229084239-d55b","level":"info","event":"collect.done","items":139}
+{"ts":"2026-12-29T08:42:40.204Z","runId":"20261229084239-d55b","level":"info","event":"topic.selection","slot":"2026-12-29#1","target":"sport","candidates":139,"rejected":1,"chosen":null}
+{"ts":"2026-12-29T08:42:41.241Z","runId":"20261229084239-d55b","level":"info","event":"topic.selection","slot":"2026-12-29#1","target":null,"candidates":139,"rejected":16,"chosen":"Dans les Yvelines, des retraités expulsés de leur résidence pour seniors","score":7}
+{"ts":"2026-12-29T08:42:56.422Z","runId":"20261229084239-d55b","level":"warn","event":"gemini.retry","purpose":"generate","status":503,"attempt":1,"delayMs":4678}
+{"ts":"2026-12-29T08:43:03.550Z","runId":"20261229084239-d55b","level":"warn","event":"gemini.fallback_model","from":"gemini-3.6-flash","to":"gemini-3.8-flash"}
+{"ts":"2026-12-29T08:43:04.433Z","runId":"20261229084239-d55b","level":"warn","event":"gemini.retry","purpose":"generate","status":503,"attempt":1,"delayMs":4321}
+{"ts":"2026-12-29T08:43:29.761Z","runId":"20261229084239-d55b","level":"error","event":"cycle.stopped","reason":"gemini_unavailable","error":"Gemini indisponible apres 2 tentatives (503): {\"error\":{\"code\":503,\"message\":\"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\"status\":\"UNAVAILABLE\"}}"}

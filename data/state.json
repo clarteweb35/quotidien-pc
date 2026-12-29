@@ -13174,6 +13174,45 @@
       "seenAt": "2026-12-29T08:12:52.252Z",
       "status": "used",
       "usedAt": "2026-12-29T08:12:52.252Z"
+    },
+    "c9172188da60": {
+      "title": "La doyenne connue des Français, Madeleine Dellamonica, est morte à 114 ans",
+      "url": "https://www.franceinfo.fr/societe/la-doyenne-connue-des-francais-madeleine-dellamonica-est-morte-a-114-ans_8348306.html#xtor=RSS-3-[lestitres]",
+      "category": "societe",
+      "seenAt": "2026-12-29T08:42:40.142Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "ef5ec9189f9e": {
+      "title": "Après l’attentat de Trappes, l’antiracisme divise plus qu’il ne rassemble à gauche",
+      "url": "https://www.lemonde.fr/politique/article/2026/12/29/apres-l-attentat-de-trappes-l-antiracisme-divise-plus-qu-il-ne-rassemble-a-gauche_6826197_823448.html",
+      "category": "politique",
+      "seenAt": "2026-12-29T08:42:40.142Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "19cd3a84fae3": {
+      "title": "Bombardements à Cuba : la gauche française se retrouve dans la critique de Donald Trump malgré quelques divergences",
+      "url": "https://www.lemonde.fr/politique/article/2026/12/29/cuba-la-gauche-francaise-se-retrouve-dans-la-critique-de-donald-trump-malgre-quelques-divergences_6826153_823448.html",
+      "category": "politique",
+      "seenAt": "2026-12-29T08:42:40.142Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "5a1a89b2a9d0": {
+      "title": "Philippe Druillet, auteur de BD et artiste protéiforme : « J’espère avoir une petite place dans une éternité réduite »",
+      "url": "https://www.lemonde.fr/culture/article/2026/12/28/philippe-druillet-auteur-de-bd-et-artiste-proteiforme-j-espere-avoir-une-petite-place-dans-une-eternite-reduite_6826084_3246.html",
+      "category": "culture",
+      "seenAt": "2026-12-29T08:42:40.142Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "ec06f5095be6": {
+      "title": "Dans les Yvelines, des retraités expulsés de leur résidence pour seniors",
+      "url": "https://www.franceinfo.fr/sante/senior/dans-les-yvelines-des-retraites-expulses-de-leur-residence-pour-seniors_8347613.html#xtor=RSS-3-[lestitres]",
+      "category": "societe",
+      "seenAt": "2026-12-29T08:42:40.142Z",
+      "status": "in_progress"
     }
   },
   "slots": {
@@ -15443,14 +15482,20 @@
         "publishedAt": "2026-12-29T08:12:52.252Z",
         "topicId": "576309bbf717",
         "lastError": null
+      },
+      "1": {
+        "attempts": 1,
+        "status": "failed",
+        "startedAt": "2026-12-29T08:42:40.142Z",
+        "lastError": "gemini_unavailable: Gemini indisponible apres 2 tentatives (503): {\"error\":{\"code\":503,\"message\":\"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\"status\":\"UNAVAILABLE\"}}"
       }
     }
   },
   "lastRun": {
-    "at": "2026-12-29T08:12:50.501Z",
-    "runId": "20261229081250-eb3c",
-    "published": 1,
-    "stopped": null
+    "at": "2026-12-29T08:42:39.379Z",
+    "runId": "20261229084239-d55b",
+    "published": 0,
+    "stopped": "gemini_unavailable"
   },
   "caricatures": {
     "2026-10-27": {
