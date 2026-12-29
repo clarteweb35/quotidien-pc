@@ -160,3 +160,48 @@
 {"ts":"2026-12-29T10:50:38.635Z","runId":"20261229104234-7c8b","level":"info","event":"collect.feed_ok","feed":"lemonde-planete","parsed":20,"kept":6}
 {"ts":"2026-12-29T10:50:38.864Z","runId":"20261229104234-7c8b","level":"warn","event":"gemini.retry","purpose":"caricature","status":503,"attempt":1,"delayMs":4751}
 {"ts":"2026-12-29T10:50:43.715Z","runId":"20261229104234-7c8b","level":"warn","event":"caricature.error","date":"2026-12-29","error":"Quota Gemini epuise ou limite de debit (HTTP 429): {\"error\":{\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information on this error, head"}
+{"ts":"2026-12-29T11:13:00.074Z","runId":"20261229111259-0936","level":"info","event":"cycle.start","date":"2026-12-29","due":["2026-12-29#3","2026-12-29#4"],"remainingToday":2,"dryRun":false}
+{"ts":"2026-12-29T11:13:01.539Z","runId":"20261229111259-0936","level":"info","event":"collect.feed_ok","feed":"franceinfo-une","parsed":32,"kept":25}
+{"ts":"2026-12-29T11:13:01.539Z","runId":"20261229111259-0936","level":"info","event":"collect.feed_ok","feed":"lemonde-une","parsed":16,"kept":16}
+{"ts":"2026-12-29T11:13:01.539Z","runId":"20261229111259-0936","level":"info","event":"collect.feed_ok","feed":"liberation","parsed":20,"kept":20}
+{"ts":"2026-12-29T11:13:01.539Z","runId":"20261229111259-0936","level":"info","event":"collect.feed_ok","feed":"france24","parsed":24,"kept":24}
+{"ts":"2026-12-29T11:13:01.539Z","runId":"20261229111259-0936","level":"info","event":"collect.feed_ok","feed":"lemonde-politique","parsed":20,"kept":13}
+{"ts":"2026-12-29T11:13:01.539Z","runId":"20261229111259-0936","level":"info","event":"collect.feed_ok","feed":"franceinfo-politique","parsed":20,"kept":7}
+{"ts":"2026-12-29T11:13:01.539Z","runId":"20261229111259-0936","level":"info","event":"collect.feed_ok","feed":"lemonde-international","parsed":20,"kept":14}
+{"ts":"2026-12-29T11:13:01.539Z","runId":"20261229111259-0936","level":"info","event":"collect.feed_ok","feed":"lemonde-eco","parsed":20,"kept":12}
+{"ts":"2026-12-29T11:13:01.540Z","runId":"20261229111259-0936","level":"info","event":"collect.feed_ok","feed":"lemonde-pixels","parsed":20,"kept":2}
+{"ts":"2026-12-29T11:13:01.540Z","runId":"20261229111259-0936","level":"info","event":"collect.feed_ok","feed":"lemonde-culture","parsed":20,"kept":5}
+{"ts":"2026-12-29T11:13:01.540Z","runId":"20261229111259-0936","level":"info","event":"collect.feed_ok","feed":"lemonde-sport","parsed":20,"kept":2}
+{"ts":"2026-12-29T11:13:01.540Z","runId":"20261229111259-0936","level":"info","event":"collect.feed_ok","feed":"lemonde-planete","parsed":20,"kept":6}
+{"ts":"2026-12-29T11:13:01.540Z","runId":"20261229111259-0936","level":"info","event":"collect.done","items":146}
+{"ts":"2026-12-29T11:13:01.591Z","runId":"20261229111259-0936","level":"info","event":"topic.selection","slot":"2026-12-29#3","target":"sport","candidates":146,"rejected":1,"chosen":"Le sport à l’épreuve des influenceurs, ces acteurs ni athlètes ni journalistes qui montent en puissance en dopant les audiences","score":4}
+{"ts":"2026-12-29T11:13:16.944Z","runId":"20261229111259-0936","level":"info","event":"gemini.call","purpose":"generate","model":"gemini-3.6-flash","inputTokens":4651,"outputTokens":2582,"costUsd":0.026342}
+{"ts":"2026-12-29T11:13:17.023Z","runId":"20261229111259-0936","level":"warn","event":"validate.deterministic_failed","slot":"2026-12-29#3","attempt":1,"issues":["chapo_trop_long","corps_trop_court","paragraphes_insuffisants"]}
+{"ts":"2026-12-29T11:13:42.531Z","runId":"20261229111259-0936","level":"info","event":"gemini.call","purpose":"generate","model":"gemini-3.6-flash","inputTokens":4729,"outputTokens":3115,"costUsd":0.030456}
+{"ts":"2026-12-29T11:13:43.285Z","runId":"20261229111259-0936","level":"warn","event":"gemini.retry","purpose":"judge","status":503,"attempt":1,"delayMs":4172}
+{"ts":"2026-12-29T11:13:48.314Z","runId":"20261229111259-0936","level":"info","event":"gemini.call","purpose":"judge","model":"gemini-3.5-flash-lite","inputTokens":982,"outputTokens":77,"costUsd":0.000487}
+{"ts":"2026-12-29T11:13:48.314Z","runId":"20261229111259-0936","level":"info","event":"judge.result","slot":"2026-12-29#3","attempt":2,"humor":8,"coherence":9,"risk":1,"issues":[]}
+{"ts":"2026-12-29T11:13:48.323Z","runId":"20261229111259-0936","level":"info","event":"publish.ok","slot":"2026-12-29#3","id":"cc07001f4c6e","slug":"athletisme-les-sprinteurs-desormais-obliges-de-faire-une","url":"/articles/athletisme-les-sprinteurs-desormais-obliges-de-faire-une/","attempt":2,"dryRun":false}
+{"ts":"2026-12-29T11:13:48.382Z","runId":"20261229111259-0936","level":"info","event":"topic.selection","slot":"2026-12-29#4","target":"culture","candidates":146,"rejected":3,"chosen":"Dans « Les Cœurs affamés », Nanni Moretti renoue avec la fantaisie en faisant le plein de sentiments","score":5}
+{"ts":"2026-12-29T11:14:06.844Z","runId":"20261229111259-0936","level":"info","event":"gemini.call","purpose":"generate","model":"gemini-3.6-flash","inputTokens":4630,"outputTokens":3224,"costUsd":0.031125}
+{"ts":"2026-12-29T11:14:06.932Z","runId":"20261229111259-0936","level":"warn","event":"validate.deterministic_failed","slot":"2026-12-29#4","attempt":1,"issues":["titre_trop_long","citation_personne_reelle"]}
+{"ts":"2026-12-29T11:14:21.614Z","runId":"20261229111259-0936","level":"info","event":"gemini.call","purpose":"generate","model":"gemini-3.6-flash","inputTokens":4711,"outputTokens":2550,"costUsd":0.026192}
+{"ts":"2026-12-29T11:14:21.685Z","runId":"20261229111259-0936","level":"warn","event":"validate.deterministic_failed","slot":"2026-12-29#4","attempt":2,"issues":["corps_trop_court"]}
+{"ts":"2026-12-29T11:14:21.685Z","runId":"20261229111259-0936","level":"warn","event":"slot.quarantined","slot":"2026-12-29#4","reasons":["corps_trop_court"]}
+{"ts":"2026-12-29T11:14:21.693Z","runId":"20261229111259-0936","level":"warn","event":"slot.failed","slot":"2026-12-29#4","reason":"corps_trop_court"}
+{"ts":"2026-12-29T11:14:21.932Z","runId":"20261229111259-0936","level":"info","event":"collect.feed_ok","feed":"franceinfo-une","parsed":32,"kept":25}
+{"ts":"2026-12-29T11:14:21.932Z","runId":"20261229111259-0936","level":"info","event":"collect.feed_ok","feed":"lemonde-une","parsed":16,"kept":16}
+{"ts":"2026-12-29T11:14:21.932Z","runId":"20261229111259-0936","level":"info","event":"collect.feed_ok","feed":"liberation","parsed":20,"kept":20}
+{"ts":"2026-12-29T11:14:21.932Z","runId":"20261229111259-0936","level":"info","event":"collect.feed_ok","feed":"france24","parsed":24,"kept":24}
+{"ts":"2026-12-29T11:14:21.932Z","runId":"20261229111259-0936","level":"info","event":"collect.feed_ok","feed":"lemonde-politique","parsed":20,"kept":13}
+{"ts":"2026-12-29T11:14:21.932Z","runId":"20261229111259-0936","level":"info","event":"collect.feed_ok","feed":"franceinfo-politique","parsed":20,"kept":7}
+{"ts":"2026-12-29T11:14:21.932Z","runId":"20261229111259-0936","level":"info","event":"collect.feed_ok","feed":"lemonde-international","parsed":20,"kept":14}
+{"ts":"2026-12-29T11:14:21.932Z","runId":"20261229111259-0936","level":"info","event":"collect.feed_ok","feed":"lemonde-eco","parsed":20,"kept":12}
+{"ts":"2026-12-29T11:14:21.932Z","runId":"20261229111259-0936","level":"info","event":"collect.feed_ok","feed":"lemonde-pixels","parsed":20,"kept":2}
+{"ts":"2026-12-29T11:14:21.932Z","runId":"20261229111259-0936","level":"info","event":"collect.feed_ok","feed":"lemonde-culture","parsed":20,"kept":5}
+{"ts":"2026-12-29T11:14:21.932Z","runId":"20261229111259-0936","level":"info","event":"collect.feed_ok","feed":"lemonde-sport","parsed":20,"kept":2}
+{"ts":"2026-12-29T11:14:21.932Z","runId":"20261229111259-0936","level":"info","event":"collect.feed_ok","feed":"lemonde-planete","parsed":20,"kept":6}
+{"ts":"2026-12-29T11:14:22.054Z","runId":"20261229111259-0936","level":"warn","event":"gemini.retry","purpose":"caricature","status":429,"attempt":1,"delayMs":4514}
+{"ts":"2026-12-29T11:14:33.585Z","runId":"20261229111259-0936","level":"info","event":"gemini.call","purpose":"caricature","model":"gemini-3.6-flash","inputTokens":296,"outputTokens":1426,"costUsd":0.011139}
+{"ts":"2026-12-29T11:14:38.492Z","runId":"20261229111259-0936","level":"info","event":"gemini.call","purpose":"image_judge","model":"gemini-3.5-flash-lite","inputTokens":1272,"outputTokens":89,"costUsd":0.000604}
+{"ts":"2026-12-29T11:14:38.492Z","runId":"20261229111259-0936","level":"warn","event":"image.rejected","slot":"caricature#2026-12-29","problems":["Presence of a signature in the bottom right corner","Facial features strongly resemble a real identifiable person"],"flags":{"person":true,"text":true,"photo":false,"disturbing":false}}

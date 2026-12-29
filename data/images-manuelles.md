@@ -5,6 +5,11 @@ Formats : `.jpg`, `.png`, `.webp` · paysage 16:9 conseillé, 1280 px de large m
 
 ## Sans image (40)
 
+### `261229-04` — Athlétisme : Les sprinteurs désormais obligés de faire une danse TikTok avant de franchir la ligne d'arrivée
+- Rubrique : sport
+- Description suggérée : Un coureur sur une piste d'athlétisme en tenue de sport tenant une perche à selfie en plein sprint, dessin de presse, style satirique.
+- Style conseillé : Illustration éditoriale de presse française, dessin à l'encre et aquarelle sur papier ivoire, trait expressif, palette sobre (noir, ivoire, rouge sombre, touches de couleur douce), composition lisible en format paysage.
+
 ### `261229-03` — Campagne 2027 : trois heures de débriefing pour célébrer des promesses de promesses
 - Rubrique : politique
 - Description suggérée : Dans une salle de réunion beige et impersonnelle, une dizaine de militants en chemise observent un tableau blanc entièrement vide, avec un thermos de café et des dossiers cartonnés vierges posés sur la table.
@@ -198,11 +203,6 @@ Formats : `.jpg`, `.png`, `.webp` · paysage 16:9 conseillé, 1280 px de large m
 ### `261220-03` — Diplomatie : Le protocole suggère d'inscrire les manifestations d'opposition à l'agenda officiel des dirigeants
 - Rubrique : monde
 - Description suggérée : Dessin de presse montrant une foule de manifestants en costume cravate portant des pancartes imprimées de tampons administratifs, vus de dos sur une grand-place.
-- Style conseillé : Illustration éditoriale de presse française, dessin à l'encre et aquarelle sur papier ivoire, trait expressif, palette sobre (noir, ivoire, rouge sombre, touches de couleur douce), composition lisible en format paysage.
-
-### `261220-02` — Titres souverains : une étude financière d'une extrême rigueur confirme que la peur rapporte plus que la sérénité
-- Rubrique : economie
-- Description suggérée : Un investisseur en costume sombre devant un écran boursier géant à La Défense prenant sa propre tension avec un appareil médical, style dessin de presse.
 - Style conseillé : Illustration éditoriale de presse française, dessin à l'encre et aquarelle sur papier ivoire, trait expressif, palette sobre (noir, ivoire, rouge sombre, touches de couleur douce), composition lisible en format paysage.
 
 ## Déjà illustrés (0)

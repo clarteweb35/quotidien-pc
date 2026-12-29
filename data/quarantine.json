@@ -3571,6 +3571,95 @@
       "judge": null,
       "status": "quarantined",
       "retries": 0
+    },
+    {
+      "id": "cb5cc5efe114",
+      "createdAt": "2026-12-29T11:13:48.323Z",
+      "slotKey": "2026-12-29#4",
+      "topic": {
+        "id": "a7f885bfa7f6",
+        "title": "Dans « Les Cœurs affamés », Nanni Moretti renoue avec la fantaisie en faisant le plein de sentiments",
+        "summary": "Le cinéaste italien livre, dans son nouveau film, le récit sur près de vingt ans d’un amour qui n’adviendra jamais vraiment, entre Matteo (Louis Garrel), libraire à Rome, et Greta (Jasmine Trinca), comédienne.",
+        "url": "https://www.lemonde.fr/culture/article/2026/12/29/dans-les-c-urs-affames-nanni-moretti-renoue-avec-la-fantaisie-en-faisant-le-plein-de-sentiments_6826202_3246.html",
+        "publishedAt": "2026-12-29T05:22:16.000Z",
+        "feedId": "lemonde-culture",
+        "sourceName": "Le Monde - Culture",
+        "category": "culture",
+        "score": 5,
+        "kind": "news",
+        "forcedCategory": "culture"
+      },
+      "article": {
+        "status": "ready_for_review",
+        "rejection_reason": "",
+        "title": "Cinéma : Le ministère encadre la durée des amours platoniques à 15 ans maximum",
+        "chapo": "Face à la multiplication des romances cinématographiques qui traînent sur deux décennies sans la moindre concrétisation, les autorités culturelles imposent désormais un délai légal de rapprochement sentimentale sous peine de sanction.",
+        "category": "culture",
+        "tags": [
+          "cinéma",
+          "culture",
+          "régulation",
+          "amour",
+          "film"
+        ],
+        "seo_description": "Les autorités culturelles fixent désormais un délai maximal de 15 ans pour la concrétisation des romances au cinéma sous peine d'amende pour stagnation.",
+        "angle": "Traiter l'indécision sentimentale au cinéma comme une infraction administrative soumise à des normes de durée strictes.",
+        "fictional_elements": [
+          "Le délai légal de rapprochement amoureux dans les scénarios",
+          "Les contrôleurs de fluidité narrative",
+          "Le bilan d'étape affectif obligatoire au deuxième acte"
+        ],
+        "author": "Martin Deslauriers",
+        "image_prompt": "Dessin d'un contrôleur administratif en costume mesurant avec un mètre ruban la distance séparant deux personnages indécis assis à la terrasse d'un café romain.",
+        "image_alt": "Un contrôleur administratif mesure la distance entre deux personnages assis à une terrasse de café.",
+        "quality_checks": {
+          "facts_verified": true,
+          "fiction_clearly_satirical": true,
+          "no_invented_quotes": true,
+          "no_personal_attack": true,
+          "original_angle": true,
+          "no_known_duplicate": true
+        },
+        "body": [
+          {
+            "kind": "p",
+            "text": "Le cinéma d'auteur européen est en émoi. Dans une circulaire publiée cette semaine, les autorités de régulation du spectacle ont décidé de mettre un terme à ce qu'elles qualifient de passivité amoureuse déraisonnable sur grand écran. Désormais, tout scénario mettant en scène deux personnages hésitant à se déclarer pendant plus de quinze ans devra faire l'objet d'un signalement préalable."
+          },
+          {
+            "kind": "h2",
+            "text": "Un barème de rentabilité sentimentale"
+          },
+          {
+            "kind": "p",
+            "text": "Selon la nouvelle réglementation, une intrigue amoureuse doit montrer des signes évidents d'avancement avant la fin de la deuxième heure de projection. Les récits s'étalant sur vingt ans entre un libraire pensif et une comédienne d'une indécision chronique sont particulièrement visés par le texte administrativement baptisé directive Flirt et concrétisation."
+          },
+          {
+            "kind": "p",
+            "text": "Les services de contrôle estiment en effet que laisser courir un doute affectif sur une telle durée sollicite excessivement la patience des spectateurs. En cas de stagnation prolongée au-delà du seuil fixé par les textes, les producteurs devront soumettre un justificatif d'incapacité relationnelle ou s'exposer à une retenue sur les aides publiques."
+          },
+          {
+            "kind": "h2",
+            "text": "Des bilans d'étape au deuxième acte"
+          },
+          {
+            "kind": "p",
+            "text": "Le dispositif prévoit également l'instauration d'un bilan d'étape affectif obligatoire à mi-parcours. Si les protagonistes continuent de se croiser dans des ruelles sans échanger leurs coordonnées ou sans clarifier leurs sentiments, un agent de régulation pourra être introduit au scénario pour accélérer la prise de décision."
+          },
+          {
+            "kind": "p",
+            "text": "Plusieurs commissions d'arbitrage étudient l'installation d'un chronomètre discret dans le coin de l'écran pour indiquer le temps restant avant obligation d'aveu. L'administration rappelle que cette mesure vise avant tout à fluidifier les récits et à désengorger les salles encombrées par des regards évasifs en voix off."
+          }
+        ]
+      },
+      "issues": [
+        {
+          "code": "corps_trop_court",
+          "msg": "Corps: 264 mots (minimum 280)"
+        }
+      ],
+      "judge": null,
+      "status": "quarantined",
+      "retries": 0
     }
   ],
   "history": [
@@ -4073,6 +4162,18 @@
       ],
       "messages": [
         "Corps: 266 mots (minimum 280)"
+      ]
+    },
+    {
+      "ts": "2026-12-29T11:13:48.323Z",
+      "slot": "2026-12-29#4",
+      "topic": "Dans « Les Cœurs affamés », Nanni Moretti renoue avec la fantaisie en faisant le plein de sentiments",
+      "stage": "validation",
+      "reasons": [
+        "corps_trop_court"
+      ],
+      "messages": [
+        "Corps: 264 mots (minimum 280)"
       ]
     }
   ]

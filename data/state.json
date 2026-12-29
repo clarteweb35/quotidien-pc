@@ -13285,6 +13285,29 @@
       "seenAt": "2026-12-29T10:42:35.712Z",
       "status": "used",
       "usedAt": "2026-12-29T10:42:35.712Z"
+    },
+    "f080b39bd1d9": {
+      "title": "Le sport à l’épreuve des influenceurs, ces acteurs ni athlètes ni journalistes qui montent en puissance en dopant les audiences",
+      "url": "https://www.lemonde.fr/sport/article/2026/12/29/le-sport-a-l-epreuve-des-influenceurs-ces-acteurs-ni-athletes-ni-journalistes-qui-montent-en-puissance-en-dopant-les-audiences_6826232_3242.html",
+      "category": "sport",
+      "seenAt": "2026-12-29T11:13:01.540Z",
+      "status": "used",
+      "usedAt": "2026-12-29T11:13:01.540Z"
+    },
+    "a7f885bfa7f6": {
+      "title": "Dans « Les Cœurs affamés », Nanni Moretti renoue avec la fantaisie en faisant le plein de sentiments",
+      "url": "https://www.lemonde.fr/culture/article/2026/12/29/dans-les-c-urs-affames-nanni-moretti-renoue-avec-la-fantaisie-en-faisant-le-plein-de-sentiments_6826202_3246.html",
+      "category": "culture",
+      "seenAt": "2026-12-29T11:13:48.323Z",
+      "status": "rejected"
+    },
+    "e72aa989700c": {
+      "title": "Frappes à Cuba : \"Avec Trump, Poutine et Xi, on passe de la force du droit au droit du plus fort\"",
+      "url": "https://www.france24.com/fr/am%C3%A9riques/20261229-frappes-cuba-trump-poutine-xi-passe-force-droit-plus-fort",
+      "category": "monde",
+      "seenAt": "2026-12-29T11:14:21.699Z",
+      "status": "excluded",
+      "reason": "sensitive"
     }
   },
   "slots": {
@@ -15574,18 +15597,27 @@
         "topicId": "4aa7c8da465e"
       },
       "3": {
+        "attempts": 2,
+        "status": "published",
+        "startedAt": "2026-12-29T11:13:01.540Z",
+        "lastError": null,
+        "articleId": "cc07001f4c6e",
+        "publishedAt": "2026-12-29T11:13:01.540Z",
+        "topicId": "f080b39bd1d9"
+      },
+      "4": {
         "attempts": 1,
         "status": "failed",
-        "startedAt": "2026-12-29T10:48:27.143Z",
-        "lastError": "gemini_unavailable: Gemini indisponible apres 2 tentatives (503): {\"error\":{\"code\":503,\"message\":\"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\"status\":\"UNAVAILABLE\"}}"
+        "startedAt": "2026-12-29T11:13:48.323Z",
+        "lastError": "corps_trop_court"
       }
     }
   },
   "lastRun": {
-    "at": "2026-12-29T10:42:34.264Z",
-    "runId": "20261229104234-7c8b",
+    "at": "2026-12-29T11:12:59.889Z",
+    "runId": "20261229111259-0936",
     "published": 1,
-    "stopped": "gemini_unavailable"
+    "stopped": null
   },
   "caricatures": {
     "2026-10-27": {
@@ -15900,8 +15932,8 @@
     },
     "2026-12-29": {
       "status": "failed",
-      "attempts": 1,
-      "lastError": "QuotaError: Quota Gemini epuise ou limite de debit (HTTP 429): {\"error\":{\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information on this error, head"
+      "attempts": 2,
+      "lastError": "image_indisponible"
     }
   }
 }

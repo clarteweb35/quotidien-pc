@@ -1,8 +1,15 @@
 {
   "date": "2026-12-29",
   "target": 5,
-  "publishedCount": 3,
+  "publishedCount": 4,
   "articles": [
+    {
+      "id": "cc07001f4c6e",
+      "ref": "261229-04",
+      "title": "Athlétisme : Les sprinteurs désormais obligés de faire une danse TikTok avant de franchir la ligne d'arrivée",
+      "category": "sport",
+      "slug": "athletisme-les-sprinteurs-desormais-obliges-de-faire-une"
+    },
     {
       "id": "3083125087b1",
       "ref": "261229-03",
@@ -62,34 +69,39 @@
     {
       "idx": 3,
       "hhmm": "10:40",
-      "attempts": 1,
-      "status": "failed",
-      "startedAt": "2026-12-29T10:48:27.143Z",
-      "lastError": "gemini_unavailable: Gemini indisponible apres 2 tentatives (503): {\"error\":{\"code\":503,\"message\":\"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\"status\":\"UNAVAILABLE\"}}"
+      "attempts": 2,
+      "status": "published",
+      "startedAt": "2026-12-29T11:13:01.540Z",
+      "lastError": null,
+      "articleId": "cc07001f4c6e",
+      "publishedAt": "2026-12-29T11:13:01.540Z",
+      "topicId": "f080b39bd1d9"
     },
     {
       "idx": 4,
       "hhmm": "11:10",
-      "status": "pending",
-      "attempts": 0
+      "attempts": 1,
+      "status": "failed",
+      "startedAt": "2026-12-29T11:13:48.323Z",
+      "lastError": "corps_trop_court"
     }
   ],
-  "rejections": 0,
-  "quarantined": 39,
+  "rejections": 1,
+  "quarantined": 40,
   "api": {
-    "calls": 9,
-    "inputTokens": 23002,
-    "outputTokens": 8026,
-    "costUsd": 0.087595,
+    "calls": 17,
+    "inputTokens": 44273,
+    "outputTokens": 21089,
+    "costUsd": 0.21394,
     "dailyCapUsd": 1,
-    "monthCostUsd": 7.548673,
+    "monthCostUsd": 7.675018,
     "monthlyCapUsd": 15
   },
   "paused": false,
   "lastRun": {
-    "at": "2026-12-29T10:42:34.264Z",
-    "runId": "20261229104234-7c8b",
+    "at": "2026-12-29T11:12:59.889Z",
+    "runId": "20261229111259-0936",
     "published": 1,
-    "stopped": "gemini_unavailable"
+    "stopped": null
   }
 }
