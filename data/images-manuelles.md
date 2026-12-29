@@ -5,6 +5,11 @@ Formats : `.jpg`, `.png`, `.webp` · paysage 16:9 conseillé, 1280 px de large m
 
 ## Sans image (40)
 
+### `261229-03` — Campagne 2027 : trois heures de débriefing pour célébrer des promesses de promesses
+- Rubrique : politique
+- Description suggérée : Dans une salle de réunion beige et impersonnelle, une dizaine de militants en chemise observent un tableau blanc entièrement vide, avec un thermos de café et des dossiers cartonnés vierges posés sur la table.
+- Style conseillé : Illustration éditoriale de presse française, dessin à l'encre et aquarelle sur papier ivoire, trait expressif, palette sobre (noir, ivoire, rouge sombre, touches de couleur douce), composition lisible en format paysage.
+
 ### `261229-02` — Fermeture de résidence : trois heures de réunion pour confirmer que le concept de logement reste « évolutif »
 - Rubrique : societe
 - Description suggérée : Une grande salle de réunion impersonnelle vue de dos, où quelques personnes âgées assises écoutent un intervenant en costume montrant un graphique circulaire sans chiffres projeté sur un mur blanc.
@@ -198,11 +203,6 @@ Formats : `.jpg`, `.png`, `.webp` · paysage 16:9 conseillé, 1280 px de large m
 ### `261220-02` — Titres souverains : une étude financière d'une extrême rigueur confirme que la peur rapporte plus que la sérénité
 - Rubrique : economie
 - Description suggérée : Un investisseur en costume sombre devant un écran boursier géant à La Défense prenant sa propre tension avec un appareil médical, style dessin de presse.
-- Style conseillé : Illustration éditoriale de presse française, dessin à l'encre et aquarelle sur papier ivoire, trait expressif, palette sobre (noir, ivoire, rouge sombre, touches de couleur douce), composition lisible en format paysage.
-
-### `261220-01` — ÉDITO - « Casseurs-payeurs » : pourquoi il faut étendre la facture au moindre usager du quotidien
-- Rubrique : editos
-- Description suggérée : Dessin humoristique montrant un piéton ordinaire marchant dans la rue à qui un guichetier en costume tend une longue addition pour l usure du trottoir.
 - Style conseillé : Illustration éditoriale de presse française, dessin à l'encre et aquarelle sur papier ivoire, trait expressif, palette sobre (noir, ivoire, rouge sombre, touches de couleur douce), composition lisible en format paysage.
 
 ## Déjà illustrés (0)

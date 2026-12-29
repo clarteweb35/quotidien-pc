@@ -13251,7 +13251,7 @@
       "title": "Présidentielle : sur les institutions, David Lisnard dit tout et son contraire, et plutôt deux fois qu’une",
       "url": "https://www.liberation.fr/politique/elections/presidentielle-sur-les-institutions-david-lisnard-dit-tout-et-son-contraire-et-plutot-deux-fois-quune-20261228_H7X2YVFZ7RBWPNJPTP5RQUG2QE/",
       "category": "societe",
-      "seenAt": "2026-12-29T09:45:56.046Z",
+      "seenAt": "2026-12-29T10:48:27.143Z",
       "status": "in_progress"
     },
     "9f3cf23a0751": {
@@ -13282,8 +13282,9 @@
       "title": "L'équipe de campagne de Raphaël Glucksmann annonce avoir \"enregistré 1 000 intentions de parrainage\" en vue de la présidentielle",
       "url": "https://www.franceinfo.fr/elections/presidentielle/candidats/l-equipe-de-campagne-de-raphael-glucksmann-annonce-avoir-enregistre-1-000-intentions-de-parrainage-en-vue-de-la-presidentielle_8348381.html#xtor=RSS-3-%5Bpolitique%5D",
       "category": "politique",
-      "seenAt": "2026-12-29T10:12:36.476Z",
-      "status": "in_progress"
+      "seenAt": "2026-12-29T10:42:35.712Z",
+      "status": "used",
+      "usedAt": "2026-12-29T10:42:35.712Z"
     }
   },
   "slots": {
@@ -15564,17 +15565,26 @@
         "topicId": "ec06f5095be6"
       },
       "2": {
-        "attempts": 2,
+        "attempts": 3,
+        "status": "published",
+        "startedAt": "2026-12-29T10:42:35.712Z",
+        "lastError": null,
+        "articleId": "3083125087b1",
+        "publishedAt": "2026-12-29T10:42:35.712Z",
+        "topicId": "4aa7c8da465e"
+      },
+      "3": {
+        "attempts": 1,
         "status": "failed",
-        "startedAt": "2026-12-29T10:12:36.476Z",
+        "startedAt": "2026-12-29T10:48:27.143Z",
         "lastError": "gemini_unavailable: Gemini indisponible apres 2 tentatives (503): {\"error\":{\"code\":503,\"message\":\"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\"status\":\"UNAVAILABLE\"}}"
       }
     }
   },
   "lastRun": {
-    "at": "2026-12-29T10:12:35.688Z",
-    "runId": "20261229101235-0b86",
-    "published": 0,
+    "at": "2026-12-29T10:42:34.264Z",
+    "runId": "20261229104234-7c8b",
+    "published": 1,
     "stopped": "gemini_unavailable"
   },
   "caricatures": {
@@ -15887,6 +15897,11 @@
       "status": "published",
       "attempts": 2,
       "lastError": null
+    },
+    "2026-12-29": {
+      "status": "failed",
+      "attempts": 1,
+      "lastError": "QuotaError: Quota Gemini epuise ou limite de debit (HTTP 429): {\"error\":{\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information on this error, head"
     }
   }
 }

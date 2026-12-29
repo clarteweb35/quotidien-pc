@@ -111,3 +111,52 @@
 {"ts":"2026-12-29T10:12:50.055Z","runId":"20261229101235-0b86","level":"warn","event":"gemini.fallback_model","from":"gemini-3.6-flash","to":"gemini-3.8-flash"}
 {"ts":"2026-12-29T10:14:18.685Z","runId":"20261229101235-0b86","level":"warn","event":"gemini.retry","purpose":"generate","status":504,"attempt":1,"delayMs":4969}
 {"ts":"2026-12-29T10:14:29.887Z","runId":"20261229101235-0b86","level":"error","event":"cycle.stopped","reason":"gemini_unavailable","error":"Gemini indisponible apres 2 tentatives (503): {\"error\":{\"code\":503,\"message\":\"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\"status\":\"UNAVAILABLE\"}}"}
+{"ts":"2026-12-29T10:42:34.285Z","runId":"20261229104234-7c8b","level":"info","event":"cycle.start","date":"2026-12-29","due":["2026-12-29#2","2026-12-29#3"],"remainingToday":3,"dryRun":false}
+{"ts":"2026-12-29T10:42:35.710Z","runId":"20261229104234-7c8b","level":"info","event":"collect.feed_ok","feed":"franceinfo-une","parsed":32,"kept":25}
+{"ts":"2026-12-29T10:42:35.711Z","runId":"20261229104234-7c8b","level":"info","event":"collect.feed_ok","feed":"lemonde-une","parsed":16,"kept":16}
+{"ts":"2026-12-29T10:42:35.711Z","runId":"20261229104234-7c8b","level":"info","event":"collect.feed_ok","feed":"liberation","parsed":20,"kept":20}
+{"ts":"2026-12-29T10:42:35.711Z","runId":"20261229104234-7c8b","level":"info","event":"collect.feed_ok","feed":"france24","parsed":24,"kept":24}
+{"ts":"2026-12-29T10:42:35.711Z","runId":"20261229104234-7c8b","level":"info","event":"collect.feed_ok","feed":"lemonde-politique","parsed":20,"kept":12}
+{"ts":"2026-12-29T10:42:35.711Z","runId":"20261229104234-7c8b","level":"info","event":"collect.feed_ok","feed":"franceinfo-politique","parsed":20,"kept":7}
+{"ts":"2026-12-29T10:42:35.711Z","runId":"20261229104234-7c8b","level":"info","event":"collect.feed_ok","feed":"lemonde-international","parsed":20,"kept":14}
+{"ts":"2026-12-29T10:42:35.711Z","runId":"20261229104234-7c8b","level":"info","event":"collect.feed_ok","feed":"lemonde-eco","parsed":20,"kept":13}
+{"ts":"2026-12-29T10:42:35.711Z","runId":"20261229104234-7c8b","level":"info","event":"collect.feed_ok","feed":"lemonde-pixels","parsed":20,"kept":2}
+{"ts":"2026-12-29T10:42:35.711Z","runId":"20261229104234-7c8b","level":"info","event":"collect.feed_ok","feed":"lemonde-culture","parsed":20,"kept":5}
+{"ts":"2026-12-29T10:42:35.711Z","runId":"20261229104234-7c8b","level":"info","event":"collect.feed_ok","feed":"lemonde-sport","parsed":20,"kept":1}
+{"ts":"2026-12-29T10:42:35.711Z","runId":"20261229104234-7c8b","level":"info","event":"collect.feed_ok","feed":"lemonde-planete","parsed":20,"kept":6}
+{"ts":"2026-12-29T10:42:35.711Z","runId":"20261229104234-7c8b","level":"info","event":"collect.done","items":145}
+{"ts":"2026-12-29T10:42:35.773Z","runId":"20261229104234-7c8b","level":"info","event":"topic.selection","slot":"2026-12-29#2","target":"sport","candidates":145,"rejected":1,"chosen":null}
+{"ts":"2026-12-29T10:42:36.629Z","runId":"20261229104234-7c8b","level":"info","event":"topic.selection","slot":"2026-12-29#2","target":null,"candidates":145,"rejected":13,"chosen":"L'équipe de campagne de Raphaël Glucksmann annonce avoir \"enregistré 1 000 intentions de parrainage\" en vue de la présidentielle","score":6.5}
+{"ts":"2026-12-29T10:43:18.482Z","runId":"20261229104234-7c8b","level":"warn","event":"gemini.retry","purpose":"generate","status":503,"attempt":1,"delayMs":4458}
+{"ts":"2026-12-29T10:43:42.799Z","runId":"20261229104234-7c8b","level":"warn","event":"gemini.fallback_model","from":"gemini-3.6-flash","to":"gemini-3.8-flash"}
+{"ts":"2026-12-29T10:45:11.328Z","runId":"20261229104234-7c8b","level":"warn","event":"gemini.retry","purpose":"generate","status":504,"attempt":1,"delayMs":4243}
+{"ts":"2026-12-29T10:46:07.026Z","runId":"20261229104234-7c8b","level":"info","event":"gemini.call","purpose":"generate","model":"gemini-3.8-flash","inputTokens":4631,"outputTokens":1836,"costUsd":0.020717}
+{"ts":"2026-12-29T10:46:07.116Z","runId":"20261229104234-7c8b","level":"warn","event":"validate.deterministic_failed","slot":"2026-12-29#2","attempt":1,"issues":["titre_trop_long"]}
+{"ts":"2026-12-29T10:46:07.374Z","runId":"20261229104234-7c8b","level":"warn","event":"gemini.retry","purpose":"generate","status":503,"attempt":1,"delayMs":4078}
+{"ts":"2026-12-29T10:46:12.527Z","runId":"20261229104234-7c8b","level":"warn","event":"gemini.fallback_model","from":"gemini-3.6-flash","to":"gemini-3.8-flash"}
+{"ts":"2026-12-29T10:47:41.598Z","runId":"20261229104234-7c8b","level":"warn","event":"gemini.retry","purpose":"generate","status":504,"attempt":1,"delayMs":4980}
+{"ts":"2026-12-29T10:48:18.993Z","runId":"20261229104234-7c8b","level":"info","event":"gemini.call","purpose":"generate","model":"gemini-3.8-flash","inputTokens":4681,"outputTokens":1716,"costUsd":0.019892}
+{"ts":"2026-12-29T10:48:20.148Z","runId":"20261229104234-7c8b","level":"warn","event":"gemini.retry","purpose":"judge","status":503,"attempt":1,"delayMs":4627}
+{"ts":"2026-12-29T10:48:27.133Z","runId":"20261229104234-7c8b","level":"info","event":"gemini.call","purpose":"judge","model":"gemini-3.5-flash-lite","inputTokens":989,"outputTokens":120,"costUsd":0.000597}
+{"ts":"2026-12-29T10:48:27.134Z","runId":"20261229104234-7c8b","level":"info","event":"judge.result","slot":"2026-12-29#2","attempt":2,"humor":8,"coherence":9,"risk":1,"issues":[]}
+{"ts":"2026-12-29T10:48:27.143Z","runId":"20261229104234-7c8b","level":"info","event":"publish.ok","slot":"2026-12-29#2","id":"3083125087b1","slug":"campagne-2027-trois-heures-de-debriefing-pour-celebrer-des","url":"/articles/campagne-2027-trois-heures-de-debriefing-pour-celebrer-des/","attempt":2,"dryRun":false}
+{"ts":"2026-12-29T10:48:27.228Z","runId":"20261229104234-7c8b","level":"info","event":"topic.selection","slot":"2026-12-29#3","target":"sport","candidates":145,"rejected":1,"chosen":null}
+{"ts":"2026-12-29T10:48:28.051Z","runId":"20261229104234-7c8b","level":"info","event":"topic.selection","slot":"2026-12-29#3","target":null,"candidates":145,"rejected":14,"chosen":"Présidentielle : sur les institutions, David Lisnard dit tout et son contraire, et plutôt deux fois qu’une","score":6.3}
+{"ts":"2026-12-29T10:48:57.113Z","runId":"20261229104234-7c8b","level":"warn","event":"gemini.retry","purpose":"generate","status":503,"attempt":1,"delayMs":4123}
+{"ts":"2026-12-29T10:49:01.614Z","runId":"20261229104234-7c8b","level":"warn","event":"gemini.fallback_model","from":"gemini-3.6-flash","to":"gemini-3.8-flash"}
+{"ts":"2026-12-29T10:50:31.201Z","runId":"20261229104234-7c8b","level":"warn","event":"gemini.retry","purpose":"generate","status":504,"attempt":1,"delayMs":4169}
+{"ts":"2026-12-29T10:50:38.306Z","runId":"20261229104234-7c8b","level":"error","event":"cycle.stopped","reason":"gemini_unavailable","error":"Gemini indisponible apres 2 tentatives (503): {\"error\":{\"code\":503,\"message\":\"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\"status\":\"UNAVAILABLE\"}}"}
+{"ts":"2026-12-29T10:50:38.634Z","runId":"20261229104234-7c8b","level":"info","event":"collect.feed_ok","feed":"franceinfo-une","parsed":32,"kept":25}
+{"ts":"2026-12-29T10:50:38.634Z","runId":"20261229104234-7c8b","level":"info","event":"collect.feed_ok","feed":"lemonde-une","parsed":16,"kept":16}
+{"ts":"2026-12-29T10:50:38.634Z","runId":"20261229104234-7c8b","level":"info","event":"collect.feed_ok","feed":"liberation","parsed":20,"kept":20}
+{"ts":"2026-12-29T10:50:38.634Z","runId":"20261229104234-7c8b","level":"info","event":"collect.feed_ok","feed":"france24","parsed":24,"kept":24}
+{"ts":"2026-12-29T10:50:38.634Z","runId":"20261229104234-7c8b","level":"info","event":"collect.feed_ok","feed":"lemonde-politique","parsed":20,"kept":12}
+{"ts":"2026-12-29T10:50:38.634Z","runId":"20261229104234-7c8b","level":"info","event":"collect.feed_ok","feed":"franceinfo-politique","parsed":20,"kept":7}
+{"ts":"2026-12-29T10:50:38.634Z","runId":"20261229104234-7c8b","level":"info","event":"collect.feed_ok","feed":"lemonde-international","parsed":20,"kept":14}
+{"ts":"2026-12-29T10:50:38.635Z","runId":"20261229104234-7c8b","level":"info","event":"collect.feed_ok","feed":"lemonde-eco","parsed":20,"kept":12}
+{"ts":"2026-12-29T10:50:38.635Z","runId":"20261229104234-7c8b","level":"info","event":"collect.feed_ok","feed":"lemonde-pixels","parsed":20,"kept":2}
+{"ts":"2026-12-29T10:50:38.635Z","runId":"20261229104234-7c8b","level":"info","event":"collect.feed_ok","feed":"lemonde-culture","parsed":20,"kept":5}
+{"ts":"2026-12-29T10:50:38.635Z","runId":"20261229104234-7c8b","level":"info","event":"collect.feed_ok","feed":"lemonde-sport","parsed":20,"kept":1}
+{"ts":"2026-12-29T10:50:38.635Z","runId":"20261229104234-7c8b","level":"info","event":"collect.feed_ok","feed":"lemonde-planete","parsed":20,"kept":6}
+{"ts":"2026-12-29T10:50:38.864Z","runId":"20261229104234-7c8b","level":"warn","event":"gemini.retry","purpose":"caricature","status":503,"attempt":1,"delayMs":4751}
+{"ts":"2026-12-29T10:50:43.715Z","runId":"20261229104234-7c8b","level":"warn","event":"caricature.error","date":"2026-12-29","error":"Quota Gemini epuise ou limite de debit (HTTP 429): {\"error\":{\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information on this error, head"}
