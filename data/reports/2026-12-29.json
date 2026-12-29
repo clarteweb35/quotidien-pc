@@ -81,7 +81,7 @@
       "idx": 4,
       "hhmm": "11:10",
       "attempts": 3,
-      "status": "failed",
+      "status": "abandoned",
       "startedAt": "2026-12-29T13:26:32.699Z",
       "lastError": "quota: Quota Gemini epuise ou limite de debit (HTTP 429): {\"error\":{\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. "
     }

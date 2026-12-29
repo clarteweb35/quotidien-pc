@@ -255,3 +255,5 @@
 {"ts":"2026-12-29T13:26:32.842Z","runId":"20261229132632-8aaa","level":"info","event":"topic.selection","slot":"2026-12-29#4","target":"culture","candidates":151,"rejected":3,"chosen":"Dans « Les Cœurs affamés », Nanni Moretti renoue avec la fantaisie en faisant le plein de sentiments","score":4.5}
 {"ts":"2026-12-29T13:26:35.628Z","runId":"20261229132632-8aaa","level":"warn","event":"gemini.retry","purpose":"generate","status":503,"attempt":1,"delayMs":4114}
 {"ts":"2026-12-29T13:26:39.837Z","runId":"20261229132632-8aaa","level":"error","event":"cycle.stopped","reason":"quota","error":"Quota Gemini epuise ou limite de debit (HTTP 429): {\"error\":{\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. "}
+{"ts":"2026-12-29T20:56:28.263Z","runId":"20261229205628-a7c0","level":"warn","event":"cycle.slots_abandoned","count":1}
+{"ts":"2026-12-29T20:56:28.265Z","runId":"20261229205628-a7c0","level":"info","event":"cycle.start","date":"2026-12-29","due":[],"remainingToday":1,"dryRun":false}
