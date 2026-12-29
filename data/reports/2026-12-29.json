@@ -1,7 +1,7 @@
 {
   "date": "2026-12-29",
   "target": 5,
-  "publishedCount": 1,
+  "publishedCount": 2,
   "articles": [
     {
       "id": "683b906481b4",
@@ -9,6 +9,13 @@
       "title": "ÉDITO – La liberté totale sous haute surveillance militaire : enfin une synthèse qui se tient",
       "category": "editos",
       "slug": "edito-la-liberte-totale-sous-haute-surveillance-militaire"
+    },
+    {
+      "id": "ca698505d273",
+      "ref": "261229-02",
+      "title": "Fermeture de résidence : trois heures de réunion pour confirmer que le concept de logement reste « évolutif »",
+      "category": "societe",
+      "slug": "fermeture-de-residence-trois-heures-de-reunion-pour"
     }
   ],
   "slots": [
@@ -26,16 +33,21 @@
     {
       "idx": 1,
       "hhmm": "09:40",
-      "attempts": 2,
-      "status": "failed",
-      "startedAt": "2026-12-29T09:12:38.605Z",
-      "lastError": "gemini_unavailable: Gemini indisponible apres 2 tentatives (503): {\"error\":{\"code\":503,\"message\":\"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\"status\":\"UNAVAILABLE\"}}"
+      "attempts": 3,
+      "status": "published",
+      "startedAt": "2026-12-29T09:42:37.583Z",
+      "lastError": null,
+      "articleId": "ca698505d273",
+      "publishedAt": "2026-12-29T09:42:37.583Z",
+      "topicId": "ec06f5095be6"
     },
     {
       "idx": 2,
       "hhmm": "10:10",
-      "status": "pending",
-      "attempts": 0
+      "attempts": 1,
+      "status": "failed",
+      "startedAt": "2026-12-29T09:45:56.046Z",
+      "lastError": "gemini_unavailable: Gemini indisponible apres 2 tentatives (503): {\"error\":{\"code\":503,\"message\":\"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\"status\":\"UNAVAILABLE\"}}"
     },
     {
       "idx": 3,
@@ -53,19 +65,19 @@
   "rejections": 0,
   "quarantined": 39,
   "api": {
-    "calls": 2,
-    "inputTokens": 5773,
-    "outputTokens": 1618,
-    "costUsd": 0.019065,
+    "calls": 6,
+    "inputTokens": 12701,
+    "outputTokens": 4354,
+    "costUsd": 0.046389,
     "dailyCapUsd": 1,
-    "monthCostUsd": 7.480143,
+    "monthCostUsd": 7.507467,
     "monthlyCapUsd": 15
   },
   "paused": false,
   "lastRun": {
-    "at": "2026-12-29T09:12:37.774Z",
-    "runId": "20261229091237-9a1a",
-    "published": 0,
+    "at": "2026-12-29T09:42:37.032Z",
+    "runId": "20261229094237-f782",
+    "published": 1,
     "stopped": "gemini_unavailable"
   }
 }

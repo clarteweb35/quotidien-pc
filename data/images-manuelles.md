@@ -5,6 +5,11 @@ Formats : `.jpg`, `.png`, `.webp` · paysage 16:9 conseillé, 1280 px de large m
 
 ## Sans image (40)
 
+### `261229-02` — Fermeture de résidence : trois heures de réunion pour confirmer que le concept de logement reste « évolutif »
+- Rubrique : societe
+- Description suggérée : Une grande salle de réunion impersonnelle vue de dos, où quelques personnes âgées assises écoutent un intervenant en costume montrant un graphique circulaire sans chiffres projeté sur un mur blanc.
+- Style conseillé : Illustration éditoriale de presse française, dessin à l'encre et aquarelle sur papier ivoire, trait expressif, palette sobre (noir, ivoire, rouge sombre, touches de couleur douce), composition lisible en format paysage.
+
 ### `261229-01` — ÉDITO – La liberté totale sous haute surveillance militaire : enfin une synthèse qui se tient
 - Rubrique : editos
 - Description suggérée : Un bureau éditorial cossu avec un porte-voix militaire posé à côté d'un traité d'économie classique et d'une tasse de café, ambiance austère et solennelle, vue d'ensemble sans personnage.
@@ -198,11 +203,6 @@ Formats : `.jpg`, `.png`, `.webp` · paysage 16:9 conseillé, 1280 px de large m
 ### `261220-01` — ÉDITO - « Casseurs-payeurs » : pourquoi il faut étendre la facture au moindre usager du quotidien
 - Rubrique : editos
 - Description suggérée : Dessin humoristique montrant un piéton ordinaire marchant dans la rue à qui un guichetier en costume tend une longue addition pour l usure du trottoir.
-- Style conseillé : Illustration éditoriale de presse française, dessin à l'encre et aquarelle sur papier ivoire, trait expressif, palette sobre (noir, ivoire, rouge sombre, touches de couleur douce), composition lisible en format paysage.
-
-### `261219-05` — Recyclage pop : l'Institut des flux sonores chiffre à 19 ans et demi le délai d'absorption d'un refrain par la jeunesse
-- Rubrique : culture
-- Description suggérée : Un vieux disque compact brillant pose sur un socle dans une vitrine de musee moderne, tandis que des silhouettes d'adolescents vus de dos le filment avec leurs smartphones verticaux dans une salle d'exposition epuree.
 - Style conseillé : Illustration éditoriale de presse française, dessin à l'encre et aquarelle sur papier ivoire, trait expressif, palette sobre (noir, ivoire, rouge sombre, touches de couleur douce), composition lisible en format paysage.
 
 ## Déjà illustrés (0)

@@ -13211,8 +13211,9 @@
       "title": "Dans les Yvelines, des retraités expulsés de leur résidence pour seniors",
       "url": "https://www.franceinfo.fr/sante/senior/dans-les-yvelines-des-retraites-expulses-de-leur-residence-pour-seniors_8347613.html#xtor=RSS-3-[lestitres]",
       "category": "societe",
-      "seenAt": "2026-12-29T09:12:38.605Z",
-      "status": "in_progress"
+      "seenAt": "2026-12-29T09:42:37.583Z",
+      "status": "used",
+      "usedAt": "2026-12-29T09:42:37.583Z"
     },
     "44379a1b0f2e": {
       "title": "Le narcotrafiquant Mouez Kattoursi, remis en liberté à la suite d'une erreur des magistrats, a disparu",
@@ -13229,6 +13230,29 @@
       "seenAt": "2026-12-29T09:12:38.605Z",
       "status": "excluded",
       "reason": "sensitive"
+    },
+    "6a737891221c": {
+      "title": "Mort mystérieuse à l’île de Ré : le long combat d’une mère pour faire la lumière sur le décès de son fils",
+      "url": "https://www.liberation.fr/societe/police-justice/mort-mysterieuse-a-lile-de-re-le-long-combat-dune-mere-pour-faire-la-lumiere-sur-le-deces-de-son-fils-20261229_C5QT3W5LW5DB3C76TOHL3KKBDI/",
+      "category": "societe",
+      "seenAt": "2026-12-29T09:42:37.583Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "dfcd1ffb8dd9": {
+      "title": "EN DIRECT, guerre en Ukraine : le bilan de l’attaque russe à Zaporijia s’alourdit, des coupures d’électricité dans plusieurs régions d’Ukraine",
+      "url": "https://www.lemonde.fr/international/live/2026/12/29/en-direct-guerre-en-ukraine-le-bilan-de-l-attaque-russe-a-zaporijia-s-alourdit-des-coupures-d-electricite-dans-plusieurs-regions-d-ukraine_6825724_3210.html",
+      "category": "monde",
+      "seenAt": "2026-12-29T09:42:37.583Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "9064ae1147e6": {
+      "title": "Présidentielle : sur les institutions, David Lisnard dit tout et son contraire, et plutôt deux fois qu’une",
+      "url": "https://www.liberation.fr/politique/elections/presidentielle-sur-les-institutions-david-lisnard-dit-tout-et-son-contraire-et-plutot-deux-fois-quune-20261228_H7X2YVFZ7RBWPNJPTP5RQUG2QE/",
+      "category": "societe",
+      "seenAt": "2026-12-29T09:45:56.046Z",
+      "status": "in_progress"
     }
   },
   "slots": {
@@ -15500,17 +15524,26 @@
         "lastError": null
       },
       "1": {
-        "attempts": 2,
+        "attempts": 3,
+        "status": "published",
+        "startedAt": "2026-12-29T09:42:37.583Z",
+        "lastError": null,
+        "articleId": "ca698505d273",
+        "publishedAt": "2026-12-29T09:42:37.583Z",
+        "topicId": "ec06f5095be6"
+      },
+      "2": {
+        "attempts": 1,
         "status": "failed",
-        "startedAt": "2026-12-29T09:12:38.605Z",
+        "startedAt": "2026-12-29T09:45:56.046Z",
         "lastError": "gemini_unavailable: Gemini indisponible apres 2 tentatives (503): {\"error\":{\"code\":503,\"message\":\"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\"status\":\"UNAVAILABLE\"}}"
       }
     }
   },
   "lastRun": {
-    "at": "2026-12-29T09:12:37.774Z",
-    "runId": "20261229091237-9a1a",
-    "published": 0,
+    "at": "2026-12-29T09:42:37.032Z",
+    "runId": "20261229094237-f782",
+    "published": 1,
     "stopped": "gemini_unavailable"
   },
   "caricatures": {

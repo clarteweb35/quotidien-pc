@@ -60,3 +60,34 @@
 {"ts":"2026-12-29T09:13:02.678Z","runId":"20261229091237-9a1a","level":"warn","event":"gemini.fallback_model","from":"gemini-3.6-flash","to":"gemini-3.8-flash"}
 {"ts":"2026-12-29T09:13:05.291Z","runId":"20261229091237-9a1a","level":"warn","event":"gemini.retry","purpose":"generate","status":503,"attempt":1,"delayMs":4729}
 {"ts":"2026-12-29T09:14:38.778Z","runId":"20261229091237-9a1a","level":"error","event":"cycle.stopped","reason":"gemini_unavailable","error":"Gemini indisponible apres 2 tentatives (503): {\"error\":{\"code\":503,\"message\":\"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\"status\":\"UNAVAILABLE\"}}"}
+{"ts":"2026-12-29T09:42:37.077Z","runId":"20261229094237-f782","level":"info","event":"cycle.start","date":"2026-12-29","due":["2026-12-29#1","2026-12-29#2"],"remainingToday":4,"dryRun":false}
+{"ts":"2026-12-29T09:42:37.581Z","runId":"20261229094237-f782","level":"info","event":"collect.feed_ok","feed":"franceinfo-une","parsed":32,"kept":25}
+{"ts":"2026-12-29T09:42:37.581Z","runId":"20261229094237-f782","level":"info","event":"collect.feed_ok","feed":"lemonde-une","parsed":16,"kept":16}
+{"ts":"2026-12-29T09:42:37.581Z","runId":"20261229094237-f782","level":"info","event":"collect.feed_ok","feed":"liberation","parsed":20,"kept":20}
+{"ts":"2026-12-29T09:42:37.581Z","runId":"20261229094237-f782","level":"info","event":"collect.feed_ok","feed":"france24","parsed":24,"kept":24}
+{"ts":"2026-12-29T09:42:37.582Z","runId":"20261229094237-f782","level":"info","event":"collect.feed_ok","feed":"lemonde-politique","parsed":20,"kept":12}
+{"ts":"2026-12-29T09:42:37.582Z","runId":"20261229094237-f782","level":"info","event":"collect.feed_ok","feed":"franceinfo-politique","parsed":20,"kept":6}
+{"ts":"2026-12-29T09:42:37.582Z","runId":"20261229094237-f782","level":"info","event":"collect.feed_ok","feed":"lemonde-international","parsed":20,"kept":14}
+{"ts":"2026-12-29T09:42:37.582Z","runId":"20261229094237-f782","level":"info","event":"collect.feed_ok","feed":"lemonde-eco","parsed":20,"kept":13}
+{"ts":"2026-12-29T09:42:37.582Z","runId":"20261229094237-f782","level":"info","event":"collect.feed_ok","feed":"lemonde-pixels","parsed":20,"kept":1}
+{"ts":"2026-12-29T09:42:37.582Z","runId":"20261229094237-f782","level":"info","event":"collect.feed_ok","feed":"lemonde-culture","parsed":20,"kept":5}
+{"ts":"2026-12-29T09:42:37.582Z","runId":"20261229094237-f782","level":"info","event":"collect.feed_ok","feed":"lemonde-sport","parsed":20,"kept":1}
+{"ts":"2026-12-29T09:42:37.583Z","runId":"20261229094237-f782","level":"info","event":"collect.feed_ok","feed":"lemonde-planete","parsed":20,"kept":5}
+{"ts":"2026-12-29T09:42:37.583Z","runId":"20261229094237-f782","level":"info","event":"collect.done","items":142}
+{"ts":"2026-12-29T09:42:37.645Z","runId":"20261229094237-f782","level":"info","event":"topic.selection","slot":"2026-12-29#1","target":"sport","candidates":142,"rejected":1,"chosen":null}
+{"ts":"2026-12-29T09:42:38.658Z","runId":"20261229094237-f782","level":"info","event":"topic.selection","slot":"2026-12-29#1","target":null,"candidates":142,"rejected":15,"chosen":"Dans les Yvelines, des retraités expulsés de leur résidence pour seniors","score":7}
+{"ts":"2026-12-29T09:42:58.050Z","runId":"20261229094237-f782","level":"warn","event":"gemini.retry","purpose":"generate","status":503,"attempt":1,"delayMs":4187}
+{"ts":"2026-12-29T09:43:02.605Z","runId":"20261229094237-f782","level":"warn","event":"gemini.fallback_model","from":"gemini-3.6-flash","to":"gemini-3.8-flash"}
+{"ts":"2026-12-29T09:44:32.295Z","runId":"20261229094237-f782","level":"warn","event":"gemini.retry","purpose":"generate","status":504,"attempt":1,"delayMs":4950}
+{"ts":"2026-12-29T09:45:50.790Z","runId":"20261229094237-f782","level":"info","event":"gemini.call","purpose":"generate","model":"gemini-3.8-flash","inputTokens":4630,"outputTokens":2570,"costUsd":0.02622}
+{"ts":"2026-12-29T09:45:51.828Z","runId":"20261229094237-f782","level":"info","event":"gemini.call","purpose":"judge","model":"gemini-3.5-flash-lite","inputTokens":1058,"outputTokens":106,"costUsd":0.000582}
+{"ts":"2026-12-29T09:45:51.828Z","runId":"20261229094237-f782","level":"info","event":"judge.result","slot":"2026-12-29#1","attempt":1,"humor":7,"coherence":9,"risk":1,"issues":[]}
+{"ts":"2026-12-29T09:45:56.034Z","runId":"20261229094237-f782","level":"info","event":"gemini.call","purpose":"image_judge","model":"gemini-3.5-flash-lite","inputTokens":1240,"outputTokens":60,"costUsd":0.000522}
+{"ts":"2026-12-29T09:45:56.034Z","runId":"20261229094237-f782","level":"info","event":"image.ok","slot":"2026-12-29#1","bytes":77690,"costUsd":0}
+{"ts":"2026-12-29T09:45:56.046Z","runId":"20261229094237-f782","level":"info","event":"publish.ok","slot":"2026-12-29#1","id":"ca698505d273","slug":"fermeture-de-residence-trois-heures-de-reunion-pour","url":"/articles/fermeture-de-residence-trois-heures-de-reunion-pour/","attempt":1,"dryRun":false}
+{"ts":"2026-12-29T09:45:56.100Z","runId":"20261229094237-f782","level":"info","event":"topic.selection","slot":"2026-12-29#2","target":"sport","candidates":142,"rejected":1,"chosen":null}
+{"ts":"2026-12-29T09:45:57.101Z","runId":"20261229094237-f782","level":"info","event":"topic.selection","slot":"2026-12-29#2","target":null,"candidates":142,"rejected":13,"chosen":"Présidentielle : sur les institutions, David Lisnard dit tout et son contraire, et plutôt deux fois qu’une","score":6.3}
+{"ts":"2026-12-29T09:45:58.254Z","runId":"20261229094237-f782","level":"warn","event":"gemini.retry","purpose":"generate","status":503,"attempt":1,"delayMs":4785}
+{"ts":"2026-12-29T09:46:05.310Z","runId":"20261229094237-f782","level":"warn","event":"gemini.fallback_model","from":"gemini-3.6-flash","to":"gemini-3.8-flash"}
+{"ts":"2026-12-29T09:47:33.886Z","runId":"20261229094237-f782","level":"warn","event":"gemini.retry","purpose":"generate","status":504,"attempt":1,"delayMs":4742}
+{"ts":"2026-12-29T09:49:07.172Z","runId":"20261229094237-f782","level":"error","event":"cycle.stopped","reason":"gemini_unavailable","error":"Gemini indisponible apres 2 tentatives (503): {\"error\":{\"code\":503,\"message\":\"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\"status\":\"UNAVAILABLE\"}}"}
