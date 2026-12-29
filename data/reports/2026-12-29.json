@@ -1,14 +1,27 @@
 {
   "date": "2026-12-29",
   "target": 5,
-  "publishedCount": 0,
-  "articles": [],
+  "publishedCount": 1,
+  "articles": [
+    {
+      "id": "683b906481b4",
+      "ref": "261229-01",
+      "title": "ÉDITO – La liberté totale sous haute surveillance militaire : enfin une synthèse qui se tient",
+      "category": "editos",
+      "slug": "edito-la-liberte-totale-sous-haute-surveillance-militaire"
+    }
+  ],
   "slots": [
     {
       "idx": 0,
       "hhmm": "09:10",
-      "status": "pending",
-      "attempts": 0
+      "attempts": 1,
+      "status": "published",
+      "startedAt": "2026-12-29T08:12:52.252Z",
+      "articleId": "683b906481b4",
+      "publishedAt": "2026-12-29T08:12:52.252Z",
+      "topicId": "576309bbf717",
+      "lastError": null
     },
     {
       "idx": 1,
@@ -38,18 +51,18 @@
   "rejections": 0,
   "quarantined": 39,
   "api": {
-    "calls": 0,
-    "inputTokens": 0,
-    "outputTokens": 0,
-    "costUsd": 0,
+    "calls": 2,
+    "inputTokens": 5773,
+    "outputTokens": 1618,
+    "costUsd": 0.019065,
     "dailyCapUsd": 1,
-    "monthCostUsd": 7.461078,
+    "monthCostUsd": 7.480143,
     "monthlyCapUsd": 15
   },
   "paused": false,
   "lastRun": {
-    "at": "2026-12-28T10:42:37.428Z",
-    "runId": "20261228104237-2cc2",
+    "at": "2026-12-29T08:12:50.501Z",
+    "runId": "20261229081250-eb3c",
     "published": 1,
     "stopped": null
   }

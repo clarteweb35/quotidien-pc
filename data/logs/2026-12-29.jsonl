@@ -1,0 +1,22 @@
+{"ts":"2026-12-29T08:12:50.995Z","runId":"20261229081250-eb3c","level":"info","event":"cycle.start","date":"2026-12-29","due":["2026-12-29#0"],"remainingToday":5,"dryRun":false}
+{"ts":"2026-12-29T08:12:52.251Z","runId":"20261229081250-eb3c","level":"info","event":"collect.feed_ok","feed":"franceinfo-une","parsed":31,"kept":25}
+{"ts":"2026-12-29T08:12:52.251Z","runId":"20261229081250-eb3c","level":"info","event":"collect.feed_ok","feed":"lemonde-une","parsed":16,"kept":16}
+{"ts":"2026-12-29T08:12:52.251Z","runId":"20261229081250-eb3c","level":"info","event":"collect.feed_ok","feed":"liberation","parsed":20,"kept":20}
+{"ts":"2026-12-29T08:12:52.251Z","runId":"20261229081250-eb3c","level":"info","event":"collect.feed_ok","feed":"france24","parsed":24,"kept":24}
+{"ts":"2026-12-29T08:12:52.251Z","runId":"20261229081250-eb3c","level":"info","event":"collect.feed_ok","feed":"lemonde-politique","parsed":20,"kept":10}
+{"ts":"2026-12-29T08:12:52.251Z","runId":"20261229081250-eb3c","level":"info","event":"collect.feed_ok","feed":"franceinfo-politique","parsed":20,"kept":5}
+{"ts":"2026-12-29T08:12:52.251Z","runId":"20261229081250-eb3c","level":"info","event":"collect.feed_ok","feed":"lemonde-international","parsed":20,"kept":15}
+{"ts":"2026-12-29T08:12:52.251Z","runId":"20261229081250-eb3c","level":"info","event":"collect.feed_ok","feed":"lemonde-eco","parsed":20,"kept":13}
+{"ts":"2026-12-29T08:12:52.251Z","runId":"20261229081250-eb3c","level":"info","event":"collect.feed_ok","feed":"lemonde-pixels","parsed":20,"kept":1}
+{"ts":"2026-12-29T08:12:52.252Z","runId":"20261229081250-eb3c","level":"info","event":"collect.feed_ok","feed":"lemonde-culture","parsed":20,"kept":5}
+{"ts":"2026-12-29T08:12:52.252Z","runId":"20261229081250-eb3c","level":"info","event":"collect.feed_ok","feed":"lemonde-sport","parsed":20,"kept":1}
+{"ts":"2026-12-29T08:12:52.252Z","runId":"20261229081250-eb3c","level":"info","event":"collect.feed_ok","feed":"lemonde-planete","parsed":20,"kept":3}
+{"ts":"2026-12-29T08:12:52.252Z","runId":"20261229081250-eb3c","level":"info","event":"collect.done","items":138}
+{"ts":"2026-12-29T08:12:52.774Z","runId":"20261229081250-eb3c","level":"info","event":"topic.selection","slot":"2026-12-29#0","target":"editos","candidates":138,"rejected":33,"chosen":"Plus autoritaire que libéral, David Lisnard se montre réactionnaire et contradictoire","score":8.5}
+{"ts":"2026-12-29T08:13:08.932Z","runId":"20261229081250-eb3c","level":"warn","event":"gemini.retry","purpose":"generate","status":503,"attempt":1,"delayMs":4814}
+{"ts":"2026-12-29T08:13:14.378Z","runId":"20261229081250-eb3c","level":"warn","event":"gemini.fallback_model","from":"gemini-3.6-flash","to":"gemini-3.8-flash"}
+{"ts":"2026-12-29T08:13:15.841Z","runId":"20261229081250-eb3c","level":"warn","event":"gemini.retry","purpose":"generate","status":503,"attempt":1,"delayMs":4591}
+{"ts":"2026-12-29T08:14:35.398Z","runId":"20261229081250-eb3c","level":"info","event":"gemini.call","purpose":"generate","model":"gemini-3.8-flash","inputTokens":4765,"outputTokens":1514,"costUsd":0.018503}
+{"ts":"2026-12-29T08:14:36.703Z","runId":"20261229081250-eb3c","level":"info","event":"gemini.call","purpose":"judge","model":"gemini-3.5-flash-lite","inputTokens":1008,"outputTokens":104,"costUsd":0.000562}
+{"ts":"2026-12-29T08:14:36.703Z","runId":"20261229081250-eb3c","level":"info","event":"judge.result","slot":"2026-12-29#0","attempt":1,"humor":7,"coherence":8,"risk":2,"issues":[]}
+{"ts":"2026-12-29T08:14:36.712Z","runId":"20261229081250-eb3c","level":"info","event":"publish.ok","slot":"2026-12-29#0","id":"683b906481b4","slug":"edito-la-liberte-totale-sous-haute-surveillance-militaire","url":"/articles/edito-la-liberte-totale-sous-haute-surveillance-militaire/","attempt":1,"dryRun":false}
