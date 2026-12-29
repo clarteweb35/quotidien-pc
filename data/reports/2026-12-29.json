@@ -80,10 +80,10 @@
     {
       "idx": 4,
       "hhmm": "11:10",
-      "attempts": 1,
+      "attempts": 2,
       "status": "failed",
-      "startedAt": "2026-12-29T11:13:48.323Z",
-      "lastError": "corps_trop_court"
+      "startedAt": "2026-12-29T11:42:34.005Z",
+      "lastError": "quota: Quota Gemini epuise ou limite de debit (HTTP 429): {\"error\":{\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. "
     }
   ],
   "rejections": 1,
@@ -99,9 +99,9 @@
   },
   "paused": false,
   "lastRun": {
-    "at": "2026-12-29T11:12:59.889Z",
-    "runId": "20261229111259-0936",
-    "published": 1,
-    "stopped": null
+    "at": "2026-12-29T11:42:33.392Z",
+    "runId": "20261229114233-60d9",
+    "published": 0,
+    "stopped": "quota"
   }
 }

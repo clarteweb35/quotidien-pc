@@ -13298,8 +13298,8 @@
       "title": "Dans « Les Cœurs affamés », Nanni Moretti renoue avec la fantaisie en faisant le plein de sentiments",
       "url": "https://www.lemonde.fr/culture/article/2026/12/29/dans-les-c-urs-affames-nanni-moretti-renoue-avec-la-fantaisie-en-faisant-le-plein-de-sentiments_6826202_3246.html",
       "category": "culture",
-      "seenAt": "2026-12-29T11:13:48.323Z",
-      "status": "rejected"
+      "seenAt": "2026-12-29T11:42:34.005Z",
+      "status": "in_progress"
     },
     "e72aa989700c": {
       "title": "Frappes à Cuba : \"Avec Trump, Poutine et Xi, on passe de la force du droit au droit du plus fort\"",
@@ -15606,18 +15606,18 @@
         "topicId": "f080b39bd1d9"
       },
       "4": {
-        "attempts": 1,
+        "attempts": 2,
         "status": "failed",
-        "startedAt": "2026-12-29T11:13:48.323Z",
-        "lastError": "corps_trop_court"
+        "startedAt": "2026-12-29T11:42:34.005Z",
+        "lastError": "quota: Quota Gemini epuise ou limite de debit (HTTP 429): {\"error\":{\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. "
       }
     }
   },
   "lastRun": {
-    "at": "2026-12-29T11:12:59.889Z",
-    "runId": "20261229111259-0936",
-    "published": 1,
-    "stopped": null
+    "at": "2026-12-29T11:42:33.392Z",
+    "runId": "20261229114233-60d9",
+    "published": 0,
+    "stopped": "quota"
   },
   "caricatures": {
     "2026-10-27": {
@@ -15932,8 +15932,8 @@
     },
     "2026-12-29": {
       "status": "failed",
-      "attempts": 2,
-      "lastError": "image_indisponible"
+      "attempts": 3,
+      "lastError": "UnavailableError: Gemini indisponible apres 2 tentatives (503): {\"error\":{\"code\":503,\"message\":\"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\"status"
     }
   }
 }

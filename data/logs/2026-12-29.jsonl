@@ -205,3 +205,36 @@
 {"ts":"2026-12-29T11:14:33.585Z","runId":"20261229111259-0936","level":"info","event":"gemini.call","purpose":"caricature","model":"gemini-3.6-flash","inputTokens":296,"outputTokens":1426,"costUsd":0.011139}
 {"ts":"2026-12-29T11:14:38.492Z","runId":"20261229111259-0936","level":"info","event":"gemini.call","purpose":"image_judge","model":"gemini-3.5-flash-lite","inputTokens":1272,"outputTokens":89,"costUsd":0.000604}
 {"ts":"2026-12-29T11:14:38.492Z","runId":"20261229111259-0936","level":"warn","event":"image.rejected","slot":"caricature#2026-12-29","problems":["Presence of a signature in the bottom right corner","Facial features strongly resemble a real identifiable person"],"flags":{"person":true,"text":true,"photo":false,"disturbing":false}}
+{"ts":"2026-12-29T11:42:33.404Z","runId":"20261229114233-60d9","level":"info","event":"cycle.start","date":"2026-12-29","due":["2026-12-29#4"],"remainingToday":1,"dryRun":false}
+{"ts":"2026-12-29T11:42:34.004Z","runId":"20261229114233-60d9","level":"info","event":"collect.feed_ok","feed":"franceinfo-une","parsed":32,"kept":25}
+{"ts":"2026-12-29T11:42:34.004Z","runId":"20261229114233-60d9","level":"info","event":"collect.feed_ok","feed":"lemonde-une","parsed":16,"kept":16}
+{"ts":"2026-12-29T11:42:34.004Z","runId":"20261229114233-60d9","level":"info","event":"collect.feed_ok","feed":"liberation","parsed":20,"kept":20}
+{"ts":"2026-12-29T11:42:34.004Z","runId":"20261229114233-60d9","level":"info","event":"collect.feed_ok","feed":"france24","parsed":24,"kept":24}
+{"ts":"2026-12-29T11:42:34.004Z","runId":"20261229114233-60d9","level":"info","event":"collect.feed_ok","feed":"lemonde-politique","parsed":20,"kept":13}
+{"ts":"2026-12-29T11:42:34.004Z","runId":"20261229114233-60d9","level":"info","event":"collect.feed_ok","feed":"franceinfo-politique","parsed":20,"kept":7}
+{"ts":"2026-12-29T11:42:34.005Z","runId":"20261229114233-60d9","level":"info","event":"collect.feed_ok","feed":"lemonde-international","parsed":20,"kept":14}
+{"ts":"2026-12-29T11:42:34.005Z","runId":"20261229114233-60d9","level":"info","event":"collect.feed_ok","feed":"lemonde-eco","parsed":20,"kept":13}
+{"ts":"2026-12-29T11:42:34.005Z","runId":"20261229114233-60d9","level":"info","event":"collect.feed_ok","feed":"lemonde-pixels","parsed":20,"kept":1}
+{"ts":"2026-12-29T11:42:34.005Z","runId":"20261229114233-60d9","level":"info","event":"collect.feed_ok","feed":"lemonde-culture","parsed":20,"kept":7}
+{"ts":"2026-12-29T11:42:34.005Z","runId":"20261229114233-60d9","level":"info","event":"collect.feed_ok","feed":"lemonde-sport","parsed":20,"kept":2}
+{"ts":"2026-12-29T11:42:34.005Z","runId":"20261229114233-60d9","level":"info","event":"collect.feed_ok","feed":"lemonde-planete","parsed":20,"kept":7}
+{"ts":"2026-12-29T11:42:34.005Z","runId":"20261229114233-60d9","level":"info","event":"collect.done","items":149}
+{"ts":"2026-12-29T11:42:34.096Z","runId":"20261229114233-60d9","level":"info","event":"topic.selection","slot":"2026-12-29#4","target":"culture","candidates":149,"rejected":3,"chosen":"Dans « Les Cœurs affamés », Nanni Moretti renoue avec la fantaisie en faisant le plein de sentiments","score":4.5}
+{"ts":"2026-12-29T11:43:13.008Z","runId":"20261229114233-60d9","level":"warn","event":"gemini.retry","purpose":"generate","status":503,"attempt":1,"delayMs":4706}
+{"ts":"2026-12-29T11:43:17.862Z","runId":"20261229114233-60d9","level":"error","event":"cycle.stopped","reason":"quota","error":"Quota Gemini epuise ou limite de debit (HTTP 429): {\"error\":{\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. "}
+{"ts":"2026-12-29T11:43:18.279Z","runId":"20261229114233-60d9","level":"info","event":"collect.feed_ok","feed":"franceinfo-une","parsed":32,"kept":25}
+{"ts":"2026-12-29T11:43:18.279Z","runId":"20261229114233-60d9","level":"info","event":"collect.feed_ok","feed":"lemonde-une","parsed":16,"kept":16}
+{"ts":"2026-12-29T11:43:18.279Z","runId":"20261229114233-60d9","level":"info","event":"collect.feed_ok","feed":"liberation","parsed":20,"kept":20}
+{"ts":"2026-12-29T11:43:18.279Z","runId":"20261229114233-60d9","level":"info","event":"collect.feed_ok","feed":"france24","parsed":24,"kept":24}
+{"ts":"2026-12-29T11:43:18.279Z","runId":"20261229114233-60d9","level":"info","event":"collect.feed_ok","feed":"lemonde-politique","parsed":20,"kept":13}
+{"ts":"2026-12-29T11:43:18.279Z","runId":"20261229114233-60d9","level":"info","event":"collect.feed_ok","feed":"franceinfo-politique","parsed":20,"kept":7}
+{"ts":"2026-12-29T11:43:18.279Z","runId":"20261229114233-60d9","level":"info","event":"collect.feed_ok","feed":"lemonde-international","parsed":20,"kept":14}
+{"ts":"2026-12-29T11:43:18.279Z","runId":"20261229114233-60d9","level":"info","event":"collect.feed_ok","feed":"lemonde-eco","parsed":20,"kept":13}
+{"ts":"2026-12-29T11:43:18.279Z","runId":"20261229114233-60d9","level":"info","event":"collect.feed_ok","feed":"lemonde-pixels","parsed":20,"kept":1}
+{"ts":"2026-12-29T11:43:18.279Z","runId":"20261229114233-60d9","level":"info","event":"collect.feed_ok","feed":"lemonde-culture","parsed":20,"kept":7}
+{"ts":"2026-12-29T11:43:18.279Z","runId":"20261229114233-60d9","level":"info","event":"collect.feed_ok","feed":"lemonde-sport","parsed":20,"kept":2}
+{"ts":"2026-12-29T11:43:18.279Z","runId":"20261229114233-60d9","level":"info","event":"collect.feed_ok","feed":"lemonde-planete","parsed":20,"kept":7}
+{"ts":"2026-12-29T11:43:19.297Z","runId":"20261229114233-60d9","level":"warn","event":"gemini.retry","purpose":"caricature","status":429,"attempt":1,"delayMs":4412}
+{"ts":"2026-12-29T11:43:25.131Z","runId":"20261229114233-60d9","level":"warn","event":"caricature.fallback_model","from":"gemini-3.6-flash","to":"gemini-3.8-flash"}
+{"ts":"2026-12-29T11:43:26.565Z","runId":"20261229114233-60d9","level":"warn","event":"gemini.retry","purpose":"caricature","status":503,"attempt":1,"delayMs":4309}
+{"ts":"2026-12-29T11:43:44.216Z","runId":"20261229114233-60d9","level":"warn","event":"caricature.error","date":"2026-12-29","error":"Gemini indisponible apres 2 tentatives (503): {\"error\":{\"code\":503,\"message\":\"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\"status"}
