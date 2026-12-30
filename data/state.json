@@ -13553,7 +13553,23 @@
       "title": "Gaëtan Bruel, président du CNC : « Le modèle français du cinéma n’a jamais été aussi utile »",
       "url": "https://www.lemonde.fr/economie/article/2026/12/30/gaetan-bruel-president-du-cnc-le-modele-francais-du-cinema-n-a-jamais-ete-aussi-utile_6826562_3234.html",
       "category": "economie",
-      "seenAt": "2026-12-30T09:12:36.980Z",
+      "seenAt": "2026-12-30T09:42:34.815Z",
+      "status": "used",
+      "usedAt": "2026-12-30T09:42:34.815Z"
+    },
+    "df4d2327934a": {
+      "title": "En 2026, les maths ont été submergées par le tsunami de l’IA",
+      "url": "https://www.lemonde.fr/sciences/article/2026/12/29/en-2026-les-maths-ont-ete-submergees-par-le-tsunami-de-l-ia_6826282_1650684.html",
+      "category": "tech",
+      "seenAt": "2026-12-30T09:43:28.305Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "d3b84ab56d3a": {
+      "title": "Monoprix visé par une cyberattaque",
+      "url": "https://www.lemonde.fr/pixels/article/2026/12/29/monoprix-vise-par-une-cyberattaque_6826318_4408996.html",
+      "category": "tech",
+      "seenAt": "2026-12-30T09:43:28.305Z",
       "status": "rejected"
     }
   },
@@ -15851,17 +15867,26 @@
         "lastError": null
       },
       "2": {
+        "attempts": 2,
+        "status": "published",
+        "startedAt": "2026-12-30T09:42:34.815Z",
+        "lastError": null,
+        "articleId": "4e57a297d34d",
+        "publishedAt": "2026-12-30T09:42:34.815Z",
+        "topicId": "d8e4b2754283"
+      },
+      "3": {
         "attempts": 1,
         "status": "failed",
-        "startedAt": "2026-12-30T09:12:36.980Z",
-        "lastError": "corps_trop_court"
+        "startedAt": "2026-12-30T09:43:28.305Z",
+        "lastError": "reponse_malformee"
       }
     }
   },
   "lastRun": {
-    "at": "2026-12-30T09:12:36.557Z",
-    "runId": "20261230091236-de29",
-    "published": 0,
+    "at": "2026-12-30T09:42:34.034Z",
+    "runId": "20261230094234-e1ce",
+    "published": 1,
     "stopped": null
   },
   "caricatures": {

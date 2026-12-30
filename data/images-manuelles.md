@@ -5,6 +5,11 @@ Formats : `.jpg`, `.png`, `.webp` · paysage 16:9 conseillé, 1280 px de large m
 
 ## Sans image (40)
 
+### `261230-03` — Économie : Le gouvernement envisage de classer la place de cinéma comme valeur refuge internationale
+- Rubrique : economie
+- Description suggérée : Un graphique boursier ascendant dessiné à la craie au-dessus de fauteuils de cinéma rouges dans un ministère solennel, dessin de presse.
+- Style conseillé : Illustration éditoriale de presse française, dessin à l'encre et aquarelle sur papier ivoire, trait expressif, palette sobre (noir, ivoire, rouge sombre, touches de couleur douce), composition lisible en format paysage.
+
 ### `261230-02` — Cinéma : Le CNC rend obligatoire le pèlerinage en neuf étapes pour avoir le droit de visionner un film d’auteur
 - Rubrique : culture
 - Description suggérée : Un monospace familial surchargé garé devant un guichet administratif monumental en pierre, avec des formulaires qui dépassent des portières, style dessin de presse.
@@ -198,11 +203,6 @@ Formats : `.jpg`, `.png`, `.webp` · paysage 16:9 conseillé, 1280 px de large m
 ### `261221-01` — ÉDITO – En délaissant les Alpes pour les Pyrénées, la France renonce à sa verticalité
 - Rubrique : editos
 - Description suggérée : Un caricaturiste dessine un homme en costume chic portant des skis sur les épaules, debout sur une toute petite butte de neige et observant de très hauts sommets au loin avec un air dédaigneux.
-- Style conseillé : Illustration éditoriale de presse française, dessin à l'encre et aquarelle sur papier ivoire, trait expressif, palette sobre (noir, ivoire, rouge sombre, touches de couleur douce), composition lisible en format paysage.
-
-### `261220-05` — Présidentielle 2027 : 140 journalistes convoqués pour assister au refus solennel d’éteindre un radiateur
-- Rubrique : politique
-- Description suggérée : Un pupitre politique solennel dressé dans une salle des fêtes municipale devant un vieux radiateur électrique blanc, un micro sur pied et des rangées de chaises vides, ambiance théâtrale et froide.
 - Style conseillé : Illustration éditoriale de presse française, dessin à l'encre et aquarelle sur papier ivoire, trait expressif, palette sobre (noir, ivoire, rouge sombre, touches de couleur douce), composition lisible en format paysage.
 
 ## Déjà illustrés (0)

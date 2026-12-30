@@ -3749,6 +3749,107 @@
       "judge": null,
       "status": "quarantined",
       "retries": 0
+    },
+    {
+      "id": "46b6f69dcb15",
+      "createdAt": "2026-12-30T09:43:28.305Z",
+      "slotKey": "2026-12-30#3",
+      "topic": {
+        "id": "d3b84ab56d3a",
+        "title": "Monoprix visé par une cyberattaque",
+        "summary": "Ni les données bancaires ni les mots de passe des clients ne sont concernés par cette fuite, a souligné l’enseigne, selon laquelle « l’incident est désormais maîtrisé ».",
+        "url": "https://www.lemonde.fr/pixels/article/2026/12/29/monoprix-vise-par-une-cyberattaque_6826318_4408996.html",
+        "publishedAt": "2026-12-29T22:38:37.000Z",
+        "feedId": "lemonde-pixels",
+        "sourceName": "Le Monde - Pixels",
+        "category": "tech",
+        "score": 5,
+        "kind": "news",
+        "forcedCategory": "tech"
+      },
+      "article": {
+        "status": "ready_for_review",
+        "rejection_reason": "",
+        "title": "Cyberattaque chez Monoprix : les pirates repartent déçus avec trois millions de listes de courses et des bons pour du houmous",
+        "chapo": "L’enseigne de grande distribution a confirmé avoir été la cible d’une intrusion informatique désormais sous contrôle. Les cybercriminels, qui espéraient mettre la main sur des numéros de cartes bancaires, se retrouvent uniquement en possession de milliers d’historiques d’achats d’avocats bio et de cagnottes de fidélité inutilisables.",
+        "category": "tech",
+        "tags": [
+          "cybersecurite",
+          "monoprix",
+          "grande distribution",
+          "piratage",
+          "fidelite"
+        ],
+        "seo_description": "Une cyberattaque visait Monoprix sans toucher aux données bancaires. Les piratages n'ont permis de dérober que des habitudes d'achat et des coupons.",
+        "angle": "Exagérer la déception des cybercriminels qui s'aperçoivent que leur vol de données chez Monoprix ne contient que des habitudes d'achats de produits bio et des coupons de réduction.",
+        "fictional_elements": [
+          "La déception explicite du collectif de hackers fictif",
+          "Les tentatives de revente d'historiques d'achats de houmous sur le Dark Web",
+          "La négociation pour échanger des points de fidélité contre des jetons de lavomatique"
+        ],
+        "author": "Rémi Zéro",
+        "image_prompt": "Un petit cadenas métallique posé sur un panier de supermarché en fil d'acier contenant une brique de lait et un pot de sauce, dans une ambiance de rayon de magasin lumineux et épuré.",
+        "image_alt": "Un panier de supermarché avec un petit cadenas accroché à sa poignée.",
+        "quality_checks": {
+          "facts_verified": true,
+          "fiction_clearly_satirical": true,
+          "no_invented_quotes": true,
+          "no_personal_attack": true,
+          "original_angle": true,
+          "no_known_duplicate": true
+        },
+        "body": [
+          {
+            "kind": "p",
+            "text": "Vent de panique vite retombé dans le monde de la grande distribution. L'enseigne Monoprix a été la cible d'une cyberattaque d'ampleur cette semaine. Très rapidement, la direction a tenu à rassurer ses clients : l'incident est maîtrisé et ni les mots de passe ni les données bancaires n'ont été compromis. Du côté du groupe de cybercriminels à l'origine de l'intrusion, l'incompréhension et la déception sont en revanche totales."
+          },
+          {
+            "kind": "h2",
+            "text": "Un casse numérique à valeur marchande nulle"
+          },
+          {
+            "kind": "p",
+            "text": "Selon les premiers éléments de l'enquête interne, la base de données dérobée ne contenait aucune information financière directement exploitable. En lieu et place des coordonnées bancaires espérées pour être revendues au plus offrant, les assaillants se retrouvent désormais à la tête d'un stock monumental de données d'habitudes alimentaires d'hypercentre."
+          },
+          {
+            "kind": "p",
+            "text": "Le butin informatique se composerait quasi exclusivement de trois millions de listes de courses enregistrées, d'historiques d'achats de salades en sachet, de tickets de caisse dématérialisés et du solde de cagnotte de fidélité de dizaines de milliers d'habitants des grandes métropoles. Les pirates auraient également mis la main sur un lot volumineux de coupons de réduction offrant dix pour cent de remise sur le deuxième pot de houmous au sésame."
+          },
+          {
+            "kind": "h2",
+            "text": "Une revente impossible sur le marché noir"
+          },
+          {
+            "kind": "p",
+            "text": "Sur les forums spécialisés du Dark Web où s'échangent habituellement les numéros de cartes de crédit et les identifiants piratés, l'annonce de cette fuite de données a été accueillie par une indifférence générale. Aucun réseau clandestin international n'a exprimé le souhait d'acquérir le profil d'un utilisateur ayant acheté deux bouteilles d'eau gazeuse et un pain au levain un mardi soir à 19 heures 12."
+          },
+          {
+            "kind": "p",
+            "text": "Les spécialistes en cybersécurité rappellent d'ailleurs que si un numéro de carte Bleue conserve une valeur marchande certaine, l'historique précis de consommation de beurre moulé d'un foyer du 11e arrondissement de Paris n'intéresse strictement personne, à l'exception éventuelle d'un cabinet d'études sociologiques ou d'un fabricant de vinaigrette."
+          },
+          {
+            "kind": "h2",
+            "text": "Sécurité renforcée et sérénité en caisse"
+          },
+          {
+            "kind": "p",
+            "text": "Du côté de l'enseigne, la gestion de l'incident se poursuit sans encombre. Un message d'information a été diffusé afin de recommander aux abonnés de modifier, par simple précaution, le code à quatre chiffres qui leur permet de débloquer leurs remises lors de leurs passages en magasin."
+          },
+          {
+            "kind": "p",
+            "text": "La direction a également profité de cette communication pour rappeler que le fonctionnement des caisses automatiques reste quant à lui totalement hermétique aux attaques informatiques. Ces machines continueront comme à leur habitude d'interrompre tout encaissement et de bloquer le processus dès qu'un article est posé de manière légèrement incongru sur le plateau de pesée."
+          }
+        ]
+      },
+      "issues": [
+        {
+          "code": "reponse_malformee",
+          "msg": "Generation interrompue (finishReason=MAX_TOKENS)"
+        }
+      ],
+      "judge": null,
+      "status": "quarantined",
+      "retries": 0
     }
   ],
   "history": [
@@ -4275,6 +4376,18 @@
       ],
       "messages": [
         "Corps: 246 mots (minimum 280)"
+      ]
+    },
+    {
+      "ts": "2026-12-30T09:43:28.305Z",
+      "slot": "2026-12-30#3",
+      "topic": "Monoprix visé par une cyberattaque",
+      "stage": "validation",
+      "reasons": [
+        "reponse_malformee"
+      ],
+      "messages": [
+        "Generation interrompue (finishReason=MAX_TOKENS)"
       ]
     }
   ]

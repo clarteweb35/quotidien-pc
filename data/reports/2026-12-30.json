@@ -1,7 +1,7 @@
 {
   "date": "2026-12-30",
   "target": 5,
-  "publishedCount": 2,
+  "publishedCount": 3,
   "articles": [
     {
       "id": "7e5cefdb7d08",
@@ -9,6 +9,13 @@
       "title": "Cinéma : Le CNC rend obligatoire le pèlerinage en neuf étapes pour avoir le droit de visionner un film d’auteur",
       "category": "culture",
       "slug": "cinema-le-cnc-rend-obligatoire-le-pelerinage-en-neuf-etapes"
+    },
+    {
+      "id": "4e57a297d34d",
+      "ref": "261230-03",
+      "title": "Économie : Le gouvernement envisage de classer la place de cinéma comme valeur refuge internationale",
+      "category": "economie",
+      "slug": "economie-le-gouvernement-envisage-de-classer-la-place-de"
     },
     {
       "id": "df5e6dd9305a",
@@ -44,16 +51,21 @@
     {
       "idx": 2,
       "hhmm": "10:10",
-      "attempts": 1,
-      "status": "failed",
-      "startedAt": "2026-12-30T09:12:36.980Z",
-      "lastError": "corps_trop_court"
+      "attempts": 2,
+      "status": "published",
+      "startedAt": "2026-12-30T09:42:34.815Z",
+      "lastError": null,
+      "articleId": "4e57a297d34d",
+      "publishedAt": "2026-12-30T09:42:34.815Z",
+      "topicId": "d8e4b2754283"
     },
     {
       "idx": 3,
       "hhmm": "10:40",
-      "status": "pending",
-      "attempts": 0
+      "attempts": 1,
+      "status": "failed",
+      "startedAt": "2026-12-30T09:43:28.305Z",
+      "lastError": "reponse_malformee"
     },
     {
       "idx": 4,
@@ -62,22 +74,22 @@
       "attempts": 0
     }
   ],
-  "rejections": 1,
-  "quarantined": 41,
+  "rejections": 2,
+  "quarantined": 42,
   "api": {
-    "calls": 9,
-    "inputTokens": 26569,
-    "outputTokens": 12050,
-    "costUsd": 0.125318,
+    "calls": 14,
+    "inputTokens": 46074,
+    "outputTokens": 25193,
+    "costUsd": 0.251447,
     "dailyCapUsd": 1,
-    "monthCostUsd": 7.800336,
+    "monthCostUsd": 7.926465,
     "monthlyCapUsd": 15
   },
   "paused": false,
   "lastRun": {
-    "at": "2026-12-30T09:12:36.557Z",
-    "runId": "20261230091236-de29",
-    "published": 0,
+    "at": "2026-12-30T09:42:34.034Z",
+    "runId": "20261230094234-e1ce",
+    "published": 1,
     "stopped": null
   }
 }
