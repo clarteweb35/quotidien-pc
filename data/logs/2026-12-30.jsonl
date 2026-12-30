@@ -50,3 +50,25 @@
 {"ts":"2026-12-30T08:49:45.602Z","runId":"20261230084236-1849","level":"info","event":"gemini.call","purpose":"image_judge","model":"gemini-3.5-flash-lite","inputTokens":1239,"outputTokens":97,"costUsd":0.000614}
 {"ts":"2026-12-30T08:49:45.602Z","runId":"20261230084236-1849","level":"warn","event":"image.rejected","slot":"2026-12-30#1","problems":["The generated image does not match the requested scene (shows people standing before a monument instead of a family minivan packed with forms in front of an administrative building)."],"flags":{"person":false,"text":false,"photo":false,"disturbing":false}}
 {"ts":"2026-12-30T08:49:45.612Z","runId":"20261230084236-1849","level":"info","event":"publish.ok","slot":"2026-12-30#1","id":"7e5cefdb7d08","slug":"cinema-le-cnc-rend-obligatoire-le-pelerinage-en-neuf-etapes","url":"/articles/cinema-le-cnc-rend-obligatoire-le-pelerinage-en-neuf-etapes/","attempt":2,"dryRun":false}
+{"ts":"2026-12-30T09:12:36.572Z","runId":"20261230091236-de29","level":"info","event":"cycle.start","date":"2026-12-30","due":["2026-12-30#2"],"remainingToday":3,"dryRun":false}
+{"ts":"2026-12-30T09:12:36.977Z","runId":"20261230091236-de29","level":"info","event":"collect.feed_ok","feed":"franceinfo-une","parsed":31,"kept":25}
+{"ts":"2026-12-30T09:12:36.978Z","runId":"20261230091236-de29","level":"info","event":"collect.feed_ok","feed":"lemonde-une","parsed":16,"kept":16}
+{"ts":"2026-12-30T09:12:36.978Z","runId":"20261230091236-de29","level":"info","event":"collect.feed_ok","feed":"liberation","parsed":20,"kept":19}
+{"ts":"2026-12-30T09:12:36.978Z","runId":"20261230091236-de29","level":"info","event":"collect.feed_ok","feed":"france24","parsed":24,"kept":24}
+{"ts":"2026-12-30T09:12:36.978Z","runId":"20261230091236-de29","level":"info","event":"collect.feed_ok","feed":"lemonde-politique","parsed":20,"kept":7}
+{"ts":"2026-12-30T09:12:36.979Z","runId":"20261230091236-de29","level":"info","event":"collect.feed_ok","feed":"franceinfo-politique","parsed":20,"kept":10}
+{"ts":"2026-12-30T09:12:36.979Z","runId":"20261230091236-de29","level":"info","event":"collect.feed_ok","feed":"lemonde-international","parsed":20,"kept":14}
+{"ts":"2026-12-30T09:12:36.979Z","runId":"20261230091236-de29","level":"info","event":"collect.feed_ok","feed":"lemonde-eco","parsed":20,"kept":13}
+{"ts":"2026-12-30T09:12:36.979Z","runId":"20261230091236-de29","level":"info","event":"collect.feed_ok","feed":"lemonde-pixels","parsed":20,"kept":5}
+{"ts":"2026-12-30T09:12:36.979Z","runId":"20261230091236-de29","level":"info","event":"collect.feed_ok","feed":"lemonde-culture","parsed":20,"kept":11}
+{"ts":"2026-12-30T09:12:36.979Z","runId":"20261230091236-de29","level":"info","event":"collect.feed_ok","feed":"lemonde-sport","parsed":20,"kept":1}
+{"ts":"2026-12-30T09:12:36.979Z","runId":"20261230091236-de29","level":"info","event":"collect.feed_ok","feed":"lemonde-planete","parsed":20,"kept":5}
+{"ts":"2026-12-30T09:12:36.979Z","runId":"20261230091236-de29","level":"info","event":"collect.done","items":150}
+{"ts":"2026-12-30T09:12:37.183Z","runId":"20261230091236-de29","level":"info","event":"topic.selection","slot":"2026-12-30#2","target":"economie","candidates":150,"rejected":6,"chosen":"Gaëtan Bruel, président du CNC : « Le modèle français du cinéma n’a jamais été aussi utile »","score":5}
+{"ts":"2026-12-30T09:13:01.470Z","runId":"20261230091236-de29","level":"info","event":"gemini.call","purpose":"generate","model":"gemini-3.6-flash","inputTokens":4674,"outputTokens":2319,"costUsd":0.024404}
+{"ts":"2026-12-30T09:13:01.570Z","runId":"20261230091236-de29","level":"warn","event":"validate.deterministic_failed","slot":"2026-12-30#2","attempt":1,"issues":["chapo_trop_long"]}
+{"ts":"2026-12-30T09:14:30.728Z","runId":"20261230091236-de29","level":"warn","event":"gemini.retry","purpose":"generate","status":504,"attempt":1,"delayMs":4311}
+{"ts":"2026-12-30T09:15:39.606Z","runId":"20261230091236-de29","level":"info","event":"gemini.call","purpose":"generate","model":"gemini-3.6-flash","inputTokens":4724,"outputTokens":2588,"costUsd":0.026496}
+{"ts":"2026-12-30T09:15:39.698Z","runId":"20261230091236-de29","level":"warn","event":"validate.deterministic_failed","slot":"2026-12-30#2","attempt":2,"issues":["corps_trop_court"]}
+{"ts":"2026-12-30T09:15:39.698Z","runId":"20261230091236-de29","level":"warn","event":"slot.quarantined","slot":"2026-12-30#2","reasons":["corps_trop_court"]}
+{"ts":"2026-12-30T09:15:39.708Z","runId":"20261230091236-de29","level":"warn","event":"slot.failed","slot":"2026-12-30#2","reason":"corps_trop_court"}

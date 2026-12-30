@@ -3660,6 +3660,95 @@
       "judge": null,
       "status": "quarantined",
       "retries": 0
+    },
+    {
+      "id": "4e57a297d34d",
+      "createdAt": "2026-12-30T09:12:36.980Z",
+      "slotKey": "2026-12-30#2",
+      "topic": {
+        "id": "d8e4b2754283",
+        "title": "Gaëtan Bruel, président du CNC : « Le modèle français du cinéma n’a jamais été aussi utile »",
+        "summary": "Les salles de cinéma françaises ont enregistré 190 millions d’entrées en 2026, leur meilleur résultat depuis 2020. Un motif de satisfaction pour le président du Centre national de la cinématographie et de l’image animé qui redoute néanmoins, dans un entretien au « Monde », un « hiver culturel » lié à la montée en puissance des plateformes numériques et de l’intelligence artificielle.",
+        "url": "https://www.lemonde.fr/economie/article/2026/12/30/gaetan-bruel-president-du-cnc-le-modele-francais-du-cinema-n-a-jamais-ete-aussi-utile_6826562_3234.html",
+        "publishedAt": "2026-12-30T05:55:09.000Z",
+        "feedId": "lemonde-eco",
+        "sourceName": "Le Monde - Économie",
+        "category": "economie",
+        "score": 5,
+        "kind": "news",
+        "forcedCategory": "economie"
+      },
+      "article": {
+        "status": "ready_for_review",
+        "rejection_reason": "",
+        "title": "Cinéma : Un séminaire d'urgence organisé pour analyser le succès inattendu des salles en 2026",
+        "chapo": "Alors que les salles de cinéma célèbrent 190 millions d'entrées en 2026, un séminaire d'urgence a réuni les pontes de l'économie culturelle. Objectif : analyser solennellement un succès qu'ils n'avaient pas prévu dans leurs feuilles de calcul.",
+        "category": "economie",
+        "tags": [
+          "cinéma",
+          "économie",
+          "culture",
+          "statistiques",
+          "fréquentation"
+        ],
+        "seo_description": "Les experts de l'économie culturelle se sont réunis en urgence pour étudier la persistance inexpliquée des spectateurs dans les salles de cinéma en 2026.",
+        "angle": "Organiser un séminaire solennel et inquiet pour analyser l'incroyable bizarrerie comptable de spectateurs qui vont encore au cinéma en 2026.",
+        "fictional_elements": [
+          "La tenue d'une cellule de contrôle des tickets de cinéma",
+          "Le plan d'emballage préventif des projecteurs dans du papier bulle",
+          "La réunion d'urgence des analystes du secteur culturel"
+        ],
+        "author": "Marc Delaroche",
+        "image_prompt": "Un grand tableau de conférence d'une administration avec une courbe de statistiques géante menant à un fauteuil de cinéma rouge, dessin de presse humoristique.",
+        "image_alt": "Dessin humoristique montrant des experts autour d'une grande courbe statistique menant à un fauteuil de cinéma.",
+        "quality_checks": {
+          "facts_verified": true,
+          "fiction_clearly_satirical": true,
+          "no_invented_quotes": true,
+          "no_personal_attack": true,
+          "original_angle": true,
+          "no_known_duplicate": true
+        },
+        "body": [
+          {
+            "kind": "p",
+            "text": "Dans les couloirs feutrés de l'administration économique culturelle, l'atmosphère oscillait ce mercredi entre le triomphe comptable et l'incompréhension générale. La confirmation des 190 millions de tickets vendus en 2026, meilleur résultat constaté depuis 2020, a déclenché la tenue immédiate d'un rassemblement extraordinaire. L'ordre du jour : comprendre pourquoi les gens s'obstinent à sortir de chez eux."
+          },
+          {
+            "kind": "h2",
+            "text": "Une commission spéciale pour vérifier la réalité des entrées"
+          },
+          {
+            "kind": "p",
+            "text": "Face à des chiffres que personne n'osait espérer dans les modèles prévisionnels les plus audacieux, les analystes ont réclamé la création d'une cellule d'audit immédiate. Il s'agissait de vérifier que ces millions de spectateurs étaient bel et bien de vrais êtres humains, et non une erreur d'indexation informatique liée à un achat massif de pop-corn."
+          },
+          {
+            "kind": "p",
+            "text": "Plusieurs observateurs ont exprimé leur perplexité devant le fait que des citoyens continuent d'acheter des billets pour s'asseoir dans le noir à côté d'inconnus, alors même que des algorithmes surpuissants leur proposent des contenus sur mesure directement sur l'écran de leur téléphone portable."
+          },
+          {
+            "kind": "h2",
+            "text": "Un plan de prévention contre le gel de l'enthousiasme"
+          },
+          {
+            "kind": "p",
+            "text": "Malgré ce record de fréquentation, la rencontre s'est conclue par l'adoption d'un protocole de prudence renforcée. Redoutant l'arrivée imminente d'un refroidissement généralisé de la pratique cinématographique sous la pression du numérique, les experts ont préconisé plusieurs mesures conservatoires."
+          },
+          {
+            "kind": "p",
+            "text": "Parmi les recommandations retenues figurent le maintien des lumières éteintes pendant les projections et l'interdiction stricte de toucher aux projecteurs d'ici la fin du mois, afin de ne pas perturber une mécanique comptable aussi miraculeuse qu'inattendue."
+          }
+        ]
+      },
+      "issues": [
+        {
+          "code": "corps_trop_court",
+          "msg": "Corps: 246 mots (minimum 280)"
+        }
+      ],
+      "judge": null,
+      "status": "quarantined",
+      "retries": 0
     }
   ],
   "history": [
@@ -4174,6 +4263,18 @@
       ],
       "messages": [
         "Corps: 264 mots (minimum 280)"
+      ]
+    },
+    {
+      "ts": "2026-12-30T09:12:36.980Z",
+      "slot": "2026-12-30#2",
+      "topic": "Gaëtan Bruel, président du CNC : « Le modèle français du cinéma n’a jamais été aussi utile »",
+      "stage": "validation",
+      "reasons": [
+        "corps_trop_court"
+      ],
+      "messages": [
+        "Corps: 246 mots (minimum 280)"
       ]
     }
   ]

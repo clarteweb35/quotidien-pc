@@ -13540,6 +13540,21 @@
       "seenAt": "2026-12-30T08:46:51.724Z",
       "status": "used",
       "usedAt": "2026-12-30T08:46:51.724Z"
+    },
+    "76b04a59f33d": {
+      "title": "En Chine, l’effondrement du marché automobile déroute les experts",
+      "url": "https://www.lemonde.fr/economie/article/2026/12/29/en-chine-l-effondrement-du-marche-automobile-deroute-les-experts_6826257_3234.html",
+      "category": "economie",
+      "seenAt": "2026-12-30T09:12:36.980Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "d8e4b2754283": {
+      "title": "Gaëtan Bruel, président du CNC : « Le modèle français du cinéma n’a jamais été aussi utile »",
+      "url": "https://www.lemonde.fr/economie/article/2026/12/30/gaetan-bruel-president-du-cnc-le-modele-francais-du-cinema-n-a-jamais-ete-aussi-utile_6826562_3234.html",
+      "category": "economie",
+      "seenAt": "2026-12-30T09:12:36.980Z",
+      "status": "rejected"
     }
   },
   "slots": {
@@ -15834,13 +15849,19 @@
         "publishedAt": "2026-12-30T08:46:51.724Z",
         "topicId": "aaf023bdbcb6",
         "lastError": null
+      },
+      "2": {
+        "attempts": 1,
+        "status": "failed",
+        "startedAt": "2026-12-30T09:12:36.980Z",
+        "lastError": "corps_trop_court"
       }
     }
   },
   "lastRun": {
-    "at": "2026-12-30T08:42:36.841Z",
-    "runId": "20261230084236-1849",
-    "published": 2,
+    "at": "2026-12-30T09:12:36.557Z",
+    "runId": "20261230091236-de29",
+    "published": 0,
     "stopped": null
   },
   "caricatures": {
