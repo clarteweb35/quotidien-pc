@@ -127,3 +127,20 @@
 {"ts":"2026-12-30T10:14:55.151Z","runId":"20261230101232-8ae7","level":"info","event":"gemini.call","purpose":"judge","model":"gemini-3.5-flash-lite","inputTokens":951,"outputTokens":84,"costUsd":0.000495}
 {"ts":"2026-12-30T10:14:55.151Z","runId":"20261230101232-8ae7","level":"info","event":"judge.result","slot":"2026-12-30#4","attempt":1,"humor":8,"coherence":9,"risk":1,"issues":[]}
 {"ts":"2026-12-30T10:14:55.160Z","runId":"20261230101232-8ae7","level":"info","event":"publish.ok","slot":"2026-12-30#4","id":"b3267813fb38","slug":"rechauffement-climatique-l-administration-somme-l-humanite","url":"/articles/rechauffement-climatique-l-administration-somme-l-humanite/","attempt":1,"dryRun":false}
+{"ts":"2026-12-30T10:42:58.219Z","runId":"20261230104258-8051","level":"info","event":"cycle.start","date":"2026-12-30","due":[],"remainingToday":0,"dryRun":false}
+{"ts":"2026-12-30T10:42:58.529Z","runId":"20261230104258-8051","level":"info","event":"collect.feed_ok","feed":"franceinfo-une","parsed":31,"kept":25}
+{"ts":"2026-12-30T10:42:58.530Z","runId":"20261230104258-8051","level":"info","event":"collect.feed_ok","feed":"lemonde-une","parsed":16,"kept":16}
+{"ts":"2026-12-30T10:42:58.530Z","runId":"20261230104258-8051","level":"info","event":"collect.feed_ok","feed":"liberation","parsed":20,"kept":19}
+{"ts":"2026-12-30T10:42:58.530Z","runId":"20261230104258-8051","level":"info","event":"collect.feed_ok","feed":"france24","parsed":24,"kept":24}
+{"ts":"2026-12-30T10:42:58.530Z","runId":"20261230104258-8051","level":"info","event":"collect.feed_ok","feed":"lemonde-politique","parsed":20,"kept":8}
+{"ts":"2026-12-30T10:42:58.530Z","runId":"20261230104258-8051","level":"info","event":"collect.feed_ok","feed":"franceinfo-politique","parsed":20,"kept":10}
+{"ts":"2026-12-30T10:42:58.530Z","runId":"20261230104258-8051","level":"info","event":"collect.feed_ok","feed":"lemonde-international","parsed":20,"kept":12}
+{"ts":"2026-12-30T10:42:58.530Z","runId":"20261230104258-8051","level":"info","event":"collect.feed_ok","feed":"lemonde-eco","parsed":20,"kept":13}
+{"ts":"2026-12-30T10:42:58.530Z","runId":"20261230104258-8051","level":"info","event":"collect.feed_ok","feed":"lemonde-pixels","parsed":20,"kept":5}
+{"ts":"2026-12-30T10:42:58.530Z","runId":"20261230104258-8051","level":"info","event":"collect.feed_ok","feed":"lemonde-culture","parsed":20,"kept":10}
+{"ts":"2026-12-30T10:42:58.530Z","runId":"20261230104258-8051","level":"info","event":"collect.feed_ok","feed":"lemonde-sport","parsed":20,"kept":2}
+{"ts":"2026-12-30T10:42:58.530Z","runId":"20261230104258-8051","level":"info","event":"collect.feed_ok","feed":"lemonde-planete","parsed":20,"kept":5}
+{"ts":"2026-12-30T10:42:59.670Z","runId":"20261230104258-8051","level":"warn","event":"gemini.retry","purpose":"caricature","status":503,"attempt":1,"delayMs":4663}
+{"ts":"2026-12-30T10:43:51.403Z","runId":"20261230104258-8051","level":"info","event":"gemini.call","purpose":"caricature","model":"gemini-3.6-flash","inputTokens":325,"outputTokens":1136,"costUsd":0.009008}
+{"ts":"2026-12-30T10:43:54.173Z","runId":"20261230104258-8051","level":"info","event":"gemini.call","purpose":"image_judge","model":"gemini-3.5-flash-lite","inputTokens":1254,"outputTokens":77,"costUsd":0.000569}
+{"ts":"2026-12-30T10:43:54.173Z","runId":"20261230104258-8051","level":"warn","event":"image.rejected","slot":"caricature#2026-12-30","problems":["presence of readable text or logo on the wall frame"],"flags":{"person":false,"text":true,"photo":false,"disturbing":false}}

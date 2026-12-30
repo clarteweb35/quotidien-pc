@@ -13580,6 +13580,14 @@
       "seenAt": "2026-12-30T10:13:48.741Z",
       "status": "used",
       "usedAt": "2026-12-30T10:13:48.741Z"
+    },
+    "f6d236c82a36": {
+      "title": "Guerre en Ukraine : Kiev attaquée quelques heures avant la trêve de nouvel an",
+      "url": "https://www.france24.com/fr/vid%C3%A9o/20261230-guerre-en-ukraine-kiev-attaqu%C3%A9e-quelques-heures-avant-la-tr%C3%AAve-de-nouvel-an",
+      "category": "monde",
+      "seenAt": "2026-12-30T10:42:58.220Z",
+      "status": "excluded",
+      "reason": "sensitive"
     }
   },
   "slots": {
@@ -16225,6 +16233,11 @@
       "status": "failed",
       "attempts": 3,
       "lastError": "UnavailableError: Gemini indisponible apres 2 tentatives (503): {\"error\":{\"code\":503,\"message\":\"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\"status"
+    },
+    "2026-12-30": {
+      "status": "failed",
+      "attempts": 1,
+      "lastError": "image_indisponible"
     }
   }
 }
