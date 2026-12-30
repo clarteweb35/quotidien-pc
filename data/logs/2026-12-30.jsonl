@@ -144,3 +144,19 @@
 {"ts":"2026-12-30T10:43:51.403Z","runId":"20261230104258-8051","level":"info","event":"gemini.call","purpose":"caricature","model":"gemini-3.6-flash","inputTokens":325,"outputTokens":1136,"costUsd":0.009008}
 {"ts":"2026-12-30T10:43:54.173Z","runId":"20261230104258-8051","level":"info","event":"gemini.call","purpose":"image_judge","model":"gemini-3.5-flash-lite","inputTokens":1254,"outputTokens":77,"costUsd":0.000569}
 {"ts":"2026-12-30T10:43:54.173Z","runId":"20261230104258-8051","level":"warn","event":"image.rejected","slot":"caricature#2026-12-30","problems":["presence of readable text or logo on the wall frame"],"flags":{"person":false,"text":true,"photo":false,"disturbing":false}}
+{"ts":"2026-12-30T11:12:38.602Z","runId":"20261230111238-3edf","level":"info","event":"cycle.start","date":"2026-12-30","due":[],"remainingToday":0,"dryRun":false}
+{"ts":"2026-12-30T11:12:39.059Z","runId":"20261230111238-3edf","level":"info","event":"collect.feed_ok","feed":"franceinfo-une","parsed":31,"kept":25}
+{"ts":"2026-12-30T11:12:39.059Z","runId":"20261230111238-3edf","level":"info","event":"collect.feed_ok","feed":"lemonde-une","parsed":16,"kept":16}
+{"ts":"2026-12-30T11:12:39.059Z","runId":"20261230111238-3edf","level":"info","event":"collect.feed_ok","feed":"liberation","parsed":20,"kept":19}
+{"ts":"2026-12-30T11:12:39.059Z","runId":"20261230111238-3edf","level":"info","event":"collect.feed_ok","feed":"france24","parsed":24,"kept":24}
+{"ts":"2026-12-30T11:12:39.059Z","runId":"20261230111238-3edf","level":"info","event":"collect.feed_ok","feed":"lemonde-politique","parsed":20,"kept":10}
+{"ts":"2026-12-30T11:12:39.060Z","runId":"20261230111238-3edf","level":"info","event":"collect.feed_ok","feed":"franceinfo-politique","parsed":20,"kept":10}
+{"ts":"2026-12-30T11:12:39.060Z","runId":"20261230111238-3edf","level":"info","event":"collect.feed_ok","feed":"lemonde-international","parsed":20,"kept":12}
+{"ts":"2026-12-30T11:12:39.060Z","runId":"20261230111238-3edf","level":"info","event":"collect.feed_ok","feed":"lemonde-eco","parsed":20,"kept":13}
+{"ts":"2026-12-30T11:12:39.060Z","runId":"20261230111238-3edf","level":"info","event":"collect.feed_ok","feed":"lemonde-pixels","parsed":20,"kept":5}
+{"ts":"2026-12-30T11:12:39.060Z","runId":"20261230111238-3edf","level":"info","event":"collect.feed_ok","feed":"lemonde-culture","parsed":20,"kept":10}
+{"ts":"2026-12-30T11:12:39.061Z","runId":"20261230111238-3edf","level":"info","event":"collect.feed_ok","feed":"lemonde-sport","parsed":20,"kept":2}
+{"ts":"2026-12-30T11:12:39.061Z","runId":"20261230111238-3edf","level":"info","event":"collect.feed_ok","feed":"lemonde-planete","parsed":20,"kept":5}
+{"ts":"2026-12-30T11:13:08.212Z","runId":"20261230111238-3edf","level":"info","event":"gemini.call","purpose":"caricature","model":"gemini-3.6-flash","inputTokens":325,"outputTokens":1070,"costUsd":0.008513}
+{"ts":"2026-12-30T11:13:12.233Z","runId":"20261230111238-3edf","level":"warn","event":"gemini.retry","purpose":"image_judge","status":503,"attempt":1,"delayMs":4128}
+{"ts":"2026-12-30T11:13:17.867Z","runId":"20261230111238-3edf","level":"warn","event":"image.judge_unavailable","slot":"caricature#2026-12-30","error":"Gemini indisponible apres 2 tentatives (503): {\"error\":{\"code\":503,\"message\":\"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\"status"}

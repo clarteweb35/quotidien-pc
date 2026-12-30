@@ -13588,6 +13588,14 @@
       "seenAt": "2026-12-30T10:42:58.220Z",
       "status": "excluded",
       "reason": "sensitive"
+    },
+    "6b69c3fd6ba1": {
+      "title": "La capitale ukrainienne attaquée quelques heures avant la trêve du Nouvel An",
+      "url": "https://www.france24.com/fr/europe/20261230-kiev-capitale-ukrainienne-attaque-quelques-heures-avant-treve-nouvel-an-volodymyr-zelensky-russie-explosions",
+      "category": "monde",
+      "seenAt": "2026-12-30T11:12:38.603Z",
+      "status": "excluded",
+      "reason": "sensitive"
     }
   },
   "slots": {
@@ -16236,7 +16244,7 @@
     },
     "2026-12-30": {
       "status": "failed",
-      "attempts": 1,
+      "attempts": 2,
       "lastError": "image_indisponible"
     }
   }
