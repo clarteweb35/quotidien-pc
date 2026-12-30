@@ -16244,8 +16244,8 @@
     },
     "2026-12-30": {
       "status": "failed",
-      "attempts": 2,
-      "lastError": "image_indisponible"
+      "attempts": 3,
+      "lastError": "UnavailableError: Gemini indisponible apres 2 tentatives (503): {\"error\":{\"code\":503,\"message\":\"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\"status"
     }
   }
 }
