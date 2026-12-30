@@ -1,7 +1,7 @@
 {
   "date": "2026-12-30",
   "target": 5,
-  "publishedCount": 3,
+  "publishedCount": 5,
   "articles": [
     {
       "id": "7e5cefdb7d08",
@@ -9,6 +9,13 @@
       "title": "Cinéma : Le CNC rend obligatoire le pèlerinage en neuf étapes pour avoir le droit de visionner un film d’auteur",
       "category": "culture",
       "slug": "cinema-le-cnc-rend-obligatoire-le-pelerinage-en-neuf-etapes"
+    },
+    {
+      "id": "46b6f69dcb15",
+      "ref": "261230-04",
+      "title": "Cyberattaque chez Monoprix : trois semaines d'enquête pour confirmer le vol d'une liste de courses virtuelles",
+      "category": "tech",
+      "slug": "cyberattaque-chez-monoprix-trois-semaines-d-enquete-pour"
     },
     {
       "id": "4e57a297d34d",
@@ -23,6 +30,13 @@
       "title": "ÉDITO – Couler une dalle de béton armé dans son salon : le b.a.-ba du savoir-vivre technologique",
       "category": "editos",
       "slug": "edito-couler-une-dalle-de-beton-arme-dans-son-salon-le-b-a"
+    },
+    {
+      "id": "b3267813fb38",
+      "ref": "261230-05",
+      "title": "Réchauffement climatique : L'administration somme l’Humanité d'envoyer un justificatif sous 15 jours",
+      "category": "environnement",
+      "slug": "rechauffement-climatique-l-administration-somme-l-humanite"
     }
   ],
   "slots": [
@@ -62,34 +76,42 @@
     {
       "idx": 3,
       "hhmm": "10:40",
-      "attempts": 1,
-      "status": "failed",
-      "startedAt": "2026-12-30T09:43:28.305Z",
-      "lastError": "reponse_malformee"
+      "attempts": 2,
+      "status": "published",
+      "startedAt": "2026-12-30T10:12:33.339Z",
+      "lastError": null,
+      "articleId": "46b6f69dcb15",
+      "publishedAt": "2026-12-30T10:12:33.339Z",
+      "topicId": "d3b84ab56d3a"
     },
     {
       "idx": 4,
       "hhmm": "11:10",
-      "status": "pending",
-      "attempts": 0
+      "attempts": 1,
+      "status": "published",
+      "startedAt": "2026-12-30T10:13:48.741Z",
+      "articleId": "b3267813fb38",
+      "publishedAt": "2026-12-30T10:13:48.741Z",
+      "topicId": "9107efa24039",
+      "lastError": null
     }
   ],
   "rejections": 2,
   "quarantined": 42,
   "api": {
-    "calls": 14,
-    "inputTokens": 46074,
-    "outputTokens": 25193,
-    "costUsd": 0.251447,
+    "calls": 19,
+    "inputTokens": 61801,
+    "outputTokens": 35369,
+    "costUsd": 0.348357,
     "dailyCapUsd": 1,
-    "monthCostUsd": 7.926465,
+    "monthCostUsd": 8.023375,
     "monthlyCapUsd": 15
   },
   "paused": false,
   "lastRun": {
-    "at": "2026-12-30T09:42:34.034Z",
-    "runId": "20261230094234-e1ce",
-    "published": 1,
+    "at": "2026-12-30T10:12:32.943Z",
+    "runId": "20261230101232-8ae7",
+    "published": 2,
     "stopped": null
   }
 }

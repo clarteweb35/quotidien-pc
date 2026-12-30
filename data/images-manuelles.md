@@ -5,6 +5,16 @@ Formats : `.jpg`, `.png`, `.webp` · paysage 16:9 conseillé, 1280 px de large m
 
 ## Sans image (40)
 
+### `261230-05` — Réchauffement climatique : L'administration somme l’Humanité d'envoyer un justificatif sous 15 jours
+- Rubrique : environnement
+- Description suggérée : Un grand formulaire administratif en papier posé au milieu d'une rue inondée sous une averse battante, style dessin de presse décalé sans aucun visage visible.
+- Style conseillé : Illustration éditoriale de presse française, dessin à l'encre et aquarelle sur papier ivoire, trait expressif, palette sobre (noir, ivoire, rouge sombre, touches de couleur douce), composition lisible en format paysage.
+
+### `261230-04` — Cyberattaque chez Monoprix : trois semaines d'enquête pour confirmer le vol d'une liste de courses virtuelles
+- Rubrique : tech
+- Description suggérée : Un serveur informatique géant entouré de câbles et surmonté d'un caddie de supermarché rempli de poireaux et de pots de confiture, ambiance sombre et technologique.
+- Style conseillé : Illustration éditoriale de presse française, dessin à l'encre et aquarelle sur papier ivoire, trait expressif, palette sobre (noir, ivoire, rouge sombre, touches de couleur douce), composition lisible en format paysage.
+
 ### `261230-03` — Économie : Le gouvernement envisage de classer la place de cinéma comme valeur refuge internationale
 - Rubrique : economie
 - Description suggérée : Un graphique boursier ascendant dessiné à la craie au-dessus de fauteuils de cinéma rouges dans un ministère solennel, dessin de presse.
@@ -193,16 +203,6 @@ Formats : `.jpg`, `.png`, `.webp` · paysage 16:9 conseillé, 1280 px de large m
 ### `261221-04` — Bouton anti-musique par IA : trois heures de séminaire pour convenir que le son reste globalement sonore
 - Rubrique : societe
 - Description suggérée : Une grande salle de réunion moderne vue de dos, des cadres assis autour d'une table en verre contemplant un graphique circulaire totalement blanc projeté sur un écran mural.
-- Style conseillé : Illustration éditoriale de presse française, dessin à l'encre et aquarelle sur papier ivoire, trait expressif, palette sobre (noir, ivoire, rouge sombre, touches de couleur douce), composition lisible en format paysage.
-
-### `261221-03` — Chantier ferroviaire : une étude de 800 pages démontre qu'un trou dans une roche pleine d'eau laisse passer l'eau
-- Rubrique : environnement
-- Description suggérée : Vue de dos d'un ingénieur en gilet fluorescent observant une immense faille rocheuse d'où s'écoule un mince filet d'eau dans une galerie de tunnel sombre, style dessin de presse
-- Style conseillé : Illustration éditoriale de presse française, dessin à l'encre et aquarelle sur papier ivoire, trait expressif, palette sobre (noir, ivoire, rouge sombre, touches de couleur douce), composition lisible en format paysage.
-
-### `261221-01` — ÉDITO – En délaissant les Alpes pour les Pyrénées, la France renonce à sa verticalité
-- Rubrique : editos
-- Description suggérée : Un caricaturiste dessine un homme en costume chic portant des skis sur les épaules, debout sur une toute petite butte de neige et observant de très hauts sommets au loin avec un air dédaigneux.
 - Style conseillé : Illustration éditoriale de presse française, dessin à l'encre et aquarelle sur papier ivoire, trait expressif, palette sobre (noir, ivoire, rouge sombre, touches de couleur douce), composition lisible en format paysage.
 
 ## Déjà illustrés (0)
