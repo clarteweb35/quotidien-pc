@@ -18,3 +18,35 @@
 {"ts":"2026-12-30T08:14:14.591Z","runId":"20261230081231-369f","level":"warn","event":"gemini.fallback_model","from":"gemini-3.6-flash","to":"gemini-3.8-flash"}
 {"ts":"2026-12-30T08:14:17.482Z","runId":"20261230081231-369f","level":"warn","event":"gemini.retry","purpose":"generate","status":503,"attempt":1,"delayMs":4668}
 {"ts":"2026-12-30T08:14:25.655Z","runId":"20261230081231-369f","level":"error","event":"cycle.stopped","reason":"gemini_unavailable","error":"Gemini indisponible apres 2 tentatives (503): {\"error\":{\"code\":503,\"message\":\"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\"status\":\"UNAVAILABLE\"}}"}
+{"ts":"2026-12-30T08:42:36.857Z","runId":"20261230084236-1849","level":"info","event":"cycle.start","date":"2026-12-30","due":["2026-12-30#0","2026-12-30#1"],"remainingToday":5,"dryRun":false}
+{"ts":"2026-12-30T08:42:37.198Z","runId":"20261230084236-1849","level":"info","event":"collect.feed_ok","feed":"franceinfo-une","parsed":31,"kept":25}
+{"ts":"2026-12-30T08:42:37.198Z","runId":"20261230084236-1849","level":"info","event":"collect.feed_ok","feed":"lemonde-une","parsed":16,"kept":16}
+{"ts":"2026-12-30T08:42:37.199Z","runId":"20261230084236-1849","level":"info","event":"collect.feed_ok","feed":"liberation","parsed":20,"kept":19}
+{"ts":"2026-12-30T08:42:37.199Z","runId":"20261230084236-1849","level":"info","event":"collect.feed_ok","feed":"france24","parsed":24,"kept":24}
+{"ts":"2026-12-30T08:42:37.199Z","runId":"20261230084236-1849","level":"info","event":"collect.feed_ok","feed":"lemonde-politique","parsed":20,"kept":7}
+{"ts":"2026-12-30T08:42:37.199Z","runId":"20261230084236-1849","level":"info","event":"collect.feed_ok","feed":"franceinfo-politique","parsed":20,"kept":10}
+{"ts":"2026-12-30T08:42:37.199Z","runId":"20261230084236-1849","level":"info","event":"collect.feed_ok","feed":"lemonde-international","parsed":20,"kept":14}
+{"ts":"2026-12-30T08:42:37.199Z","runId":"20261230084236-1849","level":"info","event":"collect.feed_ok","feed":"lemonde-eco","parsed":20,"kept":15}
+{"ts":"2026-12-30T08:42:37.199Z","runId":"20261230084236-1849","level":"info","event":"collect.feed_ok","feed":"lemonde-pixels","parsed":20,"kept":4}
+{"ts":"2026-12-30T08:42:37.199Z","runId":"20261230084236-1849","level":"info","event":"collect.feed_ok","feed":"lemonde-culture","parsed":20,"kept":12}
+{"ts":"2026-12-30T08:42:37.200Z","runId":"20261230084236-1849","level":"info","event":"collect.feed_ok","feed":"lemonde-sport","parsed":20,"kept":1}
+{"ts":"2026-12-30T08:42:37.200Z","runId":"20261230084236-1849","level":"info","event":"collect.feed_ok","feed":"lemonde-planete","parsed":20,"kept":5}
+{"ts":"2026-12-30T08:42:37.200Z","runId":"20261230084236-1849","level":"info","event":"collect.done","items":152}
+{"ts":"2026-12-30T08:42:37.978Z","runId":"20261230084236-1849","level":"info","event":"topic.selection","slot":"2026-12-30#0","target":"editos","candidates":152,"rejected":0,"chosen":"Bunker, réservoirs d'eau, groupes électrogènes... Les travaux dans la villa de Sam Altman alimentent les fantasmes sur une apocalypse liée à l'IA","score":8}
+{"ts":"2026-12-30T08:42:39.237Z","runId":"20261230084236-1849","level":"warn","event":"gemini.retry","purpose":"generate","status":503,"attempt":1,"delayMs":4128}
+{"ts":"2026-12-30T08:44:12.443Z","runId":"20261230084236-1849","level":"warn","event":"gemini.fallback_model","from":"gemini-3.6-flash","to":"gemini-3.8-flash"}
+{"ts":"2026-12-30T08:45:41.103Z","runId":"20261230084236-1849","level":"warn","event":"gemini.retry","purpose":"generate","status":504,"attempt":1,"delayMs":4667}
+{"ts":"2026-12-30T08:46:39.295Z","runId":"20261230084236-1849","level":"info","event":"gemini.call","purpose":"generate","model":"gemini-3.8-flash","inputTokens":4787,"outputTokens":1503,"costUsd":0.018453}
+{"ts":"2026-12-30T08:46:51.713Z","runId":"20261230084236-1849","level":"info","event":"gemini.call","purpose":"judge","model":"gemini-3.5-flash-lite","inputTokens":949,"outputTokens":56,"costUsd":0.000425}
+{"ts":"2026-12-30T08:46:51.713Z","runId":"20261230084236-1849","level":"info","event":"judge.result","slot":"2026-12-30#0","attempt":1,"humor":7,"coherence":9,"risk":1,"issues":[]}
+{"ts":"2026-12-30T08:46:51.724Z","runId":"20261230084236-1849","level":"info","event":"publish.ok","slot":"2026-12-30#0","id":"df5e6dd9305a","slug":"edito-couler-une-dalle-de-beton-arme-dans-son-salon-le-b-a","url":"/articles/edito-couler-une-dalle-de-beton-arme-dans-son-salon-le-b-a/","attempt":1,"dryRun":false}
+{"ts":"2026-12-30T08:46:51.890Z","runId":"20261230084236-1849","level":"info","event":"topic.selection","slot":"2026-12-30#1","target":"culture","candidates":152,"rejected":4,"chosen":"« 9 temples vers le ciel » : en Thaïlande, un voyage familial presque ordinaire au cœur du sacré","score":4.5}
+{"ts":"2026-12-30T08:48:21.013Z","runId":"20261230084236-1849","level":"warn","event":"gemini.retry","purpose":"generate","status":504,"attempt":1,"delayMs":4902}
+{"ts":"2026-12-30T08:48:48.269Z","runId":"20261230084236-1849","level":"info","event":"gemini.call","purpose":"generate","model":"gemini-3.6-flash","inputTokens":4637,"outputTokens":2804,"costUsd":0.027986}
+{"ts":"2026-12-30T08:48:48.382Z","runId":"20261230084236-1849","level":"warn","event":"validate.deterministic_failed","slot":"2026-12-30#1","attempt":1,"issues":["chapo_trop_long"]}
+{"ts":"2026-12-30T08:49:25.294Z","runId":"20261230084236-1849","level":"info","event":"gemini.call","purpose":"generate","model":"gemini-3.6-flash","inputTokens":4687,"outputTokens":2588,"costUsd":0.026441}
+{"ts":"2026-12-30T08:49:34.391Z","runId":"20261230084236-1849","level":"info","event":"gemini.call","purpose":"judge","model":"gemini-3.5-flash-lite","inputTokens":872,"outputTokens":95,"costUsd":0.000499}
+{"ts":"2026-12-30T08:49:34.391Z","runId":"20261230084236-1849","level":"info","event":"judge.result","slot":"2026-12-30#1","attempt":2,"humor":7,"coherence":8,"risk":0,"issues":[]}
+{"ts":"2026-12-30T08:49:45.602Z","runId":"20261230084236-1849","level":"info","event":"gemini.call","purpose":"image_judge","model":"gemini-3.5-flash-lite","inputTokens":1239,"outputTokens":97,"costUsd":0.000614}
+{"ts":"2026-12-30T08:49:45.602Z","runId":"20261230084236-1849","level":"warn","event":"image.rejected","slot":"2026-12-30#1","problems":["The generated image does not match the requested scene (shows people standing before a monument instead of a family minivan packed with forms in front of an administrative building)."],"flags":{"person":false,"text":false,"photo":false,"disturbing":false}}
+{"ts":"2026-12-30T08:49:45.612Z","runId":"20261230084236-1849","level":"info","event":"publish.ok","slot":"2026-12-30#1","id":"7e5cefdb7d08","slug":"cinema-le-cnc-rend-obligatoire-le-pelerinage-en-neuf-etapes","url":"/articles/cinema-le-cnc-rend-obligatoire-le-pelerinage-en-neuf-etapes/","attempt":2,"dryRun":false}

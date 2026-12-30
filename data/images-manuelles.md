@@ -5,6 +5,16 @@ Formats : `.jpg`, `.png`, `.webp` · paysage 16:9 conseillé, 1280 px de large m
 
 ## Sans image (40)
 
+### `261230-02` — Cinéma : Le CNC rend obligatoire le pèlerinage en neuf étapes pour avoir le droit de visionner un film d’auteur
+- Rubrique : culture
+- Description suggérée : Un monospace familial surchargé garé devant un guichet administratif monumental en pierre, avec des formulaires qui dépassent des portières, style dessin de presse.
+- Style conseillé : Illustration éditoriale de presse française, dessin à l'encre et aquarelle sur papier ivoire, trait expressif, palette sobre (noir, ivoire, rouge sombre, touches de couleur douce), composition lisible en format paysage.
+
+### `261230-01` — ÉDITO – Couler une dalle de béton armé dans son salon : le b.a.-ba du savoir-vivre technologique
+- Rubrique : editos
+- Description suggérée : Un salon bourgeois classique au milieu duquel un homme de dos en costume contemple une imposante trappe blindée en acier installée directement dans le parquet, style dessin de presse
+- Style conseillé : Illustration éditoriale de presse française, dessin à l'encre et aquarelle sur papier ivoire, trait expressif, palette sobre (noir, ivoire, rouge sombre, touches de couleur douce), composition lisible en format paysage.
+
 ### `261229-04` — Athlétisme : Les sprinteurs désormais obligés de faire une danse TikTok avant de franchir la ligne d'arrivée
 - Rubrique : sport
 - Description suggérée : Un coureur sur une piste d'athlétisme en tenue de sport tenant une perche à selfie en plein sprint, dessin de presse, style satirique.
@@ -193,16 +203,6 @@ Formats : `.jpg`, `.png`, `.webp` · paysage 16:9 conseillé, 1280 px de large m
 ### `261220-05` — Présidentielle 2027 : 140 journalistes convoqués pour assister au refus solennel d’éteindre un radiateur
 - Rubrique : politique
 - Description suggérée : Un pupitre politique solennel dressé dans une salle des fêtes municipale devant un vieux radiateur électrique blanc, un micro sur pied et des rangées de chaises vides, ambiance théâtrale et froide.
-- Style conseillé : Illustration éditoriale de presse française, dessin à l'encre et aquarelle sur papier ivoire, trait expressif, palette sobre (noir, ivoire, rouge sombre, touches de couleur douce), composition lisible en format paysage.
-
-### `261220-04` — Mathématiques : une IA contrainte d'attendre l'apéro du CNRS pour faire valider la fin d'une équation
-- Rubrique : tech
-- Description suggérée : Un robot en métal assis poliment sur une chaise pliante dans la salle de pause d'un laboratoire universitaire français, attendant au milieu de tasses à café et de tableaux noirs couverts de formules.
-- Style conseillé : Illustration éditoriale de presse française, dessin à l'encre et aquarelle sur papier ivoire, trait expressif, palette sobre (noir, ivoire, rouge sombre, touches de couleur douce), composition lisible en format paysage.
-
-### `261220-03` — Diplomatie : Le protocole suggère d'inscrire les manifestations d'opposition à l'agenda officiel des dirigeants
-- Rubrique : monde
-- Description suggérée : Dessin de presse montrant une foule de manifestants en costume cravate portant des pancartes imprimées de tampons administratifs, vus de dos sur une grand-place.
 - Style conseillé : Illustration éditoriale de presse française, dessin à l'encre et aquarelle sur papier ivoire, trait expressif, palette sobre (noir, ivoire, rouge sombre, touches de couleur douce), composition lisible en format paysage.
 
 ## Déjà illustrés (0)

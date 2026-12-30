@@ -13529,8 +13529,17 @@
       "title": "Bunker, réservoirs d'eau, groupes électrogènes... Les travaux dans la villa de Sam Altman alimentent les fantasmes sur une apocalypse liée à l'IA",
       "url": "https://www.franceinfo.fr/internet/bunker-reservoirs-d-eau-groupes-electrogenes-les-travaux-dans-la-villa-de-sam-altman-alimentent-les-fantasmes-sur-une-apocalypse-liee-a-l-ia_8348612.html#xtor=RSS-3-[lestitres]",
       "category": "editos",
-      "seenAt": "2026-12-30T08:12:32.125Z",
-      "status": "in_progress"
+      "seenAt": "2026-12-30T08:42:37.200Z",
+      "status": "used",
+      "usedAt": "2026-12-30T08:42:37.200Z"
+    },
+    "aaf023bdbcb6": {
+      "title": "« 9 temples vers le ciel » : en Thaïlande, un voyage familial presque ordinaire au cœur du sacré",
+      "url": "https://www.lemonde.fr/culture/article/2026/12/29/9-temples-vers-le-ciel-en-thailande-un-voyage-familial-presque-ordinaire-au-c-ur-du-sacre_6826291_3246.html",
+      "category": "culture",
+      "seenAt": "2026-12-30T08:46:51.724Z",
+      "status": "used",
+      "usedAt": "2026-12-30T08:46:51.724Z"
     }
   },
   "slots": {
@@ -15809,18 +15818,30 @@
     },
     "2026-12-30": {
       "0": {
+        "attempts": 2,
+        "status": "published",
+        "startedAt": "2026-12-30T08:42:37.200Z",
+        "lastError": null,
+        "articleId": "df5e6dd9305a",
+        "publishedAt": "2026-12-30T08:42:37.200Z",
+        "topicId": "6c5387869f37"
+      },
+      "1": {
         "attempts": 1,
-        "status": "failed",
-        "startedAt": "2026-12-30T08:12:32.125Z",
-        "lastError": "gemini_unavailable: Gemini indisponible apres 2 tentatives (503): {\"error\":{\"code\":503,\"message\":\"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\"status\":\"UNAVAILABLE\"}}"
+        "status": "published",
+        "startedAt": "2026-12-30T08:46:51.724Z",
+        "articleId": "7e5cefdb7d08",
+        "publishedAt": "2026-12-30T08:46:51.724Z",
+        "topicId": "aaf023bdbcb6",
+        "lastError": null
       }
     }
   },
   "lastRun": {
-    "at": "2026-12-30T08:12:31.272Z",
-    "runId": "20261230081231-369f",
-    "published": 0,
-    "stopped": "gemini_unavailable"
+    "at": "2026-12-30T08:42:36.841Z",
+    "runId": "20261230084236-1849",
+    "published": 2,
+    "stopped": null
   },
   "caricatures": {
     "2026-10-27": {

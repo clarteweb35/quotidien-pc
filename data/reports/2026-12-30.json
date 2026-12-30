@@ -1,22 +1,45 @@
 {
   "date": "2026-12-30",
   "target": 5,
-  "publishedCount": 0,
-  "articles": [],
+  "publishedCount": 2,
+  "articles": [
+    {
+      "id": "7e5cefdb7d08",
+      "ref": "261230-02",
+      "title": "Cinéma : Le CNC rend obligatoire le pèlerinage en neuf étapes pour avoir le droit de visionner un film d’auteur",
+      "category": "culture",
+      "slug": "cinema-le-cnc-rend-obligatoire-le-pelerinage-en-neuf-etapes"
+    },
+    {
+      "id": "df5e6dd9305a",
+      "ref": "261230-01",
+      "title": "ÉDITO – Couler une dalle de béton armé dans son salon : le b.a.-ba du savoir-vivre technologique",
+      "category": "editos",
+      "slug": "edito-couler-une-dalle-de-beton-arme-dans-son-salon-le-b-a"
+    }
+  ],
   "slots": [
     {
       "idx": 0,
       "hhmm": "09:10",
-      "attempts": 1,
-      "status": "failed",
-      "startedAt": "2026-12-30T08:12:32.125Z",
-      "lastError": "gemini_unavailable: Gemini indisponible apres 2 tentatives (503): {\"error\":{\"code\":503,\"message\":\"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\"status\":\"UNAVAILABLE\"}}"
+      "attempts": 2,
+      "status": "published",
+      "startedAt": "2026-12-30T08:42:37.200Z",
+      "lastError": null,
+      "articleId": "df5e6dd9305a",
+      "publishedAt": "2026-12-30T08:42:37.200Z",
+      "topicId": "6c5387869f37"
     },
     {
       "idx": 1,
       "hhmm": "09:40",
-      "status": "pending",
-      "attempts": 0
+      "attempts": 1,
+      "status": "published",
+      "startedAt": "2026-12-30T08:46:51.724Z",
+      "articleId": "7e5cefdb7d08",
+      "publishedAt": "2026-12-30T08:46:51.724Z",
+      "topicId": "aaf023bdbcb6",
+      "lastError": null
     },
     {
       "idx": 2,
@@ -40,19 +63,19 @@
   "rejections": 0,
   "quarantined": 40,
   "api": {
-    "calls": 0,
-    "inputTokens": 0,
-    "outputTokens": 0,
-    "costUsd": 0,
+    "calls": 7,
+    "inputTokens": 17171,
+    "outputTokens": 7143,
+    "costUsd": 0.074418,
     "dailyCapUsd": 1,
-    "monthCostUsd": 7.675018,
+    "monthCostUsd": 7.749436,
     "monthlyCapUsd": 15
   },
   "paused": false,
   "lastRun": {
-    "at": "2026-12-30T08:12:31.272Z",
-    "runId": "20261230081231-369f",
-    "published": 0,
-    "stopped": "gemini_unavailable"
+    "at": "2026-12-30T08:42:36.841Z",
+    "runId": "20261230084236-1849",
+    "published": 2,
+    "stopped": null
   }
 }
