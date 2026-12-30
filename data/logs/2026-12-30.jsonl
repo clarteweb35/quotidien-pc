@@ -177,3 +177,4 @@
 {"ts":"2026-12-30T11:44:08.871Z","runId":"20261230114234-c216","level":"warn","event":"caricature.fallback_model","from":"gemini-3.6-flash","to":"gemini-3.8-flash"}
 {"ts":"2026-12-30T11:45:37.152Z","runId":"20261230114234-c216","level":"warn","event":"gemini.retry","purpose":"caricature","status":504,"attempt":1,"delayMs":4216}
 {"ts":"2026-12-30T11:46:12.331Z","runId":"20261230114234-c216","level":"warn","event":"caricature.error","date":"2026-12-30","error":"Gemini indisponible apres 2 tentatives (503): {\"error\":{\"code\":503,\"message\":\"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\"status"}
+{"ts":"2026-12-30T12:43:42.387Z","runId":"20261230124341-13e7","level":"info","event":"cycle.start","date":"2026-12-30","due":[],"remainingToday":0,"dryRun":false}
