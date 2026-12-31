@@ -5,6 +5,11 @@ Formats : `.jpg`, `.png`, `.webp` · paysage 16:9 conseillé, 1280 px de large m
 
 ## Sans image (40)
 
+### `261231-05` — Soupçons d’IA dans les livres : 82 % des adverbes et 14 % des virgules déclarés suspects par une commission
+- Rubrique : societe
+- Description suggérée : Un écrivain assis à une table en bois examine à la loupe une montagne de petites virgules et de points de suspension en plastique tombés d'un manuscrit, style dessin de presse décalé.
+- Style conseillé : Illustration éditoriale de presse française, dessin à l'encre et aquarelle sur papier ivoire, trait expressif, palette sobre (noir, ivoire, rouge sombre, touches de couleur douce), composition lisible en format paysage.
+
 ### `261231-04` — Budget 2027 : Le Conseil constitutionnel valide l’obligation de payer une taxe pour lire le texte définitif
 - Rubrique : politique
 - Description suggérée : Un grand bâtiment institutionnel parisien de nuit avec de hauts dossiers de papier empilés sur une table en bois somptueuse, style dessin de presse satirique.
@@ -198,11 +203,6 @@ Formats : `.jpg`, `.png`, `.webp` · paysage 16:9 conseillé, 1280 px de large m
 ### `261223-04` — Caraïbes : Une armada surarmée déployée pour regarder l’horizon avec insistance pendant six heures
 - Rubrique : monde
 - Description suggérée : Vue de dos d'un officier de marine en grand uniforme sur la passerelle d'un navire de guerre, observant un horizon marin vide avec des jumelles sous un ciel tropical.
-- Style conseillé : Illustration éditoriale de presse française, dessin à l'encre et aquarelle sur papier ivoire, trait expressif, palette sobre (noir, ivoire, rouge sombre, touches de couleur douce), composition lisible en format paysage.
-
-### `261223-03` — Puces électroniques : un audit de 600 pages confirme qu’un colis non expédié a peu de chances d’arriver
-- Rubrique : economie
-- Description suggérée : Un entrepôt logistique immense et silencieux où un unique carton fermé repose au centre d'une palette en bois, éclairé par un projecteur zénithal austère.
 - Style conseillé : Illustration éditoriale de presse française, dessin à l'encre et aquarelle sur papier ivoire, trait expressif, palette sobre (noir, ivoire, rouge sombre, touches de couleur douce), composition lisible en format paysage.
 
 ## Déjà illustrés (0)

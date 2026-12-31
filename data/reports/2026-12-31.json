@@ -1,7 +1,7 @@
 {
   "date": "2026-12-31",
   "target": 5,
-  "publishedCount": 4,
+  "publishedCount": 5,
   "articles": [
     {
       "id": "dc927db4770b",
@@ -30,6 +30,13 @@
       "title": "Histoire : L'intelligence artificielle parvient enfin à déchiffrer la liste de courses de 2018 retrouvée sous le frigo",
       "category": "societe",
       "slug": "histoire-l-intelligence-artificielle-parvient-enfin-a"
+    },
+    {
+      "id": "c57397321999",
+      "ref": "261231-05",
+      "title": "Soupçons d’IA dans les livres : 82 % des adverbes et 14 % des virgules déclarés suspects par une commission",
+      "category": "societe",
+      "slug": "soupcons-d-ia-dans-les-livres-82-des-adverbes-et-14-des"
     }
   ],
   "slots": [
@@ -80,28 +87,31 @@
     {
       "idx": 4,
       "hhmm": "11:10",
-      "attempts": 2,
-      "status": "failed",
-      "startedAt": "2026-12-31T10:42:38.916Z",
-      "lastError": "chapo_trop_long"
+      "attempts": 3,
+      "status": "published",
+      "startedAt": "2026-12-31T11:12:32.314Z",
+      "lastError": null,
+      "articleId": "c57397321999",
+      "publishedAt": "2026-12-31T11:12:32.314Z",
+      "topicId": "fc7bb3d9321a"
     }
   ],
   "rejections": 1,
   "quarantined": 43,
   "api": {
-    "calls": 17,
-    "inputTokens": 43903,
-    "outputTokens": 27452,
-    "costUsd": 0.262303,
+    "calls": 19,
+    "inputTokens": 49432,
+    "outputTokens": 30260,
+    "costUsd": 0.290247,
     "dailyCapUsd": 1,
-    "monthCostUsd": 8.303768,
+    "monthCostUsd": 8.331712,
     "monthlyCapUsd": 15
   },
   "paused": false,
   "lastRun": {
-    "at": "2026-12-31T10:42:37.595Z",
-    "runId": "20261231104237-a0c9",
-    "published": 0,
+    "at": "2026-12-31T11:12:31.885Z",
+    "runId": "20261231111231-0755",
+    "published": 1,
     "stopped": null
   }
 }

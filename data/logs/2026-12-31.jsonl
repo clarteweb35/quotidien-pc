@@ -145,3 +145,24 @@
 {"ts":"2026-12-31T10:44:32.280Z","runId":"20261231104237-a0c9","level":"info","event":"gemini.call","purpose":"image_judge","model":"gemini-3.5-flash-lite","inputTokens":1261,"outputTokens":60,"costUsd":0.000528}
 {"ts":"2026-12-31T10:44:32.280Z","runId":"20261231104237-a0c9","level":"info","event":"image.ok","slot":"caricature#2026-12-31","bytes":78522,"costUsd":0}
 {"ts":"2026-12-31T10:44:32.290Z","runId":"20261231104237-a0c9","level":"info","event":"caricature.ok","date":"2026-12-31","titre":"Le grand débranchement"}
+{"ts":"2026-12-31T11:12:31.914Z","runId":"20261231111231-0755","level":"info","event":"cycle.start","date":"2026-12-31","due":["2026-12-31#4"],"remainingToday":1,"dryRun":false}
+{"ts":"2026-12-31T11:12:32.313Z","runId":"20261231111231-0755","level":"info","event":"collect.feed_ok","feed":"franceinfo-une","parsed":30,"kept":25}
+{"ts":"2026-12-31T11:12:32.313Z","runId":"20261231111231-0755","level":"info","event":"collect.feed_ok","feed":"lemonde-une","parsed":16,"kept":16}
+{"ts":"2026-12-31T11:12:32.313Z","runId":"20261231111231-0755","level":"info","event":"collect.feed_ok","feed":"liberation","parsed":20,"kept":20}
+{"ts":"2026-12-31T11:12:32.313Z","runId":"20261231111231-0755","level":"info","event":"collect.feed_ok","feed":"france24","parsed":24,"kept":24}
+{"ts":"2026-12-31T11:12:32.313Z","runId":"20261231111231-0755","level":"info","event":"collect.feed_ok","feed":"lemonde-politique","parsed":20,"kept":15}
+{"ts":"2026-12-31T11:12:32.313Z","runId":"20261231111231-0755","level":"info","event":"collect.feed_ok","feed":"franceinfo-politique","parsed":20,"kept":16}
+{"ts":"2026-12-31T11:12:32.314Z","runId":"20261231111231-0755","level":"info","event":"collect.feed_ok","feed":"lemonde-international","parsed":20,"kept":12}
+{"ts":"2026-12-31T11:12:32.314Z","runId":"20261231111231-0755","level":"info","event":"collect.feed_ok","feed":"lemonde-eco","parsed":20,"kept":11}
+{"ts":"2026-12-31T11:12:32.314Z","runId":"20261231111231-0755","level":"info","event":"collect.feed_ok","feed":"lemonde-pixels","parsed":20,"kept":6}
+{"ts":"2026-12-31T11:12:32.314Z","runId":"20261231111231-0755","level":"info","event":"collect.feed_ok","feed":"lemonde-culture","parsed":20,"kept":16}
+{"ts":"2026-12-31T11:12:32.314Z","runId":"20261231111231-0755","level":"info","event":"collect.feed_ok","feed":"lemonde-sport","parsed":20,"kept":2}
+{"ts":"2026-12-31T11:12:32.314Z","runId":"20261231111231-0755","level":"info","event":"collect.feed_ok","feed":"lemonde-planete","parsed":20,"kept":9}
+{"ts":"2026-12-31T11:12:32.314Z","runId":"20261231111231-0755","level":"info","event":"collect.done","items":172}
+{"ts":"2026-12-31T11:12:32.351Z","runId":"20261231111231-0755","level":"info","event":"topic.selection","slot":"2026-12-31#4","target":"sport","candidates":172,"rejected":1,"chosen":null}
+{"ts":"2026-12-31T11:12:33.125Z","runId":"20261231111231-0755","level":"info","event":"topic.selection","slot":"2026-12-31#4","target":null,"candidates":172,"rejected":28,"chosen":"En Australie, un écrivain multirécompensé accusé d'avoir utilisé l'IA générative","score":7.8}
+{"ts":"2026-12-31T11:13:15.754Z","runId":"20261231111231-0755","level":"warn","event":"gemini.retry","purpose":"generate","status":503,"attempt":1,"delayMs":4575}
+{"ts":"2026-12-31T11:14:36.906Z","runId":"20261231111231-0755","level":"info","event":"gemini.call","purpose":"generate","model":"gemini-3.6-flash","inputTokens":4588,"outputTokens":2752,"costUsd":0.027522}
+{"ts":"2026-12-31T11:14:41.137Z","runId":"20261231111231-0755","level":"info","event":"gemini.call","purpose":"judge","model":"gemini-3.5-flash-lite","inputTokens":941,"outputTokens":56,"costUsd":0.000422}
+{"ts":"2026-12-31T11:14:41.137Z","runId":"20261231111231-0755","level":"info","event":"judge.result","slot":"2026-12-31#4","attempt":1,"humor":8,"coherence":9,"risk":1,"issues":[]}
+{"ts":"2026-12-31T11:14:41.145Z","runId":"20261231111231-0755","level":"info","event":"publish.ok","slot":"2026-12-31#4","id":"c57397321999","slug":"soupcons-d-ia-dans-les-livres-82-des-adverbes-et-14-des","url":"/articles/soupcons-d-ia-dans-les-livres-82-des-adverbes-et-14-des/","attempt":1,"dryRun":false}

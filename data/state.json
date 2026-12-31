@@ -14008,8 +14008,9 @@
       "title": "En Australie, un écrivain multirécompensé accusé d'avoir utilisé l'IA générative",
       "url": "https://www.franceinfo.fr/culture/livres/en-australie-un-ecrivain-multirecompense-accuse-d-avoir-utilise-l-ia-generative_8351048.html#xtor=RSS-3-[lestitres]",
       "category": "societe",
-      "seenAt": "2026-12-31T10:42:38.916Z",
-      "status": "rejected"
+      "seenAt": "2026-12-31T11:12:32.314Z",
+      "status": "used",
+      "usedAt": "2026-12-31T11:12:32.314Z"
     },
     "9100e8de388d": {
       "title": "Cyberattaque : le site de traitement des permis de conduire suspendu préventivement, annonce Nuñez",
@@ -14018,6 +14019,14 @@
       "seenAt": "2026-12-31T10:44:23.261Z",
       "status": "used",
       "usedAt": "2026-12-31T10:44:23.261Z"
+    },
+    "bc1f7589386c": {
+      "title": "Au Pakistan, pays le plus touché au monde par le terrorisme, la situation sécuritaire a continué de se dégrader en 2026",
+      "url": "https://www.lemonde.fr/international/article/2026/12/31/au-pakistan-pays-le-plus-touche-au-monde-par-le-terrorisme-la-situation-securitaire-a-continue-de-se-degrader-en-2026_6826974_3210.html",
+      "category": "monde",
+      "seenAt": "2026-12-31T11:12:32.314Z",
+      "status": "excluded",
+      "reason": "sensitive"
     }
   },
   "slots": {
@@ -16344,17 +16353,20 @@
         "topicId": "3b3436016785"
       },
       "4": {
-        "attempts": 2,
-        "status": "failed",
-        "startedAt": "2026-12-31T10:42:38.916Z",
-        "lastError": "chapo_trop_long"
+        "attempts": 3,
+        "status": "published",
+        "startedAt": "2026-12-31T11:12:32.314Z",
+        "lastError": null,
+        "articleId": "c57397321999",
+        "publishedAt": "2026-12-31T11:12:32.314Z",
+        "topicId": "fc7bb3d9321a"
       }
     }
   },
   "lastRun": {
-    "at": "2026-12-31T10:42:37.595Z",
-    "runId": "20261231104237-a0c9",
-    "published": 0,
+    "at": "2026-12-31T11:12:31.885Z",
+    "runId": "20261231111231-0755",
+    "published": 1,
     "stopped": null
   },
   "caricatures": {
