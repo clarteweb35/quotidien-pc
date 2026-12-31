@@ -5,6 +5,11 @@ Formats : `.jpg`, `.png`, `.webp` · paysage 16:9 conseillé, 1280 px de large m
 
 ## Sans image (40)
 
+### `261231-01` — ÉDITO – Délocaliser nos pensées en Mongolie-Intérieure : le seul bilan carbone qui se tient
+- Rubrique : editos
+- Description suggérée : Un dessin satirique montrant une vaste steppe enneigée bordée de gigantesques serveurs informatiques gris, devant lesquels une silhouette d'homme d'affaires vu de dos contemple des graphiques comptables absurdes dessinés dans le ciel glacé.
+- Style conseillé : Illustration éditoriale de presse française, dessin à l'encre et aquarelle sur papier ivoire, trait expressif, palette sobre (noir, ivoire, rouge sombre, touches de couleur douce), composition lisible en format paysage.
+
 ### `261230-05` — Réchauffement climatique : L'administration somme l’Humanité d'envoyer un justificatif sous 15 jours
 - Rubrique : environnement
 - Description suggérée : Un grand formulaire administratif en papier posé au milieu d'une rue inondée sous une averse battante, style dessin de presse décalé sans aucun visage visible.
@@ -198,11 +203,6 @@ Formats : `.jpg`, `.png`, `.webp` · paysage 16:9 conseillé, 1280 px de large m
 ### `261222-02` — Football : Après trois heures de direct, les consultants confirment que le ballon est désespérément rond
 - Rubrique : sport
 - Description suggérée : Un consultant sportif anonyme en costume pointant d'un air solennel un ballon de football posé sur la table d'un studio de télévision, style dessin de presse.
-- Style conseillé : Illustration éditoriale de presse française, dessin à l'encre et aquarelle sur papier ivoire, trait expressif, palette sobre (noir, ivoire, rouge sombre, touches de couleur douce), composition lisible en format paysage.
-
-### `261221-04` — Bouton anti-musique par IA : trois heures de séminaire pour convenir que le son reste globalement sonore
-- Rubrique : societe
-- Description suggérée : Une grande salle de réunion moderne vue de dos, des cadres assis autour d'une table en verre contemplant un graphique circulaire totalement blanc projeté sur un écran mural.
 - Style conseillé : Illustration éditoriale de presse française, dessin à l'encre et aquarelle sur papier ivoire, trait expressif, palette sobre (noir, ivoire, rouge sombre, touches de couleur douce), composition lisible en format paysage.
 
 ## Déjà illustrés (0)
