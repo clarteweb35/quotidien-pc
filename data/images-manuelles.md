@@ -5,6 +5,11 @@ Formats : `.jpg`, `.png`, `.webp` · paysage 16:9 conseillé, 1280 px de large m
 
 ## Sans image (40)
 
+### `261231-02` — Cyberattaques : les chancelleries internationales préconisent de tousser dans son coude avant de cliquer sur un lien
+- Rubrique : monde
+- Description suggérée : Un ordinateur portable de bureau dont l'ecran est soigneusement recouvert par un masque chirurgical bleu, un flacon de gel pose sur le clavier, ambiance bureau administratif.
+- Style conseillé : Illustration éditoriale de presse française, dessin à l'encre et aquarelle sur papier ivoire, trait expressif, palette sobre (noir, ivoire, rouge sombre, touches de couleur douce), composition lisible en format paysage.
+
 ### `261231-01` — ÉDITO – Délocaliser nos pensées en Mongolie-Intérieure : le seul bilan carbone qui se tient
 - Rubrique : editos
 - Description suggérée : Un dessin satirique montrant une vaste steppe enneigée bordée de gigantesques serveurs informatiques gris, devant lesquels une silhouette d'homme d'affaires vu de dos contemple des graphiques comptables absurdes dessinés dans le ciel glacé.
@@ -198,11 +203,6 @@ Formats : `.jpg`, `.png`, `.webp` · paysage 16:9 conseillé, 1280 px de large m
 ### `261222-03` — Grand Palais : la mise en réserve d’un tableau par un rappeur élevée au rang de révolution scénographique
 - Rubrique : culture
 - Description suggérée : Une grande salle de musée d'art contemporain épurée aux murs blancs. Au centre, un personnage de dos en veste sombre regarde un tableau abstrait accroché tout seul sur un mur immense. Style dessin de presse satirique.
-- Style conseillé : Illustration éditoriale de presse française, dessin à l'encre et aquarelle sur papier ivoire, trait expressif, palette sobre (noir, ivoire, rouge sombre, touches de couleur douce), composition lisible en format paysage.
-
-### `261222-02` — Football : Après trois heures de direct, les consultants confirment que le ballon est désespérément rond
-- Rubrique : sport
-- Description suggérée : Un consultant sportif anonyme en costume pointant d'un air solennel un ballon de football posé sur la table d'un studio de télévision, style dessin de presse.
 - Style conseillé : Illustration éditoriale de presse française, dessin à l'encre et aquarelle sur papier ivoire, trait expressif, palette sobre (noir, ivoire, rouge sombre, touches de couleur douce), composition lisible en format paysage.
 
 ## Déjà illustrés (0)

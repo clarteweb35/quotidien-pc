@@ -13812,6 +13812,14 @@
       "seenAt": "2026-12-31T08:12:37.958Z",
       "status": "used",
       "usedAt": "2026-12-31T08:12:37.958Z"
+    },
+    "96cb39fb0a53": {
+      "title": "Cyberattaques : quelques \"gestes barrières\" pour réduire les risques d'intrusion",
+      "url": "https://www.france24.com/fr/%C3%A9co-tech/20261231-cyberattaques-quelques-gestes-barri%C3%A8res-r%C3%A9duire-risques-intrusion",
+      "category": "monde",
+      "seenAt": "2026-12-31T08:42:51.291Z",
+      "status": "used",
+      "usedAt": "2026-12-31T08:42:51.291Z"
     }
   },
   "slots": {
@@ -16109,12 +16117,21 @@
         "publishedAt": "2026-12-31T08:12:37.958Z",
         "topicId": "92d1479fcc45",
         "lastError": null
+      },
+      "1": {
+        "attempts": 1,
+        "status": "published",
+        "startedAt": "2026-12-31T08:42:51.291Z",
+        "articleId": "a6e405f97a5b",
+        "publishedAt": "2026-12-31T08:42:51.291Z",
+        "topicId": "96cb39fb0a53",
+        "lastError": null
       }
     }
   },
   "lastRun": {
-    "at": "2026-12-31T08:12:36.879Z",
-    "runId": "20261231081236-52a1",
+    "at": "2026-12-31T08:42:50.037Z",
+    "runId": "20261231084250-e833",
     "published": 1,
     "stopped": null
   },

@@ -1,8 +1,15 @@
 {
   "date": "2026-12-31",
   "target": 5,
-  "publishedCount": 1,
+  "publishedCount": 2,
   "articles": [
+    {
+      "id": "a6e405f97a5b",
+      "ref": "261231-02",
+      "title": "Cyberattaques : les chancelleries internationales préconisent de tousser dans son coude avant de cliquer sur un lien",
+      "category": "monde",
+      "slug": "cyberattaques-les-chancelleries-internationales-preconisent"
+    },
     {
       "id": "61428619159c",
       "ref": "261231-01",
@@ -26,8 +33,13 @@
     {
       "idx": 1,
       "hhmm": "09:40",
-      "status": "pending",
-      "attempts": 0
+      "attempts": 1,
+      "status": "published",
+      "startedAt": "2026-12-31T08:42:51.291Z",
+      "articleId": "a6e405f97a5b",
+      "publishedAt": "2026-12-31T08:42:51.291Z",
+      "topicId": "96cb39fb0a53",
+      "lastError": null
     },
     {
       "idx": 2,
@@ -51,18 +63,18 @@
   "rejections": 0,
   "quarantined": 42,
   "api": {
-    "calls": 2,
-    "inputTokens": 5739,
-    "outputTokens": 3387,
-    "costUsd": 0.032571,
+    "calls": 7,
+    "inputTokens": 17150,
+    "outputTokens": 9708,
+    "costUsd": 0.093987,
     "dailyCapUsd": 1,
-    "monthCostUsd": 8.074036,
+    "monthCostUsd": 8.135452,
     "monthlyCapUsd": 15
   },
   "paused": false,
   "lastRun": {
-    "at": "2026-12-31T08:12:36.879Z",
-    "runId": "20261231081236-52a1",
+    "at": "2026-12-31T08:42:50.037Z",
+    "runId": "20261231084250-e833",
     "published": 1,
     "stopped": null
   }

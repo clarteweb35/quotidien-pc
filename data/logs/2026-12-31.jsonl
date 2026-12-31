@@ -18,3 +18,27 @@
 {"ts":"2026-12-31T08:13:40.811Z","runId":"20261231081236-52a1","level":"info","event":"gemini.call","purpose":"judge","model":"gemini-3.5-flash-lite","inputTokens":967,"outputTokens":56,"costUsd":0.00043}
 {"ts":"2026-12-31T08:13:40.811Z","runId":"20261231081236-52a1","level":"info","event":"judge.result","slot":"2026-12-31#0","attempt":1,"humor":8,"coherence":9,"risk":0,"issues":[]}
 {"ts":"2026-12-31T08:13:40.820Z","runId":"20261231081236-52a1","level":"info","event":"publish.ok","slot":"2026-12-31#0","id":"61428619159c","slug":"edito-delocaliser-nos-pensees-en-mongolie-interieure-le","url":"/articles/edito-delocaliser-nos-pensees-en-mongolie-interieure-le/","attempt":1,"dryRun":false}
+{"ts":"2026-12-31T08:42:50.587Z","runId":"20261231084250-e833","level":"info","event":"cycle.start","date":"2026-12-31","due":["2026-12-31#1"],"remainingToday":4,"dryRun":false}
+{"ts":"2026-12-31T08:42:51.290Z","runId":"20261231084250-e833","level":"info","event":"collect.feed_ok","feed":"franceinfo-une","parsed":30,"kept":25}
+{"ts":"2026-12-31T08:42:51.290Z","runId":"20261231084250-e833","level":"info","event":"collect.feed_ok","feed":"lemonde-une","parsed":16,"kept":16}
+{"ts":"2026-12-31T08:42:51.290Z","runId":"20261231084250-e833","level":"info","event":"collect.feed_ok","feed":"liberation","parsed":20,"kept":20}
+{"ts":"2026-12-31T08:42:51.290Z","runId":"20261231084250-e833","level":"info","event":"collect.feed_ok","feed":"france24","parsed":24,"kept":24}
+{"ts":"2026-12-31T08:42:51.290Z","runId":"20261231084250-e833","level":"info","event":"collect.feed_ok","feed":"lemonde-politique","parsed":20,"kept":16}
+{"ts":"2026-12-31T08:42:51.291Z","runId":"20261231084250-e833","level":"info","event":"collect.feed_ok","feed":"franceinfo-politique","parsed":20,"kept":13}
+{"ts":"2026-12-31T08:42:51.291Z","runId":"20261231084250-e833","level":"info","event":"collect.feed_ok","feed":"lemonde-international","parsed":20,"kept":13}
+{"ts":"2026-12-31T08:42:51.291Z","runId":"20261231084250-e833","level":"info","event":"collect.feed_ok","feed":"lemonde-eco","parsed":20,"kept":13}
+{"ts":"2026-12-31T08:42:51.291Z","runId":"20261231084250-e833","level":"info","event":"collect.feed_ok","feed":"lemonde-pixels","parsed":20,"kept":6}
+{"ts":"2026-12-31T08:42:51.291Z","runId":"20261231084250-e833","level":"info","event":"collect.feed_ok","feed":"lemonde-culture","parsed":20,"kept":13}
+{"ts":"2026-12-31T08:42:51.291Z","runId":"20261231084250-e833","level":"info","event":"collect.feed_ok","feed":"lemonde-sport","parsed":20,"kept":2}
+{"ts":"2026-12-31T08:42:51.291Z","runId":"20261231084250-e833","level":"info","event":"collect.feed_ok","feed":"lemonde-planete","parsed":20,"kept":6}
+{"ts":"2026-12-31T08:42:51.291Z","runId":"20261231084250-e833","level":"info","event":"collect.done","items":167}
+{"ts":"2026-12-31T08:42:51.483Z","runId":"20261231084250-e833","level":"info","event":"topic.selection","slot":"2026-12-31#1","target":"monde","candidates":167,"rejected":0,"chosen":"Cyberattaques : quelques \"gestes barrières\" pour réduire les risques d'intrusion","score":5}
+{"ts":"2026-12-31T08:43:27.146Z","runId":"20261231084250-e833","level":"info","event":"gemini.call","purpose":"generate","model":"gemini-3.6-flash","inputTokens":4627,"outputTokens":3309,"costUsd":0.031758}
+{"ts":"2026-12-31T08:43:27.235Z","runId":"20261231084250-e833","level":"warn","event":"validate.deterministic_failed","slot":"2026-12-31#1","attempt":1,"issues":["chapo_trop_long"]}
+{"ts":"2026-12-31T08:44:56.646Z","runId":"20261231084250-e833","level":"warn","event":"gemini.retry","purpose":"generate","status":504,"attempt":1,"delayMs":4383}
+{"ts":"2026-12-31T08:45:19.482Z","runId":"20261231084250-e833","level":"info","event":"gemini.call","purpose":"generate","model":"gemini-3.6-flash","inputTokens":4677,"outputTokens":2896,"costUsd":0.028736}
+{"ts":"2026-12-31T08:45:20.076Z","runId":"20261231084250-e833","level":"info","event":"gemini.call","purpose":"judge","model":"gemini-3.5-flash-lite","inputTokens":869,"outputTokens":56,"costUsd":0.000401}
+{"ts":"2026-12-31T08:45:20.076Z","runId":"20261231084250-e833","level":"info","event":"judge.result","slot":"2026-12-31#1","attempt":2,"humor":8,"coherence":9,"risk":0,"issues":[]}
+{"ts":"2026-12-31T08:45:24.461Z","runId":"20261231084250-e833","level":"info","event":"gemini.call","purpose":"image_judge","model":"gemini-3.5-flash-lite","inputTokens":1238,"outputTokens":60,"costUsd":0.000521}
+{"ts":"2026-12-31T08:45:24.461Z","runId":"20261231084250-e833","level":"info","event":"image.ok","slot":"2026-12-31#1","bytes":63274,"costUsd":0}
+{"ts":"2026-12-31T08:45:24.470Z","runId":"20261231084250-e833","level":"info","event":"publish.ok","slot":"2026-12-31#1","id":"a6e405f97a5b","slug":"cyberattaques-les-chancelleries-internationales-preconisent","url":"/articles/cyberattaques-les-chancelleries-internationales-preconisent/","attempt":2,"dryRun":false}
