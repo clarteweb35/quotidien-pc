@@ -5,6 +5,11 @@ Formats : `.jpg`, `.png`, `.webp` · paysage 16:9 conseillé, 1280 px de large m
 
 ## Sans image (40)
 
+### `261231-04` — Budget 2027 : Le Conseil constitutionnel valide l’obligation de payer une taxe pour lire le texte définitif
+- Rubrique : politique
+- Description suggérée : Un grand bâtiment institutionnel parisien de nuit avec de hauts dossiers de papier empilés sur une table en bois somptueuse, style dessin de presse satirique.
+- Style conseillé : Illustration éditoriale de presse française, dessin à l'encre et aquarelle sur papier ivoire, trait expressif, palette sobre (noir, ivoire, rouge sombre, touches de couleur douce), composition lisible en format paysage.
+
 ### `261231-03` — Histoire : L'intelligence artificielle parvient enfin à déchiffrer la liste de courses de 2018 retrouvée sous le frigo
 - Rubrique : societe
 - Description suggérée : Un chercheur en blouse blanche devant un supercalculateur futuriste qui projette en hologramme une feuille de papier froissée avec des gribouillis indéchiffrables au stylo bille. Style dessin de presse satirique.
@@ -198,11 +203,6 @@ Formats : `.jpg`, `.png`, `.webp` · paysage 16:9 conseillé, 1280 px de large m
 ### `261223-03` — Puces électroniques : un audit de 600 pages confirme qu’un colis non expédié a peu de chances d’arriver
 - Rubrique : economie
 - Description suggérée : Un entrepôt logistique immense et silencieux où un unique carton fermé repose au centre d'une palette en bois, éclairé par un projecteur zénithal austère.
-- Style conseillé : Illustration éditoriale de presse française, dessin à l'encre et aquarelle sur papier ivoire, trait expressif, palette sobre (noir, ivoire, rouge sombre, touches de couleur douce), composition lisible en format paysage.
-
-### `261223-01` — ÉDITO – « On verra ce qui se passe » : saluons enfin le retour du vrai pragmatisme diplomatique
-- Rubrique : editos
-- Description suggérée : Un bureau diplomatique gigantesque et luxueux, vu de loin avec deux fauteuils en cuir vides disposés face à une grande fenêtre donnant sur un jardin, ambiance feutrée et solennelle, style dessin de presse satirique.
 - Style conseillé : Illustration éditoriale de presse française, dessin à l'encre et aquarelle sur papier ivoire, trait expressif, palette sobre (noir, ivoire, rouge sombre, touches de couleur douce), composition lisible en format paysage.
 
 ## Déjà illustrés (0)

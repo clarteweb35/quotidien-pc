@@ -13881,7 +13881,15 @@
       "title": "Budget 2027 : que contiennent les textes définitifs après leur passage par le Conseil constitutionnel ? Le détail mesure par mesure",
       "url": "https://www.lemonde.fr/les-decodeurs/article/2026/12/30/budget-2027-que-contiennent-les-textes-definitifs-apres-leur-passage-par-le-conseil-constitutionnel-le-detail-mesure-par-mesure_6822890_4355771.html",
       "category": "politique",
-      "seenAt": "2026-12-31T09:42:47.777Z",
+      "seenAt": "2026-12-31T10:12:31.741Z",
+      "status": "used",
+      "usedAt": "2026-12-31T10:12:31.741Z"
+    },
+    "689986296adc": {
+      "title": "L’Hyrox, cette discipline qui mêle running et fitness, mise sur les réseaux sociaux de ses « pratiquants ambassadeurs » pour muscler son business",
+      "url": "https://www.lemonde.fr/sport/article/2026/12/31/l-hyrox-cette-discipline-qui-mele-running-et-fitness-mise-sur-les-reseaux-sociaux-de-ses-pratiquants-ambassadeurs-pour-muscler-son-business_6826964_3242.html",
+      "category": "sport",
+      "seenAt": "2026-12-31T10:15:01.075Z",
       "status": "in_progress"
     }
   },
@@ -16200,17 +16208,26 @@
         "lastError": null
       },
       "3": {
+        "attempts": 2,
+        "status": "published",
+        "startedAt": "2026-12-31T10:12:31.741Z",
+        "lastError": null,
+        "articleId": "dc927db4770b",
+        "publishedAt": "2026-12-31T10:12:31.741Z",
+        "topicId": "3b3436016785"
+      },
+      "4": {
         "attempts": 1,
         "status": "failed",
-        "startedAt": "2026-12-31T09:42:47.777Z",
-        "lastError": "gemini_unavailable: Gemini indisponible apres 2 tentatives (20): This operation was aborted"
+        "startedAt": "2026-12-31T10:15:01.075Z",
+        "lastError": "gemini_unavailable: Gemini indisponible apres 2 tentatives (503): {\"error\":{\"code\":503,\"message\":\"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\"status\":\"UNAVAILABLE\"}}"
       }
     }
   },
   "lastRun": {
-    "at": "2026-12-31T09:42:46.603Z",
-    "runId": "20261231094246-d697",
-    "published": 0,
+    "at": "2026-12-31T10:12:31.373Z",
+    "runId": "20261231101231-67df",
+    "published": 1,
     "stopped": "gemini_unavailable"
   },
   "caricatures": {

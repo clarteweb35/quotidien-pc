@@ -81,3 +81,29 @@
 {"ts":"2026-12-31T09:44:18.042Z","runId":"20261231094246-d697","level":"warn","event":"gemini.fallback_model","from":"gemini-3.6-flash","to":"gemini-3.8-flash"}
 {"ts":"2026-12-31T09:45:46.615Z","runId":"20261231094246-d697","level":"warn","event":"gemini.retry","purpose":"generate","status":504,"attempt":1,"delayMs":4312}
 {"ts":"2026-12-31T09:45:53.991Z","runId":"20261231094246-d697","level":"error","event":"cycle.stopped","reason":"gemini_unavailable","error":"Gemini indisponible apres 2 tentatives (20): This operation was aborted"}
+{"ts":"2026-12-31T10:12:31.397Z","runId":"20261231101231-67df","level":"info","event":"cycle.start","date":"2026-12-31","due":["2026-12-31#3","2026-12-31#4"],"remainingToday":2,"dryRun":false}
+{"ts":"2026-12-31T10:12:31.740Z","runId":"20261231101231-67df","level":"info","event":"collect.feed_ok","feed":"franceinfo-une","parsed":30,"kept":25}
+{"ts":"2026-12-31T10:12:31.740Z","runId":"20261231101231-67df","level":"info","event":"collect.feed_ok","feed":"lemonde-une","parsed":15,"kept":15}
+{"ts":"2026-12-31T10:12:31.740Z","runId":"20261231101231-67df","level":"info","event":"collect.feed_ok","feed":"liberation","parsed":20,"kept":20}
+{"ts":"2026-12-31T10:12:31.740Z","runId":"20261231101231-67df","level":"info","event":"collect.feed_ok","feed":"france24","parsed":24,"kept":24}
+{"ts":"2026-12-31T10:12:31.740Z","runId":"20261231101231-67df","level":"info","event":"collect.feed_ok","feed":"lemonde-politique","parsed":20,"kept":14}
+{"ts":"2026-12-31T10:12:31.740Z","runId":"20261231101231-67df","level":"info","event":"collect.feed_ok","feed":"franceinfo-politique","parsed":20,"kept":15}
+{"ts":"2026-12-31T10:12:31.740Z","runId":"20261231101231-67df","level":"info","event":"collect.feed_ok","feed":"lemonde-international","parsed":20,"kept":14}
+{"ts":"2026-12-31T10:12:31.740Z","runId":"20261231101231-67df","level":"info","event":"collect.feed_ok","feed":"lemonde-eco","parsed":20,"kept":13}
+{"ts":"2026-12-31T10:12:31.740Z","runId":"20261231101231-67df","level":"info","event":"collect.feed_ok","feed":"lemonde-pixels","parsed":20,"kept":7}
+{"ts":"2026-12-31T10:12:31.740Z","runId":"20261231101231-67df","level":"info","event":"collect.feed_ok","feed":"lemonde-culture","parsed":20,"kept":14}
+{"ts":"2026-12-31T10:12:31.740Z","runId":"20261231101231-67df","level":"info","event":"collect.feed_ok","feed":"lemonde-sport","parsed":20,"kept":3}
+{"ts":"2026-12-31T10:12:31.740Z","runId":"20261231101231-67df","level":"info","event":"collect.feed_ok","feed":"lemonde-planete","parsed":20,"kept":7}
+{"ts":"2026-12-31T10:12:31.740Z","runId":"20261231101231-67df","level":"info","event":"collect.done","items":171}
+{"ts":"2026-12-31T10:12:32.097Z","runId":"20261231101231-67df","level":"info","event":"topic.selection","slot":"2026-12-31#3","target":"politique","candidates":171,"rejected":0,"chosen":"Budget 2027 : que contiennent les textes définitifs après leur passage par le Conseil constitutionnel ? Le détail mesure par mesure","score":7}
+{"ts":"2026-12-31T10:13:43.562Z","runId":"20261231101231-67df","level":"info","event":"gemini.call","purpose":"generate","model":"gemini-3.6-flash","inputTokens":4661,"outputTokens":2876,"costUsd":0.028562}
+{"ts":"2026-12-31T10:13:43.633Z","runId":"20261231101231-67df","level":"warn","event":"validate.deterministic_failed","slot":"2026-12-31#3","attempt":1,"issues":["titre_trop_long"]}
+{"ts":"2026-12-31T10:15:00.251Z","runId":"20261231101231-67df","level":"info","event":"gemini.call","purpose":"generate","model":"gemini-3.6-flash","inputTokens":4711,"outputTokens":3334,"costUsd":0.032072}
+{"ts":"2026-12-31T10:15:01.065Z","runId":"20261231101231-67df","level":"info","event":"gemini.call","purpose":"judge","model":"gemini-3.5-flash-lite","inputTokens":977,"outputTokens":87,"costUsd":0.000511}
+{"ts":"2026-12-31T10:15:01.065Z","runId":"20261231101231-67df","level":"info","event":"judge.result","slot":"2026-12-31#3","attempt":2,"humor":7,"coherence":8,"risk":1,"issues":[]}
+{"ts":"2026-12-31T10:15:01.075Z","runId":"20261231101231-67df","level":"info","event":"publish.ok","slot":"2026-12-31#3","id":"dc927db4770b","slug":"budget-2027-le-conseil-constitutionnel-valide-l-obligation","url":"/articles/budget-2027-le-conseil-constitutionnel-valide-l-obligation/","attempt":2,"dryRun":false}
+{"ts":"2026-12-31T10:15:01.119Z","runId":"20261231101231-67df","level":"info","event":"topic.selection","slot":"2026-12-31#4","target":"sport","candidates":171,"rejected":1,"chosen":"L’Hyrox, cette discipline qui mêle running et fitness, mise sur les réseaux sociaux de ses « pratiquants ambassadeurs » pour muscler son business","score":5}
+{"ts":"2026-12-31T10:16:29.908Z","runId":"20261231101231-67df","level":"warn","event":"gemini.retry","purpose":"generate","status":504,"attempt":1,"delayMs":4039}
+{"ts":"2026-12-31T10:16:44.973Z","runId":"20261231101231-67df","level":"warn","event":"gemini.fallback_model","from":"gemini-3.6-flash","to":"gemini-3.8-flash"}
+{"ts":"2026-12-31T10:16:46.711Z","runId":"20261231101231-67df","level":"warn","event":"gemini.retry","purpose":"generate","status":503,"attempt":1,"delayMs":4066}
+{"ts":"2026-12-31T10:18:19.357Z","runId":"20261231101231-67df","level":"error","event":"cycle.stopped","reason":"gemini_unavailable","error":"Gemini indisponible apres 2 tentatives (503): {\"error\":{\"code\":503,\"message\":\"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\"status\":\"UNAVAILABLE\"}}"}
