@@ -166,3 +166,4 @@
 {"ts":"2026-12-31T11:14:41.137Z","runId":"20261231111231-0755","level":"info","event":"gemini.call","purpose":"judge","model":"gemini-3.5-flash-lite","inputTokens":941,"outputTokens":56,"costUsd":0.000422}
 {"ts":"2026-12-31T11:14:41.137Z","runId":"20261231111231-0755","level":"info","event":"judge.result","slot":"2026-12-31#4","attempt":1,"humor":8,"coherence":9,"risk":1,"issues":[]}
 {"ts":"2026-12-31T11:14:41.145Z","runId":"20261231111231-0755","level":"info","event":"publish.ok","slot":"2026-12-31#4","id":"c57397321999","slug":"soupcons-d-ia-dans-les-livres-82-des-adverbes-et-14-des","url":"/articles/soupcons-d-ia-dans-les-livres-82-des-adverbes-et-14-des/","attempt":1,"dryRun":false}
+{"ts":"2026-12-31T11:42:35.969Z","runId":"20261231114235-fd58","level":"info","event":"cycle.start","date":"2026-12-31","due":[],"remainingToday":0,"dryRun":false}
