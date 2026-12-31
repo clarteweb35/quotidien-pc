@@ -62,8 +62,10 @@
     {
       "idx": 3,
       "hhmm": "10:40",
-      "status": "pending",
-      "attempts": 0
+      "attempts": 1,
+      "status": "failed",
+      "startedAt": "2026-12-31T09:42:47.777Z",
+      "lastError": "gemini_unavailable: Gemini indisponible apres 2 tentatives (20): This operation was aborted"
     },
     {
       "idx": 4,
@@ -85,9 +87,9 @@
   },
   "paused": false,
   "lastRun": {
-    "at": "2026-12-31T09:12:35.788Z",
-    "runId": "20261231091235-724b",
-    "published": 1,
-    "stopped": null
+    "at": "2026-12-31T09:42:46.603Z",
+    "runId": "20261231094246-d697",
+    "published": 0,
+    "stopped": "gemini_unavailable"
   }
 }

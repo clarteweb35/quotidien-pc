@@ -13860,6 +13860,29 @@
       "seenAt": "2026-12-31T09:12:36.597Z",
       "status": "used",
       "usedAt": "2026-12-31T09:12:36.597Z"
+    },
+    "dc142f8c996b": {
+      "title": "Qui est mort en 2026 ? La liste des disparitions marquantes de l’année",
+      "url": "https://www.lemonde.fr/disparitions/visuel/2026/12/31/les-morts-de-2026-notre-retrospective-des-disparitions-marquantes-de-l-annee_6826912_3382.html",
+      "category": "politique",
+      "seenAt": "2026-12-31T09:42:47.777Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "261c339c885a": {
+      "title": "Essais nucléaires français : le Conseil constitutionnel valide l’essentiel de la loi élargissant l’indemnisation des victimes",
+      "url": "https://www.lemonde.fr/sante/article/2026/12/30/le-conseil-constitutionnel-valide-l-essentiel-de-la-loi-elargissant-l-indemnisation-des-victimes-des-essais-nucleaires-francais_6826641_1651302.html",
+      "category": "politique",
+      "seenAt": "2026-12-31T09:42:47.777Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "3b3436016785": {
+      "title": "Budget 2027 : que contiennent les textes définitifs après leur passage par le Conseil constitutionnel ? Le détail mesure par mesure",
+      "url": "https://www.lemonde.fr/les-decodeurs/article/2026/12/30/budget-2027-que-contiennent-les-textes-definitifs-apres-leur-passage-par-le-conseil-constitutionnel-le-detail-mesure-par-mesure_6822890_4355771.html",
+      "category": "politique",
+      "seenAt": "2026-12-31T09:42:47.777Z",
+      "status": "in_progress"
     }
   },
   "slots": {
@@ -16175,14 +16198,20 @@
         "publishedAt": "2026-12-31T09:12:36.597Z",
         "topicId": "22623f2a71be",
         "lastError": null
+      },
+      "3": {
+        "attempts": 1,
+        "status": "failed",
+        "startedAt": "2026-12-31T09:42:47.777Z",
+        "lastError": "gemini_unavailable: Gemini indisponible apres 2 tentatives (20): This operation was aborted"
       }
     }
   },
   "lastRun": {
-    "at": "2026-12-31T09:12:35.788Z",
-    "runId": "20261231091235-724b",
-    "published": 1,
-    "stopped": null
+    "at": "2026-12-31T09:42:46.603Z",
+    "runId": "20261231094246-d697",
+    "published": 0,
+    "stopped": "gemini_unavailable"
   },
   "caricatures": {
     "2026-10-27": {
