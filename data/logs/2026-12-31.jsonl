@@ -42,3 +42,24 @@
 {"ts":"2026-12-31T08:45:24.461Z","runId":"20261231084250-e833","level":"info","event":"gemini.call","purpose":"image_judge","model":"gemini-3.5-flash-lite","inputTokens":1238,"outputTokens":60,"costUsd":0.000521}
 {"ts":"2026-12-31T08:45:24.461Z","runId":"20261231084250-e833","level":"info","event":"image.ok","slot":"2026-12-31#1","bytes":63274,"costUsd":0}
 {"ts":"2026-12-31T08:45:24.470Z","runId":"20261231084250-e833","level":"info","event":"publish.ok","slot":"2026-12-31#1","id":"a6e405f97a5b","slug":"cyberattaques-les-chancelleries-internationales-preconisent","url":"/articles/cyberattaques-les-chancelleries-internationales-preconisent/","attempt":2,"dryRun":false}
+{"ts":"2026-12-31T09:12:35.844Z","runId":"20261231091235-724b","level":"info","event":"cycle.start","date":"2026-12-31","due":["2026-12-31#2"],"remainingToday":3,"dryRun":false}
+{"ts":"2026-12-31T09:12:36.594Z","runId":"20261231091235-724b","level":"info","event":"collect.feed_ok","feed":"franceinfo-une","parsed":30,"kept":25}
+{"ts":"2026-12-31T09:12:36.595Z","runId":"20261231091235-724b","level":"info","event":"collect.feed_ok","feed":"lemonde-une","parsed":16,"kept":16}
+{"ts":"2026-12-31T09:12:36.595Z","runId":"20261231091235-724b","level":"info","event":"collect.feed_ok","feed":"liberation","parsed":20,"kept":20}
+{"ts":"2026-12-31T09:12:36.595Z","runId":"20261231091235-724b","level":"info","event":"collect.feed_ok","feed":"france24","parsed":24,"kept":24}
+{"ts":"2026-12-31T09:12:36.595Z","runId":"20261231091235-724b","level":"info","event":"collect.feed_ok","feed":"lemonde-politique","parsed":20,"kept":14}
+{"ts":"2026-12-31T09:12:36.595Z","runId":"20261231091235-724b","level":"info","event":"collect.feed_ok","feed":"franceinfo-politique","parsed":20,"kept":15}
+{"ts":"2026-12-31T09:12:36.595Z","runId":"20261231091235-724b","level":"info","event":"collect.feed_ok","feed":"lemonde-international","parsed":20,"kept":14}
+{"ts":"2026-12-31T09:12:36.596Z","runId":"20261231091235-724b","level":"info","event":"collect.feed_ok","feed":"lemonde-eco","parsed":20,"kept":14}
+{"ts":"2026-12-31T09:12:36.596Z","runId":"20261231091235-724b","level":"info","event":"collect.feed_ok","feed":"lemonde-pixels","parsed":20,"kept":7}
+{"ts":"2026-12-31T09:12:36.596Z","runId":"20261231091235-724b","level":"info","event":"collect.feed_ok","feed":"lemonde-culture","parsed":20,"kept":13}
+{"ts":"2026-12-31T09:12:36.596Z","runId":"20261231091235-724b","level":"info","event":"collect.feed_ok","feed":"lemonde-sport","parsed":20,"kept":2}
+{"ts":"2026-12-31T09:12:36.596Z","runId":"20261231091235-724b","level":"info","event":"collect.feed_ok","feed":"lemonde-planete","parsed":20,"kept":6}
+{"ts":"2026-12-31T09:12:36.596Z","runId":"20261231091235-724b","level":"info","event":"collect.done","items":170}
+{"ts":"2026-12-31T09:12:37.141Z","runId":"20261231091235-724b","level":"info","event":"topic.selection","slot":"2026-12-31#2","target":"societe","candidates":170,"rejected":4,"chosen":"Lettres codées, manuscrits antiques... L'intelligence artificielle révèle des siècles d'histoire","score":7.5}
+{"ts":"2026-12-31T09:12:37.688Z","runId":"20261231091235-724b","level":"warn","event":"gemini.retry","purpose":"generate","status":503,"attempt":1,"delayMs":4605}
+{"ts":"2026-12-31T09:13:42.263Z","runId":"20261231091235-724b","level":"info","event":"gemini.call","purpose":"generate","model":"gemini-3.6-flash","inputTokens":4657,"outputTokens":3141,"costUsd":0.030543}
+{"ts":"2026-12-31T09:13:43.321Z","runId":"20261231091235-724b","level":"warn","event":"gemini.retry","purpose":"judge","status":503,"attempt":1,"delayMs":4461}
+{"ts":"2026-12-31T09:13:49.907Z","runId":"20261231091235-724b","level":"info","event":"gemini.call","purpose":"judge","model":"gemini-3.5-flash-lite","inputTokens":996,"outputTokens":56,"costUsd":0.000439}
+{"ts":"2026-12-31T09:13:49.907Z","runId":"20261231091235-724b","level":"info","event":"judge.result","slot":"2026-12-31#2","attempt":1,"humor":7,"coherence":9,"risk":0,"issues":[]}
+{"ts":"2026-12-31T09:13:49.918Z","runId":"20261231091235-724b","level":"info","event":"publish.ok","slot":"2026-12-31#2","id":"26fd62c7ddba","slug":"histoire-l-intelligence-artificielle-parvient-enfin-a","url":"/articles/histoire-l-intelligence-artificielle-parvient-enfin-a/","attempt":1,"dryRun":false}

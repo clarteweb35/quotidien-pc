@@ -13820,6 +13820,46 @@
       "seenAt": "2026-12-31T08:42:51.291Z",
       "status": "used",
       "usedAt": "2026-12-31T08:42:51.291Z"
+    },
+    "cbefd3d4421d": {
+      "title": "Un accident d'autocar fait 23 morts en Turquie, Erdogan promet une enquête",
+      "url": "https://www.franceinfo.fr/monde/turquie/un-accident-d-autocar-fait-23-morts-en-turquie-erdogan-promet-une-enquete_8351027.html#xtor=RSS-3-[lestitres]",
+      "category": "societe",
+      "seenAt": "2026-12-31T09:12:36.597Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "bf50c383047c": {
+      "title": "Cuba, Iran, Venezuela, Syrie… Quelles sont les opérations militaires menées par Donald Trump depuis le début de son second mandat ?",
+      "url": "https://www.franceinfo.fr/monde/cuba/frappes-americaines-sur-cuba/cuba-iran-venezuela-syrie-quelles-sont-les-operations-militaires-menees-par-donald-trump-depuis-le-debut-de-son-second-mandat_8348840.html#xtor=RSS-3-[lestitres]",
+      "category": "societe",
+      "seenAt": "2026-12-31T09:12:36.597Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "d3e2fd97076a": {
+      "title": "Huawei jette l’éponge en Alsace et met en vente son usine 5G qui n’a jamais rien produit",
+      "url": "https://www.franceinfo.fr/replay-radio/le-brief-eco/huawei-jette-l-eponge-en-alsace-et-met-en-vente-son-usine-5g-qui-n-a-jamais-rien-produit_8323233.html#xtor=RSS-3-[lestitres]",
+      "category": "societe",
+      "seenAt": "2026-12-31T09:12:36.597Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "6a93013d498e": {
+      "title": "\"Il est plus que temps de s'intéresser au reste de cette chaîne de responsabilité\", estiment des victimes et des proches de victimes de l'incendie de Crans-Montana",
+      "url": "https://www.franceinfo.fr/faits-divers/incendie-dans-un-bar-de-crans-montana-en-suisse/incendie-a-crans-montana-un-an-apres/il-est-plus-que-temps-de-s-interesser-au-reste-de-cette-chaine-de-responsabilite-estiment-des-victimes-et-des-proches-de-victimes-de-l-incendie-de-crans-montana_8351045.html#xtor=RSS-3-[lestitres]",
+      "category": "societe",
+      "seenAt": "2026-12-31T09:12:36.597Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "22623f2a71be": {
+      "title": "Lettres codées, manuscrits antiques... L'intelligence artificielle révèle des siècles d'histoire",
+      "url": "https://www.franceinfo.fr/replay-radio/le-monde-et-vous/lettres-codees-manuscrits-antiques-l-intelligence-artificielle-revele-des-siecles-d-histoire_8314785.html#xtor=RSS-3-[lestitres]",
+      "category": "societe",
+      "seenAt": "2026-12-31T09:12:36.597Z",
+      "status": "used",
+      "usedAt": "2026-12-31T09:12:36.597Z"
     }
   },
   "slots": {
@@ -16126,12 +16166,21 @@
         "publishedAt": "2026-12-31T08:42:51.291Z",
         "topicId": "96cb39fb0a53",
         "lastError": null
+      },
+      "2": {
+        "attempts": 1,
+        "status": "published",
+        "startedAt": "2026-12-31T09:12:36.597Z",
+        "articleId": "26fd62c7ddba",
+        "publishedAt": "2026-12-31T09:12:36.597Z",
+        "topicId": "22623f2a71be",
+        "lastError": null
       }
     }
   },
   "lastRun": {
-    "at": "2026-12-31T08:42:50.037Z",
-    "runId": "20261231084250-e833",
+    "at": "2026-12-31T09:12:35.788Z",
+    "runId": "20261231091235-724b",
     "published": 1,
     "stopped": null
   },

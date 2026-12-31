@@ -1,7 +1,7 @@
 {
   "date": "2026-12-31",
   "target": 5,
-  "publishedCount": 2,
+  "publishedCount": 3,
   "articles": [
     {
       "id": "a6e405f97a5b",
@@ -16,6 +16,13 @@
       "title": "ÉDITO – Délocaliser nos pensées en Mongolie-Intérieure : le seul bilan carbone qui se tient",
       "category": "editos",
       "slug": "edito-delocaliser-nos-pensees-en-mongolie-interieure-le"
+    },
+    {
+      "id": "26fd62c7ddba",
+      "ref": "261231-03",
+      "title": "Histoire : L'intelligence artificielle parvient enfin à déchiffrer la liste de courses de 2018 retrouvée sous le frigo",
+      "category": "societe",
+      "slug": "histoire-l-intelligence-artificielle-parvient-enfin-a"
     }
   ],
   "slots": [
@@ -44,8 +51,13 @@
     {
       "idx": 2,
       "hhmm": "10:10",
-      "status": "pending",
-      "attempts": 0
+      "attempts": 1,
+      "status": "published",
+      "startedAt": "2026-12-31T09:12:36.597Z",
+      "articleId": "26fd62c7ddba",
+      "publishedAt": "2026-12-31T09:12:36.597Z",
+      "topicId": "22623f2a71be",
+      "lastError": null
     },
     {
       "idx": 3,
@@ -63,18 +75,18 @@
   "rejections": 0,
   "quarantined": 42,
   "api": {
-    "calls": 7,
-    "inputTokens": 17150,
-    "outputTokens": 9708,
-    "costUsd": 0.093987,
+    "calls": 9,
+    "inputTokens": 22803,
+    "outputTokens": 12905,
+    "costUsd": 0.124969,
     "dailyCapUsd": 1,
-    "monthCostUsd": 8.135452,
+    "monthCostUsd": 8.166434,
     "monthlyCapUsd": 15
   },
   "paused": false,
   "lastRun": {
-    "at": "2026-12-31T08:42:50.037Z",
-    "runId": "20261231084250-e833",
+    "at": "2026-12-31T09:12:35.788Z",
+    "runId": "20261231091235-724b",
     "published": 1,
     "stopped": null
   }

@@ -5,6 +5,11 @@ Formats : `.jpg`, `.png`, `.webp` · paysage 16:9 conseillé, 1280 px de large m
 
 ## Sans image (40)
 
+### `261231-03` — Histoire : L'intelligence artificielle parvient enfin à déchiffrer la liste de courses de 2018 retrouvée sous le frigo
+- Rubrique : societe
+- Description suggérée : Un chercheur en blouse blanche devant un supercalculateur futuriste qui projette en hologramme une feuille de papier froissée avec des gribouillis indéchiffrables au stylo bille. Style dessin de presse satirique.
+- Style conseillé : Illustration éditoriale de presse française, dessin à l'encre et aquarelle sur papier ivoire, trait expressif, palette sobre (noir, ivoire, rouge sombre, touches de couleur douce), composition lisible en format paysage.
+
 ### `261231-02` — Cyberattaques : les chancelleries internationales préconisent de tousser dans son coude avant de cliquer sur un lien
 - Rubrique : monde
 - Description suggérée : Un ordinateur portable de bureau dont l'ecran est soigneusement recouvert par un masque chirurgical bleu, un flacon de gel pose sur le clavier, ambiance bureau administratif.
@@ -198,11 +203,6 @@ Formats : `.jpg`, `.png`, `.webp` · paysage 16:9 conseillé, 1280 px de large m
 ### `261223-01` — ÉDITO – « On verra ce qui se passe » : saluons enfin le retour du vrai pragmatisme diplomatique
 - Rubrique : editos
 - Description suggérée : Un bureau diplomatique gigantesque et luxueux, vu de loin avec deux fauteuils en cuir vides disposés face à une grande fenêtre donnant sur un jardin, ambiance feutrée et solennelle, style dessin de presse satirique.
-- Style conseillé : Illustration éditoriale de presse française, dessin à l'encre et aquarelle sur papier ivoire, trait expressif, palette sobre (noir, ivoire, rouge sombre, touches de couleur douce), composition lisible en format paysage.
-
-### `261222-03` — Grand Palais : la mise en réserve d’un tableau par un rappeur élevée au rang de révolution scénographique
-- Rubrique : culture
-- Description suggérée : Une grande salle de musée d'art contemporain épurée aux murs blancs. Au centre, un personnage de dos en veste sombre regarde un tableau abstrait accroché tout seul sur un mur immense. Style dessin de presse satirique.
 - Style conseillé : Illustration éditoriale de presse française, dessin à l'encre et aquarelle sur papier ivoire, trait expressif, palette sobre (noir, ivoire, rouge sombre, touches de couleur douce), composition lisible en format paysage.
 
 ## Déjà illustrés (0)
