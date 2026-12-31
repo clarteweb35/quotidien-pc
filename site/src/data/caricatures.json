@@ -1,5 +1,19 @@
 [
   {
+    "date": "2026-12-31",
+    "titre": "Le grand débranchement",
+    "legende": "Pour garantir la sécurité totale des données, l'administration décide désormais de traiter les prochains permis uniquement par tampon en bois et pigeon voyageur.",
+    "alt": "Un bureaucrate débranche un ordinateur en panique, laissant une longue file d'attente face à des tampons manuels.",
+    "image": "images/caricatures/2026-12-31.webp",
+    "credit": "Dessin généré par IA · Le Quotidien Presque Certain",
+    "publishedAt": "2026-12-31T10:44:23.261Z",
+    "source": {
+      "name": "France 24",
+      "title": "Cyberattaque : le site de traitement des permis de conduire suspendu préventivement, annonce Nuñez",
+      "url": "https://www.france24.com/fr/france/20261231-cyberattaque-le-site-de-traitement-des-permis-de-conduire-suspendu-pr%C3%A9ventivement-annonce-nu%C3%B1ez"
+    }
+  },
+  {
     "date": "2026-12-28",
     "titre": "Énergie alternative",
     "legende": "Faute de courant sur l'île, les habitants tentent de capter la seule source d'éclairage disponible à l'horizon.",

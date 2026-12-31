@@ -13891,6 +13891,133 @@
       "category": "sport",
       "seenAt": "2026-12-31T10:15:01.075Z",
       "status": "in_progress"
+    },
+    "e27af84ff534": {
+      "title": "La Russie dit avoir de nouveau échangé avec l'Ukraine 350 prisonniers de guerre de chaque camp",
+      "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/la-russie-dit-avoir-de-nouveau-echange-avec-l-ukraine-350-prisonniers-de-guerre-de-chaque-camp_8351165.html#xtor=RSS-3-[lestitres]",
+      "category": "societe",
+      "seenAt": "2026-12-31T10:42:38.916Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "7c1de777bddc": {
+      "title": "EN DIRECT, guerre en Ukraine : la Russie accuse Kiev d’avoir violé la trêve du Nouvel An avec plusieurs centaines d’attaques de drones et d’artillerie",
+      "url": "https://www.lemonde.fr/international/live/2026/12/31/en-direct-guerre-en-ukraine-la-russie-accuse-kiev-d-avoir-viole-la-treve-du-nouvel-an-avec-plusieurs-centaines-d-attaques-de-drones-et-d-artillerie_6825724_3210.html",
+      "category": "societe",
+      "seenAt": "2026-12-31T10:42:38.916Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "7222a208210d": {
+      "title": "Drame de Crans-Montana : des survivants toujours hantés par cette nuit",
+      "url": "https://www.france24.com/fr/vid%C3%A9o/20261231-drame-de-crans-montana-des-survivants-toujours-hant%C3%A9s-par-cette-nuit",
+      "category": "monde",
+      "seenAt": "2026-12-31T10:42:38.916Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "a098a18930bd": {
+      "title": "Turquie : un autocar de tourisme chute dans un ravin, 23 morts",
+      "url": "https://www.france24.com/fr/vid%C3%A9o/20261231-turquie-un-autocar-de-tourisme-chute-dans-un-ravin-23-morts",
+      "category": "monde",
+      "seenAt": "2026-12-31T10:42:38.916Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "f04df32427b6": {
+      "title": "Guerre en Ukraine : début de la trêve sous médiation américaine",
+      "url": "https://www.france24.com/fr/vid%C3%A9o/20261231-guerre-en-ukraine-d%C3%A9but-de-la-tr%C3%AAve-sous-m%C3%A9diation-am%C3%A9ricaine",
+      "category": "monde",
+      "seenAt": "2026-12-31T10:42:38.916Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "1d6b57b2415a": {
+      "title": "Trump, canicule, Coupe du monde et guerre en Iran : retour sur les temps forts de 2026",
+      "url": "https://www.france24.com/fr/am%C3%A9riques/20261231-trump-canicule-coupe-du-monde-guerre-iran-retour-sur-les-temps-forts-de-2026-retro",
+      "category": "monde",
+      "seenAt": "2026-12-31T10:42:38.916Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "e7a77133c861": {
+      "title": "Retrait des Casques bleus du Sud-Liban : quelle solution après la Finul ?",
+      "url": "https://www.france24.com/fr/%C3%A9missions/focus/20261231-retrait-des-casques-bleus-du-sud-liban-quelle-solution-apr%C3%A8s-la-finul",
+      "category": "monde",
+      "seenAt": "2026-12-31T10:42:38.916Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "d8efea52140c": {
+      "title": "Ukraine en direct : Moscou accuse Kiev de \"420 violations\" de la trêve du Nouvel An",
+      "url": "https://www.france24.com/fr/europe/20261231-ukraine-en-direct-cessez-le-feu-nouvel-an-debut-la-russie-dit-le-respecter-zelensky-poutine-treve",
+      "category": "monde",
+      "seenAt": "2026-12-31T10:42:38.916Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "08580c36d495": {
+      "title": "Les Mahamid fuient le Niger alors que l'échéance d'expulsion approche",
+      "url": "https://www.france24.com/fr/%C3%A9missions/journal-de-l-afrique/20261230-les-mahamid-expuls%C3%A9s-fuient-le-niger-alors-que-les-fronti%C3%A8res-se-ferment-et-que-l-%C3%A9ch%C3%A9ance-approche",
+      "category": "monde",
+      "seenAt": "2026-12-31T10:42:38.916Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "293eacc97b29": {
+      "title": "Le Soudan et l’Ethiopie entraînés dans la spirale de la guerre",
+      "url": "https://www.lemonde.fr/afrique/article/2026/12/31/le-soudan-et-l-ethiopie-entraines-dans-la-spirale-de-la-guerre_6826969_3212.html",
+      "category": "monde",
+      "seenAt": "2026-12-31T10:42:38.916Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "fe3c8867f044": {
+      "title": "IA : les sociétés modernes jouent aux « somnambules », comme à l’aube de la première guerre mondiale",
+      "url": "https://www.lemonde.fr/idees/article/2026/12/31/ia-les-societes-modernes-jouent-aux-somnambules-comme-a-l-aube-de-la-premiere-guerre-mondiale_6826967_3232.html",
+      "category": "monde",
+      "seenAt": "2026-12-31T10:42:38.916Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "a111ee57dee6": {
+      "title": "Paula Jacques, les livres, la radio et l’Egypte au cœur",
+      "url": "https://www.lemonde.fr/disparitions/article/2026/12/30/paula-jacques-les-livres-la-radio-et-l-egypte-au-c-ur_6826646_3382.html",
+      "category": "culture",
+      "seenAt": "2026-12-31T10:42:38.916Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "eb3fc1a34049": {
+      "title": "Paula Jacques, écrivaine et ancienne voix de France Inter, est morte à l’âge de 77 ans",
+      "url": "https://www.lemonde.fr/culture/article/2026/12/30/paula-jacques-ecrivaine-et-ancienne-voix-de-france-inter-est-morte-a-l-age-de-77-ans_6826626_3246.html",
+      "category": "culture",
+      "seenAt": "2026-12-31T10:42:38.916Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "d32b137dee47": {
+      "title": "Alain Jérôme, présentateur emblématique des « Dossiers de l’écran », est mort",
+      "url": "https://www.lemonde.fr/disparitions/article/2026/12/30/alain-jerome-presentateur-emblematique-des-dossiers-de-l-ecran-est-mort_6826583_3382.html",
+      "category": "culture",
+      "seenAt": "2026-12-31T10:42:38.916Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "fc7bb3d9321a": {
+      "title": "En Australie, un écrivain multirécompensé accusé d'avoir utilisé l'IA générative",
+      "url": "https://www.franceinfo.fr/culture/livres/en-australie-un-ecrivain-multirecompense-accuse-d-avoir-utilise-l-ia-generative_8351048.html#xtor=RSS-3-[lestitres]",
+      "category": "societe",
+      "seenAt": "2026-12-31T10:42:38.916Z",
+      "status": "rejected"
+    },
+    "9100e8de388d": {
+      "title": "Cyberattaque : le site de traitement des permis de conduire suspendu préventivement, annonce Nuñez",
+      "url": "https://www.france24.com/fr/france/20261231-cyberattaque-le-site-de-traitement-des-permis-de-conduire-suspendu-pr%C3%A9ventivement-annonce-nu%C3%B1ez",
+      "category": "monde",
+      "seenAt": "2026-12-31T10:44:23.261Z",
+      "status": "used",
+      "usedAt": "2026-12-31T10:44:23.261Z"
     }
   },
   "slots": {
@@ -16217,18 +16344,18 @@
         "topicId": "3b3436016785"
       },
       "4": {
-        "attempts": 1,
+        "attempts": 2,
         "status": "failed",
-        "startedAt": "2026-12-31T10:15:01.075Z",
-        "lastError": "gemini_unavailable: Gemini indisponible apres 2 tentatives (503): {\"error\":{\"code\":503,\"message\":\"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\"status\":\"UNAVAILABLE\"}}"
+        "startedAt": "2026-12-31T10:42:38.916Z",
+        "lastError": "chapo_trop_long"
       }
     }
   },
   "lastRun": {
-    "at": "2026-12-31T10:12:31.373Z",
-    "runId": "20261231101231-67df",
-    "published": 1,
-    "stopped": "gemini_unavailable"
+    "at": "2026-12-31T10:42:37.595Z",
+    "runId": "20261231104237-a0c9",
+    "published": 0,
+    "stopped": null
   },
   "caricatures": {
     "2026-10-27": {
@@ -16550,6 +16677,11 @@
       "status": "failed",
       "attempts": 3,
       "lastError": "UnavailableError: Gemini indisponible apres 2 tentatives (503): {\"error\":{\"code\":503,\"message\":\"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\"status"
+    },
+    "2026-12-31": {
+      "status": "published",
+      "attempts": 1,
+      "lastError": null
     }
   }
 }

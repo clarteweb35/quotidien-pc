@@ -107,3 +107,41 @@
 {"ts":"2026-12-31T10:16:44.973Z","runId":"20261231101231-67df","level":"warn","event":"gemini.fallback_model","from":"gemini-3.6-flash","to":"gemini-3.8-flash"}
 {"ts":"2026-12-31T10:16:46.711Z","runId":"20261231101231-67df","level":"warn","event":"gemini.retry","purpose":"generate","status":503,"attempt":1,"delayMs":4066}
 {"ts":"2026-12-31T10:18:19.357Z","runId":"20261231101231-67df","level":"error","event":"cycle.stopped","reason":"gemini_unavailable","error":"Gemini indisponible apres 2 tentatives (503): {\"error\":{\"code\":503,\"message\":\"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\"status\":\"UNAVAILABLE\"}}"}
+{"ts":"2026-12-31T10:42:37.799Z","runId":"20261231104237-a0c9","level":"info","event":"cycle.start","date":"2026-12-31","due":["2026-12-31#4"],"remainingToday":1,"dryRun":false}
+{"ts":"2026-12-31T10:42:38.914Z","runId":"20261231104237-a0c9","level":"info","event":"collect.feed_ok","feed":"franceinfo-une","parsed":30,"kept":25}
+{"ts":"2026-12-31T10:42:38.914Z","runId":"20261231104237-a0c9","level":"info","event":"collect.feed_ok","feed":"lemonde-une","parsed":16,"kept":16}
+{"ts":"2026-12-31T10:42:38.915Z","runId":"20261231104237-a0c9","level":"info","event":"collect.feed_ok","feed":"liberation","parsed":20,"kept":20}
+{"ts":"2026-12-31T10:42:38.915Z","runId":"20261231104237-a0c9","level":"info","event":"collect.feed_ok","feed":"france24","parsed":24,"kept":24}
+{"ts":"2026-12-31T10:42:38.915Z","runId":"20261231104237-a0c9","level":"info","event":"collect.feed_ok","feed":"lemonde-politique","parsed":20,"kept":15}
+{"ts":"2026-12-31T10:42:38.915Z","runId":"20261231104237-a0c9","level":"info","event":"collect.feed_ok","feed":"franceinfo-politique","parsed":20,"kept":16}
+{"ts":"2026-12-31T10:42:38.915Z","runId":"20261231104237-a0c9","level":"info","event":"collect.feed_ok","feed":"lemonde-international","parsed":20,"kept":14}
+{"ts":"2026-12-31T10:42:38.915Z","runId":"20261231104237-a0c9","level":"info","event":"collect.feed_ok","feed":"lemonde-eco","parsed":20,"kept":13}
+{"ts":"2026-12-31T10:42:38.915Z","runId":"20261231104237-a0c9","level":"info","event":"collect.feed_ok","feed":"lemonde-pixels","parsed":20,"kept":6}
+{"ts":"2026-12-31T10:42:38.915Z","runId":"20261231104237-a0c9","level":"info","event":"collect.feed_ok","feed":"lemonde-culture","parsed":20,"kept":14}
+{"ts":"2026-12-31T10:42:38.915Z","runId":"20261231104237-a0c9","level":"info","event":"collect.feed_ok","feed":"lemonde-sport","parsed":20,"kept":2}
+{"ts":"2026-12-31T10:42:38.915Z","runId":"20261231104237-a0c9","level":"info","event":"collect.feed_ok","feed":"lemonde-planete","parsed":20,"kept":8}
+{"ts":"2026-12-31T10:42:38.915Z","runId":"20261231104237-a0c9","level":"info","event":"collect.done","items":173}
+{"ts":"2026-12-31T10:42:38.982Z","runId":"20261231104237-a0c9","level":"info","event":"topic.selection","slot":"2026-12-31#4","target":"sport","candidates":173,"rejected":1,"chosen":null}
+{"ts":"2026-12-31T10:42:40.338Z","runId":"20261231104237-a0c9","level":"info","event":"topic.selection","slot":"2026-12-31#4","target":null,"candidates":173,"rejected":39,"chosen":"En Australie, un écrivain multirécompensé accusé d'avoir utilisé l'IA générative","score":7.8}
+{"ts":"2026-12-31T10:43:31.847Z","runId":"20261231104237-a0c9","level":"info","event":"gemini.call","purpose":"generate","model":"gemini-3.6-flash","inputTokens":4590,"outputTokens":3443,"costUsd":0.032708}
+{"ts":"2026-12-31T10:43:31.953Z","runId":"20261231104237-a0c9","level":"warn","event":"validate.deterministic_failed","slot":"2026-12-31#4","attempt":1,"issues":["titre_trop_long"]}
+{"ts":"2026-12-31T10:44:23.129Z","runId":"20261231104237-a0c9","level":"info","event":"gemini.call","purpose":"generate","model":"gemini-3.6-flash","inputTokens":4640,"outputTokens":3782,"costUsd":0.035325}
+{"ts":"2026-12-31T10:44:23.241Z","runId":"20261231104237-a0c9","level":"warn","event":"validate.deterministic_failed","slot":"2026-12-31#4","attempt":2,"issues":["chapo_trop_long"]}
+{"ts":"2026-12-31T10:44:23.242Z","runId":"20261231104237-a0c9","level":"warn","event":"slot.quarantined","slot":"2026-12-31#4","reasons":["chapo_trop_long"]}
+{"ts":"2026-12-31T10:44:23.252Z","runId":"20261231104237-a0c9","level":"warn","event":"slot.failed","slot":"2026-12-31#4","reason":"chapo_trop_long"}
+{"ts":"2026-12-31T10:44:23.687Z","runId":"20261231104237-a0c9","level":"info","event":"collect.feed_ok","feed":"franceinfo-une","parsed":30,"kept":25}
+{"ts":"2026-12-31T10:44:23.687Z","runId":"20261231104237-a0c9","level":"info","event":"collect.feed_ok","feed":"lemonde-une","parsed":16,"kept":16}
+{"ts":"2026-12-31T10:44:23.687Z","runId":"20261231104237-a0c9","level":"info","event":"collect.feed_ok","feed":"liberation","parsed":20,"kept":20}
+{"ts":"2026-12-31T10:44:23.687Z","runId":"20261231104237-a0c9","level":"info","event":"collect.feed_ok","feed":"france24","parsed":24,"kept":24}
+{"ts":"2026-12-31T10:44:23.687Z","runId":"20261231104237-a0c9","level":"info","event":"collect.feed_ok","feed":"lemonde-politique","parsed":20,"kept":15}
+{"ts":"2026-12-31T10:44:23.687Z","runId":"20261231104237-a0c9","level":"info","event":"collect.feed_ok","feed":"franceinfo-politique","parsed":20,"kept":16}
+{"ts":"2026-12-31T10:44:23.688Z","runId":"20261231104237-a0c9","level":"info","event":"collect.feed_ok","feed":"lemonde-international","parsed":20,"kept":14}
+{"ts":"2026-12-31T10:44:23.688Z","runId":"20261231104237-a0c9","level":"info","event":"collect.feed_ok","feed":"lemonde-eco","parsed":20,"kept":13}
+{"ts":"2026-12-31T10:44:23.688Z","runId":"20261231104237-a0c9","level":"info","event":"collect.feed_ok","feed":"lemonde-pixels","parsed":20,"kept":6}
+{"ts":"2026-12-31T10:44:23.688Z","runId":"20261231104237-a0c9","level":"info","event":"collect.feed_ok","feed":"lemonde-culture","parsed":20,"kept":14}
+{"ts":"2026-12-31T10:44:23.688Z","runId":"20261231104237-a0c9","level":"info","event":"collect.feed_ok","feed":"lemonde-sport","parsed":20,"kept":2}
+{"ts":"2026-12-31T10:44:23.688Z","runId":"20261231104237-a0c9","level":"info","event":"collect.feed_ok","feed":"lemonde-planete","parsed":20,"kept":8}
+{"ts":"2026-12-31T10:44:29.180Z","runId":"20261231104237-a0c9","level":"info","event":"gemini.call","purpose":"caricature","model":"gemini-3.6-flash","inputTokens":260,"outputTokens":965,"costUsd":0.007628}
+{"ts":"2026-12-31T10:44:32.280Z","runId":"20261231104237-a0c9","level":"info","event":"gemini.call","purpose":"image_judge","model":"gemini-3.5-flash-lite","inputTokens":1261,"outputTokens":60,"costUsd":0.000528}
+{"ts":"2026-12-31T10:44:32.280Z","runId":"20261231104237-a0c9","level":"info","event":"image.ok","slot":"caricature#2026-12-31","bytes":78522,"costUsd":0}
+{"ts":"2026-12-31T10:44:32.290Z","runId":"20261231104237-a0c9","level":"info","event":"caricature.ok","date":"2026-12-31","titre":"Le grand débranchement"}

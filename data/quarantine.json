@@ -3850,6 +3850,106 @@
       "judge": null,
       "status": "quarantined",
       "retries": 0
+    },
+    {
+      "id": "c57397321999",
+      "createdAt": "2026-12-31T10:42:38.916Z",
+      "slotKey": "2026-12-31#4",
+      "topic": {
+        "id": "fc7bb3d9321a",
+        "title": "En Australie, un écrivain multirécompensé accusé d'avoir utilisé l'IA générative",
+        "summary": "Retiré de plusieurs prix, Kailum Graves soutient qu'il n'aurait utilisé qu'une application de relecture grammaticale.",
+        "url": "https://www.franceinfo.fr/culture/livres/en-australie-un-ecrivain-multirecompense-accuse-d-avoir-utilise-l-ia-generative_8351048.html#xtor=RSS-3-[lestitres]",
+        "publishedAt": "2026-12-31T10:39:29.000Z",
+        "feedId": "franceinfo-une",
+        "sourceName": "franceinfo",
+        "category": "societe",
+        "score": 7.8,
+        "kind": "news"
+      },
+      "article": {
+        "status": "ready_for_review",
+        "rejection_reason": "",
+        "title": "Littérature : Les auteurs désormais obligés de laisser leurs fautes de frappe pour prouver leur humanité",
+        "chapo": "Face aux soupçons grandissants d'utilisation d'intelligences artificielles chez les romanciers, le monde de l'édition réagit. Pour garantir l'authenticité des œuvres, un nouveau label exige désormais d'imprimer les manuscrits sans la moindre correction grammaticale.",
+        "category": "culture",
+        "tags": [
+          "littérature",
+          "édition",
+          "intelligence artificielle",
+          "orthographe"
+        ],
+        "seo_description": "Face aux soupçons d'utilisation de l'IA, les comités littéraires imposent de conserver les fautes de frappe dans les romans pour prouver leur origine humaine.",
+        "angle": "Pour lever les soupçons de recours à l'IA, le milieu littéraire exige que les auteurs conservent toutes leurs fautes de grammaire et de frappe.",
+        "fictional_elements": [
+          "Le Cercle des Jeudis Littéraires",
+          "La commission d'évaluation des manuscrits trop propres",
+          "Les ateliers d'imperfection typographique",
+          "Le retour obligatoire à la machine à écrire mécanique"
+        ],
+        "author": "Rémi Censure",
+        "image_prompt": "Un écrivain assis devant une machine à écrire vintage en bois, entouré de piles de feuilles de papier froissées et raturées avec de l'encre rouge, dans une vieille bibliothèque. Style dessin de presse satirique.",
+        "image_alt": "Un écrivain tape sur une ancienne machine à écrire entouré de feuilles raturées.",
+        "quality_checks": {
+          "facts_verified": true,
+          "fiction_clearly_satirical": true,
+          "no_invented_quotes": true,
+          "no_personal_attack": true,
+          "original_angle": true,
+          "no_known_duplicate": true
+        },
+        "body": [
+          {
+            "kind": "p",
+            "text": "Le débat autour de l'utilisation des outils numériques dans la création littéraire vient de franchir une étape décisive. Inquiets par le perfectionnement des logiciels de relecture qui risquent d'harmoniser la syntaxe jusqu'à l'effacement de l'empreinte humaine, plusieurs comités de prix littéraires ont tranché. Dès cette saison, chaque manuscrit présenté à un jury devra conserver l'intégralité de ses coquilles d'origine."
+          },
+          {
+            "kind": "h2",
+            "text": "Le participe passé comme certificat d'authenticité"
+          },
+          {
+            "kind": "p",
+            "text": "Selon le nouveau protocole établi par des jurys d'évaluation, une prose trop fluide ou dépourvue d'accords malheureux constitue désormais un indice de suspicion majeur. Tout texte présentant un respect scrupuleux de la concordance des temps fera l'objet d'un examen approfondi par une commission spécialisée."
+          },
+          {
+            "kind": "p",
+            "text": "La logique s'appuie sur une observation simple : un être humain fatigue au fil de la rédaction. Il oublie des virgules, hésite sur le pluriel des mots composés ou tape involontairement deux fois la même lettre. Une structure de phrase parfaitement équilibrée du début à la fin d'un ouvrage relève ainsi d'une anomalie statistique suspecte."
+          },
+          {
+            "kind": "h2",
+            "text": "Des ateliers d'insertion de coquilles volontaires"
+          },
+          {
+            "kind": "p",
+            "text": "Cette nouvelle exigence bouleverse le quotidien de la chaîne du livre. Dans plusieurs maisons d'édition, des comités d'imperfection ont été mis en place en urgence pour réintroduire des loupés syntaxiques et des fautes d'inattention dans les textes jugés trop lisses."
+          },
+          {
+            "kind": "p",
+            "text": "L'apprentissage de la négligence typographique et le sabotage méthodique des propositions subordonnées deviennent progressivement des compétences recherchées pour attester qu'aucun algorithme n'a prêté main-forte à l'auteur."
+          },
+          {
+            "kind": "h2",
+            "text": "La menace des correcteurs automatiques"
+          },
+          {
+            "kind": "p",
+            "text": "La mefiance s'étend désormais aux simples fonctions de correction grammaticale intégrées aux logiciels de traitement de texte ordinaires. Le moindre soulignement rouge corrigé d'un clic peut désormais être interprété comme une forme d'assistance automatisée déloyale."
+          },
+          {
+            "kind": "p",
+            "text": "Pour trancher définitivement le débat, certains acteurs du milieu préconisent le retour exclusif à la machine à écrire mécanique à ruban encreur. Des normes prévoient déjà d'accorder des points de bonification aux manuscrits comportant des ratures visibles et des traces de correcteur blanc."
+          }
+        ]
+      },
+      "issues": [
+        {
+          "code": "chapo_trop_long",
+          "msg": "Chapo: 266 caracteres (maximum 260)"
+        }
+      ],
+      "judge": null,
+      "status": "quarantined",
+      "retries": 0
     }
   ],
   "history": [
@@ -4388,6 +4488,18 @@
       ],
       "messages": [
         "Generation interrompue (finishReason=MAX_TOKENS)"
+      ]
+    },
+    {
+      "ts": "2026-12-31T10:42:38.916Z",
+      "slot": "2026-12-31#4",
+      "topic": "En Australie, un écrivain multirécompensé accusé d'avoir utilisé l'IA générative",
+      "stage": "validation",
+      "reasons": [
+        "chapo_trop_long"
+      ],
+      "messages": [
+        "Chapo: 266 caracteres (maximum 260)"
       ]
     }
   ]
