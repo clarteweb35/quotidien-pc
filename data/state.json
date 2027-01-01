@@ -16524,7 +16524,7 @@
     "2027-01-01": {
       "0": {
         "attempts": 3,
-        "status": "failed",
+        "status": "abandoned",
         "startedAt": "2027-01-01T09:12:29.568Z",
         "lastError": "gemini_unavailable: Gemini indisponible apres 2 tentatives (503): {\"error\":{\"code\":503,\"message\":\"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\"status\":\"UNAVAILABLE\"}}"
       },
