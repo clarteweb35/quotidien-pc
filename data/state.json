@@ -14191,8 +14191,8 @@
       "title": "Ce qui change le 1er janvier pour le budget des ménages",
       "url": "https://www.lemonde.fr/argent/article/2027/01/01/ce-qui-change-le-1er-janvier-pour-le-budget-des-menages_6064885_1657008.html",
       "category": "economie",
-      "seenAt": "2027-01-01T09:43:21.245Z",
-      "status": "rejected"
+      "seenAt": "2027-01-01T10:12:32.150Z",
+      "status": "in_progress"
     }
   },
   "slots": {
@@ -16522,18 +16522,18 @@
         "lastError": null
       },
       "3": {
-        "attempts": 1,
+        "attempts": 2,
         "status": "failed",
-        "startedAt": "2027-01-01T09:43:21.245Z",
-        "lastError": "corps_trop_court"
+        "startedAt": "2027-01-01T10:12:32.150Z",
+        "lastError": "gemini_unavailable: Gemini indisponible apres 2 tentatives (504): {\"error\":{\"code\":504,\"message\":\"Deadline expired before operation could complete.\",\"status\":\"DEADLINE_EXCEEDED\"}}"
       }
     }
   },
   "lastRun": {
-    "at": "2027-01-01T09:42:27.292Z",
-    "runId": "20270101094227-7e29",
-    "published": 1,
-    "stopped": null
+    "at": "2027-01-01T10:12:31.444Z",
+    "runId": "20270101101231-997b",
+    "published": 0,
+    "stopped": "gemini_unavailable"
   },
   "caricatures": {
     "2026-10-27": {

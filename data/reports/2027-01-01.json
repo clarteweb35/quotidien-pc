@@ -52,10 +52,10 @@
     {
       "idx": 3,
       "hhmm": "10:40",
-      "attempts": 1,
+      "attempts": 2,
       "status": "failed",
-      "startedAt": "2027-01-01T09:43:21.245Z",
-      "lastError": "corps_trop_court"
+      "startedAt": "2027-01-01T10:12:32.150Z",
+      "lastError": "gemini_unavailable: Gemini indisponible apres 2 tentatives (504): {\"error\":{\"code\":504,\"message\":\"Deadline expired before operation could complete.\",\"status\":\"DEADLINE_EXCEEDED\"}}"
     },
     {
       "idx": 4,
@@ -67,19 +67,19 @@
   "rejections": 2,
   "quarantined": 45,
   "api": {
-    "calls": 11,
-    "inputTokens": 36096,
-    "outputTokens": 18355,
-    "costUsd": 0.186934,
+    "calls": 12,
+    "inputTokens": 40723,
+    "outputTokens": 21138,
+    "costUsd": 0.214747,
     "dailyCapUsd": 1,
-    "monthCostUsd": 0.186934,
+    "monthCostUsd": 0.214747,
     "monthlyCapUsd": 15
   },
   "paused": false,
   "lastRun": {
-    "at": "2027-01-01T09:42:27.292Z",
-    "runId": "20270101094227-7e29",
-    "published": 1,
-    "stopped": null
+    "at": "2027-01-01T10:12:31.444Z",
+    "runId": "20270101101231-997b",
+    "published": 0,
+    "stopped": "gemini_unavailable"
   }
 }

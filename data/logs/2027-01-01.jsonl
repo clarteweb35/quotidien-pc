@@ -94,3 +94,26 @@
 {"ts":"2027-01-01T09:43:59.630Z","runId":"20270101094227-7e29","level":"warn","event":"validate.deterministic_failed","slot":"2027-01-01#3","attempt":2,"issues":["corps_trop_court"]}
 {"ts":"2027-01-01T09:43:59.631Z","runId":"20270101094227-7e29","level":"warn","event":"slot.quarantined","slot":"2027-01-01#3","reasons":["corps_trop_court"]}
 {"ts":"2027-01-01T09:43:59.639Z","runId":"20270101094227-7e29","level":"warn","event":"slot.failed","slot":"2027-01-01#3","reason":"corps_trop_court"}
+{"ts":"2027-01-01T10:12:31.747Z","runId":"20270101101231-997b","level":"info","event":"cycle.start","date":"2027-01-01","due":["2027-01-01#3","2027-01-01#4"],"remainingToday":3,"dryRun":false}
+{"ts":"2027-01-01T10:12:32.148Z","runId":"20270101101231-997b","level":"info","event":"collect.feed_ok","feed":"franceinfo-une","parsed":28,"kept":25}
+{"ts":"2027-01-01T10:12:32.149Z","runId":"20270101101231-997b","level":"info","event":"collect.feed_ok","feed":"lemonde-une","parsed":16,"kept":16}
+{"ts":"2027-01-01T10:12:32.149Z","runId":"20270101101231-997b","level":"info","event":"collect.feed_ok","feed":"liberation","parsed":20,"kept":19}
+{"ts":"2027-01-01T10:12:32.149Z","runId":"20270101101231-997b","level":"info","event":"collect.feed_ok","feed":"france24","parsed":24,"kept":24}
+{"ts":"2027-01-01T10:12:32.149Z","runId":"20270101101231-997b","level":"info","event":"collect.feed_ok","feed":"lemonde-politique","parsed":20,"kept":17}
+{"ts":"2027-01-01T10:12:32.149Z","runId":"20270101101231-997b","level":"info","event":"collect.feed_ok","feed":"franceinfo-politique","parsed":20,"kept":20}
+{"ts":"2027-01-01T10:12:32.149Z","runId":"20270101101231-997b","level":"info","event":"collect.feed_ok","feed":"lemonde-international","parsed":20,"kept":15}
+{"ts":"2027-01-01T10:12:32.149Z","runId":"20270101101231-997b","level":"info","event":"collect.feed_ok","feed":"lemonde-eco","parsed":20,"kept":10}
+{"ts":"2027-01-01T10:12:32.149Z","runId":"20270101101231-997b","level":"info","event":"collect.feed_ok","feed":"lemonde-pixels","parsed":20,"kept":4}
+{"ts":"2027-01-01T10:12:32.149Z","runId":"20270101101231-997b","level":"info","event":"collect.feed_ok","feed":"lemonde-culture","parsed":20,"kept":8}
+{"ts":"2027-01-01T10:12:32.149Z","runId":"20270101101231-997b","level":"info","event":"collect.feed_ok","feed":"lemonde-sport","parsed":20,"kept":2}
+{"ts":"2027-01-01T10:12:32.149Z","runId":"20270101101231-997b","level":"info","event":"collect.feed_ok","feed":"lemonde-planete","parsed":20,"kept":10}
+{"ts":"2027-01-01T10:12:32.149Z","runId":"20270101101231-997b","level":"info","event":"collect.done","items":170}
+{"ts":"2027-01-01T10:12:32.423Z","runId":"20270101101231-997b","level":"info","event":"topic.selection","slot":"2027-01-01#3","target":"economie","candidates":170,"rejected":3,"chosen":"Ce qui change le 1er janvier pour le budget des ménages","score":6}
+{"ts":"2027-01-01T10:12:34.119Z","runId":"20270101101231-997b","level":"warn","event":"gemini.retry","purpose":"generate","status":503,"attempt":1,"delayMs":4206}
+{"ts":"2027-01-01T10:12:39.690Z","runId":"20270101101231-997b","level":"warn","event":"gemini.fallback_model","from":"gemini-3.6-flash","to":"gemini-3.8-flash"}
+{"ts":"2027-01-01T10:13:14.052Z","runId":"20270101101231-997b","level":"info","event":"gemini.call","purpose":"generate","model":"gemini-3.8-flash","inputTokens":4627,"outputTokens":2783,"costUsd":0.027813}
+{"ts":"2027-01-01T10:13:14.134Z","runId":"20270101101231-997b","level":"warn","event":"validate.deterministic_failed","slot":"2027-01-01#3","attempt":1,"issues":["titre_trop_long","chapo_trop_long"]}
+{"ts":"2027-01-01T10:14:42.111Z","runId":"20270101101231-997b","level":"warn","event":"gemini.retry","purpose":"generate","status":504,"attempt":1,"delayMs":4833}
+{"ts":"2027-01-01T10:16:16.126Z","runId":"20270101101231-997b","level":"warn","event":"gemini.fallback_model","from":"gemini-3.6-flash","to":"gemini-3.8-flash"}
+{"ts":"2027-01-01T10:17:43.829Z","runId":"20270101101231-997b","level":"warn","event":"gemini.retry","purpose":"generate","status":504,"attempt":1,"delayMs":4395}
+{"ts":"2027-01-01T10:17:49.369Z","runId":"20270101101231-997b","level":"error","event":"cycle.stopped","reason":"gemini_unavailable","error":"Gemini indisponible apres 2 tentatives (504): {\"error\":{\"code\":504,\"message\":\"Deadline expired before operation could complete.\",\"status\":\"DEADLINE_EXCEEDED\"}}"}
