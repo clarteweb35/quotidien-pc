@@ -5,6 +5,11 @@ Formats : `.jpg`, `.png`, `.webp` · paysage 16:9 conseillé, 1280 px de large m
 
 ## Sans image (40)
 
+### `270101-03` — Culture : Une étude de trois ans confirme qu’une fenêtre en verre permet d’observer le monde extérieur
+- Rubrique : culture
+- Description suggérée : Une grande fenêtre en bois ouvertement tournée vers un paysage naturel vallonné, dans un style de dessin de presse poétique et épuré. Aucun personnage, aucun texte ni logo.
+- Style conseillé : Illustration éditoriale de presse française, dessin à l'encre et aquarelle sur papier ivoire, trait expressif, palette sobre (noir, ivoire, rouge sombre, touches de couleur douce), composition lisible en format paysage.
+
 ### `270101-02` — Sport hybride : Une étude confirme qu’un effort physique non posté sur les réseaux n’a pas eu lieu
 - Rubrique : sport
 - Description suggérée : Un trépied de smartphone posé dans une salle de fitness sombre au milieu d'haltères et de tapis de course, avec des néons en arrière-plan, dessin de presse satirique
@@ -198,11 +203,6 @@ Formats : `.jpg`, `.png`, `.webp` · paysage 16:9 conseillé, 1280 px de large m
 ### `261224-01` — ÉDITO – Fusionner l’élection présidentielle et Paris-Roubaix : la seule réponse républicaine
 - Rubrique : editos
 - Description suggérée : Un vélo de course vintage posé à côté d'une urne électorale transparente posée sur une route en pavés poussiéreuse, style dessin de presse satirique.
-- Style conseillé : Illustration éditoriale de presse française, dessin à l'encre et aquarelle sur papier ivoire, trait expressif, palette sobre (noir, ivoire, rouge sombre, touches de couleur douce), composition lisible en format paysage.
-
-### `261223-05` — Addiction : L’État classe les LLM en stupéfiants et lance des patchs de substitution à l’Excel 97
-- Rubrique : tech
-- Description suggérée : Un bureau administratif sombre avec un dictionnaire imprimé posé sur la table et un timbre de papier collé sur l'avant-bras d'un bureaucrate tenant une calculatrice manuelle.
 - Style conseillé : Illustration éditoriale de presse française, dessin à l'encre et aquarelle sur papier ivoire, trait expressif, palette sobre (noir, ivoire, rouge sombre, touches de couleur douce), composition lisible en format paysage.
 
 ## Déjà illustrés (0)

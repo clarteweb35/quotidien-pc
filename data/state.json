@@ -14170,6 +14170,29 @@
       "category": "editos",
       "seenAt": "2027-01-01T09:12:29.568Z",
       "status": "in_progress"
+    },
+    "f4ff8d795334": {
+      "title": "« Dans le cas de J. K. Rowling comme dans celui de Clint Eastwood, le public acclame leur œuvre et se fiche de leurs mots polémiques »",
+      "url": "https://www.lemonde.fr/idees/article/2027/01/01/dans-le-cas-de-j-k-rowling-comme-dans-celui-de-clint-eastwood-le-public-acclame-leur-uvre-et-se-fiche-de-leurs-mots-polemiques_6827283_3232.html",
+      "category": "culture",
+      "seenAt": "2027-01-01T09:42:28.114Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "b959749c85a8": {
+      "title": "« Je regarde le monde à travers les fenêtres plutôt qu’à travers les écrans » : pour le musicien Jonny Greenwood, une beauté après l’autre",
+      "url": "https://www.lemonde.fr/culture/article/2027/01/01/je-regarde-le-monde-a-travers-les-fenetres-plutot-qu-a-travers-les-ecrans-pour-le-musicien-jonny-greenwood-une-beaute-apres-l-autre_6827276_3246.html",
+      "category": "culture",
+      "seenAt": "2027-01-01T09:42:28.114Z",
+      "status": "used",
+      "usedAt": "2027-01-01T09:42:28.114Z"
+    },
+    "f3e8cbbc8660": {
+      "title": "Ce qui change le 1er janvier pour le budget des ménages",
+      "url": "https://www.lemonde.fr/argent/article/2027/01/01/ce-qui-change-le-1er-janvier-pour-le-budget-des-menages_6064885_1657008.html",
+      "category": "economie",
+      "seenAt": "2027-01-01T09:43:21.245Z",
+      "status": "rejected"
     }
   },
   "slots": {
@@ -16488,14 +16511,29 @@
         "publishedAt": "2027-01-01T08:43:55.492Z",
         "topicId": "689986296adc",
         "lastError": null
+      },
+      "2": {
+        "attempts": 1,
+        "status": "published",
+        "startedAt": "2027-01-01T09:42:28.114Z",
+        "articleId": "54756765fe33",
+        "publishedAt": "2027-01-01T09:42:28.114Z",
+        "topicId": "b959749c85a8",
+        "lastError": null
+      },
+      "3": {
+        "attempts": 1,
+        "status": "failed",
+        "startedAt": "2027-01-01T09:43:21.245Z",
+        "lastError": "corps_trop_court"
       }
     }
   },
   "lastRun": {
-    "at": "2027-01-01T09:12:28.675Z",
-    "runId": "20270101091228-e1c9",
-    "published": 0,
-    "stopped": "gemini_unavailable"
+    "at": "2027-01-01T09:42:27.292Z",
+    "runId": "20270101094227-7e29",
+    "published": 1,
+    "stopped": null
   },
   "caricatures": {
     "2026-10-27": {

@@ -1,8 +1,15 @@
 {
   "date": "2027-01-01",
   "target": 5,
-  "publishedCount": 1,
+  "publishedCount": 2,
   "articles": [
+    {
+      "id": "54756765fe33",
+      "ref": "270101-03",
+      "title": "Culture : Une étude de trois ans confirme qu’une fenêtre en verre permet d’observer le monde extérieur",
+      "category": "culture",
+      "slug": "culture-une-etude-de-trois-ans-confirme-qu-une-fenetre-en"
+    },
     {
       "id": "923842d190b0",
       "ref": "270101-02",
@@ -34,14 +41,21 @@
     {
       "idx": 2,
       "hhmm": "10:10",
-      "status": "pending",
-      "attempts": 0
+      "attempts": 1,
+      "status": "published",
+      "startedAt": "2027-01-01T09:42:28.114Z",
+      "articleId": "54756765fe33",
+      "publishedAt": "2027-01-01T09:42:28.114Z",
+      "topicId": "b959749c85a8",
+      "lastError": null
     },
     {
       "idx": 3,
       "hhmm": "10:40",
-      "status": "pending",
-      "attempts": 0
+      "attempts": 1,
+      "status": "failed",
+      "startedAt": "2027-01-01T09:43:21.245Z",
+      "lastError": "corps_trop_court"
     },
     {
       "idx": 4,
@@ -50,22 +64,22 @@
       "attempts": 0
     }
   ],
-  "rejections": 1,
-  "quarantined": 44,
+  "rejections": 2,
+  "quarantined": 45,
   "api": {
-    "calls": 6,
-    "inputTokens": 16487,
-    "outputTokens": 9053,
-    "costUsd": 0.089181,
+    "calls": 11,
+    "inputTokens": 36096,
+    "outputTokens": 18355,
+    "costUsd": 0.186934,
     "dailyCapUsd": 1,
-    "monthCostUsd": 0.089181,
+    "monthCostUsd": 0.186934,
     "monthlyCapUsd": 15
   },
   "paused": false,
   "lastRun": {
-    "at": "2027-01-01T09:12:28.675Z",
-    "runId": "20270101091228-e1c9",
-    "published": 0,
-    "stopped": "gemini_unavailable"
+    "at": "2027-01-01T09:42:27.292Z",
+    "runId": "20270101094227-7e29",
+    "published": 1,
+    "stopped": null
   }
 }

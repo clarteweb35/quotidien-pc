@@ -66,3 +66,31 @@
 {"ts":"2027-01-01T09:12:39.860Z","runId":"20270101091228-e1c9","level":"warn","event":"gemini.fallback_model","from":"gemini-3.6-flash","to":"gemini-3.8-flash"}
 {"ts":"2027-01-01T09:12:43.254Z","runId":"20270101091228-e1c9","level":"warn","event":"gemini.retry","purpose":"generate","status":503,"attempt":1,"delayMs":4270}
 {"ts":"2027-01-01T09:14:16.309Z","runId":"20270101091228-e1c9","level":"error","event":"cycle.stopped","reason":"gemini_unavailable","error":"Gemini indisponible apres 2 tentatives (503): {\"error\":{\"code\":503,\"message\":\"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\"status\":\"UNAVAILABLE\"}}"}
+{"ts":"2027-01-01T09:42:27.322Z","runId":"20270101094227-7e29","level":"info","event":"cycle.start","date":"2027-01-01","due":["2027-01-01#2","2027-01-01#3"],"remainingToday":4,"dryRun":false}
+{"ts":"2027-01-01T09:42:28.113Z","runId":"20270101094227-7e29","level":"info","event":"collect.feed_ok","feed":"franceinfo-une","parsed":28,"kept":25}
+{"ts":"2027-01-01T09:42:28.113Z","runId":"20270101094227-7e29","level":"info","event":"collect.feed_ok","feed":"lemonde-une","parsed":16,"kept":16}
+{"ts":"2027-01-01T09:42:28.113Z","runId":"20270101094227-7e29","level":"info","event":"collect.feed_ok","feed":"liberation","parsed":20,"kept":19}
+{"ts":"2027-01-01T09:42:28.113Z","runId":"20270101094227-7e29","level":"info","event":"collect.feed_ok","feed":"france24","parsed":24,"kept":24}
+{"ts":"2027-01-01T09:42:28.113Z","runId":"20270101094227-7e29","level":"info","event":"collect.feed_ok","feed":"lemonde-politique","parsed":20,"kept":16}
+{"ts":"2027-01-01T09:42:28.113Z","runId":"20270101094227-7e29","level":"info","event":"collect.feed_ok","feed":"franceinfo-politique","parsed":20,"kept":20}
+{"ts":"2027-01-01T09:42:28.113Z","runId":"20270101094227-7e29","level":"info","event":"collect.feed_ok","feed":"lemonde-international","parsed":20,"kept":16}
+{"ts":"2027-01-01T09:42:28.113Z","runId":"20270101094227-7e29","level":"info","event":"collect.feed_ok","feed":"lemonde-eco","parsed":20,"kept":10}
+{"ts":"2027-01-01T09:42:28.114Z","runId":"20270101094227-7e29","level":"info","event":"collect.feed_ok","feed":"lemonde-pixels","parsed":20,"kept":4}
+{"ts":"2027-01-01T09:42:28.114Z","runId":"20270101094227-7e29","level":"info","event":"collect.feed_ok","feed":"lemonde-culture","parsed":20,"kept":9}
+{"ts":"2027-01-01T09:42:28.114Z","runId":"20270101094227-7e29","level":"info","event":"collect.feed_ok","feed":"lemonde-sport","parsed":20,"kept":1}
+{"ts":"2027-01-01T09:42:28.114Z","runId":"20270101094227-7e29","level":"info","event":"collect.feed_ok","feed":"lemonde-planete","parsed":20,"kept":10}
+{"ts":"2027-01-01T09:42:28.114Z","runId":"20270101094227-7e29","level":"info","event":"collect.done","items":170}
+{"ts":"2027-01-01T09:42:28.210Z","runId":"20270101094227-7e29","level":"info","event":"topic.selection","slot":"2027-01-01#2","target":"culture","candidates":170,"rejected":5,"chosen":"« Je regarde le monde à travers les fenêtres plutôt qu’à travers les écrans » : pour le musicien Jonny Greenwood, une beauté après l’autre","score":4}
+{"ts":"2027-01-01T09:42:57.220Z","runId":"20270101094227-7e29","level":"info","event":"gemini.call","purpose":"generate","model":"gemini-3.6-flash","inputTokens":4639,"outputTokens":3328,"costUsd":0.031919}
+{"ts":"2027-01-01T09:42:57.314Z","runId":"20270101094227-7e29","level":"warn","event":"validate.deterministic_failed","slot":"2027-01-01#2","attempt":1,"issues":["chapo_trop_long"]}
+{"ts":"2027-01-01T09:43:20.424Z","runId":"20270101094227-7e29","level":"info","event":"gemini.call","purpose":"generate","model":"gemini-3.6-flash","inputTokens":4689,"outputTokens":2773,"costUsd":0.027831}
+{"ts":"2027-01-01T09:43:21.235Z","runId":"20270101094227-7e29","level":"info","event":"gemini.call","purpose":"judge","model":"gemini-3.5-flash-lite","inputTokens":956,"outputTokens":56,"costUsd":0.000427}
+{"ts":"2027-01-01T09:43:21.235Z","runId":"20270101094227-7e29","level":"info","event":"judge.result","slot":"2027-01-01#2","attempt":2,"humor":8,"coherence":9,"risk":0,"issues":[]}
+{"ts":"2027-01-01T09:43:21.245Z","runId":"20270101094227-7e29","level":"info","event":"publish.ok","slot":"2027-01-01#2","id":"54756765fe33","slug":"culture-une-etude-de-trois-ans-confirme-qu-une-fenetre-en","url":"/articles/culture-une-etude-de-trois-ans-confirme-qu-une-fenetre-en/","attempt":2,"dryRun":false}
+{"ts":"2027-01-01T09:43:21.359Z","runId":"20270101094227-7e29","level":"info","event":"topic.selection","slot":"2027-01-01#3","target":"economie","candidates":170,"rejected":4,"chosen":"Ce qui change le 1er janvier pour le budget des ménages","score":6}
+{"ts":"2027-01-01T09:43:47.984Z","runId":"20270101094227-7e29","level":"info","event":"gemini.call","purpose":"generate","model":"gemini-3.6-flash","inputTokens":4629,"outputTokens":1322,"costUsd":0.016859}
+{"ts":"2027-01-01T09:43:48.062Z","runId":"20270101094227-7e29","level":"warn","event":"validate.deterministic_failed","slot":"2027-01-01#3","attempt":1,"issues":["titre_trop_long","chapo_trop_long"]}
+{"ts":"2027-01-01T09:43:59.557Z","runId":"20270101094227-7e29","level":"info","event":"gemini.call","purpose":"generate","model":"gemini-3.6-flash","inputTokens":4696,"outputTokens":1823,"costUsd":0.020717}
+{"ts":"2027-01-01T09:43:59.630Z","runId":"20270101094227-7e29","level":"warn","event":"validate.deterministic_failed","slot":"2027-01-01#3","attempt":2,"issues":["corps_trop_court"]}
+{"ts":"2027-01-01T09:43:59.631Z","runId":"20270101094227-7e29","level":"warn","event":"slot.quarantined","slot":"2027-01-01#3","reasons":["corps_trop_court"]}
+{"ts":"2027-01-01T09:43:59.639Z","runId":"20270101094227-7e29","level":"warn","event":"slot.failed","slot":"2027-01-01#3","reason":"corps_trop_court"}

@@ -4034,6 +4034,95 @@
       "judge": null,
       "status": "quarantined",
       "retries": 0
+    },
+    {
+      "id": "d8cb314202fd",
+      "createdAt": "2027-01-01T09:43:21.245Z",
+      "slotKey": "2027-01-01#3",
+      "topic": {
+        "id": "f3e8cbbc8660",
+        "title": "Ce qui change le 1er janvier pour le budget des ménages",
+        "summary": "Smic, retraites, prix des timbres, frais de santé, impôts, prime de naissance, aides au logement : la nouvelle année s’accompagne, comme toujours, d’une ribambelle de changements touchant aux finances personnelles.",
+        "url": "https://www.lemonde.fr/argent/article/2027/01/01/ce-qui-change-le-1er-janvier-pour-le-budget-des-menages_6064885_1657008.html",
+        "publishedAt": "2027-01-01T06:16:43.000Z",
+        "feedId": "lemonde-eco",
+        "sourceName": "Le Monde - Économie",
+        "category": "economie",
+        "score": 6,
+        "kind": "news",
+        "forcedCategory": "economie"
+      },
+      "article": {
+        "status": "ready_for_review",
+        "rejection_reason": "",
+        "title": "1er janvier : les 412 micro-ajustements budgétaires se neutralisent exactement à 0,00 euro près",
+        "chapo": "Smic réévalué de quelques centimes, hausse du timbre, réajustement des frais de santé : selon une étude comptable, l'ensemble des nouveaux barèmes du 1er janvier s'annule si parfaitement que le budget des ménages reste rigoureusement immobile.",
+        "category": "economie",
+        "tags": [
+          "budget",
+          "pouvoir d'achat",
+          "1er janvier",
+          "finances",
+          "économie"
+        ],
+        "seo_description": "Les nouveaux barèmes du 1er janvier se compensent si minutieusement qu'aucun Français n'a gagné ni perdu le moindre centime.",
+        "angle": "La grille des réévaluations du 1er janvier forme une compensation mathématique si exacte qu'elle produit une immobilité financière absolue.",
+        "fictional_elements": [
+          "La Théorie de la compensation intégrale des centimes",
+          "Le grand simulateur d'immobilité comptable",
+          "L'indice de Stagnation Budgétaire Parfaite"
+        ],
+        "author": "Philippe Poche",
+        "image_prompt": "Une balance de précision vintage posée sur un bureau en bois, contenant d'un côté une pièce de un centime d'euro et de l'autre un timbre-poste miniature, dans un équilibre parfait.",
+        "image_alt": "Une balance de précision en équilibre parfait entre une petite pièce de centime et un timbre postal.",
+        "quality_checks": {
+          "facts_verified": true,
+          "fiction_clearly_satirical": true,
+          "no_invented_quotes": true,
+          "no_personal_attack": true,
+          "original_angle": true,
+          "no_known_duplicate": true
+        },
+        "body": [
+          {
+            "kind": "p",
+            "text": "Chaque premier jour de l'année apporte son cortège traditionnel de recalculs, de grilles tarifaires remises à jour et de barèmes révisés. Du Smic aux allocations logement, en passant par les consultations médicales et le prix d'expédition du courrier, l'année 2027 ne déroge pas à la règle. Toutefois, l'empilement simultané de ces variations produit un phénomène remarquable : une annulation réciproque d'une précision chirurgicale."
+          },
+          {
+            "kind": "h2",
+            "text": "L'art délicat du vase communicant"
+          },
+          {
+            "kind": "p",
+            "text": "En observant le détail des ajustements, la mécanique apparaît limpide. L'augmentation de trois centimes du salaire horaire minimum se trouve immédiatement absorbée par le relèvement d'un centime du timbre vert et par la hausse équivalente du forfait pour l'envoi des formulaires de réclamation. Le reliquat de gain potentiel se dilue instantanément dans la réévaluation décimale des cotisations obligatoires."
+          },
+          {
+            "kind": "p",
+            "text": "De leur côté, les aides au logement progressent d'un montant exactement égal à la hausse moyenne des frais de quittance. Le pouvoir d'achat global effectue ainsi un surplace d'une rigueur scientifique, sans qu'aucun euro ne parvienne à s'échapper du système fermé des équivalences."
+          },
+          {
+            "kind": "h2",
+            "text": "Une immobilité totale et garantie"
+          },
+          {
+            "kind": "p",
+            "text": "Cette neutralité parfaite signifie concrètement qu'un ménage qui gagne deux euros sur la revalorisation de sa prime de naissance dépensera très exactement deux euros de plus pour l'envoi des actes d'état civil nécessaires à son obtention. De même, l'économie réalisée sur les consultations de santé préventives correspond au coût exact du renouvellement de la carte permettant d'y accéder."
+          },
+          {
+            "kind": "p",
+            "text": "Pour la première fois dans l'histoire des finances personnelles, le 1er janvier ne crée ni gagnants ni perdants. L'ensemble des grilles tarifaires s'auto-neutralise dans une harmonie comptable où chaque centime redistribué retrouve immédiatement sa place d'origine avant la fin de la journée."
+          }
+        ]
+      },
+      "issues": [
+        {
+          "code": "corps_trop_court",
+          "msg": "Corps: 274 mots (minimum 280)"
+        }
+      ],
+      "judge": null,
+      "status": "quarantined",
+      "retries": 0
     }
   ],
   "history": [
@@ -4596,6 +4685,18 @@
       ],
       "messages": [
         "Corps: 253 mots (minimum 280)"
+      ]
+    },
+    {
+      "ts": "2027-01-01T09:43:21.245Z",
+      "slot": "2027-01-01#3",
+      "topic": "Ce qui change le 1er janvier pour le budget des ménages",
+      "stage": "validation",
+      "reasons": [
+        "corps_trop_court"
+      ],
+      "messages": [
+        "Corps: 274 mots (minimum 280)"
       ]
     }
   ]
