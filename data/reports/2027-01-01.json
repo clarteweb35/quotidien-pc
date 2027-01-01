@@ -1,22 +1,35 @@
 {
   "date": "2027-01-01",
   "target": 5,
-  "publishedCount": 0,
-  "articles": [],
+  "publishedCount": 1,
+  "articles": [
+    {
+      "id": "923842d190b0",
+      "ref": "270101-02",
+      "title": "Sport hybride : Une étude confirme qu’un effort physique non posté sur les réseaux n’a pas eu lieu",
+      "category": "sport",
+      "slug": "sport-hybride-une-etude-confirme-qu-un-effort-physique-non"
+    }
+  ],
   "slots": [
     {
       "idx": 0,
       "hhmm": "09:10",
-      "attempts": 1,
+      "attempts": 2,
       "status": "failed",
-      "startedAt": "2027-01-01T08:12:34.142Z",
-      "lastError": "gemini_unavailable: Gemini indisponible apres 2 tentatives (504): {\"error\":{\"code\":504,\"message\":\"Deadline expired before operation could complete.\",\"status\":\"DEADLINE_EXCEEDED\"}}"
+      "startedAt": "2027-01-01T08:42:28.287Z",
+      "lastError": "corps_trop_court"
     },
     {
       "idx": 1,
       "hhmm": "09:40",
-      "status": "pending",
-      "attempts": 0
+      "attempts": 1,
+      "status": "published",
+      "startedAt": "2027-01-01T08:43:55.492Z",
+      "articleId": "923842d190b0",
+      "publishedAt": "2027-01-01T08:43:55.492Z",
+      "topicId": "689986296adc",
+      "lastError": null
     },
     {
       "idx": 2,
@@ -37,22 +50,22 @@
       "attempts": 0
     }
   ],
-  "rejections": 0,
-  "quarantined": 43,
+  "rejections": 1,
+  "quarantined": 44,
   "api": {
-    "calls": 0,
-    "inputTokens": 0,
-    "outputTokens": 0,
-    "costUsd": 0,
+    "calls": 6,
+    "inputTokens": 16487,
+    "outputTokens": 9053,
+    "costUsd": 0.089181,
     "dailyCapUsd": 1,
-    "monthCostUsd": 0,
+    "monthCostUsd": 0.089181,
     "monthlyCapUsd": 15
   },
   "paused": false,
   "lastRun": {
-    "at": "2027-01-01T08:12:33.391Z",
-    "runId": "20270101081233-e8ec",
-    "published": 0,
-    "stopped": "gemini_unavailable"
+    "at": "2027-01-01T08:42:27.694Z",
+    "runId": "20270101084227-a18c",
+    "published": 1,
+    "stopped": null
   }
 }

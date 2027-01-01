@@ -13801,8 +13801,9 @@
       "title": "L’Hyrox, cette discipline qui mêle running et fitness, mise sur les réseaux sociaux de ses « pratiquants ambassadeurs » pour muscler son business",
       "url": "https://www.lemonde.fr/sport/article/2026/12/31/l-hyrox-cette-discipline-qui-mele-running-et-fitness-mise-sur-les-reseaux-sociaux-de-ses-pratiquants-ambassadeurs-pour-muscler-son-business_6826964_3242.html",
       "category": "sport",
-      "seenAt": "2026-12-31T10:15:01.075Z",
-      "status": "in_progress"
+      "seenAt": "2027-01-01T08:43:55.492Z",
+      "status": "used",
+      "usedAt": "2027-01-01T08:43:55.492Z"
     },
     "e27af84ff534": {
       "title": "La Russie dit avoir de nouveau échangé avec l'Ukraine 350 prisonniers de guerre de chaque camp",
@@ -14128,8 +14129,24 @@
       "title": "Sébastien Lecornu présidera une cellule interministérielle de crise sur les cyberattaques lundi matin",
       "url": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/sebastien-lecornu-presidera-une-cellule-interministerielle-de-crise-sur-les-cyberattaques-lundi-matin_8352227.html#xtor=RSS-3-[lestitres]",
       "category": "editos",
-      "seenAt": "2027-01-01T08:12:34.142Z",
-      "status": "in_progress"
+      "seenAt": "2027-01-01T08:42:28.287Z",
+      "status": "rejected"
+    },
+    "16eba4cf30e2": {
+      "title": "Hommage aux victimes de Crans-Montana : une cérémonie de commémoration débute à 10 heures à Grône, en Suisse",
+      "url": "https://www.franceinfo.fr/faits-divers/incendie-dans-un-bar-de-crans-montana-en-suisse/direct-hommage-aux-victimes-de-crans-montana-une-ceremonie-de-commemoration-debute-a-10-heures-a-grone-en-suisse_8352248.html#xtor=RSS-3-[lestitres]",
+      "category": "societe",
+      "seenAt": "2027-01-01T08:42:28.287Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "80ab9bf4148c": {
+      "title": "A Gaza, 13 morts, dont deux enfants de 4 et 15 ans, à la suite de bombardements et de tirs israéliens",
+      "url": "https://www.lemonde.fr/international/article/2027/01/01/a-gaza-13-morts-dont-deux-enfants-de-4-et-15-ans-a-la-suite-de-bombardements-et-de-tirs-israeliens_6827287_3210.html",
+      "category": "societe",
+      "seenAt": "2027-01-01T08:42:28.287Z",
+      "status": "excluded",
+      "reason": "sensitive"
     }
   },
   "slots": {
@@ -16435,18 +16452,27 @@
     },
     "2027-01-01": {
       "0": {
-        "attempts": 1,
+        "attempts": 2,
         "status": "failed",
-        "startedAt": "2027-01-01T08:12:34.142Z",
-        "lastError": "gemini_unavailable: Gemini indisponible apres 2 tentatives (504): {\"error\":{\"code\":504,\"message\":\"Deadline expired before operation could complete.\",\"status\":\"DEADLINE_EXCEEDED\"}}"
+        "startedAt": "2027-01-01T08:42:28.287Z",
+        "lastError": "corps_trop_court"
+      },
+      "1": {
+        "attempts": 1,
+        "status": "published",
+        "startedAt": "2027-01-01T08:43:55.492Z",
+        "articleId": "923842d190b0",
+        "publishedAt": "2027-01-01T08:43:55.492Z",
+        "topicId": "689986296adc",
+        "lastError": null
       }
     }
   },
   "lastRun": {
-    "at": "2027-01-01T08:12:33.391Z",
-    "runId": "20270101081233-e8ec",
-    "published": 0,
-    "stopped": "gemini_unavailable"
+    "at": "2027-01-01T08:42:27.694Z",
+    "runId": "20270101084227-a18c",
+    "published": 1,
+    "stopped": null
   },
   "caricatures": {
     "2026-10-27": {

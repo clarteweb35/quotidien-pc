@@ -5,6 +5,11 @@ Formats : `.jpg`, `.png`, `.webp` · paysage 16:9 conseillé, 1280 px de large m
 
 ## Sans image (40)
 
+### `270101-02` — Sport hybride : Une étude confirme qu’un effort physique non posté sur les réseaux n’a pas eu lieu
+- Rubrique : sport
+- Description suggérée : Un trépied de smartphone posé dans une salle de fitness sombre au milieu d'haltères et de tapis de course, avec des néons en arrière-plan, dessin de presse satirique
+- Style conseillé : Illustration éditoriale de presse française, dessin à l'encre et aquarelle sur papier ivoire, trait expressif, palette sobre (noir, ivoire, rouge sombre, touches de couleur douce), composition lisible en format paysage.
+
 ### `261231-05` — Soupçons d’IA dans les livres : 82 % des adverbes et 14 % des virgules déclarés suspects par une commission
 - Rubrique : societe
 - Description suggérée : Un écrivain assis à une table en bois examine à la loupe une montagne de petites virgules et de points de suspension en plastique tombés d'un manuscrit, style dessin de presse décalé.
@@ -198,11 +203,6 @@ Formats : `.jpg`, `.png`, `.webp` · paysage 16:9 conseillé, 1280 px de large m
 ### `261223-05` — Addiction : L’État classe les LLM en stupéfiants et lance des patchs de substitution à l’Excel 97
 - Rubrique : tech
 - Description suggérée : Un bureau administratif sombre avec un dictionnaire imprimé posé sur la table et un timbre de papier collé sur l'avant-bras d'un bureaucrate tenant une calculatrice manuelle.
-- Style conseillé : Illustration éditoriale de presse française, dessin à l'encre et aquarelle sur papier ivoire, trait expressif, palette sobre (noir, ivoire, rouge sombre, touches de couleur douce), composition lisible en format paysage.
-
-### `261223-04` — Caraïbes : Une armada surarmée déployée pour regarder l’horizon avec insistance pendant six heures
-- Rubrique : monde
-- Description suggérée : Vue de dos d'un officier de marine en grand uniforme sur la passerelle d'un navire de guerre, observant un horizon marin vide avec des jumelles sous un ciel tropical.
 - Style conseillé : Illustration éditoriale de presse française, dessin à l'encre et aquarelle sur papier ivoire, trait expressif, palette sobre (noir, ivoire, rouge sombre, touches de couleur douce), composition lisible en format paysage.
 
 ## Déjà illustrés (0)

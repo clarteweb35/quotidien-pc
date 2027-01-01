@@ -3950,6 +3950,90 @@
       "judge": null,
       "status": "quarantined",
       "retries": 0
+    },
+    {
+      "id": "4269227d1e89",
+      "createdAt": "2027-01-01T08:42:28.287Z",
+      "slotKey": "2027-01-01#0",
+      "topic": {
+        "id": "18a7cf4a1da2",
+        "title": "Sébastien Lecornu présidera une cellule interministérielle de crise sur les cyberattaques lundi matin",
+        "summary": "Le Premier ministre a également annoncé jeudi avoir demandé à l'Agence nationale de la sécurité des systèmes d'information de réévaluer \"dans les meilleurs délais\", \"son appréciation\" sur la sécurité du vote électronique avant la présidentielle et les législatives.",
+        "url": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/sebastien-lecornu-presidera-une-cellule-interministerielle-de-crise-sur-les-cyberattaques-lundi-matin_8352227.html#xtor=RSS-3-[lestitres]",
+        "publishedAt": "2027-01-01T06:51:04.000Z",
+        "feedId": "franceinfo-une",
+        "sourceName": "franceinfo",
+        "category": "editos",
+        "score": 7.5,
+        "kind": "news",
+        "forcedCategory": "editos"
+      },
+      "article": {
+        "status": "ready_for_review",
+        "rejection_reason": "",
+        "title": "ÉDITO – Pour parer aux cyberattaques, fermons simplement Internet à vingt-deux heures",
+        "chapo": "Face aux inquiétudes sur la sécurité des systèmes et du vote électronique, la surenchère d'expertises et de réunions d'urgence rate l'essentiel. La seule véritable défense numérique réside dans le retour à l'éteignoir et au bon sens du disjoncteur.",
+        "category": "editos",
+        "tags": [
+          "cybersécurité",
+          "édito",
+          "vote électronique",
+          "numérique",
+          "politique"
+        ],
+        "seo_description": "L'éditorial sur la cybersécurité, le vote électronique et l'efficacité supposée des prises débranchées.",
+        "angle": "Prôner l'extinction nocturne des réseaux et le retour au papier carbone comme réponse ultime aux menaces informatiques.",
+        "fictional_elements": [
+          "La doctrine de l'extinction globale des serveurs à 22h",
+          "Le protocole du vote sur papier carbone dans une boîte à chaussures"
+        ],
+        "author": "Jean-Eudes de la Manchette",
+        "image_prompt": "Une grande prise électrique vintage débranchée et posée sur une boîte à chaussures scellée avec de la cire rouge, dessin de presse humoristique, style épuré.",
+        "image_alt": "Une prise électrique débranchée posée à côté d'une boîte à chaussures scellée.",
+        "quality_checks": {
+          "facts_verified": true,
+          "fiction_clearly_satirical": true,
+          "no_invented_quotes": true,
+          "no_personal_attack": true,
+          "original_angle": true,
+          "no_known_duplicate": true
+        },
+        "body": [
+          {
+            "kind": "p",
+            "text": "On nous parle de cellules interministérielles, d'évaluations techniques en catastrophe et d'agences spécialisées appelées au chevet de nos réseaux et de nos futures urnes virtuelles. Quelle débauche de terminologie complexe alors que la réponse à l'ensemble de nos vulnérabilités informatiques tient en une certitude élémentaire : le bon sens du disjoncteur."
+          },
+          {
+            "kind": "h2",
+            "text": "Le principe d'infaillibilité de la prise débranchée"
+          },
+          {
+            "kind": "p",
+            "text": "Qu'est-ce qu'un pirate informatique, après tout ? Un individu obstiné qui tente de s'infiltrer dans un système parce que celui-ci est bêtement resté allumé. En laissant nos serveurs sous tension la nuit et le week-end, nous lui tendons la perche. Si la collectivité décidait de couper l'électricité de toutes les infrastructures numériques chaque soir à vingt-deux heures précises, le problème serait réglé. Sans courant, pas de transfert de données. Sans wifi, le pirate s'ennuie et va dormir."
+          },
+          {
+            "kind": "h2",
+            "text": "Le retour salutaire au papier carbone"
+          },
+          {
+            "kind": "p",
+            "text": "S'agissant des inquiétudes autour du vote électronique pour les grandes échéances à venir, la surenchère de logiciels pare-feux frise le ridicule. Aucun algorithme, aussi perfectionné soit-il, ne remplacera jamais la sécurité absolue d'un bulletin rédigé au crayon à papier, reproduit en triple exemplaire grâce à du papier carbone, puis déposé dans une boîte à chaussures soigneusement scellée à la cire."
+          },
+          {
+            "kind": "p",
+            "text": "Il est grand temps de sortir de cette illusion technologique qui nous pousse à convoquer des réunions d'urgence pour résoudre des soucis que nous avons nous-mêmes branchés sur le secteur. La souveraineté numérique ne s'obtient pas à coup de rapports d'experts du lundi matin, mais par la maîtrise sereine de l'interrupteur général."
+          }
+        ]
+      },
+      "issues": [
+        {
+          "code": "corps_trop_court",
+          "msg": "Corps: 253 mots (minimum 280)"
+        }
+      ],
+      "judge": null,
+      "status": "quarantined",
+      "retries": 0
     }
   ],
   "history": [
@@ -4500,6 +4584,18 @@
       ],
       "messages": [
         "Chapo: 266 caracteres (maximum 260)"
+      ]
+    },
+    {
+      "ts": "2027-01-01T08:42:28.287Z",
+      "slot": "2027-01-01#0",
+      "topic": "Sébastien Lecornu présidera une cellule interministérielle de crise sur les cyberattaques lundi matin",
+      "stage": "validation",
+      "reasons": [
+        "corps_trop_court"
+      ],
+      "messages": [
+        "Corps: 253 mots (minimum 280)"
       ]
     }
   ]

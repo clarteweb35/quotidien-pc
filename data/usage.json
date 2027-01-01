@@ -11954,6 +11954,96 @@
       "inputTokens": 941,
       "outputTokens": 56,
       "costUsd": 0.000422
+    },
+    {
+      "ts": "2027-01-01T08:43:19.890Z",
+      "date": "2027-01-01",
+      "month": "2027-01",
+      "runId": "20270101084227-a18c",
+      "purpose": "generate",
+      "model": "gemini-3.6-flash",
+      "params": {
+        "temperature": 1,
+        "maxOutputTokens": 4096
+      },
+      "inputTokens": 4777,
+      "outputTokens": 3065,
+      "costUsd": 0.030153
+    },
+    {
+      "ts": "2027-01-01T08:43:55.386Z",
+      "date": "2027-01-01",
+      "month": "2027-01",
+      "runId": "20270101084227-a18c",
+      "purpose": "generate",
+      "model": "gemini-3.6-flash",
+      "params": {
+        "temperature": 1,
+        "maxOutputTokens": 4096
+      },
+      "inputTokens": 4839,
+      "outputTokens": 2969,
+      "costUsd": 0.029526
+    },
+    {
+      "ts": "2027-01-01T08:44:25.924Z",
+      "date": "2027-01-01",
+      "month": "2027-01",
+      "runId": "20270101084227-a18c",
+      "purpose": "generate",
+      "model": "gemini-3.6-flash",
+      "params": {
+        "temperature": 1,
+        "maxOutputTokens": 4096
+      },
+      "inputTokens": 4665,
+      "outputTokens": 2859,
+      "costUsd": 0.02844
+    },
+    {
+      "ts": "2027-01-01T08:44:31.900Z",
+      "date": "2027-01-01",
+      "month": "2027-01",
+      "runId": "20270101084227-a18c",
+      "purpose": "judge",
+      "model": "gemini-3.5-flash-lite",
+      "params": {
+        "temperature": 0.2,
+        "maxOutputTokens": 1024
+      },
+      "inputTokens": 964,
+      "outputTokens": 84,
+      "costUsd": 0.000499
+    },
+    {
+      "ts": "2027-01-01T08:44:34.353Z",
+      "date": "2027-01-01",
+      "month": "2027-01",
+      "runId": "20270101084227-a18c",
+      "purpose": "image",
+      "model": "@cf/black-forest-labs/flux-1-schnell",
+      "params": {
+        "aspectRatio": "16:9",
+        "imageSize": "1K"
+      },
+      "inputTokens": 0,
+      "outputTokens": 0,
+      "costUsd": 0
+    },
+    {
+      "ts": "2027-01-01T08:44:35.794Z",
+      "date": "2027-01-01",
+      "month": "2027-01",
+      "runId": "20270101084227-a18c",
+      "purpose": "image_judge",
+      "model": "gemini-3.5-flash-lite",
+      "params": {
+        "temperature": 0.2,
+        "maxOutputTokens": 1024
+      },
+      "inputTokens": 1242,
+      "outputTokens": 76,
+      "costUsd": 0.000563
     }
   ],
   "monthly": {
@@ -11974,6 +12064,12 @@
       "inputTokens": 1549643,
       "outputTokens": 844902,
       "calls": 599
+    },
+    "2027-01": {
+      "costUsd": 0.089181,
+      "inputTokens": 16487,
+      "outputTokens": 9053,
+      "calls": 6
     }
   }
 }
