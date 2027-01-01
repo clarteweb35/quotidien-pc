@@ -1,7 +1,7 @@
 {
   "date": "2027-01-01",
   "target": 5,
-  "publishedCount": 3,
+  "publishedCount": 4,
   "articles": [
     {
       "id": "d8cb314202fd",
@@ -16,6 +16,13 @@
       "title": "Culture : Une étude de trois ans confirme qu’une fenêtre en verre permet d’observer le monde extérieur",
       "category": "culture",
       "slug": "culture-une-etude-de-trois-ans-confirme-qu-une-fenetre-en"
+    },
+    {
+      "id": "2274499be7ca",
+      "ref": "270101-05",
+      "title": "Encadrement de l’IA : Une commission d'experts conclut après 6 heures de débat que le Code civil de 1804 a ses limites",
+      "category": "tech",
+      "slug": "encadrement-de-l-ia-une-commission-d-experts-conclut-apres"
     },
     {
       "id": "923842d190b0",
@@ -70,28 +77,31 @@
     {
       "idx": 4,
       "hhmm": "11:10",
-      "attempts": 1,
-      "status": "failed",
-      "startedAt": "2027-01-01T10:42:52.590Z",
-      "lastError": "gemini_unavailable: Gemini indisponible apres 2 tentatives (503): {\"error\":{\"code\":503,\"message\":\"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\"status\":\"UNAVAILABLE\"}}"
+      "attempts": 2,
+      "status": "published",
+      "startedAt": "2027-01-01T11:12:48.649Z",
+      "lastError": null,
+      "articleId": "2274499be7ca",
+      "publishedAt": "2027-01-01T11:12:48.649Z",
+      "topicId": "9f4e19f58544"
     }
   ],
   "rejections": 2,
   "quarantined": 45,
   "api": {
-    "calls": 17,
-    "inputTokens": 47775,
-    "outputTokens": 24644,
-    "costUsd": 0.248258,
+    "calls": 23,
+    "inputTokens": 59657,
+    "outputTokens": 32194,
+    "costUsd": 0.319155,
     "dailyCapUsd": 1,
-    "monthCostUsd": 0.248258,
+    "monthCostUsd": 0.319155,
     "monthlyCapUsd": 15
   },
   "paused": false,
   "lastRun": {
-    "at": "2027-01-01T10:42:29.042Z",
-    "runId": "20270101104229-0662",
+    "at": "2027-01-01T11:12:47.663Z",
+    "runId": "20270101111247-15f4",
     "published": 1,
-    "stopped": "gemini_unavailable"
+    "stopped": null
   }
 }

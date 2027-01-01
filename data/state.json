@@ -14199,8 +14199,25 @@
       "title": "« Le droit de la responsabilité civile ne peut pas, à lui seul, encadrer l’IA »",
       "url": "https://www.lemonde.fr/idees/article/2027/01/01/le-droit-de-la-responsabilite-civile-ne-peut-pas-a-lui-seul-encadrer-l-ia_6827289_3232.html",
       "category": "tech",
-      "seenAt": "2027-01-01T10:42:52.590Z",
-      "status": "in_progress"
+      "seenAt": "2027-01-01T11:12:48.649Z",
+      "status": "used",
+      "usedAt": "2027-01-01T11:12:48.649Z"
+    },
+    "87bb531e1a2b": {
+      "title": "Hommages officiels en Suisse un an après l'incendie de Crans-Montana",
+      "url": "https://www.france24.com/fr/vid%C3%A9o/20270101-hommages-officiels-en-suisse-un-an-apr%C3%A8s-l-incendie-de-crans-montana",
+      "category": "monde",
+      "seenAt": "2027-01-01T11:13:46.033Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "380351094459": {
+      "title": "A Crans-Montana un \"terrible anniversaire\" entre pleurs et recueillement",
+      "url": "https://www.france24.com/fr/vid%C3%A9o/20270101-a-crans-montana-un-terrible-anniversaire-entre-pleurs-et-recueillement",
+      "category": "monde",
+      "seenAt": "2027-01-01T11:13:46.033Z",
+      "status": "excluded",
+      "reason": "sensitive"
     }
   },
   "slots": {
@@ -16539,18 +16556,21 @@
         "topicId": "f3e8cbbc8660"
       },
       "4": {
-        "attempts": 1,
-        "status": "failed",
-        "startedAt": "2027-01-01T10:42:52.590Z",
-        "lastError": "gemini_unavailable: Gemini indisponible apres 2 tentatives (503): {\"error\":{\"code\":503,\"message\":\"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\"status\":\"UNAVAILABLE\"}}"
+        "attempts": 2,
+        "status": "published",
+        "startedAt": "2027-01-01T11:12:48.649Z",
+        "lastError": null,
+        "articleId": "2274499be7ca",
+        "publishedAt": "2027-01-01T11:12:48.649Z",
+        "topicId": "9f4e19f58544"
       }
     }
   },
   "lastRun": {
-    "at": "2027-01-01T10:42:29.042Z",
-    "runId": "20270101104229-0662",
+    "at": "2027-01-01T11:12:47.663Z",
+    "runId": "20270101111247-15f4",
     "published": 1,
-    "stopped": "gemini_unavailable"
+    "stopped": null
   },
   "caricatures": {
     "2026-10-27": {
@@ -16880,7 +16900,7 @@
     },
     "2027-01-01": {
       "status": "failed",
-      "attempts": 1,
+      "attempts": 2,
       "lastError": "image_indisponible"
     }
   }

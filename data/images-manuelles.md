@@ -5,6 +5,11 @@ Formats : `.jpg`, `.png`, `.webp` · paysage 16:9 conseillé, 1280 px de large m
 
 ## Sans image (40)
 
+### `270101-05` — Encadrement de l’IA : Une commission d'experts conclut après 6 heures de débat que le Code civil de 1804 a ses limites
+- Rubrique : tech
+- Description suggérée : Un grand salon doré aux moulures anciennes où des juristes en costume étudient un vieux grimoire posé juste à côté d'un écran d'ordinateur portable allumé, style dessin de presse.
+- Style conseillé : Illustration éditoriale de presse française, dessin à l'encre et aquarelle sur papier ivoire, trait expressif, palette sobre (noir, ivoire, rouge sombre, touches de couleur douce), composition lisible en format paysage.
+
 ### `270101-04` — 1er janvier : l’administration ajuste le budget des ménages à l’euro près pour annuler exactement leurs gains
 - Rubrique : economie
 - Description suggérée : Un portefeuille en cuir ouvert sur une table en bois, rempli d'une loupe, de pièces de un centime et de nombreux petits formulaires administratifs pliés en quatre. Style dessin de presse satirique.
@@ -198,11 +203,6 @@ Formats : `.jpg`, `.png`, `.webp` · paysage 16:9 conseillé, 1280 px de large m
 ### `261224-03` — Climat : Des experts préconisent un agenda des catastrophes pour éviter le surmenage de l'angoisse
 - Rubrique : environnement
 - Description suggérée : Un bureau administratif encombré de réveils, de baromètres et d'emplois du temps complexes affichés au mur, dans le style d'un dessin de presse épuré.
-- Style conseillé : Illustration éditoriale de presse française, dessin à l'encre et aquarelle sur papier ivoire, trait expressif, palette sobre (noir, ivoire, rouge sombre, touches de couleur douce), composition lisible en format paysage.
-
-### `261224-02` — Chèque éducation : une école primaire lance la première « Draft » pour sélectionner ses élèves de CP
-- Rubrique : politique
-- Description suggérée : Un petit enfant de six ans assis de dos sur une chaise trop grande face a un bureau de direction avec des dossiers empiles style dessin de presse
 - Style conseillé : Illustration éditoriale de presse française, dessin à l'encre et aquarelle sur papier ivoire, trait expressif, palette sobre (noir, ivoire, rouge sombre, touches de couleur douce), composition lisible en format paysage.
 
 ## Déjà illustrés (0)
