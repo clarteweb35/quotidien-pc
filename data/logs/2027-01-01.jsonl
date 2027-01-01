@@ -47,3 +47,22 @@
 {"ts":"2027-01-01T08:44:35.796Z","runId":"20270101084227-a18c","level":"info","event":"gemini.call","purpose":"image_judge","model":"gemini-3.5-flash-lite","inputTokens":1242,"outputTokens":76,"costUsd":0.000563}
 {"ts":"2027-01-01T08:44:35.796Z","runId":"20270101084227-a18c","level":"warn","event":"image.rejected","slot":"2027-01-01#1","problems":["presence of legible text or logo in the image"],"flags":{"person":false,"text":true,"photo":false,"disturbing":false}}
 {"ts":"2027-01-01T08:44:35.806Z","runId":"20270101084227-a18c","level":"info","event":"publish.ok","slot":"2027-01-01#1","id":"923842d190b0","slug":"sport-hybride-une-etude-confirme-qu-un-effort-physique-non","url":"/articles/sport-hybride-une-etude-confirme-qu-un-effort-physique-non/","attempt":1,"dryRun":false}
+{"ts":"2027-01-01T09:12:28.691Z","runId":"20270101091228-e1c9","level":"info","event":"cycle.start","date":"2027-01-01","due":["2027-01-01#0","2027-01-01#2"],"remainingToday":4,"dryRun":false}
+{"ts":"2027-01-01T09:12:29.566Z","runId":"20270101091228-e1c9","level":"info","event":"collect.feed_ok","feed":"franceinfo-une","parsed":28,"kept":25}
+{"ts":"2027-01-01T09:12:29.567Z","runId":"20270101091228-e1c9","level":"info","event":"collect.feed_ok","feed":"lemonde-une","parsed":15,"kept":15}
+{"ts":"2027-01-01T09:12:29.567Z","runId":"20270101091228-e1c9","level":"info","event":"collect.feed_ok","feed":"liberation","parsed":20,"kept":19}
+{"ts":"2027-01-01T09:12:29.567Z","runId":"20270101091228-e1c9","level":"info","event":"collect.feed_ok","feed":"france24","parsed":24,"kept":24}
+{"ts":"2027-01-01T09:12:29.567Z","runId":"20270101091228-e1c9","level":"info","event":"collect.feed_ok","feed":"lemonde-politique","parsed":20,"kept":16}
+{"ts":"2027-01-01T09:12:29.567Z","runId":"20270101091228-e1c9","level":"info","event":"collect.feed_ok","feed":"franceinfo-politique","parsed":20,"kept":20}
+{"ts":"2027-01-01T09:12:29.567Z","runId":"20270101091228-e1c9","level":"info","event":"collect.feed_ok","feed":"lemonde-international","parsed":20,"kept":15}
+{"ts":"2027-01-01T09:12:29.567Z","runId":"20270101091228-e1c9","level":"info","event":"collect.feed_ok","feed":"lemonde-eco","parsed":20,"kept":11}
+{"ts":"2027-01-01T09:12:29.567Z","runId":"20270101091228-e1c9","level":"info","event":"collect.feed_ok","feed":"lemonde-pixels","parsed":20,"kept":3}
+{"ts":"2027-01-01T09:12:29.568Z","runId":"20270101091228-e1c9","level":"info","event":"collect.feed_ok","feed":"lemonde-culture","parsed":20,"kept":9}
+{"ts":"2027-01-01T09:12:29.568Z","runId":"20270101091228-e1c9","level":"info","event":"collect.feed_ok","feed":"lemonde-sport","parsed":20,"kept":1}
+{"ts":"2027-01-01T09:12:29.568Z","runId":"20270101091228-e1c9","level":"info","event":"collect.feed_ok","feed":"lemonde-planete","parsed":20,"kept":9}
+{"ts":"2027-01-01T09:12:29.568Z","runId":"20270101091228-e1c9","level":"info","event":"collect.done","items":167}
+{"ts":"2027-01-01T09:12:30.228Z","runId":"20270101091228-e1c9","level":"info","event":"topic.selection","slot":"2027-01-01#0","target":"editos","candidates":167,"rejected":7,"chosen":"Galaxies mystérieuses et planètes naines... L'intelligence artificielle révolutionne l'astronomie","score":7.5}
+{"ts":"2027-01-01T09:12:32.258Z","runId":"20270101091228-e1c9","level":"warn","event":"gemini.retry","purpose":"generate","status":503,"attempt":1,"delayMs":4251}
+{"ts":"2027-01-01T09:12:39.860Z","runId":"20270101091228-e1c9","level":"warn","event":"gemini.fallback_model","from":"gemini-3.6-flash","to":"gemini-3.8-flash"}
+{"ts":"2027-01-01T09:12:43.254Z","runId":"20270101091228-e1c9","level":"warn","event":"gemini.retry","purpose":"generate","status":503,"attempt":1,"delayMs":4270}
+{"ts":"2027-01-01T09:14:16.309Z","runId":"20270101091228-e1c9","level":"error","event":"cycle.stopped","reason":"gemini_unavailable","error":"Gemini indisponible apres 2 tentatives (503): {\"error\":{\"code\":503,\"message\":\"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\"status\":\"UNAVAILABLE\"}}"}

@@ -14147,6 +14147,29 @@
       "seenAt": "2027-01-01T08:42:28.287Z",
       "status": "excluded",
       "reason": "sensitive"
+    },
+    "56671ca97ef9": {
+      "title": "Pour ou contre le vote des enfants, attaque contre Cuba et des cartes Pokémon chez le dentiste",
+      "url": "https://www.franceinfo.fr/replay-radio/salut-l-info/podcast-pour-ou-contre-le-vote-des-enfants-attaque-contre-cuba-et-des-cartes-pokemon-chez-le-dentiste_8344697.html#xtor=RSS-3-[lestitres]",
+      "category": "societe",
+      "seenAt": "2027-01-01T09:12:29.568Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "0504806d6d6b": {
+      "title": "Ces civils lituaniens qui se préparent à la guerre, les armes à la main : « Je n’ai plus peur, notre unité agit comme un aimant »",
+      "url": "https://www.lemonde.fr/international/article/2027/01/01/ces-civils-lituaniens-qui-se-preparent-a-la-guerre-les-armes-a-la-main-je-n-ai-plus-peur-notre-unite-agit-comme-un-aimant_6827291_3210.html",
+      "category": "monde",
+      "seenAt": "2027-01-01T09:12:29.568Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "b39bf0e0842a": {
+      "title": "Galaxies mystérieuses et planètes naines... L'intelligence artificielle révolutionne l'astronomie",
+      "url": "https://www.franceinfo.fr/replay-radio/le-monde-et-vous/galaxies-mysterieuses-et-planetes-naines-l-intelligence-artificielle-revolutionne-l-astronomie_8314524.html#xtor=RSS-3-[lestitres]",
+      "category": "editos",
+      "seenAt": "2027-01-01T09:12:29.568Z",
+      "status": "in_progress"
     }
   },
   "slots": {
@@ -16452,10 +16475,10 @@
     },
     "2027-01-01": {
       "0": {
-        "attempts": 2,
+        "attempts": 3,
         "status": "failed",
-        "startedAt": "2027-01-01T08:42:28.287Z",
-        "lastError": "corps_trop_court"
+        "startedAt": "2027-01-01T09:12:29.568Z",
+        "lastError": "gemini_unavailable: Gemini indisponible apres 2 tentatives (503): {\"error\":{\"code\":503,\"message\":\"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\"status\":\"UNAVAILABLE\"}}"
       },
       "1": {
         "attempts": 1,
@@ -16469,10 +16492,10 @@
     }
   },
   "lastRun": {
-    "at": "2027-01-01T08:42:27.694Z",
-    "runId": "20270101084227-a18c",
-    "published": 1,
-    "stopped": null
+    "at": "2027-01-01T09:12:28.675Z",
+    "runId": "20270101091228-e1c9",
+    "published": 0,
+    "stopped": "gemini_unavailable"
   },
   "caricatures": {
     "2026-10-27": {
