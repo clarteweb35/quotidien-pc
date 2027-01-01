@@ -209,3 +209,4 @@
 {"ts":"2027-01-01T11:42:31.871Z","runId":"20270101114231-9037","level":"info","event":"collect.feed_ok","feed":"lemonde-planete","parsed":20,"kept":10}
 {"ts":"2027-01-01T11:42:59.600Z","runId":"20270101114231-9037","level":"info","event":"gemini.call","purpose":"caricature","model":"gemini-3.6-flash","inputTokens":260,"outputTokens":1087,"costUsd":0.008543}
 {"ts":"2027-01-01T11:42:59.610Z","runId":"20270101114231-9037","level":"warn","event":"caricature.refused","date":"2027-01-01","reason":"consigne_image_personne_reelle"}
+{"ts":"2027-01-01T13:31:24.745Z","runId":"20270101133124-e6f7","level":"info","event":"cycle.start","date":"2027-01-01","due":[],"remainingToday":1,"dryRun":false}
