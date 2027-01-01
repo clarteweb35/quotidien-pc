@@ -13939,6 +13939,197 @@
       "seenAt": "2026-12-31T11:12:32.314Z",
       "status": "excluded",
       "reason": "sensitive"
+    },
+    "e43111569241": {
+      "title": "\"Ça nous paraîtrait étrange d'aller en boîte de nuit\" : à Crans-Montana, un réveillon entre festivités et recueillement, un an après l'incendie meurtrier",
+      "url": "https://www.franceinfo.fr/faits-divers/incendie-dans-un-bar-de-crans-montana-en-suisse/reportage-ca-nous-paraitrait-etrange-d-aller-en-boite-de-nuit-a-crans-montana-un-reveillon-entre-festivites-et-recueillement-un-an-apres-l-incendie-meurtrier_8351915.html#xtor=RSS-3-[lestitres]",
+      "category": "societe",
+      "seenAt": "2027-01-01T08:12:34.142Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "9851c2454199": {
+      "title": "Plus de vingt personnes blessées, dont six grièvement, dans une explosion lors d'un feu de joie pour le Nouvel An dans l'Oise",
+      "url": "https://www.franceinfo.fr/faits-divers/plus-de-vingt-personnes-blessees-dont-six-grievement-dans-une-explosion-lors-d-un-feu-de-joie-pour-le-nouvel-an-dans-l-oise_8352194.html#xtor=RSS-3-[lestitres]",
+      "category": "societe",
+      "seenAt": "2027-01-01T08:12:34.142Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "a85e7ed06d67": {
+      "title": "Visionnez le traditionnel feu d'artifice du Nouvel An sur les Champs-Elysées, à Paris",
+      "url": "https://www.franceinfo.fr/culture/video-visionnez-le-traditionnel-feu-d-artifice-du-nouvel-an-sur-les-champs-elysees-a-paris_8352233.html#xtor=RSS-3-[lestitres]",
+      "category": "societe",
+      "seenAt": "2027-01-01T08:12:34.142Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "30cac6535224": {
+      "title": "Au moins trois personnes tuées lors de violations par Moscou de la trêve de Nouvel An, selon Kiev",
+      "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/au-moins-trois-personnes-tuees-lors-de-violations-par-moscou-de-la-treve-de-nouvel-an-selon-kiev_8352242.html#xtor=RSS-3-[lestitres]",
+      "category": "societe",
+      "seenAt": "2027-01-01T08:12:34.142Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "862350e13b8d": {
+      "title": "Un double carambolage fait une trentaine de blessés dont 4 en urgence absolue sur l'A64 dans les Pyrénées-Atlantiques",
+      "url": "https://www.franceinfo.fr/faits-divers/accident/un-double-carambolage-fait-une-trentaine-de-blesses-dont-10-graves-sur-l-a64-dans-les-pyrenees-atlantiques_8351747.html#xtor=RSS-3-[lestitres]",
+      "category": "societe",
+      "seenAt": "2027-01-01T08:12:34.142Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "f905aa4d8581": {
+      "title": "Guerre en Ukraine : un enfant tué dans des frappes de drones russes à Kharkiv pendant la trêve",
+      "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/guerre-en-ukraine-un-enfant-tue-dans-des-frappes-de-drones-russes-a-kharkiv-pendant-la-treve_8351393.html#xtor=RSS-3-[lestitres]",
+      "category": "societe",
+      "seenAt": "2027-01-01T08:12:34.142Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "54841b5586b7": {
+      "title": "Des enquêtes ouvertes après des menaces de mort contre un leader du mouvement lycéen",
+      "url": "https://www.franceinfo.fr/societe/education/blocage-des-lycees/des-enquetes-ouvertes-apres-des-menaces-de-mort-contre-un-leader-du-mouvement-lyceen_8351570.html#xtor=RSS-3-[lestitres]",
+      "category": "societe",
+      "seenAt": "2027-01-01T08:12:34.142Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "9c39edb155b1": {
+      "title": "Un des avocats de familles de victimes de Crans-Montana dénonce \"l'insincérité, la dissimulation et du maquillage\" de la part des époux Moretti après un an d’enquête",
+      "url": "https://www.franceinfo.fr/faits-divers/incendie-dans-un-bar-de-crans-montana-en-suisse/incendie-a-crans-montana-un-an-apres/un-des-avocats-de-familles-de-victimes-de-crans-montana-denonce-l-insincerite-la-dissimulation-et-du-maquillage-de-la-part-des-epoux-moretti-apres-un-an-d-enquete_8352128.html#xtor=RSS-3-[lestitres]",
+      "category": "societe",
+      "seenAt": "2027-01-01T08:12:34.142Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "bed3d6866f93": {
+      "title": "A Crans-Montana, un an après le drame, les proches des victimes se sont recueillis durant la nuit, avant une cérémonie officielle vendredi",
+      "url": "https://www.lemonde.fr/international/article/2027/01/01/a-crans-montana-un-an-apres-le-drame-les-proches-des-victimes-se-sont-recueillis-durant-la-nuit-avant-une-ceremonie-officielle-vendredi_6827281_3210.html",
+      "category": "societe",
+      "seenAt": "2027-01-01T08:12:34.142Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "365bb506df32": {
+      "title": "En Russie, le déclin de la population met à mal les rêves impérialistes de Vladimir Poutine",
+      "url": "https://www.lemonde.fr/international/article/2026/12/31/en-russie-le-declin-de-la-population-met-a-mal-les-reves-imperialistes-de-vladimir-poutine_6826992_3210.html",
+      "category": "societe",
+      "seenAt": "2027-01-01T08:12:34.142Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "1eb98805e9c9": {
+      "title": "Appel de Jubillar, Sarkozy de retour au tribunal, mort de Cédric Chouviat… Les 10 procès qui vont faire 2027",
+      "url": "https://www.liberation.fr/societe/police-justice/appel-de-jubillar-sarkozy-de-retour-au-tribunal-mort-de-cedric-chouviat-les-10-proces-qui-vont-faire-2027-20270101_7YL2A6O3INEZ3I2DUNCVPLV2N4/",
+      "category": "societe",
+      "seenAt": "2027-01-01T08:12:34.142Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "9cce23e615c8": {
+      "title": "Un caméraman d’Al-Jazeera tué par un drone au Soudan, en pleine escalade guerrière avec l’Ethiopie",
+      "url": "https://www.liberation.fr/international/afrique/un-cameraman-dal-jazeera-tue-par-un-drone-au-soudan-en-pleine-escalade-guerriere-avec-lethiopie-20261231_C5JYQJM2CBCSFPMOABBEXQN2KA/",
+      "category": "societe",
+      "seenAt": "2027-01-01T08:12:34.142Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "4bf247abd3b3": {
+      "title": "Jusqu’à 21 % des loups présents en France pourront être tués en 2027, malgré une diminution des attaques de troupeaux",
+      "url": "https://www.liberation.fr/environnement/animaux/jusqua-21-des-loups-presents-en-france-pourront-etre-tues-en-2027-malgre-une-diminution-des-attaques-de-troupeaux-20261231_IYNJN4LSMZE3ZLP2JLKWF7SENU/",
+      "category": "societe",
+      "seenAt": "2027-01-01T08:12:34.142Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "4c553f43bf66": {
+      "title": "En direct : la trêve se poursuit en Ukraine, les Russes n'ont quasiment pas progressé en 2026",
+      "url": "https://www.france24.com/fr/europe/20270101-en-direct-la-tr%C3%AAve-se-pousuit-en-ukraine-les-russes-n-ont-quasiment-pas-progress%C3%A9-en-2026",
+      "category": "monde",
+      "seenAt": "2027-01-01T08:12:34.142Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "8e8ad23866dc": {
+      "title": "\"Tous unis par le même drame\" : un an après l'incendie, Crans-Montana entre larmes et recueillement",
+      "url": "https://www.france24.com/fr/europe/20270101-tous-unis-par-le-m%C3%AAme-drame-un-an-apr%C3%A8s-l-incendie-crans-montana-entre-larmes-et-recueillement",
+      "category": "monde",
+      "seenAt": "2027-01-01T08:12:34.142Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "3255d3a9aff2": {
+      "title": "Nouvel échange de 350 prisonniers de guerre entre l'Ukraine et la Russie",
+      "url": "https://www.france24.com/fr/europe/20261231-nouvel-%C3%A9change-350-prisonniers-guerre-entre-ukraine-russie",
+      "category": "monde",
+      "seenAt": "2027-01-01T08:12:34.142Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "0bf687849248": {
+      "title": "Inde : au moins 65 morts dans une avalanche dans le Cachemire",
+      "url": "https://www.france24.com/fr/vid%C3%A9o/20261231-inde-au-moins-65-morts-dans-une-avalanche-dans-le-cachemire",
+      "category": "monde",
+      "seenAt": "2027-01-01T08:12:34.142Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "fe918c2162dd": {
+      "title": "\"Virus du chameau\" : attention à ces intox sur un \"coronavirus mortel\" en Chine",
+      "url": "https://www.france24.com/fr/asie-pacifique/20261231-virus-du-chameau-attention-%C3%A0-ces-intox-sur-un-coronavirus-mortel-en-chine",
+      "category": "monde",
+      "seenAt": "2027-01-01T08:12:34.142Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "988bddc7932e": {
+      "title": "EN DIRECT, guerre en Ukraine : l’interdiction d’importer du gaz naturel liquéfié russe est entrée en vigueur dans l’Union européenne",
+      "url": "https://www.lemonde.fr/international/live/2027/01/01/en-direct-guerre-en-ukraine-l-interdiction-d-importer-du-gaz-naturel-liquefie-russe-est-entree-en-vigueur-dans-l-union-europeenne_6825724_3210.html",
+      "category": "monde",
+      "seenAt": "2027-01-01T08:12:34.142Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "882e0b8f940d": {
+      "title": "VIDÉO | Guerre en Ukraine : en pleine trêve, un adolescent tué par un drone russe à Kharkiv",
+      "url": "https://www.lemonde.fr/videos/video/2026/12/31/video-guerre-en-ukraine-en-pleine-treve-un-adolescent-tue-par-un-drone-russe-a-kharkiv_6827012_1669088.html",
+      "category": "monde",
+      "seenAt": "2027-01-01T08:12:34.142Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "fee077af6ad1": {
+      "title": "Donald Trump interdit les transferts d’argent vers la Somalie à partir des Etats-Unis",
+      "url": "https://www.lemonde.fr/afrique/article/2026/12/31/donald-trump-interdit-les-transferts-d-argent-vers-la-somalie-a-partir-des-etats-unis_6826995_3212.html",
+      "category": "monde",
+      "seenAt": "2027-01-01T08:12:34.142Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "d5aee1ebe713": {
+      "title": "Cuba : l’opposant Manuel Cuesta Morua, arrêté après les bombardements américains, a été libéré",
+      "url": "https://www.lemonde.fr/international/article/2026/12/31/cuba-l-opposant-manuel-cuesta-morua-arrete-apres-les-bombardements-americains-a-ete-libere_6826991_3210.html",
+      "category": "monde",
+      "seenAt": "2027-01-01T08:12:34.142Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "3e303353eff7": {
+      "title": "Au Pérou, des pluies diluviennes amplifiées par El Niño font des milliers de sinistrés",
+      "url": "https://www.lemonde.fr/planete/article/2026/12/31/au-perou-des-pluies-diluviennes-amplifiees-par-el-nino-font-des-milliers-de-sinistres_6826986_3244.html",
+      "category": "monde",
+      "seenAt": "2027-01-01T08:12:34.142Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "18a7cf4a1da2": {
+      "title": "Sébastien Lecornu présidera une cellule interministérielle de crise sur les cyberattaques lundi matin",
+      "url": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/sebastien-lecornu-presidera-une-cellule-interministerielle-de-crise-sur-les-cyberattaques-lundi-matin_8352227.html#xtor=RSS-3-[lestitres]",
+      "category": "editos",
+      "seenAt": "2027-01-01T08:12:34.142Z",
+      "status": "in_progress"
     }
   },
   "slots": {
@@ -16241,13 +16432,21 @@
         "publishedAt": "2026-12-31T11:12:32.314Z",
         "topicId": "fc7bb3d9321a"
       }
+    },
+    "2027-01-01": {
+      "0": {
+        "attempts": 1,
+        "status": "failed",
+        "startedAt": "2027-01-01T08:12:34.142Z",
+        "lastError": "gemini_unavailable: Gemini indisponible apres 2 tentatives (504): {\"error\":{\"code\":504,\"message\":\"Deadline expired before operation could complete.\",\"status\":\"DEADLINE_EXCEEDED\"}}"
+      }
     }
   },
   "lastRun": {
-    "at": "2026-12-31T11:12:31.885Z",
-    "runId": "20261231111231-0755",
-    "published": 1,
-    "stopped": null
+    "at": "2027-01-01T08:12:33.391Z",
+    "runId": "20270101081233-e8ec",
+    "published": 0,
+    "stopped": "gemini_unavailable"
   },
   "caricatures": {
     "2026-10-27": {

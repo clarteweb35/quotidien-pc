@@ -7,8 +7,10 @@
     {
       "idx": 0,
       "hhmm": "09:10",
-      "status": "pending",
-      "attempts": 0
+      "attempts": 1,
+      "status": "failed",
+      "startedAt": "2027-01-01T08:12:34.142Z",
+      "lastError": "gemini_unavailable: Gemini indisponible apres 2 tentatives (504): {\"error\":{\"code\":504,\"message\":\"Deadline expired before operation could complete.\",\"status\":\"DEADLINE_EXCEEDED\"}}"
     },
     {
       "idx": 1,
@@ -48,9 +50,9 @@
   },
   "paused": false,
   "lastRun": {
-    "at": "2026-12-31T11:12:31.885Z",
-    "runId": "20261231111231-0755",
-    "published": 1,
-    "stopped": null
+    "at": "2027-01-01T08:12:33.391Z",
+    "runId": "20270101081233-e8ec",
+    "published": 0,
+    "stopped": "gemini_unavailable"
   }
 }

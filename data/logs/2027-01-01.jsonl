@@ -1,1 +1,20 @@
 {"ts":"2027-01-01T01:36:20.483Z","runId":"20270101013619-3ca7","level":"info","event":"cycle.start","date":"2027-01-01","due":[],"remainingToday":5,"dryRun":false}
+{"ts":"2027-01-01T08:12:33.687Z","runId":"20270101081233-e8ec","level":"info","event":"cycle.start","date":"2027-01-01","due":["2027-01-01#0"],"remainingToday":5,"dryRun":false}
+{"ts":"2027-01-01T08:12:34.141Z","runId":"20270101081233-e8ec","level":"info","event":"collect.feed_ok","feed":"franceinfo-une","parsed":27,"kept":25}
+{"ts":"2027-01-01T08:12:34.141Z","runId":"20270101081233-e8ec","level":"info","event":"collect.feed_ok","feed":"lemonde-une","parsed":14,"kept":14}
+{"ts":"2027-01-01T08:12:34.141Z","runId":"20270101081233-e8ec","level":"info","event":"collect.feed_ok","feed":"liberation","parsed":20,"kept":19}
+{"ts":"2027-01-01T08:12:34.141Z","runId":"20270101081233-e8ec","level":"info","event":"collect.feed_ok","feed":"france24","parsed":24,"kept":24}
+{"ts":"2027-01-01T08:12:34.142Z","runId":"20270101081233-e8ec","level":"info","event":"collect.feed_ok","feed":"lemonde-politique","parsed":20,"kept":17}
+{"ts":"2027-01-01T08:12:34.142Z","runId":"20270101081233-e8ec","level":"info","event":"collect.feed_ok","feed":"franceinfo-politique","parsed":20,"kept":20}
+{"ts":"2027-01-01T08:12:34.142Z","runId":"20270101081233-e8ec","level":"info","event":"collect.feed_ok","feed":"lemonde-international","parsed":20,"kept":16}
+{"ts":"2027-01-01T08:12:34.142Z","runId":"20270101081233-e8ec","level":"info","event":"collect.feed_ok","feed":"lemonde-eco","parsed":20,"kept":12}
+{"ts":"2027-01-01T08:12:34.142Z","runId":"20270101081233-e8ec","level":"info","event":"collect.feed_ok","feed":"lemonde-pixels","parsed":20,"kept":2}
+{"ts":"2027-01-01T08:12:34.142Z","runId":"20270101081233-e8ec","level":"info","event":"collect.feed_ok","feed":"lemonde-culture","parsed":20,"kept":9}
+{"ts":"2027-01-01T08:12:34.142Z","runId":"20270101081233-e8ec","level":"info","event":"collect.feed_ok","feed":"lemonde-sport","parsed":20,"kept":2}
+{"ts":"2027-01-01T08:12:34.142Z","runId":"20270101081233-e8ec","level":"info","event":"collect.feed_ok","feed":"lemonde-planete","parsed":20,"kept":8}
+{"ts":"2027-01-01T08:12:34.142Z","runId":"20270101081233-e8ec","level":"info","event":"collect.done","items":168}
+{"ts":"2027-01-01T08:12:34.791Z","runId":"20270101081233-e8ec","level":"info","event":"topic.selection","slot":"2027-01-01#0","target":"editos","candidates":168,"rejected":30,"chosen":"Sébastien Lecornu présidera une cellule interministérielle de crise sur les cyberattaques lundi matin","score":7.5}
+{"ts":"2027-01-01T08:14:03.847Z","runId":"20270101081233-e8ec","level":"warn","event":"gemini.retry","purpose":"generate","status":504,"attempt":1,"delayMs":4350}
+{"ts":"2027-01-01T08:15:37.409Z","runId":"20270101081233-e8ec","level":"warn","event":"gemini.fallback_model","from":"gemini-3.6-flash","to":"gemini-3.8-flash"}
+{"ts":"2027-01-01T08:16:41.465Z","runId":"20270101081233-e8ec","level":"warn","event":"gemini.retry","purpose":"generate","status":503,"attempt":1,"delayMs":4510}
+{"ts":"2027-01-01T08:17:00.513Z","runId":"20270101081233-e8ec","level":"error","event":"cycle.stopped","reason":"gemini_unavailable","error":"Gemini indisponible apres 2 tentatives (504): {\"error\":{\"code\":504,\"message\":\"Deadline expired before operation could complete.\",\"status\":\"DEADLINE_EXCEEDED\"}}"}
