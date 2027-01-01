@@ -16900,8 +16900,8 @@
     },
     "2027-01-01": {
       "status": "failed",
-      "attempts": 2,
-      "lastError": "image_indisponible"
+      "attempts": 3,
+      "lastError": "consigne_image_personne_reelle"
     }
   }
 }

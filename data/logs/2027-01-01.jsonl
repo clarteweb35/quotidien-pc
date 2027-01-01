@@ -194,3 +194,18 @@
 {"ts":"2027-01-01T11:13:55.067Z","runId":"20270101111247-15f4","level":"info","event":"gemini.call","purpose":"caricature","model":"gemini-3.6-flash","inputTokens":260,"outputTokens":1345,"costUsd":0.010478}
 {"ts":"2027-01-01T11:13:59.593Z","runId":"20270101111247-15f4","level":"info","event":"gemini.call","purpose":"image_judge","model":"gemini-3.5-flash-lite","inputTokens":1261,"outputTokens":78,"costUsd":0.000573}
 {"ts":"2027-01-01T11:13:59.593Z","runId":"20270101111247-15f4","level":"warn","event":"image.rejected","slot":"caricature#2027-01-01","problems":["presence of readable text and signature/date in the image"],"flags":{"person":false,"text":true,"photo":false,"disturbing":false}}
+{"ts":"2027-01-01T11:42:31.410Z","runId":"20270101114231-9037","level":"info","event":"cycle.start","date":"2027-01-01","due":[],"remainingToday":1,"dryRun":false}
+{"ts":"2027-01-01T11:42:31.870Z","runId":"20270101114231-9037","level":"info","event":"collect.feed_ok","feed":"franceinfo-une","parsed":30,"kept":25}
+{"ts":"2027-01-01T11:42:31.870Z","runId":"20270101114231-9037","level":"info","event":"collect.feed_ok","feed":"lemonde-une","parsed":16,"kept":16}
+{"ts":"2027-01-01T11:42:31.870Z","runId":"20270101114231-9037","level":"info","event":"collect.feed_ok","feed":"liberation","parsed":20,"kept":18}
+{"ts":"2027-01-01T11:42:31.870Z","runId":"20270101114231-9037","level":"info","event":"collect.feed_ok","feed":"france24","parsed":24,"kept":24}
+{"ts":"2027-01-01T11:42:31.870Z","runId":"20270101114231-9037","level":"info","event":"collect.feed_ok","feed":"lemonde-politique","parsed":20,"kept":18}
+{"ts":"2027-01-01T11:42:31.871Z","runId":"20270101114231-9037","level":"info","event":"collect.feed_ok","feed":"franceinfo-politique","parsed":20,"kept":19}
+{"ts":"2027-01-01T11:42:31.871Z","runId":"20270101114231-9037","level":"info","event":"collect.feed_ok","feed":"lemonde-international","parsed":20,"kept":14}
+{"ts":"2027-01-01T11:42:31.871Z","runId":"20270101114231-9037","level":"info","event":"collect.feed_ok","feed":"lemonde-eco","parsed":20,"kept":10}
+{"ts":"2027-01-01T11:42:31.871Z","runId":"20270101114231-9037","level":"info","event":"collect.feed_ok","feed":"lemonde-pixels","parsed":20,"kept":4}
+{"ts":"2027-01-01T11:42:31.871Z","runId":"20270101114231-9037","level":"info","event":"collect.feed_ok","feed":"lemonde-culture","parsed":20,"kept":7}
+{"ts":"2027-01-01T11:42:31.871Z","runId":"20270101114231-9037","level":"info","event":"collect.feed_ok","feed":"lemonde-sport","parsed":20,"kept":2}
+{"ts":"2027-01-01T11:42:31.871Z","runId":"20270101114231-9037","level":"info","event":"collect.feed_ok","feed":"lemonde-planete","parsed":20,"kept":10}
+{"ts":"2027-01-01T11:42:59.600Z","runId":"20270101114231-9037","level":"info","event":"gemini.call","purpose":"caricature","model":"gemini-3.6-flash","inputTokens":260,"outputTokens":1087,"costUsd":0.008543}
+{"ts":"2027-01-01T11:42:59.610Z","runId":"20270101114231-9037","level":"warn","event":"caricature.refused","date":"2027-01-01","reason":"consigne_image_personne_reelle"}
