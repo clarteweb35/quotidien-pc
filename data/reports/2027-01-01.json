@@ -1,8 +1,15 @@
 {
   "date": "2027-01-01",
   "target": 5,
-  "publishedCount": 2,
+  "publishedCount": 3,
   "articles": [
+    {
+      "id": "d8cb314202fd",
+      "ref": "270101-04",
+      "title": "1er janvier : l’administration ajuste le budget des ménages à l’euro près pour annuler exactement leurs gains",
+      "category": "economie",
+      "slug": "1er-janvier-l-administration-ajuste-le-budget-des-menages-a"
+    },
     {
       "id": "54756765fe33",
       "ref": "270101-03",
@@ -52,34 +59,39 @@
     {
       "idx": 3,
       "hhmm": "10:40",
-      "attempts": 2,
-      "status": "failed",
-      "startedAt": "2027-01-01T10:12:32.150Z",
-      "lastError": "gemini_unavailable: Gemini indisponible apres 2 tentatives (504): {\"error\":{\"code\":504,\"message\":\"Deadline expired before operation could complete.\",\"status\":\"DEADLINE_EXCEEDED\"}}"
+      "attempts": 3,
+      "status": "published",
+      "startedAt": "2027-01-01T10:42:29.446Z",
+      "lastError": null,
+      "articleId": "d8cb314202fd",
+      "publishedAt": "2027-01-01T10:42:29.446Z",
+      "topicId": "f3e8cbbc8660"
     },
     {
       "idx": 4,
       "hhmm": "11:10",
-      "status": "pending",
-      "attempts": 0
+      "attempts": 1,
+      "status": "failed",
+      "startedAt": "2027-01-01T10:42:52.590Z",
+      "lastError": "gemini_unavailable: Gemini indisponible apres 2 tentatives (503): {\"error\":{\"code\":503,\"message\":\"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\"status\":\"UNAVAILABLE\"}}"
     }
   ],
   "rejections": 2,
   "quarantined": 45,
   "api": {
-    "calls": 12,
-    "inputTokens": 40723,
-    "outputTokens": 21138,
-    "costUsd": 0.214747,
+    "calls": 17,
+    "inputTokens": 47775,
+    "outputTokens": 24644,
+    "costUsd": 0.248258,
     "dailyCapUsd": 1,
-    "monthCostUsd": 0.214747,
+    "monthCostUsd": 0.248258,
     "monthlyCapUsd": 15
   },
   "paused": false,
   "lastRun": {
-    "at": "2027-01-01T10:12:31.444Z",
-    "runId": "20270101101231-997b",
-    "published": 0,
+    "at": "2027-01-01T10:42:29.042Z",
+    "runId": "20270101104229-0662",
+    "published": 1,
     "stopped": "gemini_unavailable"
   }
 }

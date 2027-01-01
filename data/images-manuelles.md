@@ -5,6 +5,11 @@ Formats : `.jpg`, `.png`, `.webp` · paysage 16:9 conseillé, 1280 px de large m
 
 ## Sans image (40)
 
+### `270101-04` — 1er janvier : l’administration ajuste le budget des ménages à l’euro près pour annuler exactement leurs gains
+- Rubrique : economie
+- Description suggérée : Un portefeuille en cuir ouvert sur une table en bois, rempli d'une loupe, de pièces de un centime et de nombreux petits formulaires administratifs pliés en quatre. Style dessin de presse satirique.
+- Style conseillé : Illustration éditoriale de presse française, dessin à l'encre et aquarelle sur papier ivoire, trait expressif, palette sobre (noir, ivoire, rouge sombre, touches de couleur douce), composition lisible en format paysage.
+
 ### `270101-03` — Culture : Une étude de trois ans confirme qu’une fenêtre en verre permet d’observer le monde extérieur
 - Rubrique : culture
 - Description suggérée : Une grande fenêtre en bois ouvertement tournée vers un paysage naturel vallonné, dans un style de dessin de presse poétique et épuré. Aucun personnage, aucun texte ni logo.
@@ -198,11 +203,6 @@ Formats : `.jpg`, `.png`, `.webp` · paysage 16:9 conseillé, 1280 px de large m
 ### `261224-02` — Chèque éducation : une école primaire lance la première « Draft » pour sélectionner ses élèves de CP
 - Rubrique : politique
 - Description suggérée : Un petit enfant de six ans assis de dos sur une chaise trop grande face a un bureau de direction avec des dossiers empiles style dessin de presse
-- Style conseillé : Illustration éditoriale de presse française, dessin à l'encre et aquarelle sur papier ivoire, trait expressif, palette sobre (noir, ivoire, rouge sombre, touches de couleur douce), composition lisible en format paysage.
-
-### `261224-01` — ÉDITO – Fusionner l’élection présidentielle et Paris-Roubaix : la seule réponse républicaine
-- Rubrique : editos
-- Description suggérée : Un vélo de course vintage posé à côté d'une urne électorale transparente posée sur une route en pavés poussiéreuse, style dessin de presse satirique.
 - Style conseillé : Illustration éditoriale de presse française, dessin à l'encre et aquarelle sur papier ivoire, trait expressif, palette sobre (noir, ivoire, rouge sombre, touches de couleur douce), composition lisible en format paysage.
 
 ## Déjà illustrés (0)

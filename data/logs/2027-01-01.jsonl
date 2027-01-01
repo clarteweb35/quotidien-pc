@@ -117,3 +117,44 @@
 {"ts":"2027-01-01T10:16:16.126Z","runId":"20270101101231-997b","level":"warn","event":"gemini.fallback_model","from":"gemini-3.6-flash","to":"gemini-3.8-flash"}
 {"ts":"2027-01-01T10:17:43.829Z","runId":"20270101101231-997b","level":"warn","event":"gemini.retry","purpose":"generate","status":504,"attempt":1,"delayMs":4395}
 {"ts":"2027-01-01T10:17:49.369Z","runId":"20270101101231-997b","level":"error","event":"cycle.stopped","reason":"gemini_unavailable","error":"Gemini indisponible apres 2 tentatives (504): {\"error\":{\"code\":504,\"message\":\"Deadline expired before operation could complete.\",\"status\":\"DEADLINE_EXCEEDED\"}}"}
+{"ts":"2027-01-01T10:42:29.078Z","runId":"20270101104229-0662","level":"info","event":"cycle.start","date":"2027-01-01","due":["2027-01-01#3","2027-01-01#4"],"remainingToday":3,"dryRun":false}
+{"ts":"2027-01-01T10:42:29.444Z","runId":"20270101104229-0662","level":"info","event":"collect.feed_ok","feed":"franceinfo-une","parsed":28,"kept":25}
+{"ts":"2027-01-01T10:42:29.444Z","runId":"20270101104229-0662","level":"info","event":"collect.feed_ok","feed":"lemonde-une","parsed":16,"kept":16}
+{"ts":"2027-01-01T10:42:29.444Z","runId":"20270101104229-0662","level":"info","event":"collect.feed_ok","feed":"liberation","parsed":20,"kept":18}
+{"ts":"2027-01-01T10:42:29.444Z","runId":"20270101104229-0662","level":"info","event":"collect.feed_ok","feed":"france24","parsed":24,"kept":24}
+{"ts":"2027-01-01T10:42:29.444Z","runId":"20270101104229-0662","level":"info","event":"collect.feed_ok","feed":"lemonde-politique","parsed":20,"kept":17}
+{"ts":"2027-01-01T10:42:29.444Z","runId":"20270101104229-0662","level":"info","event":"collect.feed_ok","feed":"franceinfo-politique","parsed":20,"kept":19}
+{"ts":"2027-01-01T10:42:29.444Z","runId":"20270101104229-0662","level":"info","event":"collect.feed_ok","feed":"lemonde-international","parsed":20,"kept":14}
+{"ts":"2027-01-01T10:42:29.445Z","runId":"20270101104229-0662","level":"info","event":"collect.feed_ok","feed":"lemonde-eco","parsed":20,"kept":10}
+{"ts":"2027-01-01T10:42:29.445Z","runId":"20270101104229-0662","level":"info","event":"collect.feed_ok","feed":"lemonde-pixels","parsed":20,"kept":4}
+{"ts":"2027-01-01T10:42:29.445Z","runId":"20270101104229-0662","level":"info","event":"collect.feed_ok","feed":"lemonde-culture","parsed":20,"kept":8}
+{"ts":"2027-01-01T10:42:29.445Z","runId":"20270101104229-0662","level":"info","event":"collect.feed_ok","feed":"lemonde-sport","parsed":20,"kept":3}
+{"ts":"2027-01-01T10:42:29.445Z","runId":"20270101104229-0662","level":"info","event":"collect.feed_ok","feed":"lemonde-planete","parsed":20,"kept":10}
+{"ts":"2027-01-01T10:42:29.445Z","runId":"20270101104229-0662","level":"info","event":"collect.done","items":168}
+{"ts":"2027-01-01T10:42:29.571Z","runId":"20270101104229-0662","level":"info","event":"topic.selection","slot":"2027-01-01#3","target":"economie","candidates":168,"rejected":3,"chosen":"Ce qui change le 1er janvier pour le budget des ménages","score":6}
+{"ts":"2027-01-01T10:42:51.763Z","runId":"20270101104229-0662","level":"info","event":"gemini.call","purpose":"generate","model":"gemini-3.6-flash","inputTokens":4629,"outputTokens":2632,"costUsd":0.026684}
+{"ts":"2027-01-01T10:42:52.580Z","runId":"20270101104229-0662","level":"info","event":"gemini.call","purpose":"judge","model":"gemini-3.5-flash-lite","inputTokens":879,"outputTokens":56,"costUsd":0.000404}
+{"ts":"2027-01-01T10:42:52.581Z","runId":"20270101104229-0662","level":"info","event":"judge.result","slot":"2027-01-01#3","attempt":1,"humor":8,"coherence":9,"risk":0,"issues":[]}
+{"ts":"2027-01-01T10:42:52.590Z","runId":"20270101104229-0662","level":"info","event":"publish.ok","slot":"2027-01-01#3","id":"d8cb314202fd","slug":"1er-janvier-l-administration-ajuste-le-budget-des-menages-a","url":"/articles/1er-janvier-l-administration-ajuste-le-budget-des-menages-a/","attempt":1,"dryRun":false}
+{"ts":"2027-01-01T10:42:52.657Z","runId":"20270101104229-0662","level":"info","event":"topic.selection","slot":"2027-01-01#4","target":"tech","candidates":168,"rejected":0,"chosen":"« Le droit de la responsabilité civile ne peut pas, à lui seul, encadrer l’IA »","score":7.5}
+{"ts":"2027-01-01T10:44:22.363Z","runId":"20270101104229-0662","level":"warn","event":"gemini.retry","purpose":"generate","status":504,"attempt":1,"delayMs":4230}
+{"ts":"2027-01-01T10:44:27.807Z","runId":"20270101104229-0662","level":"warn","event":"gemini.fallback_model","from":"gemini-3.6-flash","to":"gemini-3.8-flash"}
+{"ts":"2027-01-01T10:45:56.641Z","runId":"20270101104229-0662","level":"warn","event":"gemini.retry","purpose":"generate","status":504,"attempt":1,"delayMs":4757}
+{"ts":"2027-01-01T10:46:11.656Z","runId":"20270101104229-0662","level":"error","event":"cycle.stopped","reason":"gemini_unavailable","error":"Gemini indisponible apres 2 tentatives (503): {\"error\":{\"code\":503,\"message\":\"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\"status\":\"UNAVAILABLE\"}}"}
+{"ts":"2027-01-01T10:46:12.038Z","runId":"20270101104229-0662","level":"info","event":"collect.feed_ok","feed":"franceinfo-une","parsed":29,"kept":25}
+{"ts":"2027-01-01T10:46:12.038Z","runId":"20270101104229-0662","level":"info","event":"collect.feed_ok","feed":"lemonde-une","parsed":16,"kept":16}
+{"ts":"2027-01-01T10:46:12.039Z","runId":"20270101104229-0662","level":"info","event":"collect.feed_ok","feed":"liberation","parsed":20,"kept":18}
+{"ts":"2027-01-01T10:46:12.039Z","runId":"20270101104229-0662","level":"info","event":"collect.feed_ok","feed":"france24","parsed":24,"kept":24}
+{"ts":"2027-01-01T10:46:12.039Z","runId":"20270101104229-0662","level":"info","event":"collect.feed_ok","feed":"lemonde-politique","parsed":20,"kept":17}
+{"ts":"2027-01-01T10:46:12.039Z","runId":"20270101104229-0662","level":"info","event":"collect.feed_ok","feed":"franceinfo-politique","parsed":20,"kept":19}
+{"ts":"2027-01-01T10:46:12.039Z","runId":"20270101104229-0662","level":"info","event":"collect.feed_ok","feed":"lemonde-international","parsed":20,"kept":15}
+{"ts":"2027-01-01T10:46:12.039Z","runId":"20270101104229-0662","level":"info","event":"collect.feed_ok","feed":"lemonde-eco","parsed":20,"kept":10}
+{"ts":"2027-01-01T10:46:12.039Z","runId":"20270101104229-0662","level":"info","event":"collect.feed_ok","feed":"lemonde-pixels","parsed":20,"kept":4}
+{"ts":"2027-01-01T10:46:12.039Z","runId":"20270101104229-0662","level":"info","event":"collect.feed_ok","feed":"lemonde-culture","parsed":20,"kept":7}
+{"ts":"2027-01-01T10:46:12.039Z","runId":"20270101104229-0662","level":"info","event":"collect.feed_ok","feed":"lemonde-sport","parsed":20,"kept":3}
+{"ts":"2027-01-01T10:46:12.039Z","runId":"20270101104229-0662","level":"info","event":"collect.feed_ok","feed":"lemonde-planete","parsed":20,"kept":10}
+{"ts":"2027-01-01T10:47:41.114Z","runId":"20270101104229-0662","level":"warn","event":"gemini.retry","purpose":"caricature","status":504,"attempt":1,"delayMs":4554}
+{"ts":"2027-01-01T10:47:50.921Z","runId":"20270101104229-0662","level":"info","event":"gemini.call","purpose":"caricature","model":"gemini-3.6-flash","inputTokens":266,"outputTokens":719,"costUsd":0.005792}
+{"ts":"2027-01-01T10:47:54.112Z","runId":"20270101104229-0662","level":"warn","event":"gemini.retry","purpose":"image_judge","status":503,"attempt":1,"delayMs":4219}
+{"ts":"2027-01-01T10:48:01.557Z","runId":"20270101104229-0662","level":"info","event":"gemini.call","purpose":"image_judge","model":"gemini-3.5-flash-lite","inputTokens":1278,"outputTokens":99,"costUsd":0.000631}
+{"ts":"2027-01-01T10:48:01.557Z","runId":"20270101104229-0662","level":"warn","event":"image.rejected","slot":"caricature#2027-01-01","problems":["La figure centrale ressemble fortement à une personne réelle identifiable.","Il y a une signature ou un texte lisible en bas à gauche de l'illustration."],"flags":{"person":true,"text":true,"photo":false,"disturbing":false}}
