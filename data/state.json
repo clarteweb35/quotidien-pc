@@ -17175,6 +17175,11 @@
       "status": "failed",
       "attempts": 3,
       "lastError": "consigne_image_personne_reelle"
+    },
+    "2027-01-02": {
+      "status": "failed",
+      "attempts": 1,
+      "lastError": "UnavailableError: Gemini indisponible apres 2 tentatives (503): {\"error\":{\"code\":503,\"message\":\"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\"status"
     }
   }
 }
