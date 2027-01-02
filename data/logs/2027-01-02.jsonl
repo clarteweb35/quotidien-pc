@@ -58,3 +58,28 @@
 {"ts":"2027-01-02T09:14:54.225Z","runId":"20270102091232-a995","level":"warn","event":"gemini.fallback_model","from":"gemini-3.6-flash","to":"gemini-3.8-flash"}
 {"ts":"2027-01-02T09:14:57.046Z","runId":"20270102091232-a995","level":"warn","event":"gemini.retry","purpose":"generate","status":503,"attempt":1,"delayMs":4494}
 {"ts":"2027-01-02T09:16:27.906Z","runId":"20270102091232-a995","level":"error","event":"cycle.stopped","reason":"gemini_unavailable","error":"Gemini indisponible apres 2 tentatives (503): {\"error\":{\"code\":503,\"message\":\"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\"status\":\"UNAVAILABLE\"}}"}
+{"ts":"2027-01-02T09:42:37.872Z","runId":"20270102094237-60d4","level":"info","event":"cycle.start","date":"2027-01-02","due":["2027-01-02#1","2027-01-02#2"],"remainingToday":4,"dryRun":false}
+{"ts":"2027-01-02T09:42:38.624Z","runId":"20270102094237-60d4","level":"info","event":"collect.feed_ok","feed":"franceinfo-une","parsed":31,"kept":25}
+{"ts":"2027-01-02T09:42:38.624Z","runId":"20270102094237-60d4","level":"info","event":"collect.feed_ok","feed":"lemonde-une","parsed":16,"kept":16}
+{"ts":"2027-01-02T09:42:38.624Z","runId":"20270102094237-60d4","level":"info","event":"collect.feed_ok","feed":"liberation","parsed":20,"kept":19}
+{"ts":"2027-01-02T09:42:38.624Z","runId":"20270102094237-60d4","level":"info","event":"collect.feed_ok","feed":"france24","parsed":24,"kept":22}
+{"ts":"2027-01-02T09:42:38.624Z","runId":"20270102094237-60d4","level":"info","event":"collect.feed_ok","feed":"lemonde-politique","parsed":20,"kept":5}
+{"ts":"2027-01-02T09:42:38.625Z","runId":"20270102094237-60d4","level":"info","event":"collect.feed_ok","feed":"franceinfo-politique","parsed":20,"kept":9}
+{"ts":"2027-01-02T09:42:38.625Z","runId":"20270102094237-60d4","level":"info","event":"collect.feed_ok","feed":"lemonde-international","parsed":20,"kept":14}
+{"ts":"2027-01-02T09:42:38.625Z","runId":"20270102094237-60d4","level":"info","event":"collect.feed_ok","feed":"lemonde-eco","parsed":20,"kept":11}
+{"ts":"2027-01-02T09:42:38.625Z","runId":"20270102094237-60d4","level":"info","event":"collect.feed_ok","feed":"lemonde-pixels","parsed":20,"kept":4}
+{"ts":"2027-01-02T09:42:38.625Z","runId":"20270102094237-60d4","level":"info","event":"collect.feed_ok","feed":"lemonde-culture","parsed":20,"kept":10}
+{"ts":"2027-01-02T09:42:38.625Z","runId":"20270102094237-60d4","level":"info","event":"collect.feed_ok","feed":"lemonde-sport","parsed":20,"kept":4}
+{"ts":"2027-01-02T09:42:38.625Z","runId":"20270102094237-60d4","level":"info","event":"collect.feed_ok","feed":"lemonde-planete","parsed":20,"kept":6}
+{"ts":"2027-01-02T09:42:38.625Z","runId":"20270102094237-60d4","level":"info","event":"collect.done","items":145}
+{"ts":"2027-01-02T09:42:38.725Z","runId":"20270102094237-60d4","level":"info","event":"topic.selection","slot":"2027-01-02#1","target":"environnement","candidates":145,"rejected":3,"chosen":"Dans le Gard, les riverains de l’ancien site chimique Solvay inquiets pour leur santé : « C’est un empoisonnement généralisé »","score":5}
+{"ts":"2027-01-02T09:42:39.942Z","runId":"20270102094237-60d4","level":"warn","event":"gemini.retry","purpose":"generate","status":503,"attempt":1,"delayMs":4696}
+{"ts":"2027-01-02T09:42:44.941Z","runId":"20270102094237-60d4","level":"warn","event":"gemini.fallback_model","from":"gemini-3.6-flash","to":"gemini-3.8-flash"}
+{"ts":"2027-01-02T09:43:49.014Z","runId":"20270102094237-60d4","level":"info","event":"gemini.call","purpose":"generate","model":"gemini-3.8-flash","inputTokens":4641,"outputTokens":1309,"costUsd":0.016779}
+{"ts":"2027-01-02T09:43:49.014Z","runId":"20270102094237-60d4","level":"warn","event":"generate.refused","slot":"2027-01-02#1","reason":"Le sujet concerne directement un drame sanitaire avéré (cluster de tumeurs du cerveau et risques graves pour la santé des riverains), ce qui contrevient à la charte éditoriale excluant le traitement c"}
+{"ts":"2027-01-02T09:43:49.023Z","runId":"20270102094237-60d4","level":"warn","event":"slot.failed","slot":"2027-01-02#1","reason":"sujet_refuse_par_le_modele"}
+{"ts":"2027-01-02T09:43:49.093Z","runId":"20270102094237-60d4","level":"info","event":"topic.selection","slot":"2027-01-02#2","target":"environnement","candidates":145,"rejected":3,"chosen":"Tempête Eric : les images de son passage sur les côtes bretonnes","score":3.5}
+{"ts":"2027-01-02T09:45:05.241Z","runId":"20270102094237-60d4","level":"info","event":"gemini.call","purpose":"generate","model":"gemini-3.6-flash","inputTokens":4628,"outputTokens":2476,"costUsd":0.025512}
+{"ts":"2027-01-02T09:45:05.856Z","runId":"20270102094237-60d4","level":"info","event":"gemini.call","purpose":"judge","model":"gemini-3.5-flash-lite","inputTokens":961,"outputTokens":56,"costUsd":0.000428}
+{"ts":"2027-01-02T09:45:05.856Z","runId":"20270102094237-60d4","level":"info","event":"judge.result","slot":"2027-01-02#2","attempt":1,"humor":7,"coherence":9,"risk":0,"issues":[]}
+{"ts":"2027-01-02T09:45:05.865Z","runId":"20270102094237-60d4","level":"info","event":"publish.ok","slot":"2027-01-02#2","id":"9d245b3a3919","slug":"tempete-eric-en-bretagne-les-experts-denoncent-le-manque-de","url":"/articles/tempete-eric-en-bretagne-les-experts-denoncent-le-manque-de/","attempt":1,"dryRun":false}

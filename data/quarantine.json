@@ -4698,6 +4698,15 @@
       "messages": [
         "Corps: 274 mots (minimum 280)"
       ]
+    },
+    {
+      "ts": "2027-01-02T09:42:38.626Z",
+      "slot": "2027-01-02#1",
+      "topic": "Dans le Gard, les riverains de l’ancien site chimique Solvay inquiets pour leur santé : « C’est un empoisonnement généralisé »",
+      "stage": "generation",
+      "reasons": [
+        "rejet_du_redacteur: Le sujet concerne directement un drame sanitaire avéré (cluster de tumeurs du cerveau et risques graves pour la santé des riverains), ce qui contrevient à la charte éditoriale excluant le traitement c"
+      ]
     }
   ]
 }

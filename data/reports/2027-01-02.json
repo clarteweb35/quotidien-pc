@@ -1,7 +1,7 @@
 {
   "date": "2027-01-02",
   "target": 5,
-  "publishedCount": 1,
+  "publishedCount": 2,
   "articles": [
     {
       "id": "98a0debed5e9",
@@ -9,6 +9,13 @@
       "title": "ÉDITO – Pourquoi payer 1,5 % de plus pour son TGV est le dernier privilège de l’élite morale",
       "category": "editos",
       "slug": "edito-pourquoi-payer-1-5-de-plus-pour-son-tgv-est-le"
+    },
+    {
+      "id": "9d245b3a3919",
+      "ref": "270102-03",
+      "title": "Tempête Éric en Bretagne : Les experts dénoncent le manque de savoir-vivre d'une masse d'air non déclarée",
+      "category": "environnement",
+      "slug": "tempete-eric-en-bretagne-les-experts-denoncent-le-manque-de"
     }
   ],
   "slots": [
@@ -26,16 +33,21 @@
     {
       "idx": 1,
       "hhmm": "09:40",
-      "attempts": 2,
+      "attempts": 3,
       "status": "failed",
-      "startedAt": "2027-01-02T09:12:33.222Z",
-      "lastError": "gemini_unavailable: Gemini indisponible apres 2 tentatives (503): {\"error\":{\"code\":503,\"message\":\"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\"status\":\"UNAVAILABLE\"}}"
+      "startedAt": "2027-01-02T09:42:38.626Z",
+      "lastError": "sujet_refuse_par_le_modele"
     },
     {
       "idx": 2,
       "hhmm": "10:10",
-      "status": "pending",
-      "attempts": 0
+      "attempts": 1,
+      "status": "published",
+      "startedAt": "2027-01-02T09:43:49.023Z",
+      "articleId": "9d245b3a3919",
+      "publishedAt": "2027-01-02T09:43:49.023Z",
+      "topicId": "0f6f8b4cefcc",
+      "lastError": null
     },
     {
       "idx": 3,
@@ -50,22 +62,22 @@
       "attempts": 0
     }
   ],
-  "rejections": 0,
+  "rejections": 1,
   "quarantined": 45,
   "api": {
-    "calls": 3,
-    "inputTokens": 10341,
-    "outputTokens": 5805,
-    "costUsd": 0.057389,
+    "calls": 6,
+    "inputTokens": 20571,
+    "outputTokens": 9646,
+    "costUsd": 0.100108,
     "dailyCapUsd": 1,
-    "monthCostUsd": 0.385087,
+    "monthCostUsd": 0.427806,
     "monthlyCapUsd": 15
   },
   "paused": false,
   "lastRun": {
-    "at": "2027-01-02T09:12:32.422Z",
-    "runId": "20270102091232-a995",
-    "published": 0,
-    "stopped": "gemini_unavailable"
+    "at": "2027-01-02T09:42:37.859Z",
+    "runId": "20270102094237-60d4",
+    "published": 1,
+    "stopped": null
   }
 }

@@ -5,6 +5,11 @@ Formats : `.jpg`, `.png`, `.webp` · paysage 16:9 conseillé, 1280 px de large m
 
 ## Sans image (40)
 
+### `270102-03` — Tempête Éric en Bretagne : Les experts dénoncent le manque de savoir-vivre d'une masse d'air non déclarée
+- Rubrique : environnement
+- Description suggérée : Un ciré jaune posé au sommet d'une falaise battue par une mer démontée et des embruns, sous un ciel sombre de tempête, dessin de presse.
+- Style conseillé : Illustration éditoriale de presse française, dessin à l'encre et aquarelle sur papier ivoire, trait expressif, palette sobre (noir, ivoire, rouge sombre, touches de couleur douce), composition lisible en format paysage.
+
 ### `270102-01` — ÉDITO – Pourquoi payer 1,5 % de plus pour son TGV est le dernier privilège de l’élite morale
 - Rubrique : editos
 - Description suggérée : Un voyageur élégant en costume d'époque debout sur le quai d'une gare moderne, jetant solennellement une pièce dans une fente dorée à l'avant d'un train à grande vitesse futuriste, dessin de presse satirique.
@@ -198,11 +203,6 @@ Formats : `.jpg`, `.png`, `.webp` · paysage 16:9 conseillé, 1280 px de large m
 ### `261224-05` — Mise en concurrence de la Sécu : les usagers invités à comparer trois devis d'assureurs pendant leur arrêt cardiaque
 - Rubrique : politique
 - Description suggérée : Dessin de presse montrant un brancardier attend stoïquement qu'un patient assis sur un brancard remplisse un comparateur d'assurances sur sa tablette devant une ambulance, ambiance absurde de bureaucratie médicale.
-- Style conseillé : Illustration éditoriale de presse française, dessin à l'encre et aquarelle sur papier ivoire, trait expressif, palette sobre (noir, ivoire, rouge sombre, touches de couleur douce), composition lisible en format paysage.
-
-### `261224-04` — Société : Quatre heures de séminaire au sommet pour s'accorder sur le fait que l'IA va « redistribuer les cartes »
-- Rubrique : societe
-- Description suggérée : Une salle de réunion moderne avec une grande table ovale vue de trois-quarts. Des silhouettes de cadres en costume écoutent un présentateur de dos devant un écran montrant une unique flèche montant vers la droite.
 - Style conseillé : Illustration éditoriale de presse française, dessin à l'encre et aquarelle sur papier ivoire, trait expressif, palette sobre (noir, ivoire, rouge sombre, touches de couleur douce), composition lisible en format paysage.
 
 ## Déjà illustrés (0)

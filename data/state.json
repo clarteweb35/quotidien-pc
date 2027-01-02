@@ -14399,8 +14399,17 @@
       "title": "Dans le Gard, les riverains de l’ancien site chimique Solvay inquiets pour leur santé : « C’est un empoisonnement généralisé »",
       "url": "https://www.lemonde.fr/planete/article/2027/01/02/dans-le-gard-les-riverains-de-l-ancien-site-chimique-solvay-inquiets-pour-leur-sante-c-est-un-empoisonnement-generalise_6827445_3244.html",
       "category": "environnement",
-      "seenAt": "2027-01-02T09:12:33.222Z",
-      "status": "in_progress"
+      "seenAt": "2027-01-02T09:42:38.626Z",
+      "status": "excluded",
+      "reason": "refused_by_model"
+    },
+    "0f6f8b4cefcc": {
+      "title": "Tempête Eric : les images de son passage sur les côtes bretonnes",
+      "url": "https://www.lemonde.fr/videos/video/2027/01/01/tempete-eric-les-images-de-son-passage-sur-les-cotes-bretonnes_6827318_1669088.html",
+      "category": "environnement",
+      "seenAt": "2027-01-02T09:43:49.023Z",
+      "status": "used",
+      "usedAt": "2027-01-02T09:43:49.023Z"
     }
   },
   "slots": {
@@ -16732,18 +16741,27 @@
         "lastError": null
       },
       "1": {
-        "attempts": 2,
+        "attempts": 3,
         "status": "failed",
-        "startedAt": "2027-01-02T09:12:33.222Z",
-        "lastError": "gemini_unavailable: Gemini indisponible apres 2 tentatives (503): {\"error\":{\"code\":503,\"message\":\"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\"status\":\"UNAVAILABLE\"}}"
+        "startedAt": "2027-01-02T09:42:38.626Z",
+        "lastError": "sujet_refuse_par_le_modele"
+      },
+      "2": {
+        "attempts": 1,
+        "status": "published",
+        "startedAt": "2027-01-02T09:43:49.023Z",
+        "articleId": "9d245b3a3919",
+        "publishedAt": "2027-01-02T09:43:49.023Z",
+        "topicId": "0f6f8b4cefcc",
+        "lastError": null
       }
     }
   },
   "lastRun": {
-    "at": "2027-01-02T09:12:32.422Z",
-    "runId": "20270102091232-a995",
-    "published": 0,
-    "stopped": "gemini_unavailable"
+    "at": "2027-01-02T09:42:37.859Z",
+    "runId": "20270102094237-60d4",
+    "published": 1,
+    "stopped": null
   },
   "caricatures": {
     "2026-10-27": {
