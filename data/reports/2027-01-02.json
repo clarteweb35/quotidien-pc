@@ -1,14 +1,27 @@
 {
   "date": "2027-01-02",
   "target": 5,
-  "publishedCount": 0,
-  "articles": [],
+  "publishedCount": 1,
+  "articles": [
+    {
+      "id": "98a0debed5e9",
+      "ref": "270102-01",
+      "title": "ÉDITO – Pourquoi payer 1,5 % de plus pour son TGV est le dernier privilège de l’élite morale",
+      "category": "editos",
+      "slug": "edito-pourquoi-payer-1-5-de-plus-pour-son-tgv-est-le"
+    }
+  ],
   "slots": [
     {
       "idx": 0,
       "hhmm": "09:10",
-      "status": "pending",
-      "attempts": 0
+      "attempts": 1,
+      "status": "published",
+      "startedAt": "2027-01-02T08:12:31.667Z",
+      "articleId": "98a0debed5e9",
+      "publishedAt": "2027-01-02T08:12:31.667Z",
+      "topicId": "4860e8114a3f",
+      "lastError": null
     },
     {
       "idx": 1,
@@ -38,18 +51,18 @@
   "rejections": 0,
   "quarantined": 45,
   "api": {
-    "calls": 0,
-    "inputTokens": 0,
-    "outputTokens": 0,
-    "costUsd": 0,
+    "calls": 2,
+    "inputTokens": 5699,
+    "outputTokens": 3567,
+    "costUsd": 0.033641,
     "dailyCapUsd": 1,
-    "monthCostUsd": 0.327698,
+    "monthCostUsd": 0.361339,
     "monthlyCapUsd": 15
   },
   "paused": false,
   "lastRun": {
-    "at": "2027-01-01T11:12:47.663Z",
-    "runId": "20270101111247-15f4",
+    "at": "2027-01-02T08:12:30.830Z",
+    "runId": "20270102081230-25f2",
     "published": 1,
     "stopped": null
   }

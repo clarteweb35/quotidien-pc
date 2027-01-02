@@ -5,6 +5,11 @@ Formats : `.jpg`, `.png`, `.webp` · paysage 16:9 conseillé, 1280 px de large m
 
 ## Sans image (40)
 
+### `270102-01` — ÉDITO – Pourquoi payer 1,5 % de plus pour son TGV est le dernier privilège de l’élite morale
+- Rubrique : editos
+- Description suggérée : Un voyageur élégant en costume d'époque debout sur le quai d'une gare moderne, jetant solennellement une pièce dans une fente dorée à l'avant d'un train à grande vitesse futuriste, dessin de presse satirique.
+- Style conseillé : Illustration éditoriale de presse française, dessin à l'encre et aquarelle sur papier ivoire, trait expressif, palette sobre (noir, ivoire, rouge sombre, touches de couleur douce), composition lisible en format paysage.
+
 ### `270101-05` — Encadrement de l’IA : Une commission d'experts conclut après 6 heures de débat que le Code civil de 1804 a ses limites
 - Rubrique : tech
 - Description suggérée : Un grand salon doré aux moulures anciennes où des juristes en costume étudient un vieux grimoire posé juste à côté d'un écran d'ordinateur portable allumé, style dessin de presse.
@@ -198,11 +203,6 @@ Formats : `.jpg`, `.png`, `.webp` · paysage 16:9 conseillé, 1280 px de large m
 ### `261224-04` — Société : Quatre heures de séminaire au sommet pour s'accorder sur le fait que l'IA va « redistribuer les cartes »
 - Rubrique : societe
 - Description suggérée : Une salle de réunion moderne avec une grande table ovale vue de trois-quarts. Des silhouettes de cadres en costume écoutent un présentateur de dos devant un écran montrant une unique flèche montant vers la droite.
-- Style conseillé : Illustration éditoriale de presse française, dessin à l'encre et aquarelle sur papier ivoire, trait expressif, palette sobre (noir, ivoire, rouge sombre, touches de couleur douce), composition lisible en format paysage.
-
-### `261224-03` — Climat : Des experts préconisent un agenda des catastrophes pour éviter le surmenage de l'angoisse
-- Rubrique : environnement
-- Description suggérée : Un bureau administratif encombré de réveils, de baromètres et d'emplois du temps complexes affichés au mur, dans le style d'un dessin de presse épuré.
 - Style conseillé : Illustration éditoriale de presse française, dessin à l'encre et aquarelle sur papier ivoire, trait expressif, palette sobre (noir, ivoire, rouge sombre, touches de couleur douce), composition lisible en format paysage.
 
 ## Déjà illustrés (0)

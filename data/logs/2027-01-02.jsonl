@@ -1,1 +1,20 @@
 {"ts":"2027-01-02T01:55:29.346Z","runId":"20270102015529-b4dc","level":"info","event":"cycle.start","date":"2027-01-02","due":[],"remainingToday":5,"dryRun":false}
+{"ts":"2027-01-02T08:12:30.862Z","runId":"20270102081230-25f2","level":"info","event":"cycle.start","date":"2027-01-02","due":["2027-01-02#0"],"remainingToday":5,"dryRun":false}
+{"ts":"2027-01-02T08:12:31.665Z","runId":"20270102081230-25f2","level":"info","event":"collect.feed_ok","feed":"franceinfo-une","parsed":27,"kept":25}
+{"ts":"2027-01-02T08:12:31.665Z","runId":"20270102081230-25f2","level":"info","event":"collect.feed_ok","feed":"lemonde-une","parsed":16,"kept":16}
+{"ts":"2027-01-02T08:12:31.666Z","runId":"20270102081230-25f2","level":"info","event":"collect.feed_ok","feed":"liberation","parsed":20,"kept":17}
+{"ts":"2027-01-02T08:12:31.666Z","runId":"20270102081230-25f2","level":"info","event":"collect.feed_ok","feed":"france24","parsed":24,"kept":22}
+{"ts":"2027-01-02T08:12:31.666Z","runId":"20270102081230-25f2","level":"info","event":"collect.feed_ok","feed":"lemonde-politique","parsed":20,"kept":5}
+{"ts":"2027-01-02T08:12:31.666Z","runId":"20270102081230-25f2","level":"info","event":"collect.feed_ok","feed":"franceinfo-politique","parsed":20,"kept":9}
+{"ts":"2027-01-02T08:12:31.666Z","runId":"20270102081230-25f2","level":"info","event":"collect.feed_ok","feed":"lemonde-international","parsed":20,"kept":14}
+{"ts":"2027-01-02T08:12:31.666Z","runId":"20270102081230-25f2","level":"info","event":"collect.feed_ok","feed":"lemonde-eco","parsed":20,"kept":10}
+{"ts":"2027-01-02T08:12:31.666Z","runId":"20270102081230-25f2","level":"info","event":"collect.feed_ok","feed":"lemonde-pixels","parsed":20,"kept":4}
+{"ts":"2027-01-02T08:12:31.666Z","runId":"20270102081230-25f2","level":"info","event":"collect.feed_ok","feed":"lemonde-culture","parsed":20,"kept":10}
+{"ts":"2027-01-02T08:12:31.666Z","runId":"20270102081230-25f2","level":"info","event":"collect.feed_ok","feed":"lemonde-sport","parsed":20,"kept":4}
+{"ts":"2027-01-02T08:12:31.666Z","runId":"20270102081230-25f2","level":"info","event":"collect.feed_ok","feed":"lemonde-planete","parsed":20,"kept":6}
+{"ts":"2027-01-02T08:12:31.666Z","runId":"20270102081230-25f2","level":"info","event":"collect.done","items":142}
+{"ts":"2027-01-02T08:12:32.202Z","runId":"20270102081230-25f2","level":"info","event":"topic.selection","slot":"2027-01-02#0","target":"editos","candidates":142,"rejected":39,"chosen":"Visualisez les nouveaux tarifs des TGV qui entrent en vigueur en 2027","score":7.5}
+{"ts":"2027-01-02T08:13:29.836Z","runId":"20270102081230-25f2","level":"info","event":"gemini.call","purpose":"generate","model":"gemini-3.6-flash","inputTokens":4761,"outputTokens":3460,"costUsd":0.033092}
+{"ts":"2027-01-02T08:13:31.239Z","runId":"20270102081230-25f2","level":"info","event":"gemini.call","purpose":"judge","model":"gemini-3.5-flash-lite","inputTokens":938,"outputTokens":107,"costUsd":0.000549}
+{"ts":"2027-01-02T08:13:31.239Z","runId":"20270102081230-25f2","level":"info","event":"judge.result","slot":"2027-01-02#0","attempt":1,"humor":7,"coherence":8,"risk":1,"issues":[]}
+{"ts":"2027-01-02T08:13:31.247Z","runId":"20270102081230-25f2","level":"info","event":"publish.ok","slot":"2027-01-02#0","id":"98a0debed5e9","slug":"edito-pourquoi-payer-1-5-de-plus-pour-son-tgv-est-le","url":"/articles/edito-pourquoi-payer-1-5-de-plus-pour-son-tgv-est-le/","attempt":1,"dryRun":false}
