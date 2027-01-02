@@ -14410,6 +14410,70 @@
       "seenAt": "2027-01-02T09:43:49.023Z",
       "status": "used",
       "usedAt": "2027-01-02T09:43:49.023Z"
+    },
+    "e510d6ba9803": {
+      "title": "Moscou et Kiev s’accusent de violations de la trêve du Nouvel An",
+      "url": "https://www.france24.com/fr/vid%C3%A9o/20270102-moscou-et-kiev-s-accusent-de-violations-de-la-tr%C3%AAve-du-nouvel-an",
+      "category": "monde",
+      "seenAt": "2027-01-02T10:12:27.660Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "44ed5306bb07": {
+      "title": "L’Iran riposte après une nouvelle offensive des États-Unis et d’Israël",
+      "url": "https://www.france24.com/fr/vid%C3%A9o/20270102-l-iran-riposte-apr%C3%A8s-une-nouvelle-offensive-des-%C3%A9tats-unis-et-d-isra%C3%ABl",
+      "category": "monde",
+      "seenAt": "2027-01-02T10:12:27.660Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "fbe2a85c457b": {
+      "title": "Iran : Donald Trump justifie la reprise des hostilités et défie les démocrates au Congrès",
+      "url": "https://www.france24.com/fr/vid%C3%A9o/20270102-iran-donald-trump-justifie-la-reprise-des-hostilit%C3%A9s-et-d%C3%A9fie-les-d%C3%A9mocrates-au-congr%C3%A8s",
+      "category": "monde",
+      "seenAt": "2027-01-02T10:12:27.660Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "968d3d6c2142": {
+      "title": "L'Iran massivement bombardé par les États-Unis et Israël",
+      "url": "https://www.france24.com/fr/vid%C3%A9o/20270102-l-iran-massivement-bombard%C3%A9-par-les-%C3%A9tats-unis-et-isra%C3%ABl",
+      "category": "monde",
+      "seenAt": "2027-01-02T10:12:27.660Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "61d9cf37240f": {
+      "title": "Joseph Stiglitz, Prix Nobel d’économie 2001 : « Les turbulences trumpiennes vont se poursuivre »",
+      "url": "https://www.lemonde.fr/idees/article/2027/01/02/joseph-stiglitz-prix-nobel-d-economie-2001-les-turbulences-trumpiennes-vont-se-poursuivre_6827463_3232.html",
+      "category": "monde",
+      "seenAt": "2027-01-02T10:12:27.660Z",
+      "status": "used",
+      "usedAt": "2027-01-02T10:12:27.660Z"
+    },
+    "f664c8bddf05": {
+      "title": "Les échecs du double quinquennat d’Emmanuel Macron",
+      "url": "https://www.lemonde.fr/idees/article/2027/01/01/les-echecs-du-double-quinquennat-d-emmanuel-macron_6827325_3232.html",
+      "category": "politique",
+      "seenAt": "2027-01-02T10:13:21.077Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "a747293eae26": {
+      "title": "PODCAST. Pour ou contre le vote des enfants, attaque contre Cuba et des cartes Pokémon chez le dentiste",
+      "url": "https://www.franceinfo.fr/replay-radio/salut-l-info/podcast-pour-ou-contre-le-vote-des-enfants-attaque-contre-cuba-et-des-cartes-pokemon-chez-le-dentiste_8344697.html#xtor=RSS-3-%5Bpolitique%5D",
+      "category": "politique",
+      "seenAt": "2027-01-02T10:13:21.077Z",
+      "status": "excluded",
+      "reason": "sensitive"
+    },
+    "81e06c29a1c9": {
+      "title": "Présidentielle 2027 : les sondages prennent-ils trop de place ?",
+      "url": "https://www.lemonde.fr/podcasts/article/2027/01/02/presidentielle-2027-les-sondages-prennent-ils-trop-de-place_6827443_5463015.html",
+      "category": "politique",
+      "seenAt": "2027-01-02T10:13:21.077Z",
+      "status": "used",
+      "usedAt": "2027-01-02T10:13:21.077Z"
     }
   },
   "slots": {
@@ -16754,13 +16818,31 @@
         "publishedAt": "2027-01-02T09:43:49.023Z",
         "topicId": "0f6f8b4cefcc",
         "lastError": null
+      },
+      "3": {
+        "attempts": 1,
+        "status": "published",
+        "startedAt": "2027-01-02T10:12:27.660Z",
+        "articleId": "439e51140d6e",
+        "publishedAt": "2027-01-02T10:12:27.660Z",
+        "topicId": "61d9cf37240f",
+        "lastError": null
+      },
+      "4": {
+        "attempts": 1,
+        "status": "published",
+        "startedAt": "2027-01-02T10:13:21.077Z",
+        "articleId": "3c7261a5bb4a",
+        "publishedAt": "2027-01-02T10:13:21.077Z",
+        "topicId": "81e06c29a1c9",
+        "lastError": null
       }
     }
   },
   "lastRun": {
-    "at": "2027-01-02T09:42:37.859Z",
-    "runId": "20270102094237-60d4",
-    "published": 1,
+    "at": "2027-01-02T10:12:27.247Z",
+    "runId": "20270102101227-baa7",
+    "published": 2,
     "stopped": null
   },
   "caricatures": {

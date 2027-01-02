@@ -5,6 +5,16 @@ Formats : `.jpg`, `.png`, `.webp` · paysage 16:9 conseillé, 1280 px de large m
 
 ## Sans image (40)
 
+### `270102-05` — Présidentielle 2027 : un institut propose de supprimer le scrutin pour préserver la pureté des sondages
+- Rubrique : politique
+- Description suggérée : Dans une grande salle de conférence déserte, un tableau blanc géant couvert de courbes statistiques colorées qui se croisent à l'infini, devant une silhouette d'homme en costume vue de dos tenant un pointeur laser.
+- Style conseillé : Illustration éditoriale de presse française, dessin à l'encre et aquarelle sur papier ivoire, trait expressif, palette sobre (noir, ivoire, rouge sombre, touches de couleur douce), composition lisible en format paysage.
+
+### `270102-04` — Paralysie politique américaine : Un sommet international d'urgence organisé pour contempler un écran immobile
+- Rubrique : monde
+- Description suggérée : Dessin de presse représentant une grande salle de conférence internationale où des diplomates en costume sombre, vus de dos, observent solennellement un grand écran de télévision affichant un micro seul sur un podium vide.
+- Style conseillé : Illustration éditoriale de presse française, dessin à l'encre et aquarelle sur papier ivoire, trait expressif, palette sobre (noir, ivoire, rouge sombre, touches de couleur douce), composition lisible en format paysage.
+
 ### `270102-03` — Tempête Éric en Bretagne : Les experts dénoncent le manque de savoir-vivre d'une masse d'air non déclarée
 - Rubrique : environnement
 - Description suggérée : Un ciré jaune posé au sommet d'une falaise battue par une mer démontée et des embruns, sous un ciel sombre de tempête, dessin de presse.
@@ -193,16 +203,6 @@ Formats : `.jpg`, `.png`, `.webp` · paysage 16:9 conseillé, 1280 px de large m
 ### `261225-02` — JO 2030 : pour décarboner la publicité, les organisateurs optent pour des bannières totalement vierges
 - Rubrique : sport
 - Description suggérée : Une piste de ski alpin avec des panneaux de bannières publicitaires faits de cartons de déménagement bruts et vierges sans aucun logo, style dessin de presse humoristique.
-- Style conseillé : Illustration éditoriale de presse française, dessin à l'encre et aquarelle sur papier ivoire, trait expressif, palette sobre (noir, ivoire, rouge sombre, touches de couleur douce), composition lisible en format paysage.
-
-### `261225-01` — ÉDITO – Face à la vitesse de l’IA, appliquons la seule stratégie raisonnable : s'asseoir et l'attendre
-- Rubrique : editos
-- Description suggérée : Un petit robot ultra rapide court frénétiquement en cercle sur une piste d'athlétisme, tandis qu'un homme moustachu en costume est assis tranquillement sur un banc en le regardant passer, style dessin de presse.
-- Style conseillé : Illustration éditoriale de presse française, dessin à l'encre et aquarelle sur papier ivoire, trait expressif, palette sobre (noir, ivoire, rouge sombre, touches de couleur douce), composition lisible en format paysage.
-
-### `261224-05` — Mise en concurrence de la Sécu : les usagers invités à comparer trois devis d'assureurs pendant leur arrêt cardiaque
-- Rubrique : politique
-- Description suggérée : Dessin de presse montrant un brancardier attend stoïquement qu'un patient assis sur un brancard remplisse un comparateur d'assurances sur sa tablette devant une ambulance, ambiance absurde de bureaucratie médicale.
 - Style conseillé : Illustration éditoriale de presse française, dessin à l'encre et aquarelle sur papier ivoire, trait expressif, palette sobre (noir, ivoire, rouge sombre, touches de couleur douce), composition lisible en format paysage.
 
 ## Déjà illustrés (0)

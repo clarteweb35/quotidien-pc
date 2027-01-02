@@ -1,7 +1,7 @@
 {
   "date": "2027-01-02",
   "target": 5,
-  "publishedCount": 2,
+  "publishedCount": 4,
   "articles": [
     {
       "id": "98a0debed5e9",
@@ -9,6 +9,20 @@
       "title": "ÉDITO – Pourquoi payer 1,5 % de plus pour son TGV est le dernier privilège de l’élite morale",
       "category": "editos",
       "slug": "edito-pourquoi-payer-1-5-de-plus-pour-son-tgv-est-le"
+    },
+    {
+      "id": "439e51140d6e",
+      "ref": "270102-04",
+      "title": "Paralysie politique américaine : Un sommet international d'urgence organisé pour contempler un écran immobile",
+      "category": "monde",
+      "slug": "paralysie-politique-americaine-un-sommet-international-d"
+    },
+    {
+      "id": "3c7261a5bb4a",
+      "ref": "270102-05",
+      "title": "Présidentielle 2027 : un institut propose de supprimer le scrutin pour préserver la pureté des sondages",
+      "category": "politique",
+      "slug": "presidentielle-2027-un-institut-propose-de-supprimer-le"
     },
     {
       "id": "9d245b3a3919",
@@ -52,32 +66,42 @@
     {
       "idx": 3,
       "hhmm": "10:40",
-      "status": "pending",
-      "attempts": 0
+      "attempts": 1,
+      "status": "published",
+      "startedAt": "2027-01-02T10:12:27.660Z",
+      "articleId": "439e51140d6e",
+      "publishedAt": "2027-01-02T10:12:27.660Z",
+      "topicId": "61d9cf37240f",
+      "lastError": null
     },
     {
       "idx": 4,
       "hhmm": "11:10",
-      "status": "pending",
-      "attempts": 0
+      "attempts": 1,
+      "status": "published",
+      "startedAt": "2027-01-02T10:13:21.077Z",
+      "articleId": "3c7261a5bb4a",
+      "publishedAt": "2027-01-02T10:13:21.077Z",
+      "topicId": "81e06c29a1c9",
+      "lastError": null
     }
   ],
   "rejections": 1,
   "quarantined": 45,
   "api": {
-    "calls": 6,
-    "inputTokens": 20571,
-    "outputTokens": 9646,
-    "costUsd": 0.100108,
+    "calls": 10,
+    "inputTokens": 31842,
+    "outputTokens": 14474,
+    "costUsd": 0.150167,
     "dailyCapUsd": 1,
-    "monthCostUsd": 0.427806,
+    "monthCostUsd": 0.477865,
     "monthlyCapUsd": 15
   },
   "paused": false,
   "lastRun": {
-    "at": "2027-01-02T09:42:37.859Z",
-    "runId": "20270102094237-60d4",
-    "published": 1,
+    "at": "2027-01-02T10:12:27.247Z",
+    "runId": "20270102101227-baa7",
+    "published": 2,
     "stopped": null
   }
 }

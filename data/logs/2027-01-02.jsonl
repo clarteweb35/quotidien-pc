@@ -83,3 +83,29 @@
 {"ts":"2027-01-02T09:45:05.856Z","runId":"20270102094237-60d4","level":"info","event":"gemini.call","purpose":"judge","model":"gemini-3.5-flash-lite","inputTokens":961,"outputTokens":56,"costUsd":0.000428}
 {"ts":"2027-01-02T09:45:05.856Z","runId":"20270102094237-60d4","level":"info","event":"judge.result","slot":"2027-01-02#2","attempt":1,"humor":7,"coherence":9,"risk":0,"issues":[]}
 {"ts":"2027-01-02T09:45:05.865Z","runId":"20270102094237-60d4","level":"info","event":"publish.ok","slot":"2027-01-02#2","id":"9d245b3a3919","slug":"tempete-eric-en-bretagne-les-experts-denoncent-le-manque-de","url":"/articles/tempete-eric-en-bretagne-les-experts-denoncent-le-manque-de/","attempt":1,"dryRun":false}
+{"ts":"2027-01-02T10:12:27.260Z","runId":"20270102101227-baa7","level":"info","event":"cycle.start","date":"2027-01-02","due":["2027-01-02#3","2027-01-02#4"],"remainingToday":3,"dryRun":false}
+{"ts":"2027-01-02T10:12:27.658Z","runId":"20270102101227-baa7","level":"info","event":"collect.feed_ok","feed":"franceinfo-une","parsed":31,"kept":25}
+{"ts":"2027-01-02T10:12:27.658Z","runId":"20270102101227-baa7","level":"info","event":"collect.feed_ok","feed":"lemonde-une","parsed":16,"kept":16}
+{"ts":"2027-01-02T10:12:27.658Z","runId":"20270102101227-baa7","level":"info","event":"collect.feed_ok","feed":"liberation","parsed":20,"kept":19}
+{"ts":"2027-01-02T10:12:27.658Z","runId":"20270102101227-baa7","level":"info","event":"collect.feed_ok","feed":"france24","parsed":24,"kept":22}
+{"ts":"2027-01-02T10:12:27.658Z","runId":"20270102101227-baa7","level":"info","event":"collect.feed_ok","feed":"lemonde-politique","parsed":20,"kept":6}
+{"ts":"2027-01-02T10:12:27.658Z","runId":"20270102101227-baa7","level":"info","event":"collect.feed_ok","feed":"franceinfo-politique","parsed":20,"kept":8}
+{"ts":"2027-01-02T10:12:27.658Z","runId":"20270102101227-baa7","level":"info","event":"collect.feed_ok","feed":"lemonde-international","parsed":20,"kept":14}
+{"ts":"2027-01-02T10:12:27.659Z","runId":"20270102101227-baa7","level":"info","event":"collect.feed_ok","feed":"lemonde-eco","parsed":20,"kept":11}
+{"ts":"2027-01-02T10:12:27.659Z","runId":"20270102101227-baa7","level":"info","event":"collect.feed_ok","feed":"lemonde-pixels","parsed":20,"kept":4}
+{"ts":"2027-01-02T10:12:27.659Z","runId":"20270102101227-baa7","level":"info","event":"collect.feed_ok","feed":"lemonde-culture","parsed":20,"kept":9}
+{"ts":"2027-01-02T10:12:27.659Z","runId":"20270102101227-baa7","level":"info","event":"collect.feed_ok","feed":"lemonde-sport","parsed":20,"kept":5}
+{"ts":"2027-01-02T10:12:27.659Z","runId":"20270102101227-baa7","level":"info","event":"collect.feed_ok","feed":"lemonde-planete","parsed":20,"kept":6}
+{"ts":"2027-01-02T10:12:27.659Z","runId":"20270102101227-baa7","level":"info","event":"collect.done","items":145}
+{"ts":"2027-01-02T10:12:27.898Z","runId":"20270102101227-baa7","level":"info","event":"topic.selection","slot":"2027-01-02#3","target":"monde","candidates":145,"rejected":6,"chosen":"Joseph Stiglitz, Prix Nobel d’économie 2001 : « Les turbulences trumpiennes vont se poursuivre »","score":7}
+{"ts":"2027-01-02T10:13:20.225Z","runId":"20270102101227-baa7","level":"info","event":"gemini.call","purpose":"generate","model":"gemini-3.6-flash","inputTokens":4700,"outputTokens":3023,"costUsd":0.029723}
+{"ts":"2027-01-02T10:13:21.068Z","runId":"20270102101227-baa7","level":"info","event":"gemini.call","purpose":"judge","model":"gemini-3.5-flash-lite","inputTokens":912,"outputTokens":94,"costUsd":0.000509}
+{"ts":"2027-01-02T10:13:21.068Z","runId":"20270102101227-baa7","level":"info","event":"judge.result","slot":"2027-01-02#3","attempt":1,"humor":8,"coherence":9,"risk":1,"issues":[]}
+{"ts":"2027-01-02T10:13:21.077Z","runId":"20270102101227-baa7","level":"info","event":"publish.ok","slot":"2027-01-02#3","id":"439e51140d6e","slug":"paralysie-politique-americaine-un-sommet-international-d","url":"/articles/paralysie-politique-americaine-un-sommet-international-d/","attempt":1,"dryRun":false}
+{"ts":"2027-01-02T10:13:21.206Z","runId":"20270102101227-baa7","level":"info","event":"topic.selection","slot":"2027-01-02#4","target":"politique","candidates":145,"rejected":2,"chosen":"Présidentielle 2027 : les sondages prennent-ils trop de place ?","score":6}
+{"ts":"2027-01-02T10:13:22.664Z","runId":"20270102101227-baa7","level":"warn","event":"gemini.retry","purpose":"generate","status":503,"attempt":1,"delayMs":4687}
+{"ts":"2027-01-02T10:13:28.393Z","runId":"20270102101227-baa7","level":"warn","event":"gemini.fallback_model","from":"gemini-3.6-flash","to":"gemini-3.8-flash"}
+{"ts":"2027-01-02T10:14:53.502Z","runId":"20270102101227-baa7","level":"info","event":"gemini.call","purpose":"generate","model":"gemini-3.8-flash","inputTokens":4647,"outputTokens":1655,"costUsd":0.019383}
+{"ts":"2027-01-02T10:14:54.174Z","runId":"20270102101227-baa7","level":"info","event":"gemini.call","purpose":"judge","model":"gemini-3.5-flash-lite","inputTokens":1012,"outputTokens":56,"costUsd":0.000444}
+{"ts":"2027-01-02T10:14:54.175Z","runId":"20270102101227-baa7","level":"info","event":"judge.result","slot":"2027-01-02#4","attempt":1,"humor":8,"coherence":9,"risk":1,"issues":[]}
+{"ts":"2027-01-02T10:14:54.187Z","runId":"20270102101227-baa7","level":"info","event":"publish.ok","slot":"2027-01-02#4","id":"3c7261a5bb4a","slug":"presidentielle-2027-un-institut-propose-de-supprimer-le","url":"/articles/presidentielle-2027-un-institut-propose-de-supprimer-le/","attempt":1,"dryRun":false}
