@@ -37,3 +37,24 @@
 {"ts":"2027-01-02T08:45:38.106Z","runId":"20270102084232-74aa","level":"warn","event":"gemini.fallback_model","from":"gemini-3.6-flash","to":"gemini-3.8-flash"}
 {"ts":"2027-01-02T08:45:59.771Z","runId":"20270102084232-74aa","level":"warn","event":"gemini.retry","purpose":"generate","status":503,"attempt":1,"delayMs":4229}
 {"ts":"2027-01-02T08:46:08.902Z","runId":"20270102084232-74aa","level":"error","event":"cycle.stopped","reason":"gemini_unavailable","error":"Gemini indisponible apres 2 tentatives (504): {\"error\":{\"code\":504,\"message\":\"Deadline expired before operation could complete.\",\"status\":\"DEADLINE_EXCEEDED\"}}"}
+{"ts":"2027-01-02T09:12:32.436Z","runId":"20270102091232-a995","level":"info","event":"cycle.start","date":"2027-01-02","due":["2027-01-02#1","2027-01-02#2"],"remainingToday":4,"dryRun":false}
+{"ts":"2027-01-02T09:12:33.220Z","runId":"20270102091232-a995","level":"info","event":"collect.feed_ok","feed":"franceinfo-une","parsed":29,"kept":25}
+{"ts":"2027-01-02T09:12:33.220Z","runId":"20270102091232-a995","level":"info","event":"collect.feed_ok","feed":"lemonde-une","parsed":16,"kept":16}
+{"ts":"2027-01-02T09:12:33.220Z","runId":"20270102091232-a995","level":"info","event":"collect.feed_ok","feed":"liberation","parsed":20,"kept":18}
+{"ts":"2027-01-02T09:12:33.220Z","runId":"20270102091232-a995","level":"info","event":"collect.feed_ok","feed":"france24","parsed":24,"kept":22}
+{"ts":"2027-01-02T09:12:33.220Z","runId":"20270102091232-a995","level":"info","event":"collect.feed_ok","feed":"lemonde-politique","parsed":20,"kept":4}
+{"ts":"2027-01-02T09:12:33.220Z","runId":"20270102091232-a995","level":"info","event":"collect.feed_ok","feed":"franceinfo-politique","parsed":20,"kept":9}
+{"ts":"2027-01-02T09:12:33.220Z","runId":"20270102091232-a995","level":"info","event":"collect.feed_ok","feed":"lemonde-international","parsed":20,"kept":14}
+{"ts":"2027-01-02T09:12:33.221Z","runId":"20270102091232-a995","level":"info","event":"collect.feed_ok","feed":"lemonde-eco","parsed":20,"kept":11}
+{"ts":"2027-01-02T09:12:33.221Z","runId":"20270102091232-a995","level":"info","event":"collect.feed_ok","feed":"lemonde-pixels","parsed":20,"kept":4}
+{"ts":"2027-01-02T09:12:33.221Z","runId":"20270102091232-a995","level":"info","event":"collect.feed_ok","feed":"lemonde-culture","parsed":20,"kept":10}
+{"ts":"2027-01-02T09:12:33.221Z","runId":"20270102091232-a995","level":"info","event":"collect.feed_ok","feed":"lemonde-sport","parsed":20,"kept":4}
+{"ts":"2027-01-02T09:12:33.221Z","runId":"20270102091232-a995","level":"info","event":"collect.feed_ok","feed":"lemonde-planete","parsed":20,"kept":6}
+{"ts":"2027-01-02T09:12:33.221Z","runId":"20270102091232-a995","level":"info","event":"collect.done","items":143}
+{"ts":"2027-01-02T09:12:33.322Z","runId":"20270102091232-a995","level":"info","event":"topic.selection","slot":"2027-01-02#1","target":"environnement","candidates":143,"rejected":3,"chosen":"Dans le Gard, les riverains de l’ancien site chimique Solvay inquiets pour leur santé : « C’est un empoisonnement généralisé »","score":5}
+{"ts":"2027-01-02T09:13:17.302Z","runId":"20270102091232-a995","level":"info","event":"gemini.call","purpose":"generate","model":"gemini-3.6-flash","inputTokens":4642,"outputTokens":2238,"costUsd":0.023748}
+{"ts":"2027-01-02T09:13:17.400Z","runId":"20270102091232-a995","level":"warn","event":"validate.deterministic_failed","slot":"2027-01-02#1","attempt":1,"issues":["titre_trop_long"]}
+{"ts":"2027-01-02T09:14:46.467Z","runId":"20270102091232-a995","level":"warn","event":"gemini.retry","purpose":"generate","status":504,"attempt":1,"delayMs":4383}
+{"ts":"2027-01-02T09:14:54.225Z","runId":"20270102091232-a995","level":"warn","event":"gemini.fallback_model","from":"gemini-3.6-flash","to":"gemini-3.8-flash"}
+{"ts":"2027-01-02T09:14:57.046Z","runId":"20270102091232-a995","level":"warn","event":"gemini.retry","purpose":"generate","status":503,"attempt":1,"delayMs":4494}
+{"ts":"2027-01-02T09:16:27.906Z","runId":"20270102091232-a995","level":"error","event":"cycle.stopped","reason":"gemini_unavailable","error":"Gemini indisponible apres 2 tentatives (503): {\"error\":{\"code\":503,\"message\":\"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\"status\":\"UNAVAILABLE\"}}"}

@@ -14399,7 +14399,7 @@
       "title": "Dans le Gard, les riverains de l’ancien site chimique Solvay inquiets pour leur santé : « C’est un empoisonnement généralisé »",
       "url": "https://www.lemonde.fr/planete/article/2027/01/02/dans-le-gard-les-riverains-de-l-ancien-site-chimique-solvay-inquiets-pour-leur-sante-c-est-un-empoisonnement-generalise_6827445_3244.html",
       "category": "environnement",
-      "seenAt": "2027-01-02T08:42:34.276Z",
+      "seenAt": "2027-01-02T09:12:33.222Z",
       "status": "in_progress"
     }
   },
@@ -16732,16 +16732,16 @@
         "lastError": null
       },
       "1": {
-        "attempts": 1,
+        "attempts": 2,
         "status": "failed",
-        "startedAt": "2027-01-02T08:42:34.276Z",
-        "lastError": "gemini_unavailable: Gemini indisponible apres 2 tentatives (504): {\"error\":{\"code\":504,\"message\":\"Deadline expired before operation could complete.\",\"status\":\"DEADLINE_EXCEEDED\"}}"
+        "startedAt": "2027-01-02T09:12:33.222Z",
+        "lastError": "gemini_unavailable: Gemini indisponible apres 2 tentatives (503): {\"error\":{\"code\":503,\"message\":\"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\"status\":\"UNAVAILABLE\"}}"
       }
     }
   },
   "lastRun": {
-    "at": "2027-01-02T08:42:32.992Z",
-    "runId": "20270102084232-74aa",
+    "at": "2027-01-02T09:12:32.422Z",
+    "runId": "20270102091232-a995",
     "published": 0,
     "stopped": "gemini_unavailable"
   },
