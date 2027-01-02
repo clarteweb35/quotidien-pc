@@ -14394,6 +14394,13 @@
       "seenAt": "2027-01-02T08:12:31.667Z",
       "status": "used",
       "usedAt": "2027-01-02T08:12:31.667Z"
+    },
+    "a782d8124b4c": {
+      "title": "Dans le Gard, les riverains de l’ancien site chimique Solvay inquiets pour leur santé : « C’est un empoisonnement généralisé »",
+      "url": "https://www.lemonde.fr/planete/article/2027/01/02/dans-le-gard-les-riverains-de-l-ancien-site-chimique-solvay-inquiets-pour-leur-sante-c-est-un-empoisonnement-generalise_6827445_3244.html",
+      "category": "environnement",
+      "seenAt": "2027-01-02T08:42:34.276Z",
+      "status": "in_progress"
     }
   },
   "slots": {
@@ -16723,14 +16730,20 @@
         "publishedAt": "2027-01-02T08:12:31.667Z",
         "topicId": "4860e8114a3f",
         "lastError": null
+      },
+      "1": {
+        "attempts": 1,
+        "status": "failed",
+        "startedAt": "2027-01-02T08:42:34.276Z",
+        "lastError": "gemini_unavailable: Gemini indisponible apres 2 tentatives (504): {\"error\":{\"code\":504,\"message\":\"Deadline expired before operation could complete.\",\"status\":\"DEADLINE_EXCEEDED\"}}"
       }
     }
   },
   "lastRun": {
-    "at": "2027-01-02T08:12:30.830Z",
-    "runId": "20270102081230-25f2",
-    "published": 1,
-    "stopped": null
+    "at": "2027-01-02T08:42:32.992Z",
+    "runId": "20270102084232-74aa",
+    "published": 0,
+    "stopped": "gemini_unavailable"
   },
   "caricatures": {
     "2026-10-27": {

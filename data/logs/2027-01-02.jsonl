@@ -18,3 +18,22 @@
 {"ts":"2027-01-02T08:13:31.239Z","runId":"20270102081230-25f2","level":"info","event":"gemini.call","purpose":"judge","model":"gemini-3.5-flash-lite","inputTokens":938,"outputTokens":107,"costUsd":0.000549}
 {"ts":"2027-01-02T08:13:31.239Z","runId":"20270102081230-25f2","level":"info","event":"judge.result","slot":"2027-01-02#0","attempt":1,"humor":7,"coherence":8,"risk":1,"issues":[]}
 {"ts":"2027-01-02T08:13:31.247Z","runId":"20270102081230-25f2","level":"info","event":"publish.ok","slot":"2027-01-02#0","id":"98a0debed5e9","slug":"edito-pourquoi-payer-1-5-de-plus-pour-son-tgv-est-le","url":"/articles/edito-pourquoi-payer-1-5-de-plus-pour-son-tgv-est-le/","attempt":1,"dryRun":false}
+{"ts":"2027-01-02T08:42:33.827Z","runId":"20270102084232-74aa","level":"info","event":"cycle.start","date":"2027-01-02","due":["2027-01-02#1"],"remainingToday":4,"dryRun":false}
+{"ts":"2027-01-02T08:42:34.274Z","runId":"20270102084232-74aa","level":"info","event":"collect.feed_ok","feed":"franceinfo-une","parsed":29,"kept":25}
+{"ts":"2027-01-02T08:42:34.274Z","runId":"20270102084232-74aa","level":"info","event":"collect.feed_ok","feed":"lemonde-une","parsed":16,"kept":16}
+{"ts":"2027-01-02T08:42:34.274Z","runId":"20270102084232-74aa","level":"info","event":"collect.feed_ok","feed":"liberation","parsed":20,"kept":18}
+{"ts":"2027-01-02T08:42:34.274Z","runId":"20270102084232-74aa","level":"info","event":"collect.feed_ok","feed":"france24","parsed":24,"kept":22}
+{"ts":"2027-01-02T08:42:34.275Z","runId":"20270102084232-74aa","level":"info","event":"collect.feed_ok","feed":"lemonde-politique","parsed":20,"kept":5}
+{"ts":"2027-01-02T08:42:34.275Z","runId":"20270102084232-74aa","level":"info","event":"collect.feed_ok","feed":"franceinfo-politique","parsed":20,"kept":9}
+{"ts":"2027-01-02T08:42:34.275Z","runId":"20270102084232-74aa","level":"info","event":"collect.feed_ok","feed":"lemonde-international","parsed":20,"kept":14}
+{"ts":"2027-01-02T08:42:34.275Z","runId":"20270102084232-74aa","level":"info","event":"collect.feed_ok","feed":"lemonde-eco","parsed":20,"kept":10}
+{"ts":"2027-01-02T08:42:34.275Z","runId":"20270102084232-74aa","level":"info","event":"collect.feed_ok","feed":"lemonde-pixels","parsed":20,"kept":4}
+{"ts":"2027-01-02T08:42:34.275Z","runId":"20270102084232-74aa","level":"info","event":"collect.feed_ok","feed":"lemonde-culture","parsed":20,"kept":10}
+{"ts":"2027-01-02T08:42:34.275Z","runId":"20270102084232-74aa","level":"info","event":"collect.feed_ok","feed":"lemonde-sport","parsed":20,"kept":4}
+{"ts":"2027-01-02T08:42:34.275Z","runId":"20270102084232-74aa","level":"info","event":"collect.feed_ok","feed":"lemonde-planete","parsed":20,"kept":6}
+{"ts":"2027-01-02T08:42:34.275Z","runId":"20270102084232-74aa","level":"info","event":"collect.done","items":143}
+{"ts":"2027-01-02T08:42:34.380Z","runId":"20270102084232-74aa","level":"info","event":"topic.selection","slot":"2027-01-02#1","target":"environnement","candidates":143,"rejected":3,"chosen":"Dans le Gard, les riverains de l’ancien site chimique Solvay inquiets pour leur santé : « C’est un empoisonnement généralisé »","score":5}
+{"ts":"2027-01-02T08:44:03.948Z","runId":"20270102084232-74aa","level":"warn","event":"gemini.retry","purpose":"generate","status":504,"attempt":1,"delayMs":4617}
+{"ts":"2027-01-02T08:45:38.106Z","runId":"20270102084232-74aa","level":"warn","event":"gemini.fallback_model","from":"gemini-3.6-flash","to":"gemini-3.8-flash"}
+{"ts":"2027-01-02T08:45:59.771Z","runId":"20270102084232-74aa","level":"warn","event":"gemini.retry","purpose":"generate","status":503,"attempt":1,"delayMs":4229}
+{"ts":"2027-01-02T08:46:08.902Z","runId":"20270102084232-74aa","level":"error","event":"cycle.stopped","reason":"gemini_unavailable","error":"Gemini indisponible apres 2 tentatives (504): {\"error\":{\"code\":504,\"message\":\"Deadline expired before operation could complete.\",\"status\":\"DEADLINE_EXCEEDED\"}}"}
