@@ -143,3 +143,4 @@
 {"ts":"2027-01-02T11:13:26.577Z","runId":"20270102111257-f0c9","level":"info","event":"gemini.call","purpose":"image_judge","model":"gemini-3.5-flash-lite","inputTokens":1268,"outputTokens":60,"costUsd":0.00053}
 {"ts":"2027-01-02T11:13:26.577Z","runId":"20270102111257-f0c9","level":"info","event":"image.ok","slot":"caricature#2027-01-02","bytes":105878,"costUsd":0}
 {"ts":"2027-01-02T11:13:26.586Z","runId":"20270102111257-f0c9","level":"info","event":"caricature.ok","date":"2027-01-02","titre":"Plan de vol révisé"}
+{"ts":"2027-01-02T11:42:40.238Z","runId":"20270102114240-5b7b","level":"info","event":"cycle.start","date":"2027-01-02","due":[],"remainingToday":1,"dryRun":false}
