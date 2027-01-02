@@ -1,5 +1,19 @@
 [
   {
+    "date": "2027-01-02",
+    "titre": "Plan de vol révisé",
+    "legende": "Le service après-vente des compagnies aériennes garantit désormais que les escales imprévues font partie intégrante de l'expérience touristique régionale.",
+    "alt": "Un contrôleur aérien observe un avion de ligne faire un slalom entre des trajectoires lumineuses dans un ciel saturé.",
+    "image": "images/caricatures/2027-01-02.webp",
+    "credit": "Dessin généré par IA · Le Quotidien Presque Certain",
+    "publishedAt": "2027-01-02T11:12:57.515Z",
+    "source": {
+      "name": "France 24",
+      "title": "L’Irak touché par l’escalade régionale après les frappes israélo-américaines sur l’Iran",
+      "url": "https://www.france24.com/fr/vid%C3%A9o/20270102-l-irak-touch%C3%A9-par-l-escalade-r%C3%A9gionale-apr%C3%A8s-les-frappes-isra%C3%A9lo-am%C3%A9ricaines-sur-l-iran"
+    }
+  },
+  {
     "date": "2026-12-31",
     "titre": "Le grand débranchement",
     "legende": "Pour garantir la sécurité totale des données, l'administration décide désormais de traiter les prochains permis uniquement par tampon en bois et pigeon voyageur.",
